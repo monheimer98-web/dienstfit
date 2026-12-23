@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Rechtes Knie von außen (lateral), vorn ist rechts. Schema mit Oberschenkelknochen, Kniescheibe, Quadrizepssehne, Patellasehne, Schienbeinkopf mit Tuberositas, Wadenbeinköpfchen, Kniekehlenarterie und Wadenbeinnerv. Ohne Beschriftung der Strukturen, für das Bildquiz.</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechtes Knie von außen (lateral), Schema</text>
+<text x="60" y="80" font-size="20" fill="#334155">hinten</text>
+<text x="740" y="80" font-size="20" fill="#334155" text-anchor="end">vorn</text>
+<!-- Muskel/Weichteil hinten angedeutet -->
+<path d="M150,90 C130,250 140,420 190,690 L250,690 C230,520 220,380 245,90 Z" fill="#e7a6a0" opacity="0.35"/>
+<!-- Femur -->
+<path d="M320,60 L430,60 L436,230 C470,250 490,290 480,335 C470,380 420,400 370,398 C310,396 270,370 262,330 C254,290 280,250 314,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tibia -->
+<path d="M262,418 L300,410 L420,408 L470,414 Q500,420 504,440 L512,480 Q520,500 506,520 C480,560 450,580 440,620 L436,690 L338,690 L334,620 C320,570 290,540 270,500 C258,470 252,440 262,418 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Fibula (Köpfchen hinten-außen unter dem Plateau) -->
+<path d="M276,456 Q300,442 318,458 Q328,478 314,500 L306,520 L300,690 L278,690 L282,520 Q262,500 266,476 Q268,462 276,456 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Patella -->
+<path d="M520,248 Q556,250 562,300 Q566,350 540,372 Q514,370 506,330 Q500,280 520,248 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Quadrizepssehne -->
+<path d="M452,70 L492,70 L540,250 L512,252 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Patellasehne -->
+<path d="M520,366 L548,362 L524,498 L500,496 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- A. poplitea -->
+<path d="M206,60 C212,200 222,330 230,420 C234,470 238,520 242,556" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+<path d="M242,556 C244,600 248,640 250,690" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+<path d="M241,548 C270,556 300,562 330,574" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+<!-- N. peroneus communis: hinten herab, hinter dem Köpfchen, dann um den Fibulahals nach vorn -->
+<path d="M182,250 C190,340 226,420 254,478 C266,510 286,528 312,532 C330,534 344,528 356,520" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+<!-- Gelenkspalt-Andeutung -->
+<path d="M270,412 Q370,402 470,412" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="790" y="690" font-size="18" fill="#334155" text-anchor="end">Schema, nicht maßstabsgetreu</text>
+</svg>

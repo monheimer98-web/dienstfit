@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="system-ui, sans-serif">
+<title>Kalkdepot im Röntgen nach Gärtner, Typ I bis III, Schema</title>
+<defs><filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="30" y="34" font-size="22" font-weight="bold" fill="#1f2937">Kalkdepot im Röntgen a.p. (Gärtner), Schema</text>
+<rect x="30" y="56" width="230" height="250" rx="8" fill="#111827"/>
+<clipPath id="p0"><rect x="30" y="56" width="230" height="250" rx="8"/></clipPath>
+<g clip-path="url(#p0)">
+<path d="M58,111 C122,91 202,91 265,106 L265,131 C202,118 122,121 62,138 Z" fill="#cbd5e1" opacity="0.85"/>
+<ellipse cx="224" cy="228" rx="17" ry="50" fill="#cbd5e1" opacity="0.6"/>
+<circle cx="131" cy="236" r="83" fill="#cbd5e1" opacity="0.9"/>
+<circle cx="131" cy="236" r="77" fill="#94a3b8" opacity="0.5"/>
+<ellipse cx="77" cy="165" rx="25" ry="14" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+</g>
+<circle cx="77" cy="165" r="44" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="145" y="338" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Typ I</text>
+<text x="145" y="364" font-size="18" fill="#1f2937" text-anchor="middle">scharf begrenzt,</text>
+<text x="145" y="388" font-size="18" fill="#1f2937" text-anchor="middle">dicht, homogen</text>
+<text x="145" y="412" font-size="18" fill="#1f2937" text-anchor="middle">meist Ruhephase</text>
+<rect x="286" y="56" width="230" height="250" rx="8" fill="#111827"/>
+<clipPath id="p1"><rect x="286" y="56" width="230" height="250" rx="8"/></clipPath>
+<g clip-path="url(#p1)">
+<path d="M314,111 C378,91 458,91 521,106 L521,131 C458,118 378,121 318,138 Z" fill="#cbd5e1" opacity="0.85"/>
+<ellipse cx="480" cy="228" rx="17" ry="50" fill="#cbd5e1" opacity="0.6"/>
+<circle cx="387" cy="236" r="83" fill="#cbd5e1" opacity="0.9"/>
+<circle cx="387" cy="236" r="77" fill="#94a3b8" opacity="0.5"/>
+<ellipse cx="333" cy="165" rx="25" ry="14" fill="#e5e7eb" opacity="0.75" stroke="#ffffff" stroke-width="2"/>
+<circle cx="323" cy="165" r="6" fill="#ffffff"/><circle cx="342" cy="167" r="5" fill="#ffffff"/>
+</g>
+<circle cx="333" cy="165" r="44" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="401" y="338" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Typ II</text>
+<text x="401" y="364" font-size="18" fill="#1f2937" text-anchor="middle">Mischform</text>
+<text x="401" y="412" font-size="18" fill="#1f2937" text-anchor="middle">Übergang</text>
+<rect x="542" y="56" width="230" height="250" rx="8" fill="#111827"/>
+<clipPath id="p2"><rect x="542" y="56" width="230" height="250" rx="8"/></clipPath>
+<g clip-path="url(#p2)">
+<path d="M570,111 C634,91 714,91 777,106 L777,131 C714,118 634,121 574,138 Z" fill="#cbd5e1" opacity="0.85"/>
+<ellipse cx="736" cy="228" rx="17" ry="50" fill="#cbd5e1" opacity="0.6"/>
+<circle cx="643" cy="236" r="83" fill="#cbd5e1" opacity="0.9"/>
+<circle cx="643" cy="236" r="77" fill="#94a3b8" opacity="0.5"/>
+<ellipse cx="589" cy="165" rx="33" ry="18" fill="#e5e7eb" opacity="0.45" filter="url(#weich)"/>
+<ellipse cx="595" cy="162" rx="18" ry="10" fill="#f3f4f6" opacity="0.4" filter="url(#weich)"/>
+</g>
+<circle cx="589" cy="165" r="44" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="657" y="338" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Typ III</text>
+<text x="657" y="364" font-size="18" fill="#1f2937" text-anchor="middle">unscharf, wolkig,</text>
+<text x="657" y="388" font-size="18" fill="#1f2937" text-anchor="middle">durchscheinend</text>
+<text x="657" y="412" font-size="18" fill="#1f2937" text-anchor="middle">meist Auflösung</text>
+<text x="30" y="448" font-size="18" fill="#334155">Kreis: Depot über dem Tuberculum majus (außen oben am Kopf), Pfanne rechts</text>
+</svg>

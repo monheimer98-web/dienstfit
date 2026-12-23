@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Übersicht Orthesen und Bandagen nach Gelenk: Wirkprinzip, typisches Beispiel und Evidenzhinweis für Schulter, Handgelenk, Wirbelsäule, Knie und Sprunggelenk</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1f2937">Orthesen nach Gelenk</text>
+<text x="30" y="70" font-size="18" fill="#334155">Erst das Ziel, dann das Produkt</text>
+
+<rect x="30" y="90" width="740" height="120" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="48" y="122" font-size="20" font-weight="bold" fill="#0f766e">Sechs Wirkprinzipien</text>
+<text x="48" y="154" font-size="18" fill="#1f2937">Ruhigstellung  ·  Stabilisation  ·  Führung</text>
+<text x="48" y="184" font-size="18" fill="#1f2937">Korrektur  ·  Entlastung  ·  Funktionsunterstützung</text>
+
+<rect x="30" y="230" width="740" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="262" font-size="20" font-weight="bold" fill="#1f2937">Schulter</text>
+<text x="48" y="292" font-size="18" fill="#1f2937">Ruhigstellung: Schlingen- oder Abduktionsorthese</text>
+<text x="48" y="320" font-size="18" fill="#1f2937">nach Naht der Rotatorenmanschette 3 bis 6 Wochen</text>
+
+<rect x="30" y="365" width="740" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="397" font-size="20" font-weight="bold" fill="#1f2937">Handgelenk</text>
+<text x="48" y="427" font-size="18" fill="#1f2937">Karpaltunnel: Handgelenksschiene nachts</text>
+<text x="48" y="455" font-size="18" fill="#1f2937">starke Empfehlung der Leitlinie (Grad A)</text>
+
+<rect x="30" y="500" width="740" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="532" font-size="20" font-weight="bold" fill="#1f2937">Wirbelsäule</text>
+<text x="48" y="562" font-size="18" fill="#1f2937">nicht-spezifischer Kreuzschmerz: keine Orthese</text>
+<text x="48" y="590" font-size="18" fill="#1f2937">osteoporotischer Bruch: nur im Einzelfall, Aktivorthese</text>
+
+<rect x="30" y="635" width="740" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="667" font-size="20" font-weight="bold" fill="#1f2937">Knie</text>
+<text x="48" y="697" font-size="18" fill="#1f2937">Gonarthrose: Orthese nicht routinemäßig</text>
+<text x="48" y="725" font-size="18" fill="#1f2937">Bandage bei leichter Arthrose oder Erguss möglich</text>
+
+<rect x="30" y="770" width="740" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="802" font-size="20" font-weight="bold" fill="#1f2937">Sprunggelenk</text>
+<text x="48" y="832" font-size="18" fill="#1f2937">instabile Bandruptur: semirigide Orthese 5 bis 6 Wochen</text>
+<text x="48" y="860" font-size="18" fill="#1f2937">stabile Zerrung: elastische Bandage wenige Tage</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Unikondyläre Schlittenprothese und Knie-TEP im Vergleich (Schema, rechtes Knie von vorn)</title>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="30" y="40" font-size="24" font-weight="700" fill="#1f2937">Schlitten gegen Knie-TEP (Schema)</text>
+  <text x="30" y="68" font-size="18" fill="#1f2937">rechtes Knie von vorn; außen links, innen rechts</text>
+  <line x1="400" y1="90" x2="400" y2="610" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- ===== Links: Schlitten ===== -->
+  <text x="30" y="112" font-size="21" font-weight="700" fill="#1f2937">1 Schlitten (innen)</text>
+  <!-- Femur -->
+  <path d="M150 130 L250 130 L256 250 Q340 262 350 312 Q350 348 312 354 Q262 356 236 340 L228 318 Q200 306 172 318 L164 340 Q138 356 88 352 Q50 346 50 312 Q60 262 144 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Femurkufe innen -->
+  <path d="M238 326 Q252 362 304 364 Q350 362 356 322 L344 318 Q338 350 304 350 Q262 350 250 322 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <!-- PE und Tibiaplatte innen -->
+  <rect x="236" y="366" width="122" height="18" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <rect x="232" y="384" width="130" height="10" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <!-- Tibia mit Stufe innen -->
+  <path d="M46 370 L232 370 L232 394 L362 394 L356 420 Q330 460 270 470 L266 480 L138 480 L134 470 Q76 460 50 420 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Außenmeniskus/Knorpel außen bleibt -->
+  <path d="M60 358 Q110 372 166 358" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+  <!-- Kreuzbänder angedeutet -->
+  <line x1="196" y1="320" x2="214" y2="372" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+  <text x="30" y="500" font-size="18" fill="#1f2937">Nur die kranke Seite wird</text>
+  <text x="30" y="524" font-size="18" fill="#1f2937">ersetzt. Außen, Kreuzbänder</text>
+  <text x="30" y="548" font-size="18" fill="#1f2937">und Seitenbänder bleiben.</text>
+  <text x="60" y="425" font-size="18" fill="#0f766e" font-weight="700">eigener Knorpel</text>
+
+  <!-- ===== Rechts: TEP ===== -->
+  <text x="420" y="112" font-size="21" font-weight="700" fill="#1f2937">2 Knie-TEP (alles)</text>
+  <path d="M550 130 L650 130 L656 250 Q740 262 750 312 Q750 348 712 354 Q662 356 636 340 L628 318 Q600 306 572 318 L564 340 Q538 356 488 352 Q450 346 450 312 Q460 262 544 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Femurkomponente beidseits -->
+  <path d="M440 318 L440 330 Q446 364 496 366 Q548 364 566 330 L630 330 Q650 364 704 366 Q756 362 760 322 L748 318 Q742 350 704 352 Q660 352 642 318 L558 318 Q540 352 496 352 Q456 350 452 318 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="444" y="368" width="312" height="20" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <rect x="440" y="388" width="320" height="10" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="588" y="398" width="24" height="54" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M440 398 L760 398 L756 420 Q730 460 670 470 L666 480 L538 480 L534 470 Q476 460 450 420 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="588" y="398" width="24" height="54" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <text x="420" y="500" font-size="18" fill="#1f2937">Innen und außen werden die</text>
+  <text x="420" y="524" font-size="18" fill="#1f2937">Gelenkflächen von Femur</text>
+  <text x="420" y="548" font-size="18" fill="#1f2937">und Tibia ersetzt.</text>
+
+  <rect x="30" y="584" width="18" height="18" fill="#94a3b8" stroke="#475569"/>
+  <text x="56" y="598" font-size="18" fill="#1f2937">Metall</text>
+  <rect x="140" y="584" width="18" height="18" fill="#dbeafe" stroke="#334155"/>
+  <text x="166" y="598" font-size="18" fill="#1f2937">Polyethylen</text>
+</svg>

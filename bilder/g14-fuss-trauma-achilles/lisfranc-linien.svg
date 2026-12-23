@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 740" font-family="system-ui, sans-serif">
+<title>Lisfranc-Gelenklinie am rechten Fuß von oben als Schema: Keilbeine, Würfelbein und Basen der Mittelfußknochen mit den zwei Fluchtlinien und dem Lisfranc-Band</title>
+<rect x="0" y="0" width="800" height="740" fill="#ffffff"/>
+<text x="400" y="30" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Lisfranc: Stehen die Basen in Flucht?</text>
+<text x="680" y="80" font-size="18" fill="#1f2937" text-anchor="middle">rechter Fuß</text>
+<text x="680" y="104" font-size="18" fill="#1f2937" text-anchor="middle">von oben</text>
+<text x="680" y="128" font-size="18" fill="#1f2937" text-anchor="middle">Großzehe links</text>
+<path d="M160,480 C200,465 380,462 425,478 L420,540 C360,560 210,560 165,540 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M150,330 L250,330 L250,474 L160,478 C150,440 148,380 150,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M256,374 L320,374 L322,470 L256,472 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M326,354 L424,354 L426,476 L328,470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M432,384 L560,384 C575,420 572,470 552,522 L432,522 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M152,326 L248,326 L238,240 L234,80 C234,58 166,58 166,80 L162,240 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(0 0)">
+<path d="M256,370 L320,370 L320,340 L306,300 L304,70 C304,50 272,50 272,70 L270,300 L256,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M330,350 L420,350 L410,300 L395,90 C395,70 360,70 358,90 L345,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M434,380 L494,380 L490,320 L482,120 C482,102 452,102 450,120 L440,320 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M500,380 L556,380 C580,388 600,404 604,418 C596,400 580,372 570,340 L560,150 C560,132 530,132 528,150 L512,320 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<text x="288" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M2</text>
+<text x="377" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M3</text>
+<text x="466" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M4</text>
+<text x="545" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M5</text>
+</g>
+<text x="200" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M1</text>
+<text x="200" y="415" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">C1</text>
+<text x="289" y="430" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">C2</text>
+<text x="376" y="420" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">C3</text>
+<text x="494" y="462" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Würfelbein</text>
+<text x="292" y="518" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Kahnbein</text>
+<line x1="256" y1="300" x2="256" y2="566" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="432" y1="330" x2="432" y2="566" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="236" y1="420" x2="266" y2="352" stroke="#0f766e" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+<circle cx="256" cy="586" r="15" fill="#0f766e"/>
+<text x="256" y="592" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="432" cy="586" r="15" fill="#0f766e"/>
+<text x="432" y="592" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="110" cy="374" r="15" fill="#0f766e"/>
+<text x="110" y="380" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<line x1="126" y1="378" x2="232" y2="396" stroke="#0f766e" stroke-width="2.5"/>
+<text x="40" y="630" font-size="18" fill="#1f2937" xml:space="preserve">1  a.p.: Innenkante M2 fluchtet mit der Innenkante von C2</text>
+<text x="40" y="654" font-size="18" fill="#1f2937" xml:space="preserve">2  Schräg: Innenkante M4 fluchtet mit der Innenkante des Würfelbeins</text>
+<text x="40" y="678" font-size="18" fill="#1f2937" xml:space="preserve">3  Lisfranc-Band (an der Fußsohle) von C1 zur Basis M2;</text>
+<text x="40" y="702" font-size="18" fill="#1f2937" xml:space="preserve">    der Abstand zwischen C1 und Basis M2 ist schmal</text>
+<text x="40" y="726" font-size="18" fill="#1f2937" xml:space="preserve">C1 bis C3: Keilbeine. M1 bis M5: Mittelfußknochen. Schema.</text>
+</svg>

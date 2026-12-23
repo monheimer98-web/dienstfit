@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Schema zweier Bildwandlerbilder beim distalen Verriegeln eines Marknagels im Knochen. Bild A: das Verriegelungsloch erscheint als schmales Oval, der Strahl steht schräg zum Loch. Bild B: das Loch erscheint als runder heller Kreis in der Mitte des Bildes, die Bohrerspitze steht mittig im Kreis. Darstellung wie am Monitor üblich: Metall dunkel, Loch hell</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Distales Verriegeln im Bildwandler (Schema)</text>
+<!-- Bild A -->
+<circle cx="210" cy="270" r="180" fill="#f1f5f9"/>
+<rect x="110" y="90" width="200" height="360" fill="#cbd5e1"/>
+<rect x="150" y="90" width="120" height="360" fill="#94a3b8"/>
+<rect x="182" y="90" width="56" height="360" fill="#1f2937"/>
+<ellipse cx="210" cy="270" rx="9" ry="20" fill="#f1f5f9"/>
+<text x="210" y="490" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">A</text>
+<!-- Bild B -->
+<circle cx="590" cy="270" r="180" fill="#f1f5f9"/>
+<rect x="490" y="90" width="200" height="360" fill="#cbd5e1"/>
+<rect x="530" y="90" width="120" height="360" fill="#94a3b8"/>
+<rect x="562" y="90" width="56" height="360" fill="#1f2937"/>
+<circle cx="590" cy="270" r="20" fill="#f1f5f9"/>
+<circle cx="590" cy="270" r="6" fill="#1f2937"/>
+<text x="590" y="490" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">B</text>
+<!-- Maske außerhalb der Kreise -->
+<path d="M0 60 H800 V470 H0 Z M30 270 A180 180 0 1 0 390 270 A180 180 0 1 0 30 270 Z M410 270 A180 180 0 1 0 770 270 A180 180 0 1 0 410 270 Z" fill="#ffffff" fill-rule="evenodd"/>
+<circle cx="210" cy="270" r="180" fill="none" stroke="#334155" stroke-width="3"/>
+<circle cx="590" cy="270" r="180" fill="none" stroke="#334155" stroke-width="3"/>
+</svg>

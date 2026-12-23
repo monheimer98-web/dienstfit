@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Innenknöchel von innen, Schema für das Bildquiz: Sehnen, Gefäße und Nerv hinter dem Innenknöchel, Retinaculum flexorum, Achillessehne</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Hinter dem Innenknöchel (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">rechter Fuß von innen: vorn links, hinten rechts</text>
+<path d="M 320 80 L 410 80 L 412 300 A 42 42 0 0 1 328 300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="440,560 700,540 746,606 720,668 450,676" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="222" cy="372" rx="30" ry="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 270 420 Q 330 380 420 400 L 440 470 Q 340 470 270 455 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 690 80 L 724 80 L 734 548 L 702 552 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<path d="M 434 80 L 434 300 A 64 64 0 0 1 370 364 L 252 356" fill="none" stroke="#475569" stroke-width="22" stroke-linecap="round"/>
+<path d="M 434 80 L 434 300 A 64 64 0 0 1 370 364 L 252 356" fill="none" stroke="#f8fafc" stroke-width="18" stroke-linecap="round"/>
+<path d="M 470 80 L 470 300 A 100 100 0 0 1 370 400 L 130 400" fill="none" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+<path d="M 470 80 L 470 300 A 100 100 0 0 1 370 400 L 130 400" fill="none" stroke="#f8fafc" stroke-width="12" stroke-linecap="round"/>
+<path d="M 500 80 L 500 300 A 130 130 0 0 1 370 430 L 120 430" fill="none" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+<path d="M 512 80 L 512 300 A 142 142 0 0 1 370 442 L 120 442" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+<path d="M 542 80 L 542 300 A 172 172 0 0 1 370 472 L 120 472" fill="none" stroke="#eab308" stroke-width="9" stroke-linecap="round"/>
+<path d="M 578 80 L 578 300 A 208 208 0 0 1 370 508 L 150 508" fill="none" stroke="#475569" stroke-width="18" stroke-linecap="round"/>
+<path d="M 578 80 L 578 300 A 208 208 0 0 1 370 508 L 150 508" fill="none" stroke="#f8fafc" stroke-width="14" stroke-linecap="round"/>
+<line x1="392" y1="330" x2="690" y2="590" stroke="#0f766e" stroke-width="26" stroke-opacity="0.28" stroke-linecap="round"/>
+<line x1="392" y1="330" x2="690" y2="590" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="60" y1="700" x2="760" y2="700" stroke="#334155" stroke-width="3"/>
+<text x="40" y="660" font-size="18" fill="#334155">vorn</text>
+<text x="770" y="40" font-size="18" fill="#334155" text-anchor="end">hinten</text>
+</svg>

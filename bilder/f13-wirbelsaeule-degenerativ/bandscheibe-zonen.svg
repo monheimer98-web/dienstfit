@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 710" font-family="system-ui, sans-serif">
+  <title>Bandscheibe L4/5 im Querschnitt mit den vier Zonen und den Wurzeln L4 und L5, Schema</title>
+  <rect x="0" y="0" width="800" height="710" fill="#ffffff"/>
+  <rect x="110" y="72" width="75" height="398" fill="#fce7f3"/>
+  <rect x="185" y="72" width="70" height="398" fill="#fef9c3"/>
+  <rect x="255" y="72" width="75" height="398" fill="#e0f2fe"/>
+  <rect x="330" y="72" width="140" height="398" fill="#ccfbf1"/>
+  <rect x="470" y="72" width="75" height="398" fill="#e0f2fe"/>
+  <rect x="545" y="72" width="70" height="398" fill="#fef9c3"/>
+  <rect x="615" y="72" width="75" height="398" fill="#fce7f3"/>
+  <line x1="185" y1="72" x2="185" y2="470" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="255" y1="72" x2="255" y2="470" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="330" y1="72" x2="330" y2="470" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="470" y1="72" x2="470" y2="470" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="545" y1="72" x2="545" y2="470" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="615" y1="72" x2="615" y2="470" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="147" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">4</text>
+  <text x="220" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">3</text>
+  <text x="292" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">2</text>
+  <text x="400" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">1</text>
+  <text x="508" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">2</text>
+  <text x="580" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">3</text>
+  <text x="652" y="62" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">4</text>
+  <!-- Vorfall A subartikulaer links, Vorfall B foraminal rechts (unter der Bandscheibe gezeichnet) -->
+  <path d="M288,250 C280,290 286,320 304,327 C322,332 340,318 348,250 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <path d="M546,236 C544,292 566,318 590,312 C602,296 598,262 590,236 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <!-- Bandscheibe -->
+  <ellipse cx="400" cy="190" rx="265" ry="100" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+  <ellipse cx="400" cy="180" rx="110" ry="45" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <!-- Facettengelenke -->
+  <ellipse cx="262" cy="420" rx="48" ry="36" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M244,388 Q266,420 246,452" fill="none" stroke="#334155" stroke-width="3"/>
+  <ellipse cx="538" cy="420" rx="48" ry="36" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M556,388 Q534,420 554,452" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Lamina und Dornfortsatz -->
+  <path d="M286,446 Q340,488 400,492 Q460,488 514,446 L506,430 Q456,470 400,474 Q344,470 294,430 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <polygon points="388,490 412,490 406,560 394,560" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Gelbes Band -->
+  <path d="M300,404 Q400,446 500,404" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+  <!-- Duralsack mit Kaudafasern -->
+  <ellipse cx="400" cy="345" rx="72" ry="48" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+  <g fill="#eab308"><circle cx="376" cy="330" r="4"/><circle cx="400" cy="324" r="4"/><circle cx="424" cy="330" r="4"/><circle cx="384" cy="358" r="4"/><circle cx="416" cy="358" r="4"/><circle cx="400" cy="372" r="4"/></g>
+  <!-- Wurzeln: L5 absteigend im Rezessus, L4 austretend im Foramen -->
+  <circle cx="316" cy="338" r="15" fill="#eab308" stroke="#a16207" stroke-width="3"/>
+  <circle cx="484" cy="338" r="15" fill="#eab308" stroke="#a16207" stroke-width="3"/>
+  <circle cx="212" cy="292" r="15" fill="#eab308" stroke="#a16207" stroke-width="3"/>
+  <circle cx="603" cy="313" r="15" fill="#eab308" stroke="#a16207" stroke-width="3"/>
+  <text x="197" y="336" font-size="19" font-weight="700" fill="#1f2937">L4</text>
+  <text x="588" y="356" font-size="19" font-weight="700" fill="#1f2937">L4</text>
+  <text x="290" y="380" font-size="19" font-weight="700" fill="#1f2937">L5</text>
+  <text x="486" y="380" font-size="19" font-weight="700" fill="#1f2937">L5</text>
+  <text x="258" y="318" font-size="22" font-weight="700" fill="#c2410c">A</text>
+  <text x="618" y="272" font-size="22" font-weight="700" fill="#c2410c">B</text>
+  <text x="20" y="30" font-size="20" font-weight="700" fill="#1f2937">Bandscheibe L4/5 von oben (Schema, vorn ist oben)</text>
+  <text x="22" y="600" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#0f766e">1</tspan> zentral · <tspan font-weight="700" fill="#0f766e">2</tspan> subartikulär (Rezessus)</text>
+  <text x="22" y="626" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#0f766e">3</tspan> foraminal · <tspan font-weight="700" fill="#0f766e">4</tspan> extraforaminal (seitlich außerhalb)</text>
+  <text x="22" y="662" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#c2410c">A</tspan> subartikulärer Vorfall L4/5 drückt die absteigende Wurzel L5</text>
+  <text x="22" y="690" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#c2410c">B</tspan> foraminaler Vorfall L4/5 drückt die austretende Wurzel L4</text>
+</svg>

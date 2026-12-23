@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Ottawa-Regeln Sprunggelenk und Fuß: Tastpunkte, Schema rechter Fuß von außen und von innen</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Ottawa-Regeln: Wo tastest du?</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema, rechter Fuß: links von außen, rechts von innen</text>
+<text x="230" y="104" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Außenseite</text>
+<text x="550" y="104" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Innenseite</text>
+<line x1="400" y1="90" x2="400" y2="500" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- Linke Hälfte: Außenseite, Ferse links, Zehen rechts -->
+<g>
+  <path d="M120,120 L210,120 L214,330 C216,365 240,390 290,410 L360,440 C385,450 385,480 360,485 L130,485 C100,485 92,460 98,430 C104,400 112,380 114,340 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Schienbein (liegt vorn) -->
+  <path d="M152,130 L204,130 L206,330 L162,345 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Wadenbein mit Außenknöchel (liegt hinten) -->
+  <path d="M128,130 L146,130 L150,320 C160,330 162,372 146,382 C132,388 122,372 124,350 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Sprungbein, Fersenbein, Würfelbein -->
+  <ellipse cx="185" cy="398" rx="34" ry="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="142" cy="446" rx="40" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="200" y="428" width="44" height="30" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- 5. Mittelfußknochen mit Basis -->
+  <path d="M256,436 L352,456 L350,470 L254,458 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="258" cy="447" r="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- untere 6 cm der Hinterkante, Außenknöchel -->
+  <rect x="116" y="290" width="14" height="96" fill="#0f766e" fill-opacity="0.3" stroke="#0f766e" stroke-width="2"/>
+  <line x1="102" y1="290" x2="102" y2="386" stroke="#0f766e" stroke-width="3"/>
+  <line x1="94" y1="290" x2="110" y2="290" stroke="#0f766e" stroke-width="3"/>
+  <line x1="94" y1="386" x2="110" y2="386" stroke="#0f766e" stroke-width="3"/>
+</g>
+<text x="34" y="344" font-size="18" font-weight="700" fill="#0f766e">6 cm</text>
+
+<!-- Rechte Hälfte: Innenseite, gespiegelt (Ferse rechts, Zehen links) -->
+<g transform="translate(780,0) scale(-1,1)">
+  <path d="M120,120 L210,120 L214,330 C216,365 240,390 290,410 L360,440 C385,450 385,480 360,485 L130,485 C100,485 92,460 98,430 C104,400 112,380 114,340 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Schienbein mit Innenknöchel -->
+  <path d="M135,130 L205,130 L207,345 L172,352 C166,376 152,386 140,380 C128,372 130,350 132,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="190" cy="398" rx="34" ry="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="142" cy="446" rx="40" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Kahnbein des Fußes -->
+  <ellipse cx="242" cy="406" rx="20" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Keilbein und 1. Mittelfußknochen -->
+  <path d="M264,398 L360,438 L356,452 L262,418 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- untere 6 cm der Hinterkante, Innenknöchel -->
+  <rect x="120" y="288" width="14" height="96" fill="#0f766e" fill-opacity="0.3" stroke="#0f766e" stroke-width="2"/>
+  <line x1="106" y1="288" x2="106" y2="384" stroke="#0f766e" stroke-width="3"/>
+  <line x1="98" y1="288" x2="114" y2="288" stroke="#0f766e" stroke-width="3"/>
+  <line x1="98" y1="384" x2="114" y2="384" stroke="#0f766e" stroke-width="3"/>
+</g>
+<text x="692" y="342" font-size="18" font-weight="700" fill="#0f766e">6 cm</text>
+
+<text x="400" y="528" font-size="18" fill="#1f2937" text-anchor="middle">Grün: die unteren 6 cm der Hinterkante beider Knöchel</text>
+<text x="400" y="552" font-size="18" fill="#334155" text-anchor="middle">Dazu immer: Kann sie 4 Schritte gehen?</text>
+</svg>

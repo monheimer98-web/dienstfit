@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+<title>Stumpfes Bauchtrauma: Entscheidungsweg nach Kreislauf und CT (Schema)</title>
+<rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<text x="400" y="36" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Stumpfes Bauchtrauma: der Weg</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema. Entscheidung durch Oberarzt und Viszeralchirurgie.</text>
+<rect x="190" y="86" width="420" height="80" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="116" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Bauch untersuchen, eFAST, Labor</text>
+<text x="400" y="140" font-size="18" fill="#1f2937" text-anchor="middle">auch wenn der Bauch weich ist</text>
+<line x1="400" y1="166" x2="400" y2="196" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<polygon points="400,200 680,270 400,340 120,270" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="262" font-size="18" fill="#1f2937" text-anchor="middle">Kreislauf trotz Volumen und</text>
+<text x="400" y="286" font-size="18" fill="#1f2937" text-anchor="middle">Blut nicht stabil zu bekommen?</text>
+<line x1="120" y1="270" x2="70" y2="270" stroke="#334155" stroke-width="3"/>
+<line x1="70" y1="270" x2="70" y2="384" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="84" y="254" font-size="19" font-weight="700" fill="#c2410c">ja</text>
+<rect x="20" y="388" width="360" height="200" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="418" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Mit freier Flüssigkeit:</text>
+<text x="36" y="445" font-size="18" fill="#1f2937" text-anchor="start">Notlaparotomie einleiten</text>
+<text x="36" y="472" font-size="18" fill="#1f2937" text-anchor="start">An Schock anderer Ursache</text>
+<text x="36" y="499" font-size="18" fill="#1f2937" text-anchor="start">denken (Thorax, Becken)</text>
+<text x="36" y="526" font-size="18" fill="#1f2937" text-anchor="start">Sofort: Oberarzt, Viszeral-</text>
+<text x="36" y="553" font-size="18" fill="#1f2937" text-anchor="start">chirurgie, OP, Anästhesie</text>
+<line x1="680" y1="270" x2="730" y2="270" stroke="#334155" stroke-width="3"/>
+<line x1="730" y1="270" x2="730" y2="384" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="676" y="254" font-size="19" font-weight="700" fill="#0f766e">nein</text>
+<rect x="420" y="388" width="360" height="110" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="436" y="420" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">CT mit Kontrastmittel</text>
+<text x="436" y="446" font-size="18" fill="#1f2937" text-anchor="start">Organ, Grad, Blutung,</text>
+<text x="436" y="472" font-size="18" fill="#1f2937" text-anchor="start">Hohlorgan, Retroperitoneum</text>
+<line x1="600" y1="498" x2="600" y2="530" stroke="#334155" stroke-width="3"/>
+<line x1="140" y1="530" x2="140" y2="530" stroke="none"/>
+<line x1="135" y1="640" x2="665" y2="640" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="530" x2="600" y2="560" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="560" x2="400" y2="560" stroke="#334155" stroke-width="3"/>
+<line x1="400" y1="560" x2="400" y2="640" stroke="#334155" stroke-width="3"/>
+<line x1="135" y1="640" x2="135" y2="666" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="20" y="670" width="230" height="230" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="34" y="700" font-size="18" fill="#1f2937" text-anchor="start">Peritonitis, Hohlorgan,</text>
+<text x="34" y="725" font-size="18" fill="#1f2937" text-anchor="start">Pfählung, Zwerchfell</text>
+<text x="34" y="770" font-size="18" font-weight="700" fill="#c2410c" text-anchor="start">Operation</text>
+<line x1="400" y1="640" x2="400" y2="666" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="285" y="670" width="230" height="230" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="299" y="700" font-size="18" fill="#1f2937" text-anchor="start">Arterielle Blutung oder</text>
+<text x="299" y="725" font-size="18" fill="#1f2937" text-anchor="start">Gefäßverletzung in</text>
+<text x="299" y="750" font-size="18" fill="#1f2937" text-anchor="start">Milz oder Leber</text>
+<text x="299" y="795" font-size="18" font-weight="700" fill="#c2410c" text-anchor="start">Angioembolisation,</text>
+<text x="299" y="820" font-size="18" fill="#c2410c" text-anchor="start">wenn möglich, sonst OP</text>
+<line x1="665" y1="640" x2="665" y2="666" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="550" y="670" width="230" height="230" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="564" y="700" font-size="18" fill="#1f2937" text-anchor="start">Isolierte Milz- oder</text>
+<text x="564" y="725" font-size="18" fill="#1f2937" text-anchor="start">Leberverletzung, stabil</text>
+<text x="564" y="770" font-size="18" font-weight="700" fill="#0f766e" text-anchor="start">Nichtoperativ:</text>
+<text x="564" y="795" font-size="18" fill="#0f766e" text-anchor="start">Intensivüberwachung,</text>
+<text x="564" y="820" font-size="18" fill="#0f766e" text-anchor="start">OP und Angiografie</text>
+<text x="564" y="845" font-size="18" fill="#0f766e" text-anchor="start">sofort bereit, sonst</text>
+<text x="564" y="870" font-size="18" fill="#0f766e" text-anchor="start">verlegen</text>
+<text x="400" y="950" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">Wird der Kreislauf schlechter: zurück nach oben, sofort rufen.</text>
+</svg>

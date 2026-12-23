@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Quizbild: hintere Schublade in 90 Grad Beugung von der Seite, rechtes Knie, Tibiakopf im Vergleich zur gesunden Seite</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Hintere Schublade, Knie 90°, vorn ist rechts</text>
+<text x="200" y="90" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">gesunde Seite</text>
+<rect x="60" y="166" width="150" height="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="210" cy="200" r="56" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="68" y="168" width="140" height="64" fill="#f3e9d2"/>
+<rect x="190" y="261" width="96" height="200" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="266" y1="120" x2="266" y2="470" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="560" y="90" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">verletzte Seite</text>
+<rect x="420" y="166" width="150" height="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="570" cy="200" r="56" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="428" y="168" width="140" height="64" fill="#f3e9d2"/>
+<rect x="530" y="261" width="96" height="200" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="626" y1="120" x2="626" y2="470" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="400" y="500" font-size="18" fill="#334155" text-anchor="middle">Grün gestrichelt: Vorderkante der Femurkondyle</text>
+</svg>

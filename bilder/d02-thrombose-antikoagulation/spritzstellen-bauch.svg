@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">
+  <title>Spritzstellen für die Thrombosespritze: seitliche Bauchwand links und rechts im Wechsel, Ablauf der Injektion</title>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="700">Thrombosespritze: wo und wie (Schema)</text>
+
+  <!-- Rumpf von vorn -->
+  <path d="M150,70 C130,150 120,230 125,300 C128,380 110,450 120,520 L400,520 C410,450 392,380 395,300 C400,230 390,150 370,70 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="260" cy="250" r="8" fill="none" stroke="#334155" stroke-width="2"/>
+  <text x="260" y="222" text-anchor="middle">Nabel</text>
+
+  <!-- Spritzzonen -->
+  <ellipse cx="175" cy="350" rx="38" ry="70" fill="#0f766e" fill-opacity="0.3" stroke="#0f766e" stroke-width="3"/>
+  <ellipse cx="345" cy="350" rx="38" ry="70" fill="#0f766e" fill-opacity="0.3" stroke="#0f766e" stroke-width="3"/>
+  <text x="175" y="456" text-anchor="middle" font-weight="700">rechts</text>
+  <text x="345" y="456" text-anchor="middle" font-weight="700">links</text>
+  <text x="260" y="490" text-anchor="middle" fill="#334155">vom Patienten aus</text>
+  <path d="M200,290 C230,260 290,260 320,290" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="260" y="320" text-anchor="middle" fill="#0f766e">täglich</text>
+  <text x="260" y="342" text-anchor="middle" fill="#0f766e">wechseln</text>
+
+  <!-- Ablauf -->
+  <text x="440" y="90" font-weight="700">So geht es:</text>
+  <text x="440" y="126">1. Am besten im Liegen</text>
+  <text x="440" y="160">2. Hautfalte am seitlichen</text>
+  <text x="466" y="184">Bauch mit zwei Fingern</text>
+  <text x="440" y="218">3. Nadel ganz und senkrecht</text>
+  <text x="466" y="242">in die Falte stechen</text>
+  <text x="440" y="276">4. Luftblase nicht</text>
+  <text x="466" y="300">herausdrücken</text>
+  <text x="440" y="334">5. Spritzen, dann erst</text>
+  <text x="466" y="358">die Falte loslassen</text>
+  <text x="440" y="392">6. Nicht reiben</text>
+  <text x="440" y="426">7. Seite jeden Tag wechseln</text>
+  <text x="440" y="476" fill="#c2410c" font-weight="700">Bluterguss groß, Blut im</text>
+  <text x="440" y="500" fill="#c2410c" font-weight="700">Stuhl oder Urin: Arzt rufen</text>
+</svg>

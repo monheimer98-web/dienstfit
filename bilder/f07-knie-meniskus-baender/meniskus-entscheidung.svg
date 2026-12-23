@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg beim traumatischen Meniskusriss: belassen, nähen oder teilresezieren (Schema nach ESSKA-Konsens 2019 und S2k-Leitlinie 2015)</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker></defs>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Traumatischer Meniskusriss: was passiert?</text>
+<rect x="30" y="60" width="420" height="84" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="240.0" y="96.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Frischer Riss nach Trauma</text>
+<text x="240.0" y="120.3" font-size="18" fill="#1f2937" text-anchor="middle">mit plötzlichem Schmerz</text>
+<rect x="480" y="60" width="290" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="625.0" y="96.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Echte Blockade?</text>
+<text x="625.0" y="120.3" font-size="18" fill="#1f2937" text-anchor="middle">Dann zeitnah Oberarzt</text>
+<line x1="240" y1="144" x2="240" y2="174" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<rect x="30" y="176" width="740" height="70" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="217.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Grundsatz: Meniskus erhalten, wo es geht; möglichst früh versorgen</text>
+<line x1="142" y1="246" x2="142" y2="290" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<line x1="400" y1="246" x2="400" y2="290" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<line x1="658" y1="246" x2="658" y2="290" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<rect x="20" y="292" width="245" height="250" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="142.5" y="363.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Belassen</text>
+<text x="142.5" y="387.3" font-size="18" fill="#1f2937" text-anchor="middle">kleiner stabiler Riss</text>
+<text x="142.5" y="411.3" font-size="18" fill="#1f2937" text-anchor="middle">am Außenmeniskus</text>
+<text x="142.5" y="435.3" font-size="18" fill="#1f2937" text-anchor="middle">(bis 10 mm), z. B.</text>
+<text x="142.5" y="459.3" font-size="18" fill="#1f2937" text-anchor="middle">während einer</text>
+<text x="142.5" y="483.3" font-size="18" fill="#1f2937" text-anchor="middle">Kreuzbandplastik</text>
+<rect x="278" y="292" width="245" height="250" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400.5" y="363.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Nähen</text>
+<text x="400.5" y="387.3" font-size="18" fill="#1f2937" text-anchor="middle">Innenmeniskus,</text>
+<text x="400.5" y="411.3" font-size="18" fill="#1f2937" text-anchor="middle">instabile Risse</text>
+<text x="400.5" y="435.3" font-size="18" fill="#1f2937" text-anchor="middle">(Korbhenkel), Radiärriss</text>
+<text x="400.5" y="459.3" font-size="18" fill="#1f2937" text-anchor="middle">nahe der Basis,</text>
+<text x="400.5" y="483.3" font-size="18" fill="#1f2937" text-anchor="middle">Wurzelriss</text>
+<rect x="536" y="292" width="245" height="250" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="658.5" y="363.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Teilresektion</text>
+<text x="658.5" y="387.3" font-size="18" fill="#1f2937" text-anchor="middle">nur wenn Naht und</text>
+<text x="658.5" y="411.3" font-size="18" fill="#1f2937" text-anchor="middle">Belassen nicht gehen:</text>
+<text x="658.5" y="435.3" font-size="18" fill="#1f2937" text-anchor="middle">komplex, stark</text>
+<text x="658.5" y="459.3" font-size="18" fill="#1f2937" text-anchor="middle">degeneriert, Gewebe</text>
+<text x="658.5" y="483.3" font-size="18" fill="#1f2937" text-anchor="middle">nicht nähbar</text>
+<text x="400" y="588" font-size="18" fill="#1f2937" text-anchor="middle">Ob genäht oder reseziert wird, entscheidet der Operateur erst im OP.</text>
+<text x="400" y="616" font-size="18" fill="#1f2937" text-anchor="middle">Der Patient wird vorher über beide Wege aufgeklärt.</text>
+<text x="400" y="660" font-size="18" fill="#334155" text-anchor="middle">Degenerativer Riss ohne Blockade: zuerst konservativ</text>
+<text x="400" y="686" font-size="18" fill="#334155" text-anchor="middle">(Kapitel „Arthrose konservativ behandeln“).</text>
+</svg>

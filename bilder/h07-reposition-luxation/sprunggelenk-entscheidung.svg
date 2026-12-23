@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+  <title>Sprunggelenk mit Fehlstellung: wann sofort reponieren, wann erst röntgen (Schema)</title>
+  <defs>
+    <marker id="ps" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Sprunggelenk steht schief</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema, geschlossene Verletzung beim Erwachsenen</text>
+
+  <rect x="170" y="84" width="460" height="70" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="114" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Haut, Puls, Gefühl, Uhrzeit</text>
+  <text x="400" y="140" text-anchor="middle" font-size="18" fill="#1f2937">ansehen und aufschreiben</text>
+  <line x1="400" y1="154" x2="400" y2="182" stroke="#334155" stroke-width="2.5" marker-end="url(#ps)"/>
+
+  <polygon points="400,186 640,256 400,326 160,256" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="400" y="248" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Haut weiß und gespannt,</text>
+  <text x="400" y="274" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Fuß kalt oder taub?</text>
+
+  <!-- ja -->
+  <line x1="640" y1="256" x2="690" y2="256" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="690" y1="256" x2="690" y2="346" stroke="#c2410c" stroke-width="2.5" marker-end="url(#ps)"/>
+  <text x="666" y="244" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">ja</text>
+  <rect x="470" y="350" width="320" height="176" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="630" y="380" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Sofort reponieren</text>
+  <text x="630" y="408" text-anchor="middle" font-size="18" fill="#1f2937">vor dem Röntgen,</text>
+  <text x="630" y="432" text-anchor="middle" font-size="18" fill="#1f2937">Hintergrund gleichzeitig</text>
+  <text x="630" y="456" text-anchor="middle" font-size="18" fill="#1f2937">rufen; Schmerzmittel,</text>
+  <text x="630" y="480" text-anchor="middle" font-size="18" fill="#1f2937">Helfer, Längszug an</text>
+  <text x="630" y="504" text-anchor="middle" font-size="18" fill="#1f2937">der Ferse, Gegenzug</text>
+
+  <!-- nein -->
+  <line x1="400" y1="326" x2="400" y2="354" stroke="#334155" stroke-width="2.5" marker-end="url(#ps)"/>
+  <text x="380" y="348" text-anchor="end" font-size="18" font-weight="700" fill="#334155">nein</text>
+  <rect x="20" y="358" width="430" height="120" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="235" y="388" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Röntgen zuerst</text>
+  <text x="235" y="414" text-anchor="middle" font-size="18" fill="#1f2937">wenn es nicht unzumutbar</text>
+  <text x="235" y="438" text-anchor="middle" font-size="18" fill="#1f2937">verzögert; dann zügig</text>
+  <text x="235" y="462" text-anchor="middle" font-size="18" fill="#1f2937">reponieren mit dem Hintergrund</text>
+
+  <line x1="235" y1="478" x2="235" y2="560" stroke="#334155" stroke-width="2.5"/>
+  <line x1="235" y1="560" x2="396" y2="560" stroke="#334155" stroke-width="2.5" marker-end="url(#ps)"/>
+  <line x1="630" y1="526" x2="630" y2="560" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="630" y1="560" x2="404" y2="560" stroke="#c2410c" stroke-width="2.5" marker-end="url(#ps)"/>
+  <line x1="400" y1="560" x2="400" y2="588" stroke="#334155" stroke-width="2.5" marker-end="url(#ps)"/>
+
+  <rect x="110" y="592" width="580" height="250" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="400" y="626" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">Danach</text>
+  <text x="400" y="656" text-anchor="middle" font-size="18" fill="#1f2937">gepolsterte Unterschenkelschiene, nicht zirkulär</text>
+  <text x="400" y="684" text-anchor="middle" font-size="18" fill="#1f2937">pDMS erneut, mit Uhrzeit</text>
+  <text x="400" y="712" text-anchor="middle" font-size="18" fill="#1f2937">Röntgen: Gelenk zentriert? Vor der Verlegung</text>
+  <text x="400" y="736" text-anchor="middle" font-size="18" fill="#1f2937">bestätigt und dokumentiert</text>
+  <text x="400" y="764" text-anchor="middle" font-size="18" fill="#1f2937">hochlagern, auf Kompartment achten</text>
+  <text x="400" y="792" text-anchor="middle" font-size="18" fill="#1f2937">offen: steril abdecken, Antibiotikum, OP</text>
+  <text x="400" y="820" text-anchor="middle" font-size="18" fill="#1f2937">(Hausstandard)</text>
+</svg>

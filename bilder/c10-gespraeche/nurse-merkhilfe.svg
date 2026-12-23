@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>NURSE: fünf Arten, auf Gefühle zu antworten, mit Beispielsätzen</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#1f2937">NURSE: auf Gefühle antworten</text>
+<text x="400" y="84" text-anchor="middle" font-size="18" fill="#334155">Naming, Understanding, Respecting, Supporting, Exploring</text>
+<rect x="30" y="110" width="740" height="112" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="90" cy="166" r="38" fill="#0f766e"/>
+<text x="90" y="180" text-anchor="middle" font-size="40" font-weight="700" fill="#ffffff">N</text>
+<text x="150" y="154" font-size="24" font-weight="700" fill="#1f2937">Benennen</text>
+<text x="150" y="192" font-size="19" font-style="italic" fill="#334155">„Sie sind wütend, das sehe ich.“</text>
+<rect x="30" y="235" width="740" height="112" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="90" cy="291" r="38" fill="#0f766e"/>
+<text x="90" y="305" text-anchor="middle" font-size="40" font-weight="700" fill="#ffffff">U</text>
+<text x="150" y="279" font-size="24" font-weight="700" fill="#1f2937">Verstehen</text>
+<text x="150" y="317" font-size="19" font-style="italic" fill="#334155">„Dass Sie erschrocken sind, kann ich verstehen.“</text>
+<rect x="30" y="360" width="740" height="112" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="90" cy="416" r="38" fill="#0f766e"/>
+<text x="90" y="430" text-anchor="middle" font-size="40" font-weight="700" fill="#ffffff">R</text>
+<text x="150" y="404" font-size="24" font-weight="700" fill="#1f2937">Respektieren</text>
+<text x="150" y="442" font-size="19" font-style="italic" fill="#334155">„Gut, dass Sie das gleich ansprechen.“</text>
+<rect x="30" y="485" width="740" height="112" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="90" cy="541" r="38" fill="#0f766e"/>
+<text x="90" y="555" text-anchor="middle" font-size="40" font-weight="700" fill="#ffffff">S</text>
+<text x="150" y="529" font-size="24" font-weight="700" fill="#1f2937">Unterstützen</text>
+<text x="150" y="567" font-size="19" font-style="italic" fill="#334155">„Ich bleibe dran und sage Ihnen, wie es weitergeht.“</text>
+<rect x="30" y="610" width="740" height="112" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="90" cy="666" r="38" fill="#0f766e"/>
+<text x="90" y="680" text-anchor="middle" font-size="40" font-weight="700" fill="#ffffff">E</text>
+<text x="150" y="654" font-size="24" font-weight="700" fill="#1f2937">Erkunden</text>
+<text x="150" y="692" font-size="19" font-style="italic" fill="#334155">„Was macht Ihnen gerade die größte Sorge?“</text>
+<text x="400" y="755" text-anchor="middle" font-size="18" fill="#0f766e">Danach: Pause, nicht gleich weiterreden.</text>
+</svg>

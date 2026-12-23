@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Querbruch der Kniescheibe und Drahtzuggurtung als Schema. Links von der Seite ohne Fixation: Quadrizepssehne und Patellasehne ziehen, der Bruchspalt öffnet sich vorn stärker als an der Gelenkfläche hinten. Rechts von vorn nach Versorgung: zwei parallele Kirschner-Drähte längs und eine Drahtschlinge in Achtertour über der Vorderfläche.</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Querbruch der Kniescheibe: warum Zuggurtung</text>
+<!-- Linkes Feld: seitlich, vorn = rechts -->
+<rect x="20" y="60" width="370" height="560" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="205" y="92" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">von der Seite, ohne Halt</text>
+<text x="40" y="124" font-size="18" fill="#334155">hinten</text>
+<text x="370" y="124" font-size="18" fill="#334155" text-anchor="end">vorn</text>
+<!-- Femurkondyle angedeutet -->
+<path d="M40,250 C120,240 170,300 172,370 C174,440 130,500 40,500" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Quadrizepssehne -->
+<path d="M230,140 L262,140 L268,262 L232,262 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3"/>
+<!-- oberes Fragment -->
+<path d="M216,262 L282,262 Q300,300 292,352 L212,364 Q200,320 216,262 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- unteres Fragment, vorn weiter offen -->
+<path d="M212,380 L298,396 Q304,440 280,480 L222,480 Q206,440 212,380 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Patellasehne -->
+<path d="M234,480 L268,480 L262,600 L238,600 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3"/>
+<!-- Spalt-Markierung -->
+<line x1="300" y1="352" x2="306" y2="396" stroke="#c2410c" stroke-width="4"/>
+<text x="314" y="380" font-size="18" fill="#c2410c">weit</text>
+<line x1="198" y1="366" x2="198" y2="378" stroke="#c2410c" stroke-width="4"/>
+<text x="40" y="560" font-size="18" fill="#c2410c">hinten enger</text>
+<!-- Zugpfeile -->
+<line x1="246" y1="200" x2="246" y2="150" stroke="#0f766e" stroke-width="5" marker-end="url(#pz)"/>
+<line x1="250" y1="540" x2="250" y2="592" stroke="#0f766e" stroke-width="5" marker-end="url(#pz)"/>
+<defs><marker id="pz" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker></defs>
+<!-- Rechtes Feld: von vorn, versorgt -->
+<rect x="410" y="60" width="370" height="560" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="595" y="92" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">von vorn, versorgt</text>
+<path d="M595,170 C680,170 700,250 696,330 C692,420 650,490 595,490 C540,490 498,420 494,330 C490,250 510,170 595,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<path d="M500,334 Q595,346 690,334" fill="none" stroke="#c2410c" stroke-width="4"/>
+<!-- K-Drähte -->
+<line x1="560" y1="140" x2="560" y2="520" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+<line x1="560" y1="140" x2="560" y2="520" stroke="#475569" stroke-width="1.5"/>
+<line x1="630" y1="140" x2="630" y2="520" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+<line x1="630" y1="140" x2="630" y2="520" stroke="#475569" stroke-width="1.5"/>
+<!-- Achtertour -->
+<path d="M552,152 L638,152 L552,508 L638,508 Z" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round"/>
+<text x="430" y="560" font-size="18" fill="#1f2937">2 Kirschner-Drähte längs, parallel</text>
+<text x="430" y="588" font-size="18" fill="#1f2937">Drahtschlinge vorn in Achtertour</text>
+<text x="400" y="660" font-size="18" fill="#334155" text-anchor="middle">Der Zug der Sehnen öffnet den Bruch vorn stärker als hinten.</text>
+<text x="400" y="688" font-size="18" fill="#334155" text-anchor="middle">Die Schlinge liegt vorn und hält dagegen. Schema.</text>
+</svg>

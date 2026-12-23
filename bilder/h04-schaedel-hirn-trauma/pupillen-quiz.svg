@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="system-ui, sans-serif">
+<title>Beide Augen von vorn, schematisch: die Pupille im Bild links ist deutlich weiter als rechts</title>
+<rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Pupillenkontrolle um 03:10 Uhr (Schema)</text>
+<text x="400" y="68" font-size="18" fill="#334155" text-anchor="middle">Blick von vorn, gleiche Raumbeleuchtung auf beiden Seiten</text>
+
+<rect x="40" y="96" width="720" height="200" rx="100" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<!-- Auge im Bild links (rechtes Auge des Patienten) -->
+<path d="M110,196 Q230,110 350,196 Q230,282 110,196 Z" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<circle cx="230" cy="196" r="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<circle cx="230" cy="196" r="32" fill="#111827"/>
+<!-- Auge im Bild rechts (linkes Auge des Patienten) -->
+<path d="M450,196 Q570,110 690,196 Q570,282 450,196 Z" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<circle cx="570" cy="196" r="40" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<circle cx="570" cy="196" r="10" fill="#111827"/>
+
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="230" y="330">rechtes Auge des Patienten</text>
+  <text x="570" y="330">linkes Auge des Patienten</text>
+  <text x="400" y="362" fill="#334155">Bei Ankunft um 00:40 Uhr waren beide Pupillen eng und gleich.</text>
+</g>
+</svg>

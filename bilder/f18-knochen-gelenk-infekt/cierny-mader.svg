@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Cierny-Mader-Einteilung der chronischen Osteomyelitis: vier anatomische Typen an einem Röhrenknochen im Längsschnitt und drei Wirtsklassen (Schema)</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Cierny-Mader: Ort im Knochen und Wirt (Schema)</text>
+
+  <!-- Vier Knochen im Längsschnitt: Kortikalis links und rechts, Markraum in der Mitte -->
+  <g stroke="#b79f6e" stroke-width="3">
+    <!-- I -->
+    <rect x="45" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <rect x="85" y="70" width="70" height="330" fill="#fdf6e3"/>
+    <rect x="155" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <!-- II -->
+    <rect x="235" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <rect x="275" y="70" width="70" height="330" fill="#fdf6e3"/>
+    <rect x="345" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <!-- III -->
+    <rect x="425" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <rect x="465" y="70" width="70" height="330" fill="#fdf6e3"/>
+    <rect x="535" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <!-- IV -->
+    <rect x="615" y="70" width="40" height="330" fill="#f3e9d2"/>
+    <rect x="655" y="70" width="70" height="330" fill="#fdf6e3"/>
+    <rect x="725" y="70" width="40" height="330" fill="#f3e9d2"/>
+  </g>
+
+  <!-- Befall -->
+  <g fill="#c2410c" fill-opacity="0.55" stroke="#c2410c" stroke-width="2">
+    <!-- I: nur Markraum, lang -->
+    <rect x="88" y="110" width="64" height="250"/>
+    <!-- II: nur äußere Oberfläche der rechten Kortikalis -->
+    <rect x="365" y="170" width="20" height="120"/>
+    <!-- III: ganze Dicke der rechten Kortikalis plus angrenzendes Mark, umschrieben -->
+    <rect x="510" y="180" width="65" height="100"/>
+    <!-- IV: ganzer Querschnitt über eine Strecke -->
+    <rect x="615" y="170" width="150" height="130"/>
+  </g>
+  <!-- Sequester in III -->
+  <rect x="540" y="205" width="30" height="40" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+
+  <g font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="120" y="432">Typ I</text>
+    <text x="310" y="432">Typ II</text>
+    <text x="500" y="432">Typ III</text>
+    <text x="690" y="432">Typ IV</text>
+  </g>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="120" y="458">medullär</text>
+    <text x="120" y="482">Markraum</text>
+    <text x="310" y="458">oberflächlich</text>
+    <text x="310" y="482">äußere Rinde</text>
+    <text x="500" y="458">lokalisiert</text>
+    <text x="500" y="482">umschrieben</text>
+    <text x="690" y="458">diffus</text>
+    <text x="690" y="482">ganzer Querschnitt</text>
+  </g>
+
+  <line x1="20" y1="512" x2="780" y2="512" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="20" y="548" font-size="21" font-weight="bold" fill="#1f2937">Wirtsklasse</text>
+  <g font-size="18" fill="#1f2937">
+    <text x="20" y="584"><tspan font-weight="bold">A</tspan>  gute Abwehr, gute Durchblutung</text>
+    <text x="20" y="616"><tspan font-weight="bold">B</tspan>  beeinträchtigt: lokal (B-L, z. B. Narben, Gefäße) oder</text>
+    <text x="48" y="642">systemisch (B-S, z. B. Diabetes, Rauchen, Niere)</text>
+    <text x="20" y="674"><tspan font-weight="bold">C</tspan>  Behandlung schadet mehr als die Krankheit:</text>
+    <text x="48" y="700">keine Sanierung, eher Unterdrückung</text>
+  </g>
+  <text x="20" y="740" font-size="18" fill="#334155">Rot: Befall. Grau in Typ III: Sequester (toter Knochen).</text>
+</svg>

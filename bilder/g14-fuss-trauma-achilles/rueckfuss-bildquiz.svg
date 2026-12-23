@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Schema: rechter Rückfuß von außen, Ferse links, Zehen nach rechts. Schienbein, Achillessehne, Sprungbein, Fersenbein, Kahnbein und Würfelbein, ohne Beschriftung für das Bildquiz. Das Wadenbein ist weggelassen.</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<g transform="translate(10 0) scale(1.5)">
+<path d="M48,20 L80,20 C82,120 92,200 86,262 L66,262 C60,200 52,120 48,20 Z" fill="#e5d3b3" stroke="#a08560" stroke-width="2.5"/>
+<path d="M210,20 L318,20 L322,140 C305,130 288,131 265,131 C240,131 218,142 207,158 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M88,240 C70,256 62,330 92,362 C110,378 140,380 175,378 C250,376 310,366 360,350 C395,340 414,330 422,318 L428,266 C414,250 398,244 380,244 C355,245 335,252 312,250 C295,246 275,210 245,206 C218,206 192,232 170,244 C150,254 118,254 100,246 C94,243 90,241 88,240 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M190,210 C182,175 212,140 265,138 C312,138 342,158 348,182 C372,186 412,182 445,192 C466,200 468,236 448,246 C425,252 398,246 372,238 C345,233 322,238 302,234 C284,222 266,204 245,202 C222,202 200,207 190,210 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M458,190 C480,178 505,182 514,196 L516,240 C502,252 476,252 460,246 C476,232 478,204 458,190 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M432,268 L500,262 L506,336 L426,338 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<text x="790" y="590" font-size="18" fill="#1f2937" text-anchor="end">Schema, rechter Fuß von außen</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, sans-serif">
+<title>Schema: subkostaler Längsschnitt der unteren Hohlvene mit Einmündung in den rechten Vorhof, Lebervene und Messort 0,5 bis 3 cm vor dem Vorhof</title>
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Untere Hohlvene, subkostaler Längsschnitt (Schema)</text>
+<path d="M330 54 Q400 66 470 54 L760 360 Q400 410 40 360 Z" fill="#4b5563"/>
+<!-- Leber -->
+<path d="M360 58 Q400 64 470 54 L760 360 Q560 384 300 374 Q260 260 300 160 Z" fill="#6b7280"/>
+<!-- rechter Vorhof -->
+<ellipse cx="190" cy="240" rx="90" ry="70" fill="#0b0f14" stroke="#9ca3af" stroke-width="3"/>
+<!-- V. cava -->
+<path d="M260 214 Q420 212 700 224 L700 286 Q420 276 260 270 Z" fill="#0b0f14" stroke="#9ca3af" stroke-width="3"/>
+<!-- Lebervene -->
+<path d="M330 214 Q360 150 420 112 L446 128 Q392 166 372 214 Z" fill="#0b0f14" stroke="#9ca3af" stroke-width="2"/>
+<!-- Messort -->
+<line x1="450" y1="216" x2="450" y2="280" stroke="#0f766e" stroke-width="5"/>
+<line x1="436" y1="216" x2="464" y2="216" stroke="#0f766e" stroke-width="4"/>
+<line x1="436" y1="280" x2="464" y2="280" stroke="#0f766e" stroke-width="4"/>
+<path d="M280 320 L450 320" stroke="#0f766e" stroke-width="3"/>
+<path d="M280 312 L280 328 M450 312 L450 328" stroke="#0f766e" stroke-width="3"/>
+
+<text x="100" y="140" font-size="18" fill="#1f2937">rechter Vorhof</text>
+<line x1="170" y1="148" x2="180" y2="178" stroke="#334155" stroke-width="2"/>
+<text x="470" y="100" font-size="18" fill="#1f2937">Lebervene</text>
+<line x1="468" y1="96" x2="436" y2="116" stroke="#334155" stroke-width="2"/>
+<text x="520" y="330" font-size="18" fill="#ffffff">V. cava inferior</text>
+<line x1="580" y1="312" x2="580" y2="286" stroke="#ffffff" stroke-width="2"/>
+<text x="290" y="350" font-size="18" fill="#ffffff">0,5 bis 3 cm</text>
+<text x="40" y="410" font-size="18" fill="#1f2937">Messen am Ende der Ausatmung, Durchmesser und Kollaps beim</text>
+<text x="40" y="434" font-size="18" fill="#1f2937">Schnüffeln oder ruhigen Atmen; M-Mode misst genauer.</text>
+<text x="40" y="470" font-size="18" fill="#1f2937">kopfwärts links im Bild</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Telefon-Ampel: was du der Pflege in jeder Dringlichkeit sagst</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="38" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Am Telefon: kommen, wann, mit welchem Auftrag</text>
+<rect x="20" y="62" width="760" height="232" rx="10" fill="#fef2f2" stroke="#991b1b" stroke-width="2"/>
+<circle cx="66" cy="110" r="28" fill="#dc2626" stroke="#991b1b" stroke-width="3"/>
+<text x="112" y="104" font-size="22" font-weight="700" fill="#1f2937">Rot: „Ich komme sofort.“</text>
+<text x="112" y="132" font-size="18" fill="#1f2937">Alles andere wartet oder bekommt einen Telefonauftrag.</text>
+<text x="40" y="172" font-size="19" fill="#1f2937">Wenn: reagiert nicht oder atmet nicht normal, Atemweg bedroht,</text>
+<text x="40" y="198" font-size="19" fill="#1f2937">NEWS2 ab 7, Schock</text>
+<text x="40" y="236" font-size="19" font-weight="700" fill="#991b1b">Auftrag bis du da bist:</text>
+<text x="40" y="262" font-size="19" fill="#1f2937">beim Patienten bleiben, Notfallwagen, Monitor, Blutzucker,</text>
+<text x="40" y="286" font-size="19" fill="#1f2937">SpO2 niedrig: Sauerstoff; Stillstand: Reanimation und Notruf</text>
+<rect x="20" y="308" width="760" height="232" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="2"/>
+<circle cx="66" cy="356" r="28" fill="#facc15" stroke="#a16207" stroke-width="3"/>
+<text x="112" y="350" font-size="22" font-weight="700" fill="#1f2937">Gelb: „Ich komme als Nächstes.“</text>
+<text x="112" y="378" font-size="18" fill="#1f2937">Sag, wann ungefähr, und wer bis dahin was misst.</text>
+<text x="40" y="418" font-size="19" fill="#1f2937">Wenn: NEWS2 5 bis 6 oder ein Wert mit 3 Punkten,</text>
+<text x="40" y="444" font-size="19" fill="#1f2937">neue Verwirrtheit, die Pflege macht sich Sorgen</text>
+<text x="40" y="482" font-size="19" font-weight="700" fill="#a16207">Auftrag:</text>
+<text x="40" y="508" font-size="19" fill="#1f2937">mindestens stündlich messen; bei jeder Verschlechterung</text>
+<text x="40" y="532" font-size="19" fill="#1f2937">sofort wieder anrufen, dann wird es Rot</text>
+<rect x="20" y="554" width="760" height="232" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<circle cx="66" cy="602" r="28" fill="#22c55e" stroke="#15803d" stroke-width="3"/>
+<text x="112" y="596" font-size="22" font-weight="700" fill="#1f2937">Grün: Anordnung mit Grenze und Rückruf</text>
+<text x="112" y="624" font-size="18" fill="#1f2937">Ansehen bei deiner nächsten Runde, nicht vergessen.</text>
+<text x="40" y="664" font-size="19" fill="#1f2937">Wenn: NEWS2 0 bis 4, kein Wert mit 3 Punkten,</text>
+<text x="40" y="690" font-size="19" fill="#1f2937">kein Krankheitseindruck, keine Sorge</text>
+<text x="40" y="728" font-size="19" font-weight="700" fill="#15803d">Auftrag:</text>
+<text x="40" y="754" font-size="19" fill="#1f2937">„Geben Sie …, messen Sie um …, rufen Sie mich, wenn …“</text>
+<text x="40" y="778" font-size="19" fill="#1f2937">Sie wiederholt, du trägst ein.</text>
+<rect x="20" y="800" width="760" height="84" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="834" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Sorge der Pflege oder deine eigene ist immer Grund zu kommen.</text>
+<text x="400" y="866" font-size="18" fill="#334155" text-anchor="middle">Schwellen wie in Kapitel a01 (NEWS2, RCP 2017). Eigenes Schema.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Dialyse-Shunt am Unterarm: Verbindung von Arterie und Vene am Handgelenk, Shuntvene tasten und hören, am Shuntarm kein Blutdruck, keine Blutentnahme, kein Zugang</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Der Shuntarm: schützen und prüfen</text>
+<!-- Arm -->
+<path d="M 40 150 L 560 175 Q 600 178 620 170 L 700 160 Q 760 165 765 205 Q 760 250 700 255 L 620 250 Q 600 245 560 248 L 40 290 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<text x="40" y="126" font-size="18" fill="#334155">Ellenbeuge</text>
+<text x="690" y="148" font-size="18" fill="#334155">Hand</text>
+<!-- Arterie unten -->
+<path d="M 40 262 L 560 236 Q 585 232 600 222" fill="none" stroke="#dc2626" stroke-width="7"/>
+<!-- Shuntvene oben, erweitert -->
+<path d="M 40 182 Q 200 168 330 186 Q 450 200 560 196 Q 590 200 600 214" fill="none" stroke="#2563eb" stroke-width="16" stroke-linecap="round"/>
+<!-- Anastomose -->
+<circle cx="600" cy="218" r="20" fill="none" stroke="#0f766e" stroke-width="4"/>
+<!-- Manschette mit Verbot -->
+<rect x="70" y="140" width="70" height="160" rx="10" fill="#e5e7eb" fill-opacity="0.85" stroke="#c2410c" stroke-width="4"/>
+<line x1="62" y1="140" x2="148" y2="300" stroke="#c2410c" stroke-width="6"/>
+<line x1="148" y1="140" x2="62" y2="300" stroke="#c2410c" stroke-width="6"/>
+<!-- Tastpunkt -->
+<circle cx="400" cy="196" r="14" fill="#0f766e"/>
+<g font-size="18" fill="#1f2937">
+<text x="560" y="300" font-weight="700" fill="#0f766e">Anastomose</text>
+<text x="560" y="322">Arterie und Vene</text>
+<text x="560" y="344">verbunden</text>
+<text x="300" y="112" font-weight="700" fill="#0f766e">Shuntvene</text>
+<text x="300" y="134">hier Schwirren tasten,</text>
+<text x="300" y="156">Geräusch hören</text>
+<text x="240" y="300" fill="#dc2626">Arterie</text>
+</g>
+<line x1="400" y1="160" x2="400" y2="182" stroke="#0f766e" stroke-width="3"/>
+<rect x="40" y="380" width="720" height="150" rx="12" fill="#c2410c" fill-opacity="0.08" stroke="#c2410c" stroke-width="3"/>
+<text x="64" y="414" font-size="20" font-weight="700" fill="#c2410c">Am Shuntarm nicht:</text>
+<g font-size="18" fill="#1f2937">
+<text x="64" y="446">Blutdruck messen</text>
+<text x="64" y="472">Blut abnehmen</text>
+<text x="64" y="498">Zugang legen, Infusion</text>
+<text x="410" y="446">enge Verbände, Uhr, Schmuck</text>
+<text x="410" y="472">darauf liegen</text>
+<text x="410" y="498">bei der Lagerung abschnüren</text>
+</g>
+</svg>

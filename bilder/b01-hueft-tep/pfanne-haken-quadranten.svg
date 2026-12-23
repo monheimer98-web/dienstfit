@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Rechte Hüftpfanne von außen: Lage der Hohmann-Haken, was dahinter liegt, und die vier Quadranten für Pfannenschrauben (Schema)</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Rechte Pfanne von außen (Schema)</text>
+  <text x="20" y="66" font-size="18" fill="#1f2937">oben kranial, rechts vorn, links hinten</text>
+
+  <!-- Darmbein als Umgebung -->
+  <path d="M 190 120 C 300 95 520 110 610 170 C 660 210 640 300 600 330 L 585 640 C 520 720 300 730 225 650 C 175 590 170 420 190 300 Z"
+        fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Quadranten -->
+  <path d="M 400 450 L 525 350 A 160 160 0 0 0 300 325 Z" fill="#ffedd5" stroke="none"/>
+  <path d="M 400 450 L 300 325 A 160 160 0 0 0 275 550 Z" fill="#ccfbf1" stroke="none"/>
+  <path d="M 400 450 L 275 550 A 160 160 0 0 0 500 575 Z" fill="#ccfbf1" stroke="none"/>
+  <path d="M 400 450 L 500 575 A 160 160 0 0 0 525 350 Z" fill="#ffedd5" stroke="none"/>
+
+  <!-- Pfannenrand, Facies lunata, Fossa, Incisura mit Lig. transversum -->
+  <circle cx="400" cy="450" r="160" fill="none" stroke="#8a7347" stroke-width="5"/>
+  <path d="M 467.6 595 L 444.4 545.2 A 105 105 0 1 0 355.6 545.2 L 332.4 595" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M 332.4 595 L 467.6 595" stroke="#b45f58" stroke-width="7" fill="none"/>
+
+  <!-- Linien nach Wasielewski -->
+  <path d="M 650 250 L 228 588" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7" fill="none"/>
+  <path d="M 275 294 L 525 606" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7" fill="none"/>
+  <circle cx="650" cy="250" r="7" fill="#0f766e"/>
+  <text x="664" y="257" font-size="18" fill="#0f766e" font-weight="bold">SIAS</text>
+
+  <!-- Haken -->
+  <g font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <circle cx="578" cy="440" r="18" fill="#0f766e"/><text x="578" y="447">H</text>
+    <circle cx="222" cy="462" r="18" fill="#0f766e"/><text x="222" y="469">H</text>
+    <circle cx="400" cy="636" r="18" fill="#0f766e"/><text x="400" y="643">H</text>
+  </g>
+
+  <!-- Beschriftung -->
+  <g font-size="18" fill="#1f2937">
+    <text x="610" y="425" font-weight="bold">Haken vorn,</text>
+    <text x="610" y="450">dahinter:</text>
+    <text x="610" y="475">M. iliopsoas,</text>
+    <text x="610" y="500">N. femoralis,</text>
+    <text x="610" y="525">Femoralgefäße</text>
+
+    <text x="20" y="425" font-weight="bold">Haken hinten,</text>
+    <text x="20" y="450">dahinter:</text>
+    <text x="20" y="475">Außenrotatoren,</text>
+    <text x="20" y="500">N. ischiadicus</text>
+
+    <text x="400" y="690" text-anchor="middle" font-weight="bold">Haken unten, am Lig. transversum</text>
+
+    <text x="400" y="272" text-anchor="middle">vorn oben: A./V. iliaca externa</text>
+    <text x="615" y="590">vorn unten:</text>
+    <text x="615" y="615">Obturator-</text>
+    <text x="615" y="640">gefäße, -nerv</text>
+  </g>
+
+  <!-- Legende -->
+  <g font-size="18" fill="#1f2937">
+    <rect x="20" y="740" width="22" height="22" fill="#ccfbf1" stroke="#0f766e"/>
+    <text x="52" y="758">hintere Quadranten: für Schrauben relativ sicher</text>
+    <rect x="20" y="775" width="22" height="22" fill="#ffedd5" stroke="#c2410c"/>
+    <text x="52" y="793">vordere Quadranten: Schrauben möglichst vermeiden</text>
+    <text x="20" y="835">Gestrichelt: Linie von der SIAS durch die Pfannenmitte</text>
+    <text x="20" y="860">und die Senkrechte dazu (Quadranten nach Wasielewski).</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Säuglingshüfte im Ultraschall nach Graf als Schema: Grundlinie, Pfannendachlinie, Ausstelllinie, Winkel alpha und beta, darunter die Typen</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2937">Säuglingshüfte nach Graf (Schema, nicht maßstäblich)</text>
+<path d="M300 70 L300 220 L450 300 L520 300 L520 70 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="410" y="140" font-size="20" text-anchor="middle" fill="#1f2937">Os ilium</text>
+<circle cx="290" cy="330" r="85" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+<text x="254" y="372" font-size="19" text-anchor="middle" fill="#1f2937">Hüftkopf</text>
+<path d="M300 220 L215 290 Q250 252 300 246 Z" fill="#dbeafe" stroke="#b79f6e" stroke-width="2"/>
+<path d="M215 290 L200 300 L224 302 Z" fill="#334155"/>
+<line x1="300" y1="60" x2="300" y2="470" stroke="#0f766e" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="206" y1="170" x2="500" y2="327" stroke="#0f766e" stroke-width="4"/>
+<line x1="300" y1="220" x2="150" y2="344" stroke="#c2410c" stroke-width="4"/>
+<path d="M300 280 A60 60 0 0 0 353 248" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="332" y="300" font-size="22" font-weight="700" fill="#0f766e">α</text>
+<path d="M300 280 A60 60 0 0 1 254 258" fill="none" stroke="#c2410c" stroke-width="3"/>
+<text x="258" y="304" font-size="22" font-weight="700" fill="#c2410c">β</text>
+<text x="40" y="80" font-size="18" fill="#0f766e">Grundlinie</text>
+<text x="40" y="102" font-size="18" fill="#0f766e">(entlang Os ilium)</text>
+<line x1="190" y1="90" x2="292" y2="90" stroke="#334155" stroke-width="2"/>
+<text x="530" y="335" font-size="18" fill="#0f766e">Pfannendachlinie</text>
+<text x="530" y="357" font-size="18" fill="#1f2937">vom Unterrand Os ilium</text>
+<text x="530" y="379" font-size="18" fill="#1f2937">am knöchernen Dach entlang</text>
+<text x="40" y="380" font-size="18" fill="#c2410c">Ausstelllinie</text>
+<text x="40" y="402" font-size="18" fill="#1f2937">durch das Labrum</text>
+<text x="40" y="250" font-size="18" fill="#1f2937">Labrum</text>
+<line x1="108" y1="256" x2="200" y2="296" stroke="#334155" stroke-width="2"/>
+<text x="40" y="500" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#0f766e">α</tspan> knöcherne Überdachung,  <tspan font-weight="700" fill="#c2410c">β</tspan> knorpelige Überdachung</text>
+<rect x="30" y="520" width="740" height="250" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="50" y="552" font-size="18" font-weight="700" fill="#1f2937">Typ</text>
+<text x="230" y="552" font-size="18" font-weight="700" fill="#1f2937">Winkel</text>
+<text x="500" y="552" font-size="18" font-weight="700" fill="#1f2937">Einordnung</text>
+<line x1="30" y1="564" x2="770" y2="564" stroke="#334155" stroke-width="1"/>
+<text x="50" y="594" font-size="18" fill="#1f2937">I</text><text x="230" y="594" font-size="18" fill="#1f2937">α ≥ 60°</text><text x="500" y="594" font-size="18" fill="#1f2937">reif</text>
+<text x="50" y="628" font-size="18" fill="#1f2937">IIa / IIb</text><text x="230" y="628" font-size="18" fill="#1f2937">α 50–59°</text><text x="500" y="628" font-size="18" fill="#1f2937">unter / über 12 Wochen</text>
+<text x="50" y="662" font-size="18" fill="#c2410c">IIc</text><text x="230" y="662" font-size="18" fill="#1f2937">α 43–49°, β ≤ 77°</text><text x="500" y="662" font-size="18" fill="#c2410c">gefährdet</text>
+<text x="50" y="696" font-size="18" fill="#c2410c">D</text><text x="230" y="696" font-size="18" fill="#1f2937">α 43–49°, β &gt; 77°</text><text x="500" y="696" font-size="18" fill="#c2410c">dezentrierend</text>
+<text x="50" y="730" font-size="18" fill="#c2410c">III / IV</text><text x="230" y="730" font-size="18" fill="#1f2937">α &lt; 43°</text><text x="500" y="730" font-size="18" fill="#c2410c">dezentriert</text>
+<text x="50" y="758" font-size="18" fill="#1f2937">Werte nach Sekundärquelle, siehe Kapitel</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Instrumentenknoten in drei Schritten, Aufsicht auf die Wunde (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker>
+</defs>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Instrumentenknoten (Schema, Aufsicht)</text>
+
+<!-- Schritt 1 -->
+<rect x="20" y="56" width="400" height="190" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="220" y1="70" x2="220" y2="232" stroke="#7c2d12" stroke-width="3"/>
+<!-- Fadenaustritte -->
+<circle cx="190" cy="180" r="4" fill="#0f766e"/><circle cx="250" cy="180" r="4" fill="#0f766e"/>
+<!-- kurzes Ende links -->
+<path d="M190 180 L120 196" fill="none" stroke="#0f766e" stroke-width="4"/>
+<!-- Nadelhalter -->
+<path d="M400 128 L250 128 L230 124 L230 132 L250 132" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M400 120 L250 126 M400 136 L250 130" stroke="#475569" stroke-width="2"/>
+<!-- langes Ende zweimal um den Nadelhalter -->
+<path d="M250 180 C255 160 262 150 262 140" fill="none" stroke="#0f766e" stroke-width="4"/>
+<ellipse cx="268" cy="128" rx="7" ry="16" fill="none" stroke="#0f766e" stroke-width="4"/>
+<ellipse cx="284" cy="128" rx="7" ry="16" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M290 116 C320 90 360 84 400 84" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="40" y="90" font-size="26" font-weight="700" fill="#1f2937">1</text>
+<text x="440" y="96" font-size="18" fill="#1f2937">Nadelhalter quer über die</text>
+<text x="440" y="120" font-size="18" fill="#1f2937">Wunde legen. Langes Ende</text>
+<text x="440" y="144" font-size="18" fill="#1f2937">(mit Nadel) zweimal um den</text>
+<text x="440" y="168" font-size="18" fill="#1f2937">Nadelhalter wickeln.</text>
+
+<!-- Schritt 2 -->
+<rect x="20" y="276" width="400" height="190" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="220" y1="290" x2="220" y2="452" stroke="#7c2d12" stroke-width="3"/>
+<circle cx="190" cy="400" r="4" fill="#0f766e"/><circle cx="250" cy="400" r="4" fill="#0f766e"/>
+<!-- Knoten flach auf der Wunde -->
+<path d="M190 400 C200 380 240 380 250 400" fill="none" stroke="#0f766e" stroke-width="4"/>
+<circle cx="220" cy="386" r="7" fill="#0f766e"/>
+<!-- kurzes Ende jetzt rechts im Nadelhalter -->
+<path d="M226 386 L330 370" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M400 360 L340 368 L322 366 L322 374 L340 374 L400 376" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<!-- langes Ende links -->
+<path d="M214 386 C170 370 120 330 60 320" fill="none" stroke="#0f766e" stroke-width="4"/>
+<line x1="360" y1="420" x2="410" y2="420" stroke="#c2410c" stroke-width="3" marker-end="url(#pf)"/>
+<line x1="110" y1="360" x2="54" y2="360" stroke="#c2410c" stroke-width="3" marker-end="url(#pf)"/>
+<text x="40" y="310" font-size="26" font-weight="700" fill="#1f2937">2</text>
+<text x="440" y="316" font-size="18" fill="#1f2937">Kurzes Ende fassen, durch die</text>
+<text x="440" y="340" font-size="18" fill="#1f2937">Schlingen ziehen. Hände ziehen</text>
+<text x="440" y="364" font-size="18" fill="#1f2937">in Gegenrichtung, der Knoten</text>
+<text x="440" y="388" font-size="18" fill="#1f2937">liegt flach. Erster Wurf: sicher,</text>
+<text x="440" y="412" font-size="18" fill="#1f2937">aber nicht straff.</text>
+
+<!-- Schritt 3 -->
+<rect x="20" y="496" width="400" height="190" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="220" y1="510" x2="220" y2="672" stroke="#7c2d12" stroke-width="3"/>
+<circle cx="190" cy="620" r="4" fill="#0f766e"/><circle cx="250" cy="620" r="4" fill="#0f766e"/>
+<path d="M190 620 C200 600 240 600 250 620" fill="none" stroke="#0f766e" stroke-width="4"/>
+<circle cx="220" cy="606" r="7" fill="#0f766e"/>
+<path d="M226 606 L320 600" fill="none" stroke="#0f766e" stroke-width="4"/>
+<!-- Nadelhalter von rechts? nun links liegend, ein Wickel -->
+<path d="M40 560 L180 560 L198 556 L198 564 L180 564" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M40 552 L180 558 M40 568 L180 562" stroke="#475569" stroke-width="2"/>
+<path d="M214 606 C200 590 172 590 166 578" fill="none" stroke="#0f766e" stroke-width="4"/>
+<ellipse cx="160" cy="560" rx="7" ry="16" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M154 548 C130 524 100 520 70 520" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="380" y="530" font-size="26" font-weight="700" fill="#1f2937">3</text>
+<text x="440" y="536" font-size="18" fill="#1f2937">Einmal wickeln, kurzes Ende</text>
+<text x="440" y="560" font-size="18" fill="#1f2937">fassen, zur anderen Seite</text>
+<text x="440" y="584" font-size="18" fill="#1f2937">ziehen. So weiter, bis etwa</text>
+<text x="440" y="608" font-size="18" fill="#1f2937">vier Würfe liegen. Enden</text>
+<text x="440" y="632" font-size="18" fill="#1f2937">etwa 1 cm lang lassen.</text>
+</svg>

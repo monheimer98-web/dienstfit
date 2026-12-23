@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Zeitstrahl ab Aufnahme mit hüftnaher Femurfraktur: Notaufnahme mit Schmerztherapie und Bildgebung, Vorbereitung, OP möglichst in 24 Stunden, Mobilisation spätestens am ersten Tag nach der OP</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Ab Aufnahme: was wann passiert (Schema)</text>
+<line x1="40" y1="120" x2="785" y2="120" stroke="#334155" stroke-width="4" marker-end="url(#pf)"/>
+<circle cx="107" cy="120" r="12" fill="#0f766e"/>
+<text x="107" y="90" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">0 h</text>
+<text x="107" y="160" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Aufnahme</text>
+<circle cx="302" cy="120" r="12" fill="#0f766e"/>
+<text x="302" y="90" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">erste Stunden</text>
+<text x="302" y="160" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Vorbereitung</text>
+<circle cx="497" cy="120" r="12" fill="#c2410c"/>
+<text x="497" y="90" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">bis 24 h</text>
+<text x="497" y="160" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">OP</text>
+<circle cx="692" cy="120" r="12" fill="#0f766e"/>
+<text x="692" y="90" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Tag 1 nach OP</text>
+<text x="692" y="160" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Mobilisation</text>
+<rect x="10" y="190" width="187" height="250" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="103" y="226" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Schmerz nach</text>
+<text x="103" y="262" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Stufenschema,</text>
+<text x="103" y="298" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">kein NSAR im Alter</text>
+<text x="103" y="334" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Röntgen in</text>
+<text x="103" y="370" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">2 Ebenen</text>
+<text x="103" y="406" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">pDMS notieren</text>
+<rect x="205" y="190" width="187" height="250" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="298" y="226" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Labor, Kreuzblut</text>
+<text x="298" y="262" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Gerinnung und</text>
+<text x="298" y="298" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Medikamente</text>
+<text x="298" y="334" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Herz und Lunge</text>
+<text x="298" y="370" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">sofort behandeln</text>
+<text x="298" y="406" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Screening ab 70</text>
+<rect x="400" y="190" width="187" height="250" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="493" y="226" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Oberarzt legt</text>
+<text x="493" y="262" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Verfahren fest</text>
+<text x="493" y="298" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Antibiotikum</text>
+<text x="493" y="334" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">zur OP</text>
+<text x="493" y="370" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Transfusion ab</text>
+<text x="493" y="406" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Hb unter 8 g/dl</text>
+<rect x="595" y="190" width="187" height="250" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="688" y="226" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">volle Belastung</text>
+<text x="688" y="262" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">nach Schmerz</text>
+<text x="688" y="298" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Physio täglich</text>
+<text x="688" y="334" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Thrombose-</text>
+<text x="688" y="370" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">prophylaxe</text>
+<text x="688" y="406" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Delir, Reha</text>
+<text x="400" y="476" font-size="18" font-weight="400" fill="#334155" text-anchor="middle">Abklärungen sollten die OP möglichst nicht über 48 h verzögern.</text>
+<text x="400" y="504" font-size="18" font-weight="400" fill="#334155" text-anchor="middle">Hb-Grenze 8 g/dl: über 65 Jahre und ohne Beschwerden.</text>
+</svg>

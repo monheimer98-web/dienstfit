@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>AO/OTA-Einteilung des Femurschafts (32) als eigenes Schema: oben Typ A einfach mit Spiralbruch, Schrägbruch ab 30 Grad und Querbruch unter 30 Grad; unten Typ B Keil (intakt oder fragmentiert) und Typ C mehrfragmentär (Segment intakt oder fragmentiert).</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Femurschaft 32: Typen und Gruppen, Schema</text>
+<text x="40" y="74" font-size="20" font-weight="700" fill="#0f766e">A einfach: eine Bruchlinie rundum</text>
+<rect x="122.0" y="90" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<rect x="372.0" y="90" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<rect x="622.0" y="90" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<path d="M122,160 C145,170 160,200 178,240" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M122,160 C145,170 160,200 178,240" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178,240 C155,230 138,200 122,160" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="6 6"/>
+<path d="M372,180 L428,240" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M372,180 L428,240" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M622,202 L678,212" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M622,202 L678,212" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="352" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32A1</text>
+<text x="150" y="378" font-size="18" fill="#1f2937" text-anchor="middle">Spirale</text>
+<text x="400" y="352" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32A2</text>
+<text x="400" y="378" font-size="18" fill="#1f2937" text-anchor="middle">schräg, ab 30°</text>
+<text x="650" y="352" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32A3</text>
+<text x="650" y="378" font-size="18" fill="#1f2937" text-anchor="middle">quer, unter 30°</text>
+<text x="40" y="412" font-size="20" font-weight="700" fill="#0f766e">B Keil: Kontakt der Hauptstücke</text>
+<text x="420" y="412" font-size="20" font-weight="700" fill="#0f766e">C mehrfragmentär: kein Kontakt</text>
+<rect x="82.0" y="430" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<rect x="272.0" y="430" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<rect x="472.0" y="430" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<rect x="662.0" y="430" width="56" height="230" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<path d="M82,550 L138,510" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M82,550 L138,510" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M116,534 L138,580" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M116,534 L138,580" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M272,550 L328,510" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M272,550 L328,510" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M306,534 L328,580" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M306,534 L328,580" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M312,546 L328,542" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M312,546 L328,542" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472,490 L528,502" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M472,490 L528,502" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472,590 L528,580" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M472,590 L528,580" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662,490 L718,502" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M662,490 L718,502" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662,590 L718,580" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M662,590 L718,580" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M662,530 L694,550 L718,526" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M662,530 L694,550 L718,526" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M694,550 L684,586" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M694,550 L684,586" fill="none" stroke="#334155" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="692" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32B2</text>
+<text x="110" y="718" font-size="18" fill="#1f2937" text-anchor="middle">Keil intakt</text>
+<text x="300" y="692" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32B3</text>
+<text x="300" y="718" font-size="18" fill="#1f2937" text-anchor="middle">Keil zerteilt</text>
+<text x="500" y="692" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32C2</text>
+<text x="500" y="718" font-size="18" fill="#1f2937" text-anchor="middle">Segment intakt</text>
+<text x="690" y="692" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">32C3</text>
+<text x="690" y="718" font-size="18" fill="#1f2937" text-anchor="middle">Segment zerteilt</text>
+<text x="790" y="748" font-size="18" fill="#334155" text-anchor="end">nach AO/OTA 2018, eigenes Schema</text>
+</svg>

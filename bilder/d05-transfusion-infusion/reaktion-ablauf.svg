@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Vorgehen bei Verdacht auf Transfusionsreaktion in sechs Schritten mit typischen Zeitfenstern</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Verdacht auf Transfusionsreaktion</text>
+<rect x="30" y="62" width="480" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+  <rect x="30" y="170" width="480" height="84" rx="10"/>
+  <rect x="30" y="278" width="480" height="84" rx="10"/>
+  <rect x="30" y="386" width="480" height="84" rx="10"/>
+  <rect x="30" y="494" width="480" height="84" rx="10"/>
+  <rect x="30" y="602" width="480" height="84" rx="10"/>
+</g>
+<g stroke="#334155" stroke-width="2">
+  <line x1="270" y1="146" x2="270" y2="168"/><line x1="270" y1="254" x2="270" y2="276"/>
+  <line x1="270" y1="362" x2="270" y2="384"/><line x1="270" y1="470" x2="270" y2="492"/>
+  <line x1="270" y1="578" x2="270" y2="600"/>
+</g>
+<g font-size="18" fill="#1f2937">
+  <text x="50" y="96" font-weight="700" fill="#c2410c">1  Stopp</text>
+  <text x="76" y="124">Transfusion unterbrechen, Zugang offen halten</text>
+  <text x="50" y="204" font-weight="700">2  Patient zuerst</text>
+  <text x="76" y="232">ABCDE, Vitalzeichen, Temperatur, Urinfarbe</text>
+  <text x="50" y="312" font-weight="700">3  Verwechslung?</text>
+  <text x="76" y="340">Identität, Konserve, Begleitschein prüfen</text>
+  <text x="50" y="420" font-weight="700">4  Hämolyse? Bakterien? Lunge?</text>
+  <text x="76" y="448">Labor, Blutkulturen, SpO₂ und Röntgen-Thorax</text>
+  <text x="50" y="528" font-weight="700">5  Asservieren</text>
+  <text x="76" y="556">Beutel mit Besteck verschlossen, Patientenprobe</text>
+  <text x="50" y="636" font-weight="700">6  Rufen, dokumentieren, melden</text>
+  <text x="76" y="664">Hintergrund, Labor, Transfusionsbeauftragter</text>
+</g>
+<!-- Zeitfenster rechts -->
+<rect x="540" y="62" width="230" height="624" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<g font-size="18" fill="#1f2937">
+  <text x="556" y="96" font-weight="700" fill="#0f766e">Beginn meist</text>
+  <text x="556" y="134" font-weight="700">febril, allergisch</text>
+  <text x="556" y="160">bis 4 Stunden</text>
+  <text x="556" y="210" font-weight="700">TRALI</text>
+  <text x="556" y="236">bis 6 Stunden</text>
+  <text x="556" y="286" font-weight="700">TACO</text>
+  <text x="556" y="312">bis 12 Stunden</text>
+  <text x="556" y="362" font-weight="700">Luftnot ohne</text>
+  <text x="556" y="388" font-weight="700">TACO/TRALI</text>
+  <text x="556" y="414">bis 24 Stunden</text>
+  <text x="556" y="464">(TAD, Quer-</text>
+  <text x="556" y="490">schnitts-Leitlinien</text>
+  <text x="556" y="514">Tab. 10.1.2)</text>
+</g>
+<rect x="30" y="716" width="740" height="150" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#1f2937">
+  <text x="50" y="750" font-weight="700">TACO oder TRALI?</text>
+  <text x="50" y="782">TACO: Bilanz positiv, Blutdruck eher hoch, spricht auf Diuretika an.</text>
+  <text x="50" y="810">TRALI: Blutdruck eher niedrig, kein Ansprechen auf Diuretika,</text>
+  <text x="50" y="838">beidseitige Infiltrate, SpO₂ unter 90 % bei Raumluft.</text>
+</g>
+</svg>

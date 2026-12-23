@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei akutem Schmerz hinten am Oberschenkel, Schema</title>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+<text x="400" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">Akut hinten am Oberschenkel (Schema)</text>
+<rect x="160" y="60" width="480" height="70" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="91" text-anchor="middle" font-size="19" fill="#1f2937">Plötzlicher Stich hinten, z. B. beim Sprint:</text>
+<text x="400" y="117" text-anchor="middle" font-size="19" fill="#1f2937">Hergang, Ort, Kraft, Nerv prüfen</text>
+<path d="M400 130 L400 160" stroke="#334155" stroke-width="3"/><path d="M400 170 L391 156 L409 156 Z" fill="#334155"/>
+<rect x="60" y="175" width="680" height="200" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="207" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Warnzeichen für einen Sehnenausriss am Sitzbein?</text>
+<text x="85" y="240" font-size="18" fill="#1f2937">Knall, oft Sturz, deutlicher Kraftverlust</text>
+<text x="85" y="268" font-size="18" fill="#1f2937">Lücke tastbar, Muskel zurückgezogen</text>
+<text x="85" y="296" font-size="18" fill="#1f2937">großer Bluterguss</text>
+<text x="85" y="324" font-size="18" fill="#1f2937">Schmerz und Druckschmerz am Sitzbeinhöcker</text>
+<text x="85" y="356" font-size="18" font-weight="700" fill="#1f2937">Dann: MRT zeitnah, Oberarzt am selben Tag</text>
+<path d="M400 375 L400 405" stroke="#334155" stroke-width="3"/><path d="M400 415 L391 401 L409 401 Z" fill="#334155"/>
+<text x="420" y="400" font-size="18" fill="#334155">nein</text>
+<rect x="60" y="420" width="680" height="100" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="452" text-anchor="middle" font-size="19" fill="#1f2937">Einteilen: funktionell (Typ 1, 2) oder strukturell (Typ 3)</text>
+<text x="400" y="480" text-anchor="middle" font-size="18" fill="#1f2937">plötzlicher stechender Schmerz, umschrieben, Dehnungsschmerz:</text>
+<text x="400" y="506" text-anchor="middle" font-size="18" fill="#1f2937">eher strukturell; Bildgebung nach Absprache</text>
+<path d="M400 520 L400 550" stroke="#334155" stroke-width="3"/><path d="M400 560 L391 546 L409 546 Z" fill="#334155"/>
+<rect x="60" y="565" width="680" height="150" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="597" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">Aufbau nach Kriterien</text>
+<text x="85" y="628" font-size="18" fill="#1f2937">früh leichte Bewegung und Anspannen ohne Bewegung</text>
+<text x="85" y="656" font-size="18" fill="#1f2937">Last steigern, leichter Schmerz klingt in 24 Std. ab</text>
+<text x="85" y="684" font-size="18" fill="#1f2937">Laufen, dann schmerzfreier Sprint, dann volles Training</text>
+<rect x="60" y="740" width="680" height="110" rx="12" fill="#ffffff" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="772" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Jederzeit sofort Hintergrund:</text>
+<text x="400" y="802" text-anchor="middle" font-size="18" fill="#1f2937">neue Lähmung oder Taubheit, Kompartmentzeichen</text>
+<text x="400" y="830" text-anchor="middle" font-size="18" fill="#1f2937">(Schmerz außer Verhältnis, Dehnungsschmerz, pralle Loge)</text>
+</svg>

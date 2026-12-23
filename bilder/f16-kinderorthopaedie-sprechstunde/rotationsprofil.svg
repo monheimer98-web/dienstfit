@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Rotationsprofil in drei Schritten: Gangbild von oben, Hüftrotation in Bauchlage, Oberschenkel-Fuß-Winkel</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Rotationsprofil: woher kommt der Einwärtsgang?</text>
+<line x1="266" y1="50" x2="266" y2="590" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="533" y1="50" x2="533" y2="590" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- Panel 1: Gang von oben -->
+<text x="133" y="68" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">1 Gang ansehen</text>
+<text x="133" y="92" font-size="18" fill="#1f2937" text-anchor="middle">Fußspuren von oben</text>
+<line x1="133" y1="520" x2="133" y2="120" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M133,112 l-8,14 h16 z" fill="#334155"/>
+<!-- rechter Fuß, nach innen gedreht (Spitze zur Mitte) -->
+<g transform="translate(175,400) rotate(-18)">
+  <ellipse cx="0" cy="0" rx="20" ry="48" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="0" y1="55" x2="0" y2="-80" stroke="#0f766e" stroke-width="3"/>
+</g>
+<line x1="175" y1="400" x2="175" y2="300" stroke="#334155" stroke-width="2"/>
+<path d="M175,330 A70,70 0 0 0 153,333" fill="none" stroke="#0f766e" stroke-width="3" transform="translate(0,0)"/>
+<!-- linker Fuß, nach innen gedreht -->
+<g transform="translate(91,250) rotate(18)">
+  <ellipse cx="0" cy="0" rx="20" ry="48" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="0" y1="55" x2="0" y2="-80" stroke="#0f766e" stroke-width="3"/>
+</g>
+<line x1="91" y1="250" x2="91" y2="150" stroke="#334155" stroke-width="2"/>
+<text x="133" y="548" font-size="18" fill="#1f2937" text-anchor="middle">Fußspitzen zeigen</text>
+<text x="133" y="572" font-size="18" fill="#1f2937" text-anchor="middle">nach innen: Winkel minus</text>
+
+<!-- Panel 2: Hüftrotation in Bauchlage, Blick vom Fußende -->
+<text x="400" y="68" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">2 Hüfte drehen</text>
+<text x="400" y="92" font-size="18" fill="#1f2937" text-anchor="middle">Bauchlage, Knie 90°</text>
+<rect x="290" y="440" width="220" height="16" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<!-- Oberschenkel von hinten-unten als Kreise (Knie) -->
+<circle cx="365" cy="420" r="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<circle cx="435" cy="420" r="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Unterschenkel senkrecht, gestrichelt -->
+<line x1="365" y1="420" x2="365" y2="250" stroke="#94a3b8" stroke-width="12" stroke-dasharray="10 8" stroke-linecap="round"/>
+<line x1="435" y1="420" x2="435" y2="250" stroke="#94a3b8" stroke-width="12" stroke-dasharray="10 8" stroke-linecap="round"/>
+<!-- Unterschenkel nach außen gefallen -->
+<line x1="365" y1="420" x2="300" y2="268" stroke="#b79f6e" stroke-width="16" stroke-linecap="round"/>
+<line x1="365" y1="420" x2="300" y2="268" stroke="#f6d7c3" stroke-width="11" stroke-linecap="round"/>
+<line x1="435" y1="420" x2="500" y2="268" stroke="#b79f6e" stroke-width="16" stroke-linecap="round"/>
+<line x1="435" y1="420" x2="500" y2="268" stroke="#f6d7c3" stroke-width="11" stroke-linecap="round"/>
+<path d="M365,290 A130,130 0 0 0 318,300" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M318,300 l2,-12 l9,9 z" fill="#0f766e"/>
+<path d="M435,290 A130,130 0 0 1 482,300" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M482,300 l-2,-12 l-9,9 z" fill="#0f766e"/>
+<text x="400" y="200" font-size="18" fill="#1f2937" text-anchor="middle">Blick vom Fußende</text>
+<text x="400" y="490" font-size="18" fill="#1f2937" text-anchor="middle">Unterschenkel fallen</text>
+<text x="400" y="514" font-size="18" fill="#1f2937" text-anchor="middle">nach außen: das misst</text>
+<text x="400" y="538" font-size="18" fill="#1f2937" text-anchor="middle">die Innenrotation.</text>
+<text x="400" y="566" font-size="18" fill="#0f766e" text-anchor="middle">Viel Innenrotation:</text>
+<text x="400" y="590" font-size="18" fill="#0f766e" text-anchor="middle">Antetorsion</text>
+
+<!-- Panel 3: Oberschenkel-Fuß-Winkel, rechtes Bein von oben -->
+<text x="666" y="68" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">3 Unterschenkel</text>
+<text x="666" y="92" font-size="18" fill="#1f2937" text-anchor="middle">Oberschenkel-Fuß-Winkel</text>
+<!-- Oberschenkel nach oben (kopfwärts) -->
+<rect x="638" y="250" width="56" height="230" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<line x1="666" y1="480" x2="666" y2="150" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<!-- Fußsohle von oben, Längsachse nach außen gedreht -->
+<g transform="translate(666,215) rotate(15)">
+  <ellipse cx="0" cy="0" rx="26" ry="58" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="0" y1="62" x2="0" y2="-90" stroke="#0f766e" stroke-width="3"/>
+</g>
+<path d="M666,160 A55,55 0 0 1 680,162" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="666" y="420" font-size="18" fill="#1f2937" text-anchor="middle" transform="rotate(-90 666 420)" dy="6">Oberschenkel</text>
+<text x="600" y="140" font-size="18" fill="#1f2937" text-anchor="middle">innen</text>
+<text x="740" y="140" font-size="18" fill="#1f2937" text-anchor="middle">außen</text>
+<text x="666" y="514" font-size="18" fill="#1f2937" text-anchor="middle">rechtes Bein von oben,</text>
+<text x="666" y="538" font-size="18" fill="#1f2937" text-anchor="middle">Fuß zeigt leicht nach</text>
+<text x="666" y="562" font-size="18" fill="#1f2937" text-anchor="middle">außen: normal</text>
+</svg>

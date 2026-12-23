@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Wege einer Beschwerde in vier Stufen</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#1f2937">Wohin mit einer Beschwerde?</text>
+<rect x="40" y="480" width="560" height="92" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="82" cy="526" r="24" fill="#0f766e"/>
+<text x="82" y="534" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="120" y="518" font-size="21" font-weight="700" fill="#1f2937">Selbst zuhören und klären</text>
+<text x="120" y="548" font-size="18" fill="#334155">Vieles klärt sich im direkten Gespräch</text>
+<rect x="90" y="370" width="560" height="92" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="132" cy="416" r="24" fill="#0f766e"/>
+<text x="132" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="170" y="408" font-size="21" font-weight="700" fill="#1f2937">Oberarzt dazuholen</text>
+<text x="170" y="438" font-size="18" fill="#334155">Fehlervorwurf, Schaden, Arztwechsel gewünscht</text>
+<rect x="140" y="260" width="560" height="92" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="182" cy="306" r="24" fill="#0f766e"/>
+<text x="182" y="314" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="220" y="298" font-size="21" font-weight="700" fill="#1f2937">Beschwerdemanagement des Hauses</text>
+<text x="220" y="328" font-size="18" fill="#334155">persönlich oder anonym, mit Rückmeldung</text>
+<rect x="190" y="150" width="560" height="92" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="232" cy="196" r="24" fill="#0f766e"/>
+<text x="232" y="204" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="270" y="188" font-size="21" font-weight="700" fill="#1f2937">Patientenfürsprecher</text>
+<text x="270" y="218" font-size="18" fill="#334155">unabhängig, kostenlos, Schweigepflicht</text>
+<path d="M760 560 L760 120" stroke="#0f766e" stroke-width="4"/>
+<path d="M746 140 L760 118 L774 140" fill="none" stroke="#0f766e" stroke-width="4"/>
+<rect x="40" y="584" width="720" height="44" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="613" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Drohung oder Gewalt: erst Sicherheit (Kapitel a20)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+  <title>Doppelmobile Pfanne im Schnitt: Metallschale, beweglicher Polyethylenkern, kleiner Kopf, zwei Gleitflächen und Hals (Schema ohne Beschriftung der Punkte)</title>
+  <rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+  <text x="20" y="36" font-size="24" font-weight="bold" fill="#1f2937">Doppelmobile Pfanne im Schnitt (Schema)</text>
+
+  <!-- Knochen des Pfannenlagers -->
+  <path d="M 170 340 A 230 230 0 0 1 630 340 L 760 340 L 760 56 L 40 56 L 40 340 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Metallschale: Halbschale, Öffnung nach unten -->
+  <path d="M 170 340 A 230 230 0 0 1 630 340 L 600 340 A 200 200 0 0 0 200 340 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Beweglicher Kern aus Polyethylen (großer äußerer Kopf) -->
+  <circle cx="400" cy="340" r="196" fill="#dbeafe" stroke="#475569" stroke-width="3"/>
+
+  <!-- Hals, dünn und poliert -->
+  <path d="M 386 326 L 414 354 L 262 640 L 222 618 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Kleiner Kopf -->
+  <circle cx="400" cy="340" r="95" fill="#f8fafc" stroke="#475569" stroke-width="4"/>
+
+  <!-- Gleitflächen hervorgehoben -->
+  <path d="M 207 340 A 193 193 0 0 1 593 340" fill="none" stroke="#0f766e" stroke-width="5" stroke-dasharray="14 8"/>
+  <circle cx="400" cy="340" r="99" fill="none" stroke="#0f766e" stroke-width="5" stroke-dasharray="14 8"/>
+
+  <!-- Bewegungspfeile -->
+  <path d="M 640 470 A 260 260 0 0 1 560 560" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <path d="M 560 560 L 576 538 L 584 556 Z" fill="#0f766e"/>
+
+  <text x="20" y="700" font-size="18" fill="#1f2937">Gestrichelt: zwei Gleitflächen. Pfeil: Kern dreht in der Schale.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Vier Wunden nach Knie- oder Hüft-TEP von oben, A bis D, zum Erkennen von Normalbefund, Rötung, Dehiszenz und Hämatom (Schema)</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<!-- Felder -->
+<g fill="#f6d7c3" stroke="#b79f6e" stroke-width="2">
+<rect x="20" y="60" width="175" height="420" rx="18"/>
+<rect x="215" y="60" width="175" height="420" rx="18"/>
+<rect x="410" y="60" width="175" height="420" rx="18"/>
+<rect x="605" y="60" width="175" height="420" rx="18"/>
+</g>
+<g font-size="30" font-weight="700" fill="#1f2937">
+<text x="95" y="44">A</text><text x="290" y="44">B</text><text x="485" y="44">C</text><text x="680" y="44">D</text>
+</g>
+<!-- A: reizlos -->
+<path d="M107 100 L107 440" stroke="#7f1d1d" stroke-width="3"/>
+<ellipse cx="107" cy="270" rx="9" ry="175" fill="#f4b8a8" opacity="0.6"/>
+<path d="M107 100 L107 440" stroke="#7f1d1d" stroke-width="3"/>
+<!-- B: flächige Rötung -->
+<ellipse cx="302" cy="270" rx="70" ry="180" fill="#ef4444" opacity="0.45"/>
+<ellipse cx="302" cy="270" rx="42" ry="150" fill="#dc2626" opacity="0.35"/>
+<path d="M302 100 L302 440" stroke="#7f1d1d" stroke-width="3"/>
+<!-- C: Dehiszenz mit Sekret -->
+<path d="M497 100 L497 230 M497 330 L497 440" stroke="#7f1d1d" stroke-width="3"/>
+<path d="M497 230 Q470 280 497 330 Q524 280 497 230 Z" fill="#fde68a" stroke="#7f1d1d" stroke-width="3"/>
+<path d="M497 330 Q494 370 486 400" stroke="#ca8a04" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- D: Hämatom -->
+<path d="M650 180 Q720 150 755 230 Q770 330 700 370 Q640 380 640 300 Z" fill="#6d28d9" opacity="0.45"/>
+<path d="M660 220 Q710 200 730 260 Q735 320 690 335 Q655 330 660 280 Z" fill="#1e3a8a" opacity="0.35"/>
+<path d="M692 100 L692 440" stroke="#7f1d1d" stroke-width="3"/>
+<text x="20" y="508" font-size="18" fill="#1f2937">Schema, Hautnaht senkrecht, Ansicht von oben</text>
+</svg>

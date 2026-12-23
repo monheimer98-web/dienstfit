@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Portale an der Schulter: Schema rechte Schulter von der Seite mit drei markierten Hautschnitten</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schulterarthroskopie: Wo liegen die Portale?</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema, rechte Schulter von der Seite, Patient sitzt (Beach-Chair)</text>
+<text x="70" y="106" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">hinten</text>
+<text x="730" y="106" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">vorn</text>
+
+<!-- Haut -->
+<path d="M70,150 C150,130 250,120 400,120 C560,120 680,130 760,150 L760,540 L60,540 Z" fill="#f6d7c3"/>
+
+<!-- Humerus -->
+<rect x="355" y="420" width="90" height="110" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="400" cy="330" r="105" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="400" y="352" font-size="18" fill="#1f2937" text-anchor="middle">Humeruskopf</text>
+
+<!-- Spina scapulae -->
+<path d="M262,196 L90,232 L92,262 L262,228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Akromion -->
+<path d="M255,190 L555,182 C575,182 582,198 575,212 L560,228 L270,232 C250,232 240,218 245,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Klavikula -->
+<path d="M580,188 C640,178 700,172 770,178 L770,206 C700,202 640,206 584,212 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Processus coracoideus -->
+<path d="M600,250 C630,245 660,250 668,262 C670,272 655,276 640,272 L605,268 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Beschriftungen -->
+<text x="410" y="168" font-size="18" fill="#1f2937" text-anchor="middle">Akromion</text>
+<text x="700" y="160" font-size="18" fill="#1f2937" text-anchor="middle">Klavikula</text>
+<text x="140" y="292" font-size="18" fill="#1f2937" text-anchor="middle">Spina scapulae</text>
+<text x="675" y="306" font-size="18" fill="#1f2937" text-anchor="middle">Proc. coracoideus</text>
+<line x1="248" y1="226" x2="200" y2="150" stroke="#0f766e" stroke-width="1.5"/>
+<text x="200" y="144" font-size="18" fill="#0f766e" text-anchor="middle">hintere Akromionecke</text>
+
+<!-- Portale (ohne Namen, für das Bildquiz) -->
+<circle cx="250" cy="290" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="545" cy="300" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="420" cy="262" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+
+<text x="400" y="580" font-size="18" fill="#334155" text-anchor="middle">Lage schematisch; die genauen Abstände hängen von der Körpergröße ab</text>
+</svg>

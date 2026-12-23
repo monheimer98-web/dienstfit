@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Verbrennungstiefe: Grad 1 bis 4 im Hautschnitt (Schema)</title>
+  <rect width="800" height="600" fill="#ffffff"/>
+  <!-- Schichten -->
+  <rect x="210" y="90" width="570" height="18" fill="#e8b496" stroke="#b07a5c" stroke-width="1.5"/>
+  <rect x="210" y="108" width="570" height="72" fill="#f6d7c3"/>
+  <rect x="210" y="180" width="570" height="90" fill="#eec3a8"/>
+  <rect x="210" y="270" width="570" height="100" fill="#fdeeb5"/>
+  <rect x="210" y="370" width="570" height="80" fill="#e7a6a0"/>
+  <line x1="210" y1="180" x2="780" y2="180" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="210" y1="270" x2="780" y2="270" stroke="#334155" stroke-width="1.5"/>
+  <line x1="210" y1="370" x2="780" y2="370" stroke="#334155" stroke-width="2"/>
+  <!-- Fettläppchen -->
+  <g fill="none" stroke="#d6b44a" stroke-width="1.5">
+    <circle cx="300" cy="300" r="18"/><circle cx="340" cy="330" r="18"/><circle cx="420" cy="305" r="18"/>
+    <circle cx="520" cy="335" r="18"/><circle cx="600" cy="300" r="18"/><circle cx="700" cy="330" r="18"/>
+  </g>
+  <!-- Haarfollikel -->
+  <line x1="236" y1="40" x2="236" y2="252" stroke="#334155" stroke-width="3"/>
+  <ellipse cx="236" cy="256" rx="9" ry="12" fill="#b79f6e" stroke="#334155" stroke-width="2"/>
+  <!-- Schichtnamen links -->
+  <g font-size="18" fill="#1f2937">
+    <text x="10" y="105">Oberhaut</text>
+    <text x="10" y="150">Lederhaut, oben</text>
+    <text x="10" y="232">Lederhaut, tief</text>
+    <text x="10" y="326">Unterhaut, Fett</text>
+    <text x="10" y="416">Faszie, Muskel</text>
+  </g>
+  <!-- Tiefenbalken -->
+  <g fill="#0f766e" fill-opacity="0.55" stroke="#0f766e" stroke-width="2">
+    <rect x="280" y="90" width="56" height="18"/>
+    <rect x="380" y="90" width="56" height="90"/>
+    <rect x="480" y="90" width="56" height="160"/>
+    <rect x="580" y="90" width="56" height="182"/>
+    <rect x="680" y="90" width="56" height="320"/>
+  </g>
+  <g font-size="24" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="308" y="74">1</text><text x="408" y="74">2a</text><text x="508" y="74">2b</text>
+    <text x="608" y="74">3</text><text x="708" y="74">4</text>
+  </g>
+  <!-- Klinik -->
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="308" y="490">Rötung</text>
+    <text x="408" y="490">Blasen,</text><text x="408" y="512">rosig</text>
+    <text x="508" y="490">Blasen,</text><text x="508" y="512">blass</text>
+    <text x="608" y="490">weiß,</text><text x="608" y="512">lederartig</text>
+    <text x="708" y="490">verkohlt</text>
+    <text x="308" y="570">stark</text><text x="408" y="570">stark</text><text x="508" y="570">weniger</text>
+    <text x="608" y="570">keiner</text>
+  </g>
+  <g font-size="18" fill="#1f2937">
+    <text x="10" y="500" font-weight="bold">Bild</text>
+    <text x="10" y="570" font-weight="bold">Schmerz</text>
+  </g>
+  <line x1="10" y1="535" x2="780" y2="535" stroke="#cbd5e1" stroke-width="1.5"/>
+</svg>

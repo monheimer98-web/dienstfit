@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Gestuftes System der Notfallversorgung nach den Regelungen des G-BA: Stufe 1 Basis, Stufe 2 erweitert, Stufe 3 umfassend, mit den wichtigsten Mindestanforderungen (Schema)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Notfallstufen der Krankenhäuser (G-BA)</text>
+<text x="400" y="70" font-size="18" fill="#334155" text-anchor="middle">Jede Stufe erfüllt auch alles der Stufe darunter</text>
+
+<!-- Stufe 1 -->
+<rect x="30" y="350" width="240" height="250" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="150" y="380" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">Stufe 1</text>
+<text x="150" y="405" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Basis</text>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="150" y="436">Chirurgie oder UC</text>
+  <text x="150" y="460">und Innere Medizin</text>
+  <text x="150" y="484">Intensiv ab 6 Betten</text>
+  <text x="150" y="508">Schockraum, CT 24/7</text>
+  <text x="150" y="532">Fachärzte in 30 min</text>
+  <text x="150" y="556">Ersteinschätzung</text>
+  <text x="150" y="580">bis 10 min</text>
+</g>
+
+<!-- Stufe 2 -->
+<rect x="280" y="260" width="240" height="340" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="290" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">Stufe 2</text>
+<text x="400" y="315" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">erweitert</text>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="400" y="350">+ 4 Fachabteilungen</text>
+  <text x="400" y="376">(2 davon Kat. A)</text>
+  <text x="400" y="402">Intensiv ab 10 Betten</text>
+  <text x="400" y="428">PCI, MRT, Endoskopie</text>
+  <text x="400" y="454">Beobachtungsstation</text>
+  <text x="400" y="480">Hubschrauber-</text>
+  <text x="400" y="504">landestelle</text>
+</g>
+
+<!-- Stufe 3 -->
+<rect x="530" y="140" width="240" height="460" rx="8" fill="#99f6e4" stroke="#0f766e" stroke-width="3"/>
+<text x="650" y="170" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">Stufe 3</text>
+<text x="650" y="195" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">umfassend</text>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="650" y="230">+ 7 Fachabteilungen</text>
+  <text x="650" y="256">(5 davon Kat. A)</text>
+  <text x="650" y="282">Intensiv ab 20 Betten</text>
+  <text x="650" y="308">Luftweg ohne</text>
+  <text x="650" y="332">Zwischentransport</text>
+</g>
+
+<line x1="20" y1="600" x2="780" y2="600" stroke="#334155" stroke-width="3"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="400" y="632">Kategorie A: O&amp;U, Neurochirurgie, Neurologie, Kardiologie,</text>
+  <text x="400" y="656">Gastroenterologie, Frauenheilkunde und Geburtshilfe</text>
+  <text x="400" y="686" fill="#c2410c" font-weight="700">Stufe NT (keine Teilnahme): Hilfe im Notfall bleibt Pflicht</text>
+</g>
+</svg>

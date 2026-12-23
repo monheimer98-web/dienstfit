@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Bauch von vorn mit neun Feldern, ohne Beschriftung (Bildquiz Schmerzorte)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wo tut es weh? Ansicht von vorn</text>
+<g transform="translate(210,20)">
+  <path d="M 80 80 L 300 80 C 320 140 330 200 325 280 C 320 380 330 470 345 560 C 350 600 330 630 300 640 L 80 640 C 50 630 30 600 35 560 C 50 470 60 380 55 280 C 50 200 60 140 80 80 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M 75 190 Q 190 120 305 190" fill="none" stroke="#334155" stroke-width="3"/>
+  <path d="M 70 585 L 150 628" fill="none" stroke="#334155" stroke-width="3"/>
+  <path d="M 310 585 L 230 628" fill="none" stroke="#334155" stroke-width="3"/>
+  <circle cx="190" cy="390" r="5" fill="#334155"/>
+  <g stroke="#334155" stroke-width="2" stroke-dasharray="8 6">
+    <line x1="147" y1="200" x2="147" y2="570"/>
+    <line x1="233" y1="200" x2="233" y2="570"/>
+    <line x1="62" y1="320" x2="318" y2="320"/>
+    <line x1="62" y1="440" x2="322" y2="440"/>
+  </g>
+</g>
+<g font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">
+  <text x="200" y="140">R</text>
+  <text x="600" y="140">L</text>
+</g>
+<text x="400" y="690" font-size="18" fill="#334155" text-anchor="middle">R = rechts des Patienten</text>
+</svg>

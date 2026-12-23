@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Kontrollen nach Fraktur als Zeitstrahl, Beispiele</title>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Kontrollen nach einer Fraktur: ein typisches Gerüst</text>
+  <line x1="170" y1="70" x2="170" y2="560" stroke="#334155" stroke-width="4"/>
+  <circle cx="170" cy="108" r="11" fill="#0f766e"/>
+  <text x="150" y="115" text-anchor="end" font-size="19" font-weight="bold" fill="#0f766e">bis Tag 3</text>
+  <rect x="196" y="84" width="592" height="102" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <text x="212" y="112" font-size="18" fill="#1f2937">Röntgen nach der OP, wenn es nicht schon im OP</text>
+  <text x="212" y="136" font-size="18" fill="#1f2937">mit dem Bildwandler dokumentiert ist;</text>
+  <text x="212" y="160" font-size="18" fill="#1f2937">Durchblutung, Motorik, Gefühl, Wunde, Kompartment</text>
+  <circle cx="170" cy="226" r="11" fill="#0f766e"/>
+  <text x="150" y="233" text-anchor="end" font-size="19" font-weight="bold" fill="#0f766e">bis 2 Wochen</text>
+  <rect x="196" y="202" width="592" height="78" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <text x="212" y="230" font-size="18" fill="#1f2937">Wunde und Fäden; konservativ und Stabilität unsicher:</text>
+  <text x="212" y="254" font-size="18" fill="#1f2937">Röntgen, möglichst unter Belastung (BOAST OSG)</text>
+  <circle cx="170" cy="320" r="11" fill="#0f766e"/>
+  <text x="150" y="327" text-anchor="end" font-size="19" font-weight="bold" fill="#0f766e">6 Wochen</text>
+  <rect x="196" y="296" width="592" height="78" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <text x="212" y="324" font-size="18" fill="#1f2937">Klinik und Röntgen: Stellung gehalten? Heilt es?</text>
+  <text x="212" y="348" font-size="18" fill="#1f2937">Belastung und Therapie für die nächste Stufe festlegen</text>
+  <circle cx="170" cy="414" r="11" fill="#0f766e"/>
+  <text x="150" y="421" text-anchor="end" font-size="19" font-weight="bold" fill="#0f766e">12 Wochen</text>
+  <rect x="196" y="390" width="592" height="78" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <text x="212" y="418" font-size="18" fill="#1f2937">Klinik und Röntgen; heilt es verzögert, länger</text>
+  <text x="212" y="442" font-size="18" fill="#1f2937">kontrollieren und an einen Infekt denken</text>
+  <circle cx="170" cy="508" r="11" fill="#c2410c"/>
+  <text x="150" y="515" text-anchor="end" font-size="19" font-weight="bold" fill="#c2410c">jederzeit</text>
+  <rect x="196" y="484" width="592" height="78" rx="8" fill="#f8fafc" stroke="#c2410c" stroke-width="2"/>
+  <text x="212" y="512" font-size="18" fill="#1f2937">Warnzeichen: sofort ansehen, nicht auf den</text>
+  <text x="212" y="536" font-size="18" fill="#1f2937">nächsten Termin warten (Abschnitt Warnzeichen)</text>
+  <text x="400" y="604" text-anchor="middle" font-size="18" fill="#1f2937">Beispiele aus BOAST Sprunggelenk und AO (Femurnagel).</text>
+  <text x="400" y="628" text-anchor="middle" font-size="18" fill="#1f2937">Es gilt der Plan im OP-Bericht und der Hausstandard.</text>
+</svg>

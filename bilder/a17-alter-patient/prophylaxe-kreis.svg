@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Delir, Sturz und Dekubitus: drei Risiken mit gemeinsamen Hebeln</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Drei Risiken, gemeinsame Hebel</text>
+<circle cx="300" cy="250" r="160" fill="#0f766e" fill-opacity="0.10" stroke="#0f766e" stroke-width="3"/>
+<circle cx="500" cy="250" r="160" fill="#c2410c" fill-opacity="0.10" stroke="#c2410c" stroke-width="3"/>
+<circle cx="400" cy="420" r="160" fill="#b79f6e" fill-opacity="0.18" stroke="#b79f6e" stroke-width="3"/>
+<text x="240" y="170" text-anchor="middle" font-size="24" font-weight="700" fill="#0f766e">Delir</text>
+<text x="240" y="200" text-anchor="middle" font-size="18" fill="#1f2937">Brille, Hörgerät</text>
+<text x="240" y="224" text-anchor="middle" font-size="18" fill="#1f2937">Orientierung</text>
+<text x="240" y="248" text-anchor="middle" font-size="18" fill="#1f2937">Schlaf</text>
+<text x="560" y="170" text-anchor="middle" font-size="24" font-weight="700" fill="#c2410c">Sturz</text>
+<text x="560" y="200" text-anchor="middle" font-size="18" fill="#1f2937">Hilfsmittel</text>
+<text x="560" y="224" text-anchor="middle" font-size="18" fill="#1f2937">Schulung</text>
+<text x="560" y="248" text-anchor="middle" font-size="18" fill="#1f2937">Ausscheidung</text>
+<text x="400" y="510" text-anchor="middle" font-size="24" font-weight="700" fill="#7c5f2a">Dekubitus</text>
+<text x="400" y="540" text-anchor="middle" font-size="18" fill="#1f2937">Haut ansehen</text>
+<text x="400" y="564" text-anchor="middle" font-size="18" fill="#1f2937">Druck entlasten</text>
+<rect x="318" y="282" width="164" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="308" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Mobilisation</text>
+<text x="400" y="332" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Essen, Trinken</text>
+<text x="400" y="356" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Schmerz</text>
+<text x="400" y="380" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Medikamente</text>
+<rect x="40" y="610" width="720" height="86" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="400" y="642" text-anchor="middle" font-size="18" fill="#1f2937">In der Mitte liegt, was alle drei Risiken senkt.</text>
+<text x="400" y="670" text-anchor="middle" font-size="18" fill="#1f2937">Täglich, ab dem ersten Tag, mit Pflege und Angehörigen.</text>
+</svg>

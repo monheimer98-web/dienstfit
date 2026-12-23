@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" font-family="system-ui, sans-serif">
+<title>Schema eines rechten Unterschenkels von vorn vom Knie bis zum Sprunggelenk: Bruchlinie im oberen Wadenbein unter dem Knie; am Sprunggelenk stehen Wadenbein und Sprungbein nach außen verschoben, der Spalt zwischen Innenknöchel und Sprungbein und der Spalt zwischen Schienbein und Wadenbein sind weit</title>
+<rect x="0" y="0" width="800" height="960" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Unterschenkel von vorn, Schema: Was siehst du?</text>
+<g transform="translate(230 500)">
+<path d="M130,0 L290,0 L292,200 C300,240 325,260 330,300 L332,370 Q330,388 314,388 Q300,386 298,370 L292,330 Q200,318 112,326 L104,300 C100,260 122,240 128,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M40,0 L72,0 L74,200 C78,260 92,300 92,340 L88,420 Q80,440 62,436 Q42,430 40,410 L34,330 C30,290 36,240 40,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round" transform="translate(-14 0)"/>
+<path d="M104,334 Q186,318 276,336 L278,372 Q282,420 246,440 L136,444 Q86,440 82,400 L84,360 Q90,340 104,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+
+</g>
+<rect x="360" y="150" width="160" height="354" fill="#f3e9d2"/><line x1="360" y1="150" x2="360" y2="506" stroke="#b79f6e" stroke-width="4"/><line x1="520" y1="150" x2="520" y2="506" stroke="#b79f6e" stroke-width="4"/><rect x="256" y="150" width="32" height="354" fill="#f3e9d2"/><line x1="256" y1="150" x2="256" y2="506" stroke="#b79f6e" stroke-width="4"/><line x1="288" y1="150" x2="288" y2="506" stroke="#b79f6e" stroke-width="4"/><path d="M360,152 C350,130 300,120 290,95 L296,68 Q440,54 584,68 L590,95 C580,120 530,130 520,152" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/><path d="M256,152 Q240,130 248,112 Q272,96 296,116 L288,152" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/><line x1="290" y1="200" x2="254" y2="236" stroke="#334155" stroke-width="4" stroke-linecap="round"/><text x="110" y="940" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">lateral</text>
+<text x="690" y="940" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">medial</text>
+<text x="690" y="110" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">Knie</text>
+<text x="690" y="830" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">Sprunggelenk</text>
+</svg>

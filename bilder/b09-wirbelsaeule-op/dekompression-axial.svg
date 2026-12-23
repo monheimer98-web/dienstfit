@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580">
+  <title>Lendenwirbel im Querschnitt: Bandscheibenvorfall drückt auf die Nervenwurzel, Fensterung für die mikrochirurgische Dekompression</title>
+  <rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+  <!-- Bandscheibe -->
+  <ellipse cx="400" cy="150" rx="190" ry="95" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+  <ellipse cx="400" cy="150" rx="95" ry="48" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <!-- Pedikel -->
+  <polygon points="250,212 302,226 302,300 256,300" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <polygon points="550,212 498,226 498,300 544,300" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Duralsack -->
+  <ellipse cx="400" cy="318" rx="72" ry="50" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+  <g fill="#eab308"><circle cx="378" cy="305" r="4"/><circle cx="400" cy="300" r="4"/><circle cx="422" cy="305" r="4"/><circle cx="388" cy="330" r="4"/><circle cx="412" cy="330" r="4"/><circle cx="400" cy="345" r="4"/></g>
+  <!-- Nervenwurzeln -->
+  <circle cx="320" cy="290" r="16" fill="#eab308" stroke="#a16207" stroke-width="3"/>
+  <circle cx="480" cy="290" r="16" fill="#eab308" stroke="#a16207" stroke-width="3"/>
+  <!-- Vorfall -->
+  <path d="M318,236 C300,250 300,268 318,272 C334,276 352,266 360,250 C364,240 356,232 345,232 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <!-- Facettengelenke -->
+  <ellipse cx="232" cy="345" rx="48" ry="34" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M212,318 Q236,345 214,372" fill="none" stroke="#334155" stroke-width="3"/>
+  <ellipse cx="568" cy="345" rx="48" ry="34" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M588,318 Q564,345 586,372" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Lamina und Dornfortsatz -->
+  <path d="M272,362 Q330,402 382,420 L418,420 Q470,402 528,362 L512,342 Q462,382 400,396 Q338,382 288,342 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <polygon points="382,418 418,418 410,520 390,520" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Gelbes Band -->
+  <path d="M300,342 Q350,374 400,382 Q450,374 500,342" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="318" cy="352" rx="58" ry="32" transform="rotate(28 318 352)" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+  <g font-family="system-ui, sans-serif" font-size="20" fill="#1f2937">
+    <text x="20" y="36" font-weight="700">Schnitt in Höhe der Bandscheibe</text>
+    <text x="780" y="36" text-anchor="end">oben: vorn (Bauch)</text>
+    <text x="780" y="560" text-anchor="end">unten: hinten (Rücken)</text>
+    <text x="400" y="157" text-anchor="middle" font-size="18">Bandscheibe</text>
+    <text x="400" y="324" text-anchor="middle" font-size="18">Duralsack</text>
+    <text x="20" y="215">Vorfall (Sequester)</text>
+    <line x1="215" y1="222" x2="305" y2="250" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="282">Nervenwurzel</text>
+    <line x1="160" y1="278" x2="303" y2="288" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="430">Lamina</text>
+    <line x1="92" y1="425" x2="300" y2="372" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="510">Dornfortsatz</text>
+    <line x1="150" y1="505" x2="388" y2="490" stroke="#334155" stroke-width="2"/>
+    <text x="630" y="235">Pedikel</text>
+    <line x1="626" y1="230" x2="535" y2="255" stroke="#334155" stroke-width="2"/>
+    <text x="630" y="420">Facettengelenk</text>
+    <line x1="660" y1="402" x2="590" y2="372" stroke="#334155" stroke-width="2"/>
+    <text x="630" y="475">Gelbes Band</text>
+    <line x1="626" y1="468" x2="490" y2="352" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="365" fill="#0f766e" font-weight="700">Fensterung</text>
+    <line x1="132" y1="360" x2="262" y2="352" stroke="#0f766e" stroke-width="2"/>
+  </g>
+</svg>

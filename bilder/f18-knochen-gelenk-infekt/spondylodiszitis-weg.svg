@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Spondylodiszitis: Weg von Verdacht über Diagnostik zu den Typen A, B und C nach Pola mit dem Behandlungsprinzip (Schema)</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Spondylodiszitis: vom Verdacht zum Weg (Schema)</text>
+
+  <rect x="20" y="60" width="760" height="84" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="94" font-size="19" text-anchor="middle" fill="#1f2937">Neuer Rückenschmerz plus Fieber, CRP-Anstieg oder Bakteriämie,</text>
+  <text x="400" y="122" font-size="19" text-anchor="middle" fill="#1f2937">oder Fieber mit neuem neurologischem Ausfall</text>
+  <line x1="400" y1="144" x2="400" y2="176" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+
+  <rect x="20" y="178" width="760" height="112" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <text x="400" y="210" font-size="19" text-anchor="middle" fill="#1f2937">Neurostatus mit Uhrzeit · Blutkulturen vor Antibiotikum</text>
+  <text x="400" y="238" font-size="19" text-anchor="middle" fill="#1f2937">CRP, Leukozyten · MRT der ganzen Wirbelsäule</text>
+  <text x="400" y="266" font-size="19" text-anchor="middle" fill="#1f2937">Blutkultur negativ: Biopsie (Bandscheibe, Endplatten)</text>
+
+  <rect x="20" y="310" width="760" height="70" rx="8" fill="#fee2e2" stroke="#c2410c" stroke-width="3"/>
+  <text x="400" y="340" font-size="19" font-weight="bold" text-anchor="middle" fill="#c2410c">Sepsis oder neues Defizit: nicht warten</text>
+  <text x="400" y="366" font-size="18" text-anchor="middle" fill="#1f2937">Blutkulturen, dann Antibiotikum, Hintergrund sofort, Wirbelsäulenchirurgie</text>
+
+  <line x1="140" y1="380" x2="140" y2="414" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+  <line x1="400" y1="380" x2="400" y2="414" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+  <line x1="660" y1="380" x2="660" y2="414" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+
+  <!-- Typ A -->
+  <rect x="20" y="416" width="240" height="300" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="140" y="448" font-size="21" font-weight="bold" text-anchor="middle" fill="#1f2937">Typ A</text>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="140" y="478">nicht instabil</text>
+    <text x="140" y="502">kein epiduraler</text>
+    <text x="140" y="526">Abszess</text>
+    <text x="140" y="550">kein Defizit</text>
+    <text x="140" y="594" fill="#0f766e">meist konservativ:</text>
+    <text x="140" y="618" fill="#0f766e">Erreger, dann</text>
+    <text x="140" y="642" fill="#0f766e">Antibiotika,</text>
+    <text x="140" y="666" fill="#0f766e">eventuell Orthese</text>
+  </g>
+
+  <!-- Typ B -->
+  <rect x="280" y="416" width="240" height="300" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="400" y="448" font-size="21" font-weight="bold" text-anchor="middle" fill="#1f2937">Typ B</text>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="400" y="478">Knochen zerstört</text>
+    <text x="400" y="502">oder instabil</text>
+    <text x="400" y="526">kein epiduraler</text>
+    <text x="400" y="550">Abszess</text>
+    <text x="400" y="574">kein Defizit</text>
+    <text x="400" y="618" fill="#b45309">Stabilisierung</text>
+    <text x="400" y="642" fill="#b45309">prüfen lassen</text>
+  </g>
+
+  <!-- Typ C -->
+  <rect x="540" y="416" width="240" height="300" rx="8" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+  <text x="660" y="448" font-size="21" font-weight="bold" text-anchor="middle" fill="#1f2937">Typ C</text>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="660" y="478">epiduraler</text>
+    <text x="660" y="502">Abszess und/oder</text>
+    <text x="660" y="526">neurologisches</text>
+    <text x="660" y="550">Defizit</text>
+    <text x="660" y="594" fill="#c2410c">Wirbelsäulen-</text>
+    <text x="660" y="618" fill="#c2410c">chirurgie dringend</text>
+    <text x="660" y="642" fill="#c2410c">beurteilen lassen</text>
+  </g>
+
+  <text x="20" y="760" font-size="18" fill="#334155">Instabil (S2k-Leitlinie): Kyphose im Segment über 15°,</text>
+  <text x="20" y="786" font-size="18" fill="#334155">Wirbelkörperkollaps über 50 %, Versatz über 5 mm.</text>
+  <text x="20" y="822" font-size="18" fill="#334155">Antibiotika bei gesichertem Erreger meist 6 Wochen.</text>
+  <text x="20" y="858" font-size="18" fill="#334155">Typen nach Pola 2017, Hauptgruppen ohne Untertypen.</text>
+</svg>

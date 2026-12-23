@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 814" font-family="system-ui, sans-serif">
+<title>Schema: Becken des liegenden Patienten von der Seite, Kopf links, Rücken unten auf dem Tisch. Drei Reihen: a.p. mit senkrechtem Strahl; Einlassaufnahme mit Bildverstärker kopfwärts und Röhre fußwärts gekippt, im Mittel etwa 25 Grad; Auslassaufnahme mit Bildverstärker fußwärts und Röhre kopfwärts gekippt, im Mittel etwa 42 Grad. Röhre jeweils unter dem Tisch.</title>
+<rect x="0" y="0" width="800" height="814" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Bildwandler am Becken: drei Grundebenen (Schema)</text>
+<text x="40" y="62" font-size="18" fill="#334155">Seitenansicht, Patient liegt auf dem Rücken: Kopf links, Füße rechts</text>
+<rect x="20" y="78" width="760" height="210" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="70" y="140" width="340" height="88" rx="28" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<rect x="60" y="228" width="360" height="10" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/>
+<path d="M175 200 Q220 220 270 224 L264 212 Q222 206 183 186 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M190 190 Q255 160 298 156" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M190 190 Q255 160 298 156" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linecap="round"/>
+<rect x="296" y="148" width="14" height="24" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="170" y="260" font-size="18" fill="#334155" text-anchor="end">Kreuzbein</text>
+<text x="415" y="134" font-size="18" fill="#334155" text-anchor="end">Schambeinfuge</text>
+<line x1="235.0" y1="262.0" x2="235.0" y2="106.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="190.0" y="95.0" width="90" height="22" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2" transform="rotate(0.0 235.0 106.0)"/>
+<rect x="213.0" y="250.0" width="44" height="24" rx="4" fill="#475569" stroke="#1f2937" stroke-width="2" transform="rotate(0.0 235.0 262.0)"/>
+<text x="450" y="114" font-size="20" font-weight="700" fill="#1f2937">A.p.</text>
+<text x="450" y="144" font-size="18" fill="#1f2937">Strahl senkrecht durch das</text>
+<text x="450" y="170" font-size="18" fill="#1f2937">Becken: Übersicht über</text>
+<text x="450" y="196" font-size="18" fill="#1f2937">Ring und Hüften.</text>
+<rect x="20" y="300" width="760" height="210" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="70" y="362" width="340" height="88" rx="28" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<rect x="60" y="450" width="360" height="10" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/>
+<path d="M175 422 Q220 442 270 446 L264 434 Q222 428 183 408 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M190 412 Q255 382 298 378" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M190 412 Q255 382 298 378" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linecap="round"/>
+<rect x="296" y="370" width="14" height="24" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="273.0" y1="484.0" x2="197.9" y2="328.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="152.9" y="317.0" width="90" height="22" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2" transform="rotate(-25.7 197.9 328.0)"/>
+<rect x="251.0" y="472.0" width="44" height="24" rx="4" fill="#475569" stroke="#1f2937" stroke-width="2" transform="rotate(-25.7 273.0 484.0)"/>
+<text x="450" y="336" font-size="20" font-weight="700" fill="#1f2937">Einlass (Inlet)</text>
+<text x="450" y="366" font-size="18" fill="#1f2937">Bildverstärker kopfwärts,</text>
+<text x="450" y="392" font-size="18" fill="#1f2937">Röhre fußwärts gekippt.</text>
+<text x="450" y="418" font-size="18" fill="#1f2937">Zeigt die Vorderkante des</text>
+<text x="450" y="444" font-size="18" fill="#1f2937">Kreuzbeins. Im Mittel etwa 25°.</text>
+<rect x="20" y="522" width="760" height="210" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="70" y="584" width="340" height="88" rx="28" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<rect x="60" y="672" width="360" height="10" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/>
+<path d="M175 644 Q220 664 270 668 L264 656 Q222 650 183 630 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M190 634 Q255 604 298 600" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M190 634 Q255 604 298 600" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linecap="round"/>
+<rect x="296" y="592" width="14" height="24" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="163.9" y1="706.0" x2="304.3" y2="550.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="259.3" y="539.0" width="90" height="22" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2" transform="rotate(42.0 304.3 550.0)"/>
+<rect x="141.9" y="694.0" width="44" height="24" rx="4" fill="#475569" stroke="#1f2937" stroke-width="2" transform="rotate(42.0 163.9 706.0)"/>
+<text x="450" y="558" font-size="20" font-weight="700" fill="#1f2937">Auslass (Outlet)</text>
+<text x="450" y="588" font-size="18" fill="#1f2937">Bildverstärker fußwärts,</text>
+<text x="450" y="614" font-size="18" fill="#1f2937">Röhre kopfwärts gekippt.</text>
+<text x="450" y="640" font-size="18" fill="#1f2937">Zeigt das Kreuzbein mit den</text>
+<text x="450" y="666" font-size="18" fill="#1f2937">Foramina. Im Mittel etwa 42°.</text>
+<rect x="40" y="748" width="44" height="20" rx="4" fill="#475569"/><text x="94" y="764" font-size="18" fill="#1f2937">Röhre (unter dem Tisch)</text>
+<rect x="330" y="748" width="60" height="20" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2"/><text x="400" y="764" font-size="18" fill="#1f2937">Bildverstärker oder Detektor</text>
+<text x="40" y="796" font-size="18" fill="#334155">Winkel sind Startwerte und schwanken stark je Patient.</text>
+</svg>

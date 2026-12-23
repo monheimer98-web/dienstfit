@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Männliche Harnröhre im Längsschnitt mit liegendem Blasenkatheter, Schema ohne Beschriftung der Quizpunkte</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<!-- Orientierung -->
+<text x="30" y="40" font-size="20" fill="#1f2937">Längsschnitt, Blick von der Seite</text>
+<text x="640" y="40" font-size="20" fill="#1f2937">vorn →</text>
+<!-- Körperumriss -->
+<path d="M120 70 L600 70 Q585 250 548 360 L540 404 Q510 480 430 486 L120 486 Z" fill="#fdf2ec" stroke="#f6d7c3" stroke-width="3"/>
+<!-- Blase -->
+<ellipse cx="320" cy="170" rx="130" ry="100" fill="#fef9c3" stroke="#334155" stroke-width="5"/>
+<!-- Symphyse -->
+<ellipse cx="510" cy="245" rx="32" ry="78" transform="rotate(-20 510 245)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Prostata -->
+<ellipse cx="350" cy="305" rx="62" ry="44" fill="#f2c4bf" stroke="#334155" stroke-width="3"/>
+<!-- Penis (hängend) -->
+<path d="M545 360 C600 350 640 380 650 430 L668 540 C672 570 630 585 610 560 L585 445 C578 410 560 400 540 402 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<!-- Harnröhre -->
+<path d="M352 268 L356 350 Q362 440 450 438 Q540 436 575 410 Q610 395 615 440 L632 560" fill="none" stroke="#e7a6a0" stroke-width="18" stroke-linecap="round"/>
+<!-- äußerer Schließmuskel -->
+<rect x="326" y="345" width="62" height="18" rx="6" fill="#c2410c" opacity="0.55"/>
+<!-- Katheter -->
+<path d="M346 210 L352 268 L356 350 Q362 440 450 438 Q540 436 575 410 Q610 395 615 440 L640 590" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+<!-- Ballon -->
+<circle cx="348" cy="238" r="24" fill="#99f6e4" stroke="#0f766e" stroke-width="4"/>
+<circle cx="345" cy="205" r="6" fill="#0f766e"/>
+<text x="30" y="580" font-size="18" fill="#1f2937">Schema, nicht maßstäblich</text>
+</svg>

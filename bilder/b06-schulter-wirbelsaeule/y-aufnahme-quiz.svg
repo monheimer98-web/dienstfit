@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470">
+  <title>Y-Aufnahme der Schulter nach Sturz, Schema ohne Beschriftung (Quiz)</title>
+  <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+  <g transform="translate(-200,0)">
+  <path d="M590 200 L520 100 L546 88 L614 190 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M592 192 L670 80 L696 94 L616 206 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M584 206 L598 384 L632 384 L622 204 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <circle cx="522" cy="268" r="52" fill="#f3e9d2" fill-opacity="0.85" stroke="#b79f6e" stroke-width="3"/></g>
+  <text x="400" y="26" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Y-Aufnahme nach Sturz (Schema)</text>
+  <text x="200" y="430" font-family="system-ui, sans-serif" font-size="18" fill="#475569">vorn (Brustkorb)</text>
+  <text x="600" y="430" font-family="system-ui, sans-serif" font-size="18" fill="#475569" text-anchor="end">hinten</text>
+</svg>

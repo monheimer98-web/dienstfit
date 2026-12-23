@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Phasen der Versorgung eines Schwerverletzten vom Unfallort bis zur Rehabilitation (Schema)</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+</marker>
+</defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Phasen der Schwerverletztenversorgung (Schema)</text>
+
+<!-- Zeitlinie -->
+<line x1="60" y1="70" x2="60" y2="812" stroke="#334155" stroke-width="4" marker-end="url(#pfeil)"/>
+
+<!-- 1 Präklinik -->
+<circle cx="60" cy="112" r="16" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<text x="60" y="119" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="100" y="62" width="660" height="100" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="120" y="92" font-size="21" font-weight="700" fill="#1f2937">Präklinik: Unfallort und Transport</text>
+<text x="120" y="119" font-size="18" fill="#1f2937">Blutung stoppen, Atemweg, Becken schließen,</text>
+<text x="120" y="144" font-size="18" fill="#1f2937">passende Zielklinik anfahren</text>
+
+<!-- 2 Schockraum -->
+<circle cx="60" cy="242" r="16" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<text x="60" y="249" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="100" y="192" width="660" height="100" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="120" y="222" font-size="21" font-weight="700" fill="#1f2937">Schockraum (Kapitel h02)</text>
+<text x="120" y="249" font-size="18" fill="#1f2937">xABCDE, eFAST, Ganzkörper-CT, Blutung und</text>
+<text x="120" y="274" font-size="18" fill="#1f2937">Gerinnung; Entscheidung: OP, Intervention, Intensiv</text>
+
+<!-- 3 Erste OP-Phase -->
+<circle cx="60" cy="372" r="16" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<text x="60" y="379" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="100" y="322" width="660" height="100" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="120" y="352" font-size="21" font-weight="700" fill="#0f766e">Erste OP-Phase: Damage Control oder definitiv</text>
+<text x="120" y="379" font-size="18" fill="#1f2937">Reihenfolge: Leben, dann Gehirn und Rückenmark,</text>
+<text x="120" y="404" font-size="18" fill="#1f2937">dann Gliedmaße, dann Funktion</text>
+
+<!-- 4 Intensivphase -->
+<circle cx="60" cy="502" r="16" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<text x="60" y="509" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="100" y="452" width="660" height="100" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="120" y="482" font-size="21" font-weight="700" fill="#0f766e">Intensivphase</text>
+<text x="120" y="509" font-size="18" fill="#1f2937">Schock, Gerinnung, Wärme: wiederholt messen;</text>
+<text x="120" y="534" font-size="18" fill="#1f2937">Tertiäruntersuchung; Kompartment und Bewusstsein</text>
+
+<!-- 5 Definitive Versorgung -->
+<circle cx="60" cy="632" r="16" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<text x="60" y="639" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="100" y="582" width="660" height="100" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="120" y="612" font-size="21" font-weight="700" fill="#0f766e">Definitive und weitere Operationen</text>
+<text x="120" y="639" font-size="18" fill="#1f2937">sobald der Gesamtzustand es erlaubt, im Team geplant:</text>
+<text x="120" y="664" font-size="18" fill="#1f2937">Fixateur auf Nagel oder Platte, Weichteile decken</text>
+
+<!-- 6 Reha -->
+<circle cx="60" cy="762" r="16" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<text x="60" y="769" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">6</text>
+<rect x="100" y="712" width="660" height="100" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="120" y="742" font-size="21" font-weight="700" fill="#1f2937">Rehabilitation, Phasen A bis F (Weißbuch)</text>
+<text x="120" y="769" font-size="18" fill="#1f2937">Frühreha schon im Akuthaus, dann postakut und</text>
+<text x="120" y="794" font-size="18" fill="#1f2937">Anschlussreha, Nachsorge bei bleibenden Folgen</text>
+
+<!-- Hinweis -->
+<rect x="100" y="836" width="660" height="50" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="430" y="868" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">Wird es schlechter: in jeder Phase wieder bei x beginnen</text>
+</svg>

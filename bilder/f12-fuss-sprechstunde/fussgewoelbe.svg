@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" font-family="system-ui, sans-serif">
+<title>Fußlängsgewölbe von innen im Stand, Schema: normaler Fuß, Plattfuß und Hohlfuß mit Talus-MT-I-Achse (Meary) und Fersenbeinneigung</title>
+<rect x="0" y="0" width="800" height="920" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Längsgewölbe im seitlichen Röntgen (Schema)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Fuß von innen, im Stand, Ferse rechts, Zehen links</text>
+<g transform="translate(0,80)">
+<text x="40" y="26" font-size="21" font-weight="700" fill="#1f2937">Normal</text>
+<line x1="60" y1="210" x2="740" y2="210" stroke="#334155" stroke-width="3"/>
+<polygon points="700,208 728,158 690,110 600,118 550,116 540,150" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="530" cy="100" rx="58" ry="24" transform="rotate(344.1 530 100)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="428" cy="132" rx="18" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="372" y1="145" x2="190" y2="197" stroke="#b79f6e" stroke-width="26" stroke-linecap="round"/>
+<line x1="372" y1="145" x2="190" y2="197" stroke="#f3e9d2" stroke-width="22" stroke-linecap="round"/>
+<line x1="172" y1="199" x2="100" y2="199" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/>
+<line x1="172" y1="199" x2="100" y2="199" stroke="#f3e9d2" stroke-width="14" stroke-linecap="round"/>
+<line x1="621" y1="74" x2="334" y2="156" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="499" y1="109" x2="172" y2="202" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="540" y1="150" x2="730" y2="219" stroke="#c2410c" stroke-width="4"/>
+<text x="120" y="246" font-size="18" fill="#0f766e">Talus- und MT-I-Achse in einer Linie</text>
+<text x="770" y="246" font-size="18" fill="#c2410c" text-anchor="end">Neigung 15–25°</text>
+</g>
+<g transform="translate(0,350)">
+<text x="40" y="26" font-size="21" font-weight="700" fill="#1f2937">Plattfuß</text>
+<line x1="60" y1="210" x2="740" y2="210" stroke="#334155" stroke-width="3"/>
+<polygon points="700,208 728,158 690,110 600,118 550,152 540,186" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="526" cy="145" rx="64" ry="24" transform="rotate(336.0 526 145)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="434" cy="182" rx="18" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="392" y1="186" x2="190" y2="202" stroke="#b79f6e" stroke-width="26" stroke-linecap="round"/>
+<line x1="392" y1="186" x2="190" y2="202" stroke="#f3e9d2" stroke-width="22" stroke-linecap="round"/>
+<line x1="172" y1="204" x2="100" y2="204" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/>
+<line x1="172" y1="204" x2="100" y2="204" stroke="#f3e9d2" stroke-width="14" stroke-linecap="round"/>
+<line x1="622" y1="102" x2="386" y2="207" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="533" y1="175" x2="170" y2="204" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="540" y1="186" x2="730" y2="212" stroke="#c2410c" stroke-width="4"/>
+<text x="120" y="246" font-size="18" fill="#0f766e">Achsen knicken zur Sohle hin</text>
+<text x="770" y="246" font-size="18" fill="#c2410c" text-anchor="end">Fersenbein flacher</text>
+</g>
+<g transform="translate(0,620)">
+<text x="40" y="26" font-size="21" font-weight="700" fill="#1f2937">Hohlfuß</text>
+<line x1="60" y1="210" x2="740" y2="210" stroke="#334155" stroke-width="3"/>
+<polygon points="700,208 728,158 690,68 600,76 550,74 540,108" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="536" cy="61" rx="61" ry="24" transform="rotate(344.2 536 61)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="443" cy="91" rx="18" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="400" y1="100" x2="200" y2="200" stroke="#b79f6e" stroke-width="26" stroke-linecap="round"/>
+<line x1="400" y1="100" x2="200" y2="200" stroke="#f3e9d2" stroke-width="22" stroke-linecap="round"/>
+<line x1="182" y1="202" x2="110" y2="202" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/>
+<line x1="182" y1="202" x2="110" y2="202" stroke="#f3e9d2" stroke-width="14" stroke-linecap="round"/>
+<line x1="632" y1="34" x2="329" y2="120" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="540" y1="30" x2="180" y2="210" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="540" y1="108" x2="730" y2="227" stroke="#c2410c" stroke-width="4"/>
+<text x="60" y="246" font-size="18" fill="#0f766e">Achsen knicken nach oben: Meary über 5°</text>
+<text x="770" y="246" font-size="18" fill="#c2410c" text-anchor="end">Neigung über 30°</text>
+</g>
+<text x="40" y="904" font-size="18" fill="#334155">gestrichelt: Achse von Sprungbein und erstem Mittelfußknochen; rot: Neigung</text>
+</svg>

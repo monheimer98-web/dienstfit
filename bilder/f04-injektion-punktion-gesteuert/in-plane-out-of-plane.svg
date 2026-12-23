@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" font-family="system-ui, sans-serif">
+<title>Schema: Nadel in der Schallebene (in plane) und quer zur Schallebene (out of plane), oben Schallkopf und Nadel von der Seite, unten das Ultraschallbild mit Nadel als Linie oder als Punkt</title>
+<rect x="0" y="0" width="800" height="780" fill="#ffffff"/>
+<text x="30" y="38" font-size="22" font-weight="bold" fill="#1f2937">Nadel und Schallebene (Schema)</text>
+<text x="40" y="84" font-size="20" font-weight="bold" fill="#0f766e">In plane</text>
+<text x="40" y="110" font-size="18" fill="#1f2937">Nadel in der Ebene des Schalls</text>
+<text x="430" y="84" font-size="20" font-weight="bold" fill="#0f766e">Out of plane</text>
+<text x="430" y="110" font-size="18" fill="#1f2937">Nadel quer durch die Ebene</text>
+<line x1="400" y1="70" x2="400" y2="740" stroke="#cbd5e1" stroke-width="2"/>
+<!-- linke Seite: Haut und Schallkopf -->
+<rect x="40" y="250" width="320" height="16" fill="#f6d7c3" stroke="#d6a98c" stroke-width="2"/>
+<rect x="150" y="170" width="110" height="80" rx="10" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<path d="M150 266 L260 266 L300 380 L110 380 Z" fill="#dbeafe" opacity="0.7" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="70" y1="196" x2="196" y2="352" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+<circle cx="200" cy="356" r="8" fill="#c2410c"/>
+<text x="40" y="160" font-size="18" fill="#1f2937">Nadel an der kurzen Seite</text>
+<!-- rechte Seite: Haut und Schallkopf, Nadel kreuzt quer -->
+<rect x="430" y="250" width="320" height="16" fill="#f6d7c3" stroke="#d6a98c" stroke-width="2"/>
+<rect x="535" y="170" width="110" height="80" rx="10" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<path d="M535 266 L645 266 L685 380 L495 380 Z" fill="#dbeafe" opacity="0.7" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="694" y1="168" x2="598" y2="352" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+<circle cx="596" cy="356" r="8" fill="#c2410c"/>
+<text x="430" y="160" font-size="18" fill="#1f2937">Nadel an der langen Seite</text>
+<!-- Ultraschallbilder -->
+<path d="M60 430 L340 430 L360 700 L40 700 Z" fill="#111827"/>
+<path d="M450 430 L730 430 L750 700 L430 700 Z" fill="#111827"/>
+<!-- Ziel -->
+<ellipse cx="240" cy="620" rx="60" ry="26" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="590" cy="620" rx="60" ry="26" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+<!-- Nadel im Bild links als Linie -->
+<line x1="64" y1="470" x2="224" y2="606" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
+<circle cx="226" cy="608" r="9" fill="none" stroke="#c2410c" stroke-width="4"/>
+<!-- Nadel im Bild rechts als Punkt -->
+<circle cx="600" cy="560" r="7" fill="#f8fafc"/>
+<circle cx="600" cy="560" r="16" fill="none" stroke="#c2410c" stroke-width="4"/>
+<text x="40" y="730" font-size="18" fill="#1f2937">ganze Nadel und Spitze sichtbar</text>
+<text x="430" y="730" font-size="18" fill="#1f2937">nur ein heller Punkt:</text><text x="430" y="754" font-size="18" fill="#1f2937">Spitze oder Schaft?</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Prioritäten-Ampel für Anrufe in der Nacht</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wer zuerst? Die Ampel für den Nachtdienst</text>
+<rect x="20" y="64" width="760" height="192" rx="10" fill="#fef2f2" stroke="#991b1b" stroke-width="2"/>
+<circle cx="80" cy="160.0" r="38" fill="#dc2626" stroke="#991b1b" stroke-width="3"/>
+<text x="140" y="100" font-size="21" font-weight="700" fill="#1f2937">Rot: sofort hin, alles andere wartet</text>
+<text x="140" y="134" font-size="19" fill="#1f2937">• Reagiert nicht, atmet nicht normal: Reanimation</text>
+<text x="140" y="168" font-size="19" fill="#1f2937">• Atemweg bedroht: Stridor, Schnarchen, SpO2 fällt</text>
+<text x="140" y="202" font-size="19" fill="#1f2937">• NEWS2 ab 7, Schock, Unterzucker und nicht wach</text>
+<text x="140" y="236" font-size="19" fill="#1f2937">• Allergie mit Atemweg, Atmung oder Kreislauf</text>
+<rect x="20" y="272" width="760" height="192" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="2"/>
+<circle cx="80" cy="368.0" r="38" fill="#facc15" stroke="#a16207" stroke-width="3"/>
+<text x="140" y="308" font-size="21" font-weight="700" fill="#1f2937">Gelb: dringend selbst ansehen</text>
+<text x="140" y="342" font-size="19" fill="#1f2937">• NEWS2 5 bis 6 oder ein Wert mit 3 Punkten</text>
+<text x="140" y="376" font-size="19" fill="#1f2937">• Neu verwirrt, neuer Schmerz, Bein verkürzt</text>
+<text x="140" y="410" font-size="19" fill="#1f2937">• Unterzucker, wach: Pflege gibt sofort Zucker</text>
+<text x="140" y="444" font-size="19" fill="#1f2937">• Harmlos klingend: Übelkeit, Sodbrennen, Unruhe</text>
+<rect x="20" y="480" width="760" height="158" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<circle cx="80" cy="559.0" r="38" fill="#22c55e" stroke="#15803d" stroke-width="3"/>
+<text x="140" y="516" font-size="21" font-weight="700" fill="#1f2937">Grün: anordnen, beobachten, übergeben</text>
+<text x="140" y="550" font-size="19" fill="#1f2937">• NEWS2 0 bis 4 und wirkt nicht krank</text>
+<text x="140" y="584" font-size="19" fill="#1f2937">• Ursache bekannt und behoben, Wert bessert sich</text>
+<text x="140" y="618" font-size="19" fill="#1f2937">• Klarer Auftrag an die Pflege mit Rückrufschwelle</text>
+<rect x="20" y="654" width="760" height="76" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="686" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle">Zwei Anrufe zugleich: Rot zuerst.</text>
+<text x="400" y="714" font-size="19" fill="#1f2937" text-anchor="middle">Dem anderen Zimmer gibst du einen klaren Auftrag am Telefon.</text>
+</svg>

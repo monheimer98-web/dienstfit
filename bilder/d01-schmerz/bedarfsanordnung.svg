@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Bestandteile einer sicheren Bedarfsanordnung für ein Opioid, Beispiel Oxycodon</title>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="400" y="42" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">So sieht eine sichere Bedarfsanordnung aus</text>
+
+  <rect x="30" y="70" width="740" height="480" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <line x1="290" y1="70" x2="290" y2="550" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <g font-size="18" fill="#1f2937">
+    <text x="50" y="112" font-weight="700">Wirkstoff, Form</text>
+    <text x="305" y="112">Oxycodon, schnell freisetzend</text>
+    <line x1="30" y1="130" x2="770" y2="130" stroke="#e2e8f0"/>
+
+    <text x="50" y="170" font-weight="700">Einzeldosis, Weg</text>
+    <text x="305" y="170">5 mg p.o.</text>
+    <line x1="30" y1="188" x2="770" y2="188" stroke="#e2e8f0"/>
+
+    <text x="50" y="228" font-weight="700">Wann?</text>
+    <text x="305" y="228">Schmerz über Zielwert (Hausstandard)</text>
+    <line x1="30" y1="246" x2="770" y2="246" stroke="#e2e8f0"/>
+
+    <text x="50" y="286" font-weight="700" fill="#0f766e">Mindestabstand</text>
+    <text x="305" y="286" font-weight="700" fill="#0f766e">4 Stunden</text>
+    <line x1="30" y1="304" x2="770" y2="304" stroke="#e2e8f0"/>
+
+    <text x="50" y="344" font-weight="700" fill="#0f766e">Höchstens</text>
+    <text x="305" y="344" font-weight="700" fill="#0f766e">6 Gaben in 24 Stunden</text>
+    <line x1="30" y1="362" x2="770" y2="362" stroke="#e2e8f0"/>
+
+    <text x="50" y="402" font-weight="700" fill="#c2410c">Nicht geben, wenn</text>
+    <text x="305" y="402" fill="#c2410c">schläfrig oder Atmung langsam (Hausstandard)</text>
+    <line x1="30" y1="420" x2="770" y2="420" stroke="#e2e8f0"/>
+
+    <text x="50" y="460" font-weight="700">Danach</text>
+    <text x="305" y="460">Wirkung und Wachheit dokumentieren</text>
+    <line x1="30" y1="478" x2="770" y2="478" stroke="#e2e8f0"/>
+
+    <text x="50" y="518" font-weight="700">Mehr als 2× am Tag?</text>
+    <text x="305" y="518">Basis anpassen, Ärztin informieren</text>
+  </g>
+
+  <text x="400" y="590" font-size="18" fill="#1f2937" text-anchor="middle">Beispiel: opioid-naive Erwachsene, Niere und Leber normal</text>
+  <text x="400" y="622" font-size="18" fill="#64748b" text-anchor="middle">Schema, eigene Zeichnung</text>
+</svg>

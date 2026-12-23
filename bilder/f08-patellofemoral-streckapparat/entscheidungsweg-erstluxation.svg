@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1010" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg nach der ersten Patellaluxation: oben die Warnung vor einer Knieluxation, dann Reposition und Prüfung von Durchblutung, Motorik und Sensibilität, dann Röntgen in drei Ebenen und MRT, dann die Frage nach einem refixierbaren Knorpel- oder Knochenfragment, dann die Frage nach mehreren Risikofaktoren oder bleibenden Beschwerden, mit den Wegen Refixation, Gespräch über eine Operation oder konservative Behandlung. Unten die Risikofaktoren.</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="1010" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Erste Patellaluxation: Entscheidungsweg (Schema)</text>
+<!-- Warnung -->
+<rect x="20" y="56" width="760" height="86" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="88" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">Grob instabiles Knie, Puls schwach, Fuß kalt oder taub:</text>
+<text x="400" y="118" font-size="19" fill="#1f2937" text-anchor="middle">an Knieluxation denken, Hintergrund sofort</text>
+<line x1="400" y1="142" x2="400" y2="170" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<!-- Box 1 -->
+<rect x="20" y="172" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="204" font-size="19" fill="#1f2937" text-anchor="middle">Reponieren (nur wenn gezeigt bekommen), pDMS vor und nach</text>
+<text x="400" y="234" font-size="19" fill="#1f2937" text-anchor="middle">Stabilität prüfen; Orthese nur kurz, frei beweglich, wenn nötig</text>
+<line x1="400" y1="258" x2="400" y2="286" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<!-- Box 2 -->
+<rect x="20" y="288" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="320" font-size="19" fill="#1f2937" text-anchor="middle">Röntgen a.p., seitlich, axial und MRT</text>
+<text x="400" y="350" font-size="19" fill="#1f2937" text-anchor="middle">Blut oder Fett im Erguss: Fragment suchen, MRT zeitnah</text>
+<line x1="400" y1="374" x2="400" y2="402" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<!-- Frage 1 -->
+<rect x="120" y="404" width="560" height="70" rx="35" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="446" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Knorpel- oder Knochenfragment, refixierbar?</text>
+<!-- Ja nach rechts -->
+<line x1="560" y1="474" x2="600" y2="528" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="612" y="500" font-size="19" font-weight="700" fill="#0f766e">ja</text>
+<rect x="420" y="530" width="360" height="112" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<text x="600" y="562" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarzt: Refixation</text>
+<text x="600" y="590" font-size="19" fill="#1f2937" text-anchor="middle">Fragment ab etwa 1 cm²,</text>
+<text x="600" y="618" font-size="19" fill="#1f2937" text-anchor="middle">mit MPFL-Plastik in einer OP</text>
+<!-- Nein nach links -->
+<line x1="240" y1="474" x2="200" y2="528" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="150" y="500" font-size="19" font-weight="700" fill="#0f766e">nein</text>
+<rect x="20" y="530" width="360" height="112" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="200" y="566" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Mehrere Risikofaktoren</text>
+<text x="200" y="594" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">oder bleibende</text>
+<text x="200" y="622" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Beschwerden?</text>
+<!-- ja -->
+<line x1="380" y1="610" x2="430" y2="700" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="414" y="664" font-size="19" font-weight="700" fill="#0f766e">ja</text>
+<rect x="420" y="702" width="360" height="112" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="600" y="736" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarzt: OP besprechen</text>
+<text x="600" y="764" font-size="19" fill="#1f2937" text-anchor="middle">MPFL-Rekonstruktion,</text>
+<text x="600" y="792" font-size="19" fill="#1f2937" text-anchor="middle">ggf. knöcherne Korrektur</text>
+<!-- nein -->
+<line x1="200" y1="642" x2="200" y2="700" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="214" y="678" font-size="19" font-weight="700" fill="#0f766e">nein</text>
+<rect x="20" y="702" width="360" height="112" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="200" y="736" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Konservativ</text>
+<text x="200" y="764" font-size="19" fill="#1f2937" text-anchor="middle">Physiotherapie: Quadrizeps,</text>
+<text x="200" y="792" font-size="19" fill="#1f2937" text-anchor="middle">Gluteus, Koordination</text>
+<!-- Risikofaktoren -->
+<rect x="20" y="838" width="760" height="156" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="870" font-size="19" font-weight="700" fill="#1f2937">Risikofaktoren für ein Rezidiv (keine festen Grenzwerte):</text>
+<text x="40" y="900" font-size="19" fill="#1f2937">Trochleadysplasie, Patella alta, großer TT-TG-Abstand,</text>
+<text x="40" y="930" font-size="19" fill="#1f2937">offene Wachstumsfugen, Luxation der Gegenseite,</text>
+<text x="40" y="960" font-size="19" fill="#1f2937">Valgus oder Torsionsfehler, Instabilität schon vorher</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema eines Bruchs am Ende eines kindlichen Röhrenknochens, Bruchlinie eingezeichnet, Typ gesucht</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2937">Welcher Salter-Harris-Typ? (Schema)</text>
+<g transform="translate(400,-90) scale(2)"><path d="M-30 330 L-30 250 C-30 220 -55 200 -55 162 L55 162 C55 200 30 220 30 250 L30 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="-55" y="150" width="110" height="12" fill="#dbeafe" stroke="#b79f6e" stroke-width="2"/><path d="M-55 150 L-55 120 Q-55 80 0 78 Q55 80 55 120 L55 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><polyline points="-8,80 8,162 46,202" fill="none" stroke="#c2410c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="560" y="90" font-size="18" fill="#1f2937">Gelenkfläche</text>
+<line x1="555" y1="84" x2="470" y2="84" stroke="#334155" stroke-width="2"/>
+<text x="560" y="230" font-size="18" fill="#1f2937">Wachstumsfuge</text>
+<line x1="555" y1="224" x2="512" y2="224" stroke="#334155" stroke-width="2"/>
+<text x="400" y="610" font-size="18" text-anchor="middle" fill="#1f2937">Orange: Bruchlinie. Unten: Schaft.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>EBJIS-Definition der Protheseninfektion als Ampel: unwahrscheinlich, wahrscheinlich, gesichert (vereinfachtes Schema)</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Protheseninfekt nach EBJIS 2021 (vereinfacht)</text>
+
+  <!-- Spalte gesichert -->
+  <rect x="20" y="60" width="370" height="560" rx="10" fill="#fee2e2" stroke="#c2410c" stroke-width="3"/>
+  <text x="205" y="96" font-size="22" font-weight="bold" text-anchor="middle" fill="#c2410c">gesichert</text>
+  <text x="205" y="124" font-size="18" text-anchor="middle" fill="#1f2937">ein Befund reicht</text>
+  <g font-size="18" fill="#1f2937">
+    <text x="40" y="170">• Fistel zum Gelenk oder</text>
+    <text x="58" y="194">freiliegende Prothese</text>
+    <text x="40" y="236">• Punktat: über 3.000</text>
+    <text x="58" y="260">Leukozyten/µl oder über</text>
+    <text x="58" y="284">80 % Granulozyten</text>
+    <text x="40" y="326">• Alpha-Defensin positiv</text>
+    <text x="40" y="368">• gleicher Keim in</text>
+    <text x="58" y="392">mindestens 2 Proben</text>
+    <text x="40" y="434">• Sonikation über 50 KBE/ml</text>
+    <text x="40" y="476">• Histologie: mindestens</text>
+    <text x="58" y="500">5 Granulozyten in jedem</text>
+    <text x="58" y="524">von 5 Gesichtsfeldern</text>
+  </g>
+
+  <!-- Spalte wahrscheinlich -->
+  <rect x="410" y="60" width="370" height="420" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="595" y="96" font-size="22" font-weight="bold" text-anchor="middle" fill="#b45309">wahrscheinlich</text>
+  <text x="595" y="124" font-size="18" text-anchor="middle" fill="#1f2937">Zeichen oder CRP plus</text>
+  <text x="595" y="148" font-size="18" text-anchor="middle" fill="#1f2937">ein weiterer Befund</text>
+  <g font-size="18" fill="#1f2937">
+    <text x="430" y="194">• Wundheilungsstörung,</text>
+    <text x="448" y="218">kürzliche Bakteriämie,</text>
+    <text x="448" y="242">frühe Lockerung</text>
+    <text x="430" y="284">• CRP über 10 mg/l</text>
+    <text x="430" y="326">• Punktat: über 1.500/µl</text>
+    <text x="448" y="350">oder über 65 %</text>
+    <text x="430" y="392">• eine positive Kultur</text>
+    <text x="430" y="434">• 1 Gesichtsfeld mit</text>
+    <text x="448" y="458">5 Granulozyten</text>
+  </g>
+
+  <!-- Spalte unwahrscheinlich -->
+  <rect x="410" y="500" width="370" height="120" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+  <text x="595" y="536" font-size="22" font-weight="bold" text-anchor="middle" fill="#0f766e">unwahrscheinlich</text>
+  <text x="595" y="570" font-size="18" text-anchor="middle" fill="#1f2937">alle Tests negativ</text>
+  <text x="595" y="598" font-size="18" text-anchor="middle" fill="#1f2937">(kein Hinweis, keine Sicherung)</text>
+
+  <text x="20" y="668" font-size="18" fill="#334155">Zellzahlen gelten für Hüfte und Knie. Das CRP ist in den ersten</text>
+  <text x="20" y="694" font-size="18" fill="#334155">Wochen nach der OP nicht verwertbar. Normales CRP schließt nichts aus.</text>
+  <text x="20" y="728" font-size="18" fill="#334155">Proben: möglichst 2 Wochen ohne Antibiotikum, Kultur 14 Tage.</text>
+</svg>

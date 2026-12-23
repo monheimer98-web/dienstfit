@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+  <title>Nervus peroneus am Fibulaköpfchen nach Knie-TEP: wo ein Verband drückt und was du sofort tust (Schema, Seitansicht von außen)</title>
+  <defs>
+    <marker id="pfeilp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/>
+    </marker>
+    <marker id="pfeilg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Fuß lässt sich nicht heben: Nerv am Fibulaköpfchen</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema, rechtes Bein von außen, Patient liegt (vorn = oben)</text>
+
+  <!-- Bein -->
+  <line x1="20" y1="330" x2="250" y2="250" stroke="#334155" stroke-width="94" stroke-linecap="round"/>
+  <line x1="20" y1="330" x2="250" y2="250" stroke="#f6d7c3" stroke-width="90" stroke-linecap="round"/>
+  <line x1="250" y1="250" x2="410" y2="336" stroke="#334155" stroke-width="74" stroke-linecap="round"/>
+  <line x1="250" y1="250" x2="410" y2="336" stroke="#f6d7c3" stroke-width="70" stroke-linecap="round"/>
+  <!-- Fuß -->
+  <path d="M396,320 L430,250 L452,262 L428,350 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <!-- Kniescheibe -->
+  <ellipse cx="248" cy="206" rx="20" ry="12" transform="rotate(10 248 206)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Fibulaköpfchen -->
+  <circle cx="281" cy="288" r="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <!-- Nervus peroneus -->
+  <path d="M60,378 C150,350 225,318 270,306 C292,302 304,298 302,283 C306,270 328,266 352,270 C380,276 400,290 418,300" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+  <!-- Verband -->
+  <g fill="#e5e7eb" fill-opacity="0.75" stroke="#475569" stroke-width="2">
+    <rect x="-22" y="-62" width="44" height="124" transform="translate(200 268) rotate(-19)"/>
+    <rect x="-22" y="-50" width="44" height="100" transform="translate(292 273) rotate(28)"/>
+  </g>
+  <!-- Druck -->
+  <line x1="300" y1="396" x2="287" y2="312" stroke="#c2410c" stroke-width="5" marker-end="url(#pfeilp)"/>
+  <text x="345" y="426" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Druck auf den Nerv</text>
+  <!-- Beschriftung -->
+  <line x1="62" y1="442" x2="76" y2="384" stroke="#334155" stroke-width="2" marker-end="url(#pfeilg)"/>
+  <text x="30" y="462" font-size="19" fill="#1f2937">N. peroneus</text>
+  <line x1="196" y1="508" x2="275" y2="300" stroke="#334155" stroke-width="2" marker-end="url(#pfeilg)"/>
+  <text x="30" y="522" font-size="19" fill="#1f2937">Fibulaköpfchen</text>
+  <text x="250" y="140" text-anchor="middle" font-size="19" fill="#1f2937">Knie</text>
+
+  <!-- Sofortmaßnahmen -->
+  <rect x="470" y="96" width="310" height="440" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <text x="490" y="130" font-size="20" font-weight="700" fill="#0f766e">Sofort, noch nachts</text>
+  <g font-size="18" fill="#1f2937">
+    <text x="490" y="166">1 Kraft und Gefühl prüfen,</text>
+    <text x="512" y="190">mit Uhrzeit notieren</text>
+    <text x="490" y="226">2 zirkulären Verband</text>
+    <text x="512" y="250">lockern oder lösen</text>
+    <text x="490" y="286">3 Knie leicht beugen</text>
+    <text x="490" y="322">4 nichts drückt auf das</text>
+    <text x="512" y="346">Fibulaköpfchen</text>
+    <text x="490" y="382">5 läuft ein Schmerz-</text>
+    <text x="512" y="406">katheter? Anästhesie</text>
+    <text x="512" y="430">fragen</text>
+    <text x="490" y="466">6 Hintergrund oder</text>
+    <text x="512" y="490">Operateur informieren</text>
+  </g>
+  <text x="400" y="596" text-anchor="middle" font-size="18" fill="#64748b">Fußheberschwäche nach Knie-TEP: immer an den Peroneus denken</text>
+</svg>

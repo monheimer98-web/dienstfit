@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Fraktursonografie am distalen Unterarm: sechs Schallkopfpositionen im Querschnitt, Schema ohne Beschriftung der Positionen</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <!-- Haut und Weichteil -->
+  <ellipse cx="400" cy="300" rx="250" ry="170" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="400" cy="300" rx="228" ry="150" fill="#e7a6a0" opacity="0.45"/>
+  <!-- Radius (größer, Daumenseite) -->
+  <ellipse cx="300" cy="300" rx="88" ry="64" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5"/>
+  <ellipse cx="300" cy="300" rx="52" ry="34" fill="#fbf6ea" stroke="#d6c7a1" stroke-width="2"/>
+  <!-- Ulna (kleiner, Kleinfingerseite) -->
+  <ellipse cx="525" cy="312" rx="56" ry="46" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5"/>
+  <ellipse cx="525" cy="312" rx="30" ry="22" fill="#fbf6ea" stroke="#d6c7a1" stroke-width="2"/>
+  <!-- Schallkopfpositionen ohne Namen -->
+  <g fill="#0f766e" stroke="#134e4a" stroke-width="2">
+    <rect x="260" y="122" width="80" height="20" rx="5"/>
+    <rect x="128" y="260" width="20" height="80" rx="5"/>
+    <rect x="260" y="458" width="80" height="20" rx="5"/>
+    <rect x="485" y="451" width="80" height="20" rx="5"/>
+    <rect x="652" y="272" width="20" height="80" rx="5"/>
+    <rect x="485" y="129" width="80" height="20" rx="5"/>
+  </g>
+  <!-- Richtungen -->
+  <g font-size="18" fill="#1f2937">
+    <text x="400" y="40" text-anchor="middle" font-weight="bold">dorsal (Handrücken)</text>
+    <text x="400" y="530" text-anchor="middle" font-weight="bold">palmar (Handfläche)</text>
+    <text x="20" y="196" font-weight="bold">radial</text>
+    <text x="20" y="220">Daumenseite</text>
+    <text x="620" y="196" font-weight="bold">ulnar</text>
+    <text x="620" y="220">Kleinfingerseite</text>
+    <text x="400" y="570" text-anchor="middle">Querschnitt durch den distalen Unterarm (Schema).</text>
+    <text x="400" y="594" text-anchor="middle">Der Schallkopf liegt jeweils längs zum Knochen.</text>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 730" font-family="system-ui, sans-serif">
+<title>Röntgen-Thorax-Schema C</title>
+<desc>Schematisches Röntgenbild des Thorax von vorn zum Üben.</desc>
+<rect x="0" y="0" width="800" height="730" fill="#ffffff"/>
+<text x="20" y="40" font-size="22" font-weight="700" fill="#1f2937" text-anchor="start">Röntgen-Thorax-Schema C (Schema, Aufnahme von vorn)</text>
+<rect x="60" y="60" width="680" height="620" rx="6" fill="#111827"/>
+<text x="84" y="100" font-size="26" font-weight="700" fill="#f9fafb" text-anchor="start">R</text>
+<path d="M 110,670 L 120,250 Q 140,150 260,120 L 540,120 Q 660,150 680,250 L 690,670 Z" fill="#374151"/>
+<path d="M 415,170 Q 550,160 625,250 Q 660,380 650,610 L 415,610 Z" fill="#0b0f19"/>
+<path d="M 385,170 Q 250,160 175,250 Q 140,380 150,600 L 385,600 Z" fill="#04060a"/>
+<path d="M 392,265 Q 330,255 302,315 Q 288,390 302,465 Q 335,520 392,525 Z" fill="#1c2433"/>
+<line x1="385" y1="380" x2="366" y2="332" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="350" y2="334" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="341" y2="344" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="329" y2="353" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="323" y2="366" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="331" y2="380" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="334" y2="391" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="326" y2="408" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="343" y2="414" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="353" y2="422" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="385" y1="380" x2="361" y2="439" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="480" y2="242" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="522" y2="245" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="541" y2="278" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="569" y2="303" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="562" y2="340" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="587" y2="370" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="592" y2="407" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="564" y2="435" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="550" y2="469" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="518" y2="490" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<line x1="428" y1="370" x2="474" y2="483" stroke="#6b7280" stroke-width="2" opacity="0.8"/>
+<path d="M 395,190 Q 260,160 170,220" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,190 Q 540,160 630,220" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 395,245 Q 260,215 170,275" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,245 Q 540,215 630,275" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 395,300 Q 260,270 170,330" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,300 Q 540,270 630,330" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 395,355 Q 260,325 170,385" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,355 Q 540,325 630,385" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 395,410 Q 260,380 170,440" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,410 Q 540,380 630,440" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 395,465 Q 260,435 170,495" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,465 Q 540,435 630,495" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 395,520 Q 260,490 170,550" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 405,520 Q 540,490 630,550" fill="none" stroke="#9ca3af" stroke-width="5" opacity="0.5"/>
+<path d="M 380,165 Q 290,140 190,175" fill="none" stroke="#d1d5db" stroke-width="10" stroke-linecap="round"/>
+<path d="M 420,165 Q 510,140 610,175" fill="none" stroke="#d1d5db" stroke-width="10" stroke-linecap="round"/>
+<rect x="378" y="120" width="44" height="500" fill="#9ca3af" opacity="0.7"/>
+<path d="M 368,350 Q 350,420 360,500 Q 372,560 430,575 Q 540,585 582,520 Q 594,450 532,395 Q 472,350 420,352 Z" fill="#d1d5db"/>
+<path d="M 150,565 Q 250,500 385,560 L 385,640 L 150,640 Z" fill="#d1d5db"/>
+<path d="M 415,580 Q 560,520 650,570 L 650,640 L 415,640 Z" fill="#d1d5db"/>
+<path d="M 392,265 Q 330,255 302,315 Q 288,390 302,465 Q 335,520 392,525" fill="none" stroke="#e5e7eb" stroke-width="2.5"/>
+<text x="400" y="712" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Schema, kein echtes Röntgenbild. R = rechte Seite des Patienten.</text>
+</svg>

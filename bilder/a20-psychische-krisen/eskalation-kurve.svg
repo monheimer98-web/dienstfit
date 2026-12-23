@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+  <title>Verlauf einer Eskalation und was in jeder Phase hilft (Schema)</title>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Eskalation: früh handeln lohnt sich</text>
+  <!-- Achsen -->
+  <line x1="70" y1="330" x2="770" y2="330" stroke="#334155" stroke-width="3"/>
+  <line x1="70" y1="330" x2="70" y2="70" stroke="#334155" stroke-width="3"/>
+  <path d="M70,62 l-8,16 l16,0 z" fill="#334155"/>
+  <path d="M778,330 l-16,-8 l0,16 z" fill="#334155"/>
+  <text x="40" y="200" font-size="18" fill="#334155" transform="rotate(-90 40 200)" text-anchor="middle">Anspannung</text>
+  <text x="760" y="356" font-size="18" fill="#334155" text-anchor="end">Zeit</text>
+  <!-- Phasengrenzen -->
+  <g stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6">
+    <line x1="245" y1="80" x2="245" y2="330"/>
+    <line x1="420" y1="80" x2="420" y2="330"/>
+    <line x1="595" y1="80" x2="595" y2="330"/>
+  </g>
+  <!-- Kurve -->
+  <path d="M80,300 C150,298 200,280 245,250 C300,215 360,150 420,105 C470,90 520,95 595,170 C650,230 700,280 760,295" fill="none" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+  <!-- Phasennamen -->
+  <text x="157" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">1 Auslöser</text>
+  <text x="332" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">2 Anspannung</text>
+  <text x="507" y="80" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">3 Krise</text>
+  <text x="682" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">4 Erholung</text>
+  <!-- Handlungskästen -->
+  <rect x="72" y="370" width="168" height="160" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="84" y="400" font-size="18" fill="#1f2937">Anliegen</text>
+  <text x="84" y="424" font-size="18" fill="#1f2937">ernst nehmen,</text>
+  <text x="84" y="448" font-size="18" fill="#1f2937">erklären,</text>
+  <text x="84" y="472" font-size="18" fill="#1f2937">Wahl lassen,</text>
+  <text x="84" y="496" font-size="18" fill="#1f2937">Zeit geben</text>
+  <rect x="248" y="370" width="168" height="160" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="260" y="400" font-size="18" fill="#1f2937">Abstand,</text>
+  <text x="260" y="424" font-size="18" fill="#1f2937">ruhig reden,</text>
+  <text x="260" y="448" font-size="18" fill="#1f2937">Team holen,</text>
+  <text x="260" y="472" font-size="18" fill="#1f2937">Grenze sagen,</text>
+  <text x="260" y="496" font-size="18" fill="#1f2937">Tablette</text>
+  <text x="260" y="520" font-size="18" fill="#1f2937">anbieten</text>
+  <rect x="424" y="370" width="168" height="160" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+  <text x="436" y="400" font-size="18" fill="#1f2937">Sicherheit</text>
+  <text x="436" y="424" font-size="18" fill="#1f2937">zuerst: raus,</text>
+  <text x="436" y="448" font-size="18" fill="#1f2937">Hilfe rufen,</text>
+  <text x="436" y="472" font-size="18" fill="#1f2937">Polizei 110,</text>
+  <text x="436" y="496" font-size="18" fill="#1f2937">nicht allein</text>
+  <text x="436" y="520" font-size="18" fill="#1f2937">eingreifen</text>
+  <rect x="600" y="370" width="168" height="160" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="612" y="400" font-size="18" fill="#1f2937">Überwachen,</text>
+  <text x="612" y="424" font-size="18" fill="#1f2937">Ursache</text>
+  <text x="612" y="448" font-size="18" fill="#1f2937">suchen,</text>
+  <text x="612" y="472" font-size="18" fill="#1f2937">Nachgespräch,</text>
+  <text x="612" y="496" font-size="18" fill="#1f2937">dokumentieren</text>
+</svg>

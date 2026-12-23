@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 980" font-family="system-ui, sans-serif">
+  <title>Rotation der Femurkomponente: Epikondylenachse, Whiteside-Linie und hintere Kondylenlinie (Schema)</title>
+  <rect x="0" y="0" width="800" height="980" fill="#ffffff"/>
+  <text x="40" y="44" font-size="26" font-weight="700" fill="#1f2937">Rotation am Femur (Blick von unten)</text>
+  <text x="40" y="76" font-size="19" fill="#1f2937">Rechtes Knie 90° gebeugt, distale Schnittfläche; Winkel übertrieben</text>
+  <text x="40" y="118" font-size="19" font-weight="700" fill="#0f766e">vorn (Trochlea) ↑</text>
+  <text x="40" y="150" font-size="19" font-weight="700" fill="#0f766e">← lateral</text>
+  <text x="640" y="150" font-size="19" font-weight="700" fill="#0f766e">medial →</text>
+
+  <!-- distaler Femur von unten -->
+  <path d="M230 210 Q300 182 380 214 Q400 226 420 214 Q500 190 570 220 Q640 260 640 340 Q636 420 600 500 Q580 590 520 592 Q460 592 446 540 L440 470 Q400 450 360 470 L354 530 Q340 572 280 570 Q218 566 200 480 Q168 400 170 320 Q176 248 230 210 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Notch -->
+  <path d="M360 470 Q400 450 440 470 L446 540 Q400 520 354 530 Z" fill="#e9dcbc" stroke="#b79f6e" stroke-width="2"/>
+
+  <!-- Epikondylenachse -->
+  <line x1="150" y1="330" x2="660" y2="330" stroke="#0f766e" stroke-width="4"/>
+  <circle cx="172" cy="330" r="9" fill="#0f766e"/>
+  <circle cx="638" cy="330" r="9" fill="#0f766e"/>
+  <!-- Whiteside-Linie -->
+  <line x1="400" y1="200" x2="400" y2="520" stroke="#334155" stroke-width="4" stroke-dasharray="12 8"/>
+  <!-- hintere Kondylenlinie -->
+  <line x1="200" y1="566" x2="620" y2="598" stroke="#475569" stroke-width="3"/>
+  <!-- geplanter hinterer Schnitt parallel zur Epikondylenachse -->
+  <line x1="200" y1="556" x2="620" y2="556" stroke="#c2410c" stroke-width="4"/>
+  <path d="M600 556 A 40 40 0 0 1 600 596" fill="none" stroke="#c2410c" stroke-width="3"/>
+
+  <!-- Beschriftungen -->
+  <text x="40" y="660" font-size="19" font-weight="700" fill="#0f766e">Epikondylenachse</text>
+  <text x="40" y="684" font-size="18" fill="#1f2937">vom lateralen zum medialen Epikondylus</text>
+  <text x="40" y="724" font-size="19" font-weight="700" fill="#334155">Whiteside-Linie (gestrichelt)</text>
+  <text x="40" y="748" font-size="18" fill="#1f2937">tiefster Punkt der Trochlearinne zur Mitte der Notch,</text>
+  <text x="40" y="772" font-size="18" fill="#1f2937">steht senkrecht zur Epikondylenachse</text>
+  <text x="40" y="812" font-size="19" font-weight="700" fill="#475569">hintere Kondylenlinie</text>
+  <text x="40" y="836" font-size="18" fill="#1f2937">der innere Kondylus reicht weiter nach hinten</text>
+  <text x="40" y="876" font-size="19" font-weight="700" fill="#c2410c">hinterer Schnitt: parallel zur Epikondylenachse</text>
+  <text x="40" y="900" font-size="18" fill="#1f2937">oft etwa 3° außenrotiert zur hinteren Kondylenlinie,</text>
+  <text x="40" y="924" font-size="18" fill="#1f2937">innen wird mehr Knochen abgesägt als außen</text>
+  <text x="40" y="960" font-size="16" fill="#1f2937">eigene Zeichnung</text>
+  <text x="668" y="586" font-size="19" font-weight="700" fill="#c2410c">ca. 3°</text>
+</svg>

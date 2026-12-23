@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Ablauf bei Verdacht auf Kniegelenkluxation: Verdacht, Durchblutung und Nerv, Knöchel-Arm-Index, Gefäßdarstellung, Hintergrund und Gefäßchirurgie (Schema)</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/></marker></defs>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Verdacht auf Kniegelenkluxation</text>
+<rect x="120" y="58" width="560" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400.0" y="88.3" font-size="18" fill="#1f2937" text-anchor="middle">Knie grob instabil, dick, oft schon eingerenkt;</text>
+<text x="400.0" y="112.3" font-size="18" fill="#1f2937" text-anchor="middle">Hochrasanz, Sport oder einfacher Sturz bei</text>
+<text x="400.0" y="136.3" font-size="18" fill="#1f2937" text-anchor="middle">starkem Übergewicht</text>
+<line x1="400" y1="154" x2="400" y2="180" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<rect x="120" y="182" width="560" height="96" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="212.3" font-size="18" fill="#1f2937" text-anchor="middle">Sofort: Pulse, Rekapillarisierung, Fußheben,</text>
+<text x="400.0" y="236.3" font-size="18" fill="#1f2937" text-anchor="middle">Gefühl am Fußrücken, Kompartment; mit Uhrzeit.</text>
+<text x="400.0" y="260.3" font-size="18" fill="#1f2937" text-anchor="middle">Hintergrund jetzt anrufen.</text>
+<line x1="400" y1="278" x2="400" y2="304" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<rect x="180" y="306" width="440" height="70" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="347.3" font-size="18" fill="#1f2937" text-anchor="middle">Fehlstellung, Puls weg oder irreponibel?</text>
+<line x1="180" y1="341" x2="110" y2="341" stroke="#c2410c" stroke-width="3.5"/>
+<line x1="110" y1="341" x2="110" y2="404" stroke="#c2410c" stroke-width="3.5" marker-end="url(#pw)"/>
+<text x="140" y="330" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">ja</text>
+<rect x="20" y="406" width="200" height="118" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="120.0" y="435.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Notfall:</text>
+<text x="120.0" y="459.3" font-size="18" fill="#1f2937" text-anchor="middle">Reposition durch</text>
+<text x="120.0" y="483.3" font-size="18" fill="#1f2937" text-anchor="middle">Hintergrund,</text>
+<text x="120.0" y="507.3" font-size="18" fill="#1f2937" text-anchor="middle">Gefäßchirurgie</text>
+<line x1="400" y1="376" x2="400" y2="404" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<text x="420" y="396" font-size="18" font-weight="700" fill="#0f766e">nein</text>
+<rect x="250" y="406" width="370" height="70" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="435.0" y="447.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Knöchel-Arm-Index messen</text>
+<line x1="340" y1="476" x2="300" y2="540" stroke="#c2410c" stroke-width="3.5" marker-end="url(#pw)"/>
+<line x1="540" y1="476" x2="590" y2="540" stroke="#0f766e" stroke-width="3.5" marker-end="url(#pf)"/>
+<rect x="150" y="542" width="300" height="118" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="300.0" y="571.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">0,9 oder darunter</text>
+<text x="300.0" y="595.3" font-size="18" fill="#1f2937" text-anchor="middle">oder Ischämiezeichen:</text>
+<text x="300.0" y="619.3" font-size="18" fill="#1f2937" text-anchor="middle">sofort Gefäßchirurgie,</text>
+<text x="300.0" y="643.3" font-size="18" fill="#1f2937" text-anchor="middle">CT-Angiografie</text>
+<rect x="470" y="542" width="310" height="118" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="625.0" y="571.3" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">über 0,9:</text>
+<text x="625.0" y="595.3" font-size="18" fill="#1f2937" text-anchor="middle">Gefäß trotzdem darstellen</text>
+<text x="625.0" y="619.3" font-size="18" fill="#1f2937" text-anchor="middle">(Duplex oder CT-Angio</text>
+<text x="625.0" y="643.3" font-size="18" fill="#1f2937" text-anchor="middle">nach Absprache), beobachten</text>
+<text x="400" y="700" font-size="18" fill="#1f2937" text-anchor="middle">Tastbare Pulse schließen eine Gefäßverletzung nicht aus.</text>
+<text x="400" y="728" font-size="18" fill="#1f2937" text-anchor="middle">Nach Wiederdurchblutung: Kompartment überwachen.</text>
+<text x="400" y="768" font-size="18" fill="#334155" text-anchor="middle">Gefäßchirurgie im eigenen Haus? Sonst Verlegungsweg nach Hausregel.</text>
+</svg>

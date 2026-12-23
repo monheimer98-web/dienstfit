@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" font-family="system-ui, sans-serif">
+  <title>Distaler Femurschnitt und Tibiaschnitt von vorn, mechanische Ausrichtung (Schema)</title>
+  <rect x="0" y="0" width="800" height="940" fill="#ffffff"/>
+  <text x="40" y="44" font-size="26" font-weight="700" fill="#1f2937">Die zwei ersten Schnitte (von vorn)</text>
+  <text x="40" y="76" font-size="19" fill="#1f2937">Rechtes Knie, Varusknie, mechanische Ausrichtung; Winkel übertrieben</text>
+  <text x="40" y="112" font-size="19" font-weight="700" fill="#0f766e">← lateral</text>
+  <text x="440" y="112" font-size="19" font-weight="700" fill="#0f766e">medial →</text>
+
+  <!-- Femur -->
+  <path d="M340 130 L450 130 L456 330 Q530 350 540 420 Q542 470 520 482 Q480 490 440 478 L432 420 Q400 400 368 420 L362 466 Q320 476 272 468 Q246 460 244 430 Q250 360 334 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Resektat distal Femur -->
+  <path d="M245 432 L364 444 L362 466 Q320 476 272 468 Q248 460 245 432 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M434 451 L540 462 Q536 476 520 482 Q480 490 440 478 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Schnittlinie Femur -->
+  <line x1="220" y1="430" x2="560" y2="466" stroke="#c2410c" stroke-width="4"/>
+
+  <!-- Markraumstab -->
+  <line x1="394" y1="140" x2="398" y2="440" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+  <!-- mechanische Achse -->
+  <line x1="400" y1="470" x2="444" y2="140" stroke="#0f766e" stroke-width="4" stroke-dasharray="12 8"/>
+  <path d="M396 250 Q412 240 430 248" fill="none" stroke="#c2410c" stroke-width="3"/>
+
+  <!-- Tibia -->
+  <path d="M248 512 Q400 506 544 528 Q550 560 520 590 Q470 612 448 650 L438 900 L356 900 L346 650 Q320 612 270 590 Q244 560 248 512 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Resektat Tibia -->
+  <path d="M248 512 Q400 506 544 528 L546 552 L248 552 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="220" y1="552" x2="572" y2="552" stroke="#c2410c" stroke-width="4"/>
+  <!-- extramedullärer Ausrichtstab -->
+  <line x1="397" y1="560" x2="397" y2="920" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="397" cy="920" r="10" fill="#0f766e"/>
+
+  <!-- Beschriftungen rechts -->
+  <text x="570" y="170" font-size="19" font-weight="700" fill="#475569">Markraumstab</text>
+  <text x="570" y="194" font-size="18" fill="#1f2937">im Femur</text>
+  <line x1="566" y1="176" x2="404" y2="190" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="570" y="262" font-size="19" font-weight="700" fill="#c2410c">5–7° Valgus</text>
+  <text x="570" y="286" font-size="18" fill="#1f2937">am Schnittblock</text>
+  <line x1="566" y1="258" x2="432" y2="248" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="570" y="340" font-size="19" font-weight="700" fill="#0f766e">mechanische</text>
+  <text x="570" y="364" font-size="19" font-weight="700" fill="#0f766e">Achse (zur Hüfte)</text>
+  <line x1="566" y1="346" x2="424" y2="300" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="570" y="420" font-size="19" font-weight="700" fill="#c2410c">distaler</text>
+  <text x="570" y="444" font-size="19" font-weight="700" fill="#c2410c">Femurschnitt</text>
+  <text x="570" y="610" font-size="19" font-weight="700" fill="#c2410c">Tibiaschnitt</text>
+  <text x="570" y="634" font-size="18" fill="#1f2937">senkrecht zur</text>
+  <text x="570" y="658" font-size="18" fill="#1f2937">Tibiaachse</text>
+  <line x1="566" y1="604" x2="560" y2="556" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="570" y="760" font-size="19" font-weight="700" fill="#475569">Außenstab</text>
+  <text x="570" y="784" font-size="18" fill="#1f2937">zeigt auf die Mitte</text>
+  <text x="570" y="808" font-size="18" fill="#1f2937">des Sprunggelenks</text>
+  <line x1="566" y1="770" x2="404" y2="770" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Legende -->
+  <rect x="40" y="806" width="30" height="20" fill="#fed7aa" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="80" y="822" font-size="18" fill="#1f2937">wird weggesägt</text>
+  <text x="40" y="866" font-size="18" fill="#1f2937">Ist das Bein gerade gestellt, liegen</text>
+  <text x="40" y="890" font-size="18" fill="#1f2937">beide Flächen parallel: Streckspalt</text>
+  <text x="40" y="920" font-size="16" fill="#1f2937">eigene Zeichnung</text>
+</svg>

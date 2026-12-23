@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg: Schiene, gespaltener Gips oder geschlossener Gips (Schema)</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schiene, gespalten oder geschlossen?</text>
+
+<!-- Frage -->
+<rect x="150" y="56" width="500" height="84" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="88" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Frisch verletzt, frisch reponiert</text>
+<text x="400" y="116" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">oder frisch operiert?</text>
+
+<!-- Ja-Zweig -->
+<line x1="270" y1="140" x2="200" y2="190" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<text x="206" y="168" font-size="18" font-weight="700" fill="#1f2937">ja</text>
+<rect x="30" y="194" width="360" height="176" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="48" y="226" font-size="18" font-weight="700" fill="#0f766e">Schiene (Longuette)</text>
+<text x="48" y="252" font-size="18" fill="#1f2937">oder zirkulärer Verband, dann</text>
+<text x="48" y="278" font-size="18" fill="#1f2937"><tspan font-weight="700">alle Schichten spalten:</tspan></text>
+<text x="48" y="304" font-size="18" fill="#1f2937">Gips, Polster, Schlauch</text>
+<text x="48" y="330" font-size="18" fill="#1f2937">bis auf die Haut</text>
+<text x="48" y="356" font-size="18" fill="#334155">Ausnahme nur mit Begründung</text>
+
+<!-- Nein-Zweig -->
+<line x1="530" y1="140" x2="600" y2="190" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<text x="574" y="168" font-size="18" font-weight="700" fill="#1f2937">nein</text>
+<rect x="410" y="194" width="360" height="176" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="428" y="226" font-size="18" font-weight="700" fill="#1f2937">Abgeschwollen, im Verlauf:</text>
+<text x="428" y="252" font-size="18" fill="#1f2937">geschlossener Gips oder Cast</text>
+<text x="428" y="278" font-size="18" fill="#1f2937">nach Behandlungsplan,</text>
+<text x="428" y="304" font-size="18" fill="#1f2937">Wechsel auf Orthese oder</text>
+<text x="428" y="330" font-size="18" fill="#1f2937">abnehmbare Schiene, sobald</text>
+<text x="428" y="356" font-size="18" fill="#1f2937">der Plan es erlaubt</text>
+
+<!-- Zusammenführung -->
+<line x1="210" y1="370" x2="360" y2="418" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="590" y1="370" x2="440" y2="418" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="422" width="580" height="112" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="452" font-size="18" fill="#1f2937" text-anchor="middle">pDMS danach mit Uhrzeit, Merkblatt mitgeben,</text>
+<text x="400" y="478" font-size="18" fill="#1f2937" text-anchor="middle">hochlagern, nicht ruhiggestellte Gelenke bewegen,</text>
+<text x="400" y="504" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Gipskontrolle nach etwa 24 Stunden</text>
+
+<!-- Warnzeichen -->
+<line x1="400" y1="534" x2="400" y2="574" stroke="#c2410c" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<text x="412" y="560" font-size="18" fill="#c2410c">Warnzeichen?</text>
+<rect x="60" y="578" width="680" height="160" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="80" y="610" font-size="18" font-weight="700" fill="#c2410c">Sofort ansehen: zunehmender Schmerz, Kribbeln, Taubheit,</text>
+<text x="80" y="636" font-size="18" font-weight="700" fill="#c2410c">Lähmung, blasse oder blaue Finger oder Zehen</text>
+<text x="80" y="668" font-size="18" fill="#1f2937">Verband bis auf die Haut öffnen, auch die Polsterung,</text>
+<text x="80" y="694" font-size="18" fill="#1f2937">Extremität auf Herzhöhe, pDMS mit Uhrzeit,</text>
+<text x="80" y="720" font-size="18" font-weight="700" fill="#1f2937">Hintergrund sofort anrufen</text>
+</svg>

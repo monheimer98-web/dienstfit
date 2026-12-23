@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Seitliche Handgelenkaufnahme, Schema ohne Diagnose (Quiz): Lunatum auf dem Radius, Kapitatum dorsal daneben</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Seitliche Aufnahme, Schema</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Handgelenk nach Sturz; Hand oben</text>
+<path d="M350,500 L350,300 Q400,330 450,300 L450,500 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M347,266 Q400,354 453,266 Q400,301 347,266 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="478" cy="216" rx="34" ry="56" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="250" y="420" font-size="20" fill="#334155" text-anchor="middle">palmar</text>
+<text x="560" y="420" font-size="20" fill="#334155" text-anchor="middle">dorsal</text>
+<text x="400" y="470" font-size="20" fill="#1f2937" text-anchor="middle">Radius</text>
+</svg>

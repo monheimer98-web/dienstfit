@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Schema der Trochleadysplasie nach Dejour, Typ A bis D. Je Typ ein Querschnitt durch die Gleitrinne des Oberschenkels, lateral links und medial rechts, mit der normalen tiefen Rinne gestrichelt zum Vergleich, darunter die Zeichen im seitlichen Röntgenbild und die Form der Rinne.</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Trochleadysplasie nach Dejour (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Gleitrinne im Querschnitt: lateral links, medial rechts; gestrichelt die normale Rinne</text>
+<g transform="translate(20,85)">
+<rect x="0" y="0" width="370" height="335" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M60,95 Q190,130 320,95 L340,210 Q300,250 230,225 L190,195 L150,225 Q80,250 40,210 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M60,95 Q190,175 320,95" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="40" y="36" font-size="18" fill="#334155">lateral</text>
+<text x="330" y="36" font-size="18" fill="#334155" text-anchor="end">medial</text>
+<text x="185" y="40" font-size="26" font-weight="700" fill="#0f766e" text-anchor="middle">A</text>
+<text x="20" y="270" font-size="18" fill="#1f2937">Typ A: Crossing sign.</text>
+<text x="20" y="294" font-size="18" fill="#1f2937">Rinne flacher, aber</text>
+<text x="20" y="318" font-size="18" fill="#1f2937">symmetrisch.</text>
+</g>
+<g transform="translate(410,85)">
+<rect x="0" y="0" width="370" height="335" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M60,95 Q190,86 320,95 L340,210 Q300,250 230,225 L190,195 L150,225 Q80,250 40,210 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M60,95 Q190,175 320,95" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="40" y="36" font-size="18" fill="#334155">lateral</text>
+<text x="330" y="36" font-size="18" fill="#334155" text-anchor="end">medial</text>
+<text x="185" y="40" font-size="26" font-weight="700" fill="#0f766e" text-anchor="middle">B</text>
+<text x="20" y="270" font-size="18" fill="#1f2937">Typ B: Crossing sign und</text>
+<text x="20" y="294" font-size="18" fill="#1f2937">supratrochleärer Sporn.</text>
+<text x="20" y="318" font-size="18" fill="#1f2937">Rinne flach.</text>
+</g>
+<g transform="translate(20,440)">
+<rect x="0" y="0" width="370" height="335" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M60,108 Q110,66 190,90 Q260,110 320,140 L340,210 Q300,250 230,225 L190,195 L150,225 Q80,250 40,210 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M60,95 Q190,175 320,95" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="40" y="36" font-size="18" fill="#334155">lateral</text>
+<text x="330" y="36" font-size="18" fill="#334155" text-anchor="end">medial</text>
+<text x="185" y="40" font-size="26" font-weight="700" fill="#0f766e" text-anchor="middle">C</text>
+<text x="20" y="270" font-size="18" fill="#1f2937">Typ C: Crossing sign und</text>
+<text x="20" y="294" font-size="18" fill="#1f2937">Doppelkontur. Lateral</text>
+<text x="20" y="318" font-size="18" fill="#1f2937">konvex, medial klein.</text>
+</g>
+<g transform="translate(410,440)">
+<rect x="0" y="0" width="370" height="335" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M60,100 Q120,60 190,68 L198,128 L320,138 L340,210 Q300,250 230,225 L190,195 L150,225 Q80,250 40,210 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M60,95 Q190,175 320,95" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="40" y="36" font-size="18" fill="#334155">lateral</text>
+<text x="330" y="36" font-size="18" fill="#334155" text-anchor="end">medial</text>
+<text x="185" y="40" font-size="26" font-weight="700" fill="#0f766e" text-anchor="middle">D</text>
+<text x="20" y="270" font-size="18" fill="#1f2937">Typ D: alle drei Zeichen.</text>
+<text x="20" y="294" font-size="18" fill="#1f2937">Lateral und medial</text>
+<text x="20" y="318" font-size="18" fill="#1f2937">deutlich ungleich.</text>
+</g>
+</svg>

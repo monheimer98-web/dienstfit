@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="system-ui, sans-serif">
+<title>Röntgen-Schema einer rechten Schulter mit Kalkdepot, Bildfrage</title>
+<defs><filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" fill="#1f2937">Rechte Schulter a.p., Schema</text>
+<rect x="130" y="56" width="540" height="370" rx="8" fill="#111827"/>
+<clipPath id="p9"><rect x="130" y="56" width="540" height="370" rx="8"/></clipPath>
+<g clip-path="url(#p9)">
+<path d="M195,137 C346,108 535,108 681,130 L681,167 C535,148 346,152 206,178 Z" fill="#cbd5e1" opacity="0.85"/>
+<ellipse cx="517" cy="309" rx="27" ry="80" fill="#cbd5e1" opacity="0.6"/>
+<circle cx="368" cy="322" r="133" fill="#cbd5e1" opacity="0.9"/>
+<circle cx="368" cy="322" r="127" fill="#94a3b8" opacity="0.5"/>
+<ellipse cx="280" cy="208" rx="53" ry="29" fill="#e5e7eb" opacity="0.45" filter="url(#weich)"/>
+<ellipse cx="290" cy="205" rx="29" ry="15" fill="#f3f4f6" opacity="0.4" filter="url(#weich)"/>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+  <title>Vier Stabilitätsgrade der Nachbehandlung mit Therapieprinzip und Ziel</title>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Vier Stabilitätsgrade: was die Verletzung schon aushält</text>
+  <text x="400" y="62" text-anchor="middle" font-size="18" fill="#1f2937">nach dem Arbeitskreis Traumarehabilitation der DGOU (2020)</text>
+  <!-- Stufen -->
+  <rect x="8" y="350" width="190" height="150" fill="#e0f2f1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="204" y="280" width="190" height="220" fill="#b2dfdb" stroke="#0f766e" stroke-width="2"/>
+  <rect x="400" y="210" width="190" height="290" fill="#80cbc4" stroke="#0f766e" stroke-width="2"/>
+  <rect x="596" y="140" width="196" height="360" fill="#4db6ac" stroke="#0f766e" stroke-width="2"/>
+  <!-- Stufe 1 -->
+  <text x="103" y="380" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">lagerungsstabil</text>
+  <text x="103" y="410" text-anchor="middle" font-size="18" fill="#1f2937">nur lagern</text>
+  <text x="103" y="436" text-anchor="middle" font-size="18" fill="#1f2937">Therapie für Atmung,</text>
+  <text x="103" y="458" text-anchor="middle" font-size="18" fill="#1f2937">Venen und den</text>
+  <text x="103" y="480" text-anchor="middle" font-size="18" fill="#1f2937">übrigen Körper</text>
+  <!-- Stufe 2 -->
+  <text x="299" y="310" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">bewegungsstabil</text>
+  <text x="299" y="340" text-anchor="middle" font-size="18" fill="#1f2937">bewegen im</text>
+  <text x="299" y="370" text-anchor="middle" font-size="18" fill="#1f2937">erlaubten Ausmaß,</text>
+  <text x="299" y="394" text-anchor="middle" font-size="18" fill="#1f2937">ohne Widerstand</text>
+  <!-- Stufe 3 -->
+  <text x="495" y="240" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">belastungsstabil</text>
+  <text x="495" y="270" text-anchor="middle" font-size="18" fill="#1f2937">Übungen gegen</text>
+  <text x="495" y="300" text-anchor="middle" font-size="18" fill="#1f2937">Widerstand, in den</text>
+  <text x="495" y="324" text-anchor="middle" font-size="18" fill="#1f2937">Grenzen der Heilung</text>
+  <!-- Stufe 4 -->
+  <text x="694" y="170" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">trainingsstabil</text>
+  <text x="694" y="200" text-anchor="middle" font-size="18" fill="#1f2937">wiederholt gegen</text>
+  <text x="694" y="224" text-anchor="middle" font-size="18" fill="#1f2937">Widerstand, ohne</text>
+  <text x="694" y="254" text-anchor="middle" font-size="18" fill="#1f2937">dass die Heilung</text>
+  <text x="694" y="278" text-anchor="middle" font-size="18" fill="#1f2937">leidet</text>
+  <!-- Pfeil -->
+  <path d="M40,320 Q200,150 560,110" fill="none" stroke="#0f766e" stroke-width="4"/>
+  <path d="M560,110 L540,98 L544,122 Z" fill="#0f766e"/>
+  <text x="20" y="108" font-size="18" fill="#0f766e">Übergang nach Klinik</text>
+  <text x="20" y="132" font-size="18" fill="#0f766e">und Röntgenbefund</text>
+</svg>

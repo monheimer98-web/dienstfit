@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Ottawa-Knieregel: fünf Kriterien, Schema rechtes Knie von vorn</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Ottawa-Knieregel: ein Punkt reicht fürs Röntgen</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema, rechtes Knie von vorn (außen ist hier links)</text>
+
+<!-- Haut -->
+<path d="M190,90 L330,90 L340,240 L330,320 L320,520 L210,520 L198,320 L180,240 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Oberschenkel mit Kondylen -->
+<path d="M235,90 L285,90 L290,190 C320,200 325,240 305,248 L215,248 C195,240 200,200 230,190 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Schienbeinkopf und Schaft -->
+<path d="M210,258 L312,258 C318,280 300,300 285,305 L282,515 L246,515 L242,305 C226,300 206,282 210,258 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Wadenbein mit Köpfchen (außen, Bildseite links) -->
+<ellipse cx="212" cy="296" rx="16" ry="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="206" y="308" width="12" height="207" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Kniescheibe -->
+<ellipse cx="262" cy="212" rx="30" ry="36" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+
+<!-- Markierungen -->
+<circle cx="262" cy="212" r="44" fill="none" stroke="#0f766e" stroke-width="3"/>
+<circle cx="212" cy="296" r="26" fill="none" stroke="#0f766e" stroke-width="3"/>
+<line x1="306" y1="200" x2="420" y2="160" stroke="#0f766e" stroke-width="2"/>
+<line x1="236" y1="308" x2="425" y2="454" stroke="#0f766e" stroke-width="2"/>
+
+<!-- Kriterien -->
+<g font-size="18" fill="#1f2937">
+  <rect x="425" y="110" width="350" height="64" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="440" y="137">Druckschmerz isoliert an der</text>
+  <text x="440" y="161">Kniescheibe</text>
+  <rect x="425" y="196" width="350" height="48" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="440" y="227">Alter 55 Jahre oder älter</text>
+  <rect x="425" y="266" width="350" height="48" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="440" y="297">Beugung bis 90° nicht möglich</text>
+  <rect x="425" y="336" width="350" height="64" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="440" y="363">4 Schritte nicht möglich</text>
+  <text x="440" y="387">(Hinken zählt als Gehen)</text>
+  <rect x="425" y="422" width="350" height="64" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="440" y="449">Druckschmerz am</text>
+  <text x="440" y="473">Fibulaköpfchen</text>
+</g>
+<text x="400" y="540" font-size="18" fill="#334155" text-anchor="middle">Keiner der fünf Punkte: kein Röntgen nötig. Einer: Knie röntgen.</text>
+</svg>

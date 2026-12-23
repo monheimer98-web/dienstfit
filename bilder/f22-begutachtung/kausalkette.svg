@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" font-family="system-ui, sans-serif">
+  <title>Kausalkette in der gesetzlichen Unfallversicherung mit Beweismaßen und die zweistufige Prüfung des Zusammenhangs</title>
+  <rect x="0" y="0" width="800" height="1040" fill="#ffffff"/>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <text x="40" y="48" font-size="26" font-weight="700" fill="#1f2937">Was bewiesen sein muss</text>
+
+  <!-- Glieder der Kette -->
+  <g font-size="21" fill="#1f2937">
+    <rect x="40" y="80" width="380" height="80" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+    <text x="60" y="128" font-weight="700">Versicherte Tätigkeit</text>
+    <rect x="40" y="240" width="380" height="80" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+    <text x="60" y="288" font-weight="700">Unfallereignis</text>
+    <rect x="40" y="400" width="380" height="80" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+    <text x="60" y="448" font-weight="700">Gesundheitserstschaden</text>
+    <rect x="40" y="560" width="380" height="100" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+    <text x="60" y="600" font-weight="700">Unfallfolgen</text>
+    <text x="60" y="634" font-size="19">Rente: MdE ab 20 % über 26 Wo.</text>
+  </g>
+  <g font-size="20" font-weight="700" fill="#0f766e">
+    <text x="440" y="128">Vollbeweis</text>
+    <text x="440" y="288">Vollbeweis</text>
+    <text x="440" y="448">Vollbeweis</text>
+    <text x="440" y="616">Vollbeweis</text>
+  </g>
+
+  <!-- Verbindungen -->
+  <g stroke="#c2410c" stroke-width="4" marker-end="url(#pf)">
+    <line x1="120" y1="162" x2="120" y2="234"/>
+    <line x1="120" y1="322" x2="120" y2="394"/>
+    <line x1="120" y1="482" x2="120" y2="554"/>
+  </g>
+  <g font-size="18" fill="#c2410c">
+    <text x="145" y="196" font-weight="700">hinreichende Wahrscheinlichkeit</text>
+    <text x="145" y="220" font-style="italic" fill="#1f2937">Unfallkausalität</text>
+    <text x="145" y="356" font-weight="700">hinreichende Wahrscheinlichkeit</text>
+    <text x="145" y="380" font-style="italic" fill="#1f2937">haftungsbegründende Kausalität</text>
+    <text x="145" y="516" font-weight="700">hinreichende Wahrscheinlichkeit</text>
+    <text x="145" y="540" font-style="italic" fill="#1f2937">haftungsausfüllende Kausalität</text>
+  </g>
+
+  <text x="40" y="700" font-size="19" fill="#334155">Bloße Möglichkeit reicht nie. Zeitfolge allein beweist nichts.</text>
+
+  <!-- Zwei Stufen -->
+  <text x="40" y="760" font-size="22" font-weight="700" fill="#1f2937">Zweistufige Prüfung jedes Zusammenhangs</text>
+  <rect x="40" y="780" width="350" height="230" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="60" y="818" font-size="22" font-weight="700" fill="#1f2937">Stufe 1</text>
+  <text x="60" y="852" font-size="20" fill="#1f2937">Tatsächliche Verursachung</text>
+  <text x="60" y="882" font-size="20" fill="#1f2937">Bedingungen finden und</text>
+  <text x="60" y="910" font-size="20" fill="#1f2937">medizinisch gewichten</text>
+  <text x="60" y="980" font-size="20" font-weight="700" fill="#0f766e">Aufgabe des Gutachtens</text>
+
+  <rect x="410" y="780" width="350" height="230" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="430" y="818" font-size="22" font-weight="700" fill="#1f2937">Stufe 2</text>
+  <text x="430" y="852" font-size="20" fill="#1f2937">Rechtlich wesentlich?</text>
+  <text x="430" y="882" font-size="20" fill="#1f2937">Grenze nach dem</text>
+  <text x="430" y="910" font-size="20" fill="#1f2937">Schutzzweck des Gesetzes</text>
+  <text x="430" y="980" font-size="20" font-weight="700" fill="#c2410c">UV-Träger oder Gericht</text>
+</svg>

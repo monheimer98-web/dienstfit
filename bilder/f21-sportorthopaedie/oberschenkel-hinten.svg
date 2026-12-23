@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" font-family="system-ui, sans-serif">
+<title>Rechter Oberschenkel von hinten: ischiokrurale Muskeln und Ischiasnerv, Schema</title>
+<rect x="0" y="0" width="800" height="960" fill="#ffffff"/>
+<text x="400" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">Rechter Oberschenkel von hinten (Schema)</text>
+<!-- Becken, rechte Hälfte, Mitte links -->
+<path d="M150 70 L250 60 Q420 50 600 95 Q640 120 610 150 Q560 165 520 185 Q470 205 450 240 Q425 255 400 235 Q380 205 330 190 Q260 170 230 150 L150 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M150 70 L150 150" stroke="#b79f6e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="160" y="125" font-size="18" fill="#334155">Kreuzbein</text>
+<!-- Femur -->
+<circle cx="505" cy="140" r="32" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M520 125 L590 140 Q615 150 605 185 L590 215 Q560 230 545 205 L510 165 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M560 205 L592 208 L520 700 L478 698 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M440 700 Q445 760 495 752 Q505 742 512 752 Q560 760 565 700 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Tibia innen, Fibula außen -->
+<path d="M445 770 L540 770 L522 940 L470 940 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="567" cy="792" rx="16" ry="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M560 804 L574 804 L566 940 L554 940 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="418" cy="224" rx="26" ry="18" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Semitendinosus und Semimembranosus, innen -->
+<path d="M405 228 Q345 330 345 455 Q350 620 428 770 L446 802 L452 790 Q445 640 438 470 Q432 330 432 232 Z" fill="#e7a6a0" fill-opacity="0.9" stroke="#b9605a" stroke-width="2"/>
+<path d="M392 280 Q372 450 430 760" fill="none" stroke="#b9605a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<!-- Biceps femoris, außen -->
+<path d="M428 230 Q462 360 470 480 Q500 640 552 778 L572 782 Q580 640 562 480 Q520 340 448 228 Z" fill="#e7a6a0" fill-opacity="0.9" stroke="#b9605a" stroke-width="2"/>
+<!-- Ischiasnerv -->
+<path d="M470 190 Q462 300 466 400 Q468 520 480 630" fill="none" stroke="#eab308" stroke-width="9" stroke-linecap="round"/>
+<path d="M480 630 Q482 700 485 770" fill="none" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+<path d="M480 630 Q520 700 556 776 Q566 810 552 826" fill="none" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+<!-- Seiten -->
+<text x="40" y="520" font-size="20" font-weight="700" fill="#334155">innen</text>
+<text x="40" y="546" font-size="18" fill="#334155">(zur Mitte)</text>
+<text x="660" y="520" font-size="20" font-weight="700" fill="#334155">außen</text>
+<line x1="110" y1="580" x2="60" y2="580" stroke="#334155" stroke-width="2"/>
+<path d="M60 580 L72 572 L72 588 Z" fill="#334155"/>
+<line x1="690" y1="580" x2="740" y2="580" stroke="#334155" stroke-width="2"/>
+<path d="M740 580 L728 572 L728 588 Z" fill="#334155"/>
+<text x="40" y="640" font-size="18" fill="#334155">Nerv hier zur Übersicht</text>
+<text x="40" y="664" font-size="18" fill="#334155">über dem Muskel gezeichnet</text>
+<text x="400" y="935" text-anchor="end" font-size="18" fill="#334155">Schienbein</text>
+<text x="590" y="900" font-size="18" fill="#334155">Wadenbein</text>
+</svg>

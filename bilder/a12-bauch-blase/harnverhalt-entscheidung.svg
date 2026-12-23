@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Harnverhalt nach der Operation mit Volumengrenze im Blasenscan</title>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Harnverhalt nach der OP: Entscheidungsweg</text>
+
+<!-- Verdacht -->
+<rect x="70" y="58" width="660" height="112" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="90" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Verdacht auf Harnverhalt</text>
+<text x="400" y="120" font-size="19" fill="#1f2937" text-anchor="middle">kein Wasserlassen seit Stunden, Unruhe, Unterbauchschmerz,</text>
+<text x="400" y="148" font-size="19" fill="#1f2937" text-anchor="middle">Blutdruck und Puls hoch, kalter Schweiß</text>
+<line x1="400" y1="170" x2="400" y2="202" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+
+<!-- Blasenscan -->
+<rect x="220" y="206" width="360" height="62" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="245" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Blasenscan: wie viel ml?</text>
+<line x1="300" y1="268" x2="210" y2="318" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="500" y1="268" x2="590" y2="318" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+
+<!-- unter 800 -->
+<rect x="40" y="322" width="340" height="210" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="210" y="356" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">unter 800 ml</text>
+<text x="58" y="390" font-size="19" fill="#1f2937">Wasserlassen ermöglichen:</text>
+<text x="58" y="418" font-size="19" fill="#1f2937">aufsetzen, Toilette, Ruhe</text>
+<text x="58" y="446" font-size="19" fill="#1f2937">Auslöser prüfen: Opioide,</text>
+<text x="58" y="474" font-size="19" fill="#1f2937">Anticholinergika</text>
+<text x="58" y="510" font-size="19" font-weight="700" fill="#0f766e">später erneut scannen</text>
+
+<!-- ab 800 -->
+<rect x="420" y="322" width="340" height="210" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="590" y="356" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">ab 800 ml</text>
+<text x="438" y="390" font-size="19" fill="#1f2937">Einmalkatheter, aseptisch</text>
+<text x="438" y="418" font-size="19" fill="#1f2937">Blase ganz entleeren</text>
+<text x="438" y="446" font-size="19" fill="#1f2937">Menge dokumentieren</text>
+<text x="438" y="474" font-size="19" fill="#1f2937">danach wieder spontanes</text>
+<text x="438" y="502" font-size="19" fill="#1f2937">Wasserlassen versuchen</text>
+<line x1="590" y1="532" x2="590" y2="578" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+
+<!-- erneut -->
+<rect x="420" y="582" width="340" height="170" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="590" y="614" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Harnverhalt kommt wieder</text>
+<text x="438" y="648" font-size="19" fill="#1f2937">Dauerkatheter mit dem</text>
+<text x="438" y="676" font-size="19" fill="#1f2937">Oberarzt besprechen</text>
+<text x="438" y="704" font-size="19" fill="#1f2937">Indikation täglich prüfen,</text>
+<text x="438" y="732" font-size="19" fill="#1f2937">so früh wie möglich ziehen</text>
+
+<!-- Warnkasten -->
+<rect x="40" y="582" width="340" height="170" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="210" y="614" font-size="21" font-weight="700" fill="#c2410c" text-anchor="middle">Scan leer, kaum Urin?</text>
+<text x="58" y="648" font-size="19" fill="#1f2937">kein Harnverhalt:</text>
+<text x="58" y="676" font-size="19" fill="#1f2937">an Oligurie denken</text>
+<text x="58" y="704" font-size="19" fill="#1f2937">(Volumen, Niere, Katheter</text>
+<text x="58" y="732" font-size="19" fill="#1f2937">abgeknickt?)</text>
+
+<text x="400" y="806" font-size="18" fill="#1f2937" text-anchor="middle">Grenze 800 ml: ERAS-Konsens Hüft- und Knie-TEP (2020).</text>
+<text x="400" y="834" font-size="18" fill="#1f2937" text-anchor="middle">Die Hausregel kann abweichen und geht vor.</text>
+<text x="400" y="872" font-size="18" fill="#334155" text-anchor="middle">Schema, Dienstfit</text>
+</svg>

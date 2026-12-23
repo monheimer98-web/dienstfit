@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei Verdacht auf Knochen- oder Weichteiltumor: vom Warnzeichen über Röntgen und MRT bis zum Sarkomzentrum, mit Notfallabzweig bei Querschnittsdrohung oder instabiler Fraktur</title>
+<rect x="0" y="0" width="800" height="960" fill="#ffffff"/>
+<text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Tumorverdacht: der richtige Weg</text>
+
+<!-- 1 -->
+<rect x="40" y="58" width="720" height="76" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="400" y="90" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Warnzeichen oder auffälliger Befund</text>
+<text x="400" y="118" text-anchor="middle" font-size="18" fill="#1f2937">Nachtschmerz, Schwellung ohne Trauma, Bruch bei Bagatelle</text>
+<path d="M400,136 L400,152" stroke="#334155" stroke-width="3"/><path d="M392,150 L408,150 L400,160 Z" fill="#334155"/>
+
+<!-- 2 Notfall -->
+<rect x="40" y="164" width="720" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Neue Lähmung, Blase gestört, Querschnittsdrohung?</text>
+<text x="400" y="224" text-anchor="middle" font-size="18" fill="#1f2937">Ja: Notfall. Hintergrund sofort, MRT der ganzen Wirbelsäule,</text>
+<text x="400" y="250" text-anchor="middle" font-size="18" fill="#1f2937">in 24 Stunden, sonst Verlegung. Siehe Abschnitt Querschnitt.</text>
+<path d="M400,270 L400,286" stroke="#334155" stroke-width="3"/><path d="M392,284 L408,284 L400,294 Z" fill="#334155"/>
+<text x="414" y="288" font-size="18" fill="#1f2937">nein</text>
+
+<!-- 3 Röntgen -->
+<rect x="40" y="298" width="720" height="76" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="400" y="330" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Knochen: Röntgen in 2 Ebenen</text>
+<text x="400" y="358" text-anchor="middle" font-size="18" fill="#1f2937">Weichteil: Ultraschall, bei Verdacht MRT mit Kontrastmittel</text>
+<path d="M400,376 L400,392" stroke="#334155" stroke-width="3"/><path d="M392,390 L408,390 L400,400 Z" fill="#334155"/>
+
+<!-- 4 Gabel -->
+<rect x="40" y="404" width="720" height="50" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="400" y="436" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Typischer Liegenlassen-Befund, schmerzfrei?</text>
+<path d="M220,456 L220,480" stroke="#334155" stroke-width="3"/><path d="M212,478 L228,478 L220,488 Z" fill="#334155"/>
+<path d="M580,456 L580,480" stroke="#334155" stroke-width="3"/><path d="M572,478 L588,478 L580,488 Z" fill="#334155"/>
+<text x="234" y="476" font-size="18" fill="#1f2937">ja</text>
+<text x="594" y="476" font-size="18" fill="#1f2937">nein oder unsicher</text>
+
+<rect x="40" y="492" width="340" height="128" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="210" y="524" text-anchor="middle" font-size="19" font-weight="700" fill="#0f766e">Liegenlassen</text>
+<text x="210" y="552" text-anchor="middle" font-size="18" fill="#1f2937">kein Eingriff, keine Biopsie</text>
+<text x="210" y="578" text-anchor="middle" font-size="18" fill="#1f2937">dokumentieren, Operateur</text>
+<text x="210" y="604" text-anchor="middle" font-size="18" fill="#1f2937">und Hausarzt informieren</text>
+
+<rect x="420" y="492" width="340" height="128" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="590" y="524" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">MRT VOR jeder Biopsie</text>
+<text x="590" y="552" text-anchor="middle" font-size="18" fill="#1f2937">ganzer Knochen mit Gelenken</text>
+<text x="590" y="578" text-anchor="middle" font-size="18" fill="#1f2937">oder ganzes Kompartiment,</text>
+<text x="590" y="604" text-anchor="middle" font-size="18" fill="#1f2937">Plan mit dem Hintergrund</text>
+<path d="M590,622 L590,638" stroke="#334155" stroke-width="3"/><path d="M582,636 L598,636 L590,646 Z" fill="#334155"/>
+
+<!-- 5 -->
+<rect x="40" y="650" width="720" height="128" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="400" y="682" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Früh ans Sarkomzentrum, Biopsie dort</text>
+<text x="400" y="710" text-anchor="middle" font-size="18" fill="#1f2937">unter 40 Jahren: Primärtumor zuerst denken, gleich vorstellen</text>
+<text x="400" y="736" text-anchor="middle" font-size="18" fill="#1f2937">ab 40: Metastase, Myelom, Lymphom häufiger: Staging mit</text>
+<text x="400" y="762" text-anchor="middle" font-size="18" fill="#1f2937">Onkologie; bleibt die Läsion solitär, trotzdem ins Zentrum</text>
+
+<!-- Nie -->
+<rect x="40" y="800" width="720" height="136" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="832" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Nie im Haus ohne Zentrum</text>
+<text x="400" y="860" text-anchor="middle" font-size="18" fill="#1f2937">keine ungeplante Biopsie, kein „Ausschälen“ eines Knotens,</text>
+<text x="400" y="886" text-anchor="middle" font-size="18" fill="#1f2937">kein Nagel oder Platte in eine unklare Osteolyse,</text>
+<text x="400" y="912" text-anchor="middle" font-size="18" fill="#1f2937">keine Feinnadelpunktion zur Erstdiagnose</text>
+</svg>

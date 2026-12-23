@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>AIR-Score (Appendicitis Inflammatory Response Score): Merkmale, Punkte und Bewertung</title>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">AIR-Score bei Verdacht auf Appendizitis</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Punkte zusammenzählen, höchstens 12</text>
+
+<rect x="20" y="82" width="760" height="40" fill="#0f766e"/>
+<text x="36" y="109" font-size="19" font-weight="700" fill="#ffffff">Merkmal</text>
+<text x="560" y="109" font-size="19" font-weight="700" fill="#ffffff">Punkte</text>
+
+<g font-size="18" fill="#1f2937">
+  <rect x="20" y="122" width="760" height="40" fill="#f8fafc"/>
+  <text x="36" y="148">Erbrechen</text><text x="560" y="148">1</text>
+  <text x="36" y="188">Schmerz im rechten Unterbauch</text><text x="560" y="188">1</text>
+  <rect x="20" y="202" width="760" height="64" fill="#f8fafc"/>
+  <text x="36" y="228">Loslassschmerz oder Abwehrspannung</text><text x="560" y="228">leicht 1</text>
+  <text x="560" y="254">mittel 2, stark 3</text>
+  <text x="36" y="294">Temperatur über 38,5 °C</text><text x="560" y="294">1</text>
+  <rect x="20" y="308" width="760" height="64" fill="#f8fafc"/>
+  <text x="36" y="334">Neutrophile Granulozyten 70 bis 84 %</text><text x="560" y="334">1</text>
+  <text x="36" y="360">Neutrophile ab 85 %</text><text x="560" y="360">2</text>
+  <text x="36" y="398">Leukozyten 10 bis 14,9 G/l</text><text x="560" y="398">1</text>
+  <text x="36" y="424">Leukozyten ab 15 G/l</text><text x="560" y="424">2</text>
+  <rect x="20" y="436" width="760" height="64" fill="#f8fafc"/>
+  <text x="36" y="462">CRP 10 bis 49 mg/l</text><text x="560" y="462">1</text>
+  <text x="36" y="488">CRP ab 50 mg/l</text><text x="560" y="488">2</text>
+</g>
+<line x1="540" y1="82" x2="540" y2="500" stroke="#334155" stroke-width="1.5"/>
+<rect x="20" y="82" width="760" height="418" fill="none" stroke="#334155" stroke-width="2"/>
+
+<rect x="20" y="520" width="240" height="96" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="140" y="554" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">0 bis 4: niedrig</text>
+<text x="140" y="584" font-size="18" fill="#1f2937" text-anchor="middle">Appendizitis</text>
+<text x="140" y="606" font-size="18" fill="#1f2937" text-anchor="middle">unwahrscheinlich</text>
+
+<rect x="280" y="520" width="240" height="96" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="3"/>
+<text x="400" y="554" font-size="20" font-weight="700" fill="#a16207" text-anchor="middle">5 bis 8: unklar</text>
+<text x="400" y="584" font-size="18" fill="#1f2937" text-anchor="middle">Bildgebung,</text>
+<text x="400" y="606" font-size="18" fill="#1f2937" text-anchor="middle">zuerst Ultraschall</text>
+
+<rect x="540" y="520" width="240" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="660" y="554" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">9 bis 12: hoch</text>
+<text x="660" y="584" font-size="18" fill="#1f2937" text-anchor="middle">Chirurgie</text>
+<text x="660" y="606" font-size="18" fill="#1f2937" text-anchor="middle">hinzuziehen</text>
+
+<text x="400" y="648" font-size="18" fill="#334155" text-anchor="middle">Der Score ersetzt nicht den Chirurgen, er ordnet die Wahrscheinlichkeit.</text>
+</svg>

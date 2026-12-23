@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 545" font-family="system-ui, sans-serif">
+<title>Ellenbogen seitlich als Schema mit Gelenkerguss, ohne Beschriftung (Bildquiz)</title>
+<rect x="0" y="0" width="800" height="545" fill="#ffffff"/>
+<defs>
+<marker id="pfeilL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker>
+<marker id="pfeilA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker>
+<marker id="pfeilW" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/></marker>
+</defs>
+<path d="M40,398 L318,392 C325,380 332,362 341.3,352.2 A 46 46 0 0 0 429.4,326.1 L442,317 C458,318 467,338 465,362 C463,398 452,428 420,432 L40,428 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M380,56 L460,56 L463,272 C464,296 450,306 432,304 L356,302 C368,298 380,290 380,272 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="385" cy="338" r="46" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<circle cx="372" cy="335" r="40" fill="#ecdcb6" fill-opacity="0.85" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M326,310 L296,312 C288,316 282,322 270,325 L40,321 L40,351 L270,345 C282,348 288,354 296,358 L326,360 Q318,335 326,310 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M380,205 Q340,238 335,290 L360,300 Q372,262 380,240 Z" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+<path d="M463,212 Q502,240 497,286 L465,292 L463,250 Z" fill="#fde68a" stroke="#ca8a04" stroke-width="2"/>
+<line x1="380" y1="120" x2="380" y2="405" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="30" y1="336" x2="425" y2="336" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="40" y="528" font-size="18" fill="#1f2937">← vorn (anterior)</text>
+<text x="760" y="528" font-size="18" fill="#1f2937" text-anchor="end">hinten (posterior) →</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 670" font-family="system-ui, sans-serif">
+<title>ASIA Impairment Scale A bis E mit der Sakralaussparung als Schlüssel (Schema)</title>
+<rect x="0" y="0" width="800" height="670" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">ASIA Impairment Scale (AIS): wie komplett ist die Lähmung?</text>
+<rect x="30" y="60" width="86" height="86" rx="10" fill="#c2410c"/>
+<text x="73" y="117" font-size="40" text-anchor="middle" fill="#ffffff" font-weight="700">A</text>
+<rect x="130" y="60" width="640" height="86" rx="10" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+<text x="450" y="98" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">komplett</text>
+<text x="450" y="120" font-size="18" text-anchor="middle" fill="#1f2937">keine Motorik und kein Gefühl in S4–5</text>
+<rect x="30" y="158" width="86" height="88" rx="10" fill="#c2410c"/>
+<text x="73" y="216" font-size="40" text-anchor="middle" fill="#ffffff" font-weight="700">B</text>
+<rect x="130" y="158" width="640" height="88" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="450" y="185" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">sensibel inkomplett</text>
+<text x="450" y="208" font-size="18" text-anchor="middle" fill="#1f2937">Gefühl unterhalb des Niveaus bis S4–5 erhalten, keine</text>
+<text x="450" y="230" font-size="18" text-anchor="middle" fill="#1f2937">Motorik mehr als drei Höhen unter dem motorischen Niveau</text>
+<rect x="30" y="257.5" width="86" height="88" rx="10" fill="#334155"/>
+<text x="73" y="315" font-size="40" text-anchor="middle" fill="#ffffff" font-weight="700">C</text>
+<rect x="130" y="257.5" width="640" height="88" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="450" y="285" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">motorisch inkomplett</text>
+<text x="450" y="307" font-size="18" text-anchor="middle" fill="#1f2937">unter dem Niveau hat weniger als die Hälfte der</text>
+<text x="450" y="330" font-size="18" text-anchor="middle" fill="#1f2937">Kennmuskeln Kraftgrad 3 oder mehr</text>
+<rect x="30" y="357.0" width="86" height="88" rx="10" fill="#334155"/>
+<text x="73" y="415" font-size="40" text-anchor="middle" fill="#ffffff" font-weight="700">D</text>
+<rect x="130" y="357.0" width="640" height="88" rx="10" fill="#ecfccb" stroke="#334155" stroke-width="2"/>
+<text x="450" y="384" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">motorisch inkomplett</text>
+<text x="450" y="407" font-size="18" text-anchor="middle" fill="#1f2937">unter dem Niveau hat mindestens die Hälfte der</text>
+<text x="450" y="429" font-size="18" text-anchor="middle" fill="#1f2937">Kennmuskeln Kraftgrad 3 oder mehr</text>
+<rect x="30" y="456.5" width="86" height="88" rx="10" fill="#0f766e"/>
+<text x="73" y="514" font-size="40" text-anchor="middle" fill="#ffffff" font-weight="700">E</text>
+<rect x="130" y="456.5" width="640" height="88" rx="10" fill="#dcfce7" stroke="#0f766e" stroke-width="2"/>
+<text x="450" y="484" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="700">normal</text>
+<text x="450" y="506" font-size="18" text-anchor="middle" fill="#1f2937">Gefühl und Kraft überall normal, bei vorher</text>
+<text x="450" y="529" font-size="18" text-anchor="middle" fill="#1f2937">nachgewiesenem Defizit</text>
+<rect x="30" y="562.0" width="740" height="88" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="589" font-size="18" text-anchor="middle" fill="#1f2937">Schlüssel ist S4–5: Spürt er Berührung oder Nadel am After, spürt</text>
+<text x="400" y="612" font-size="18" text-anchor="middle" fill="#1f2937">er tiefen Druck bei der rektalen Untersuchung oder kann er den</text>
+<text x="400" y="634" font-size="18" text-anchor="middle" fill="#1f2937">Schließmuskel willkürlich anspannen, ist die Lähmung inkomplett.</text>
+</svg>

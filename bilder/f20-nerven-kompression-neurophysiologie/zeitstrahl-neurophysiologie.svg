@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 678" font-family="system-ui, sans-serif">
+<title>Zeitstrahl nach einer geschlossenen Nervenverletzung: was Neurografie und Nadel-EMG wann zeigen und wann entschieden wird</title>
+<rect x="0" y="0" width="800" height="678" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Nerv verletzt, aber nicht offen: was wann?</text>
+<text x="400" y="64" font-size="18" fill="#1f2937" text-anchor="middle">Zeit ab der Verletzung, nach der S3-Leitlinie 2023</text>
+<line x1="190" y1="100" x2="190" y2="560" stroke="#334155" stroke-width="4"/>
+<circle cx="190" cy="110" r="11" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="116" font-size="18" font-weight="700" fill="#1f2937" text-anchor="end">Tag 0</text>
+<text x="215" y="106" font-size="18" fill="#1f2937">Befund aufschreiben: Kraft M0 bis M5, Gefühl.</text>
+<text x="215" y="130" font-size="18" fill="#1f2937">Nadel-EMG kann einen Vorschaden zeigen.</text>
+<circle cx="190" cy="198" r="11" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="204" font-size="18" font-weight="700" fill="#1f2937" text-anchor="end">ab 1 Woche</text>
+<text x="215" y="194" font-size="18" fill="#1f2937">Neurografie: Leitungsblock oder Axonschaden?</text>
+<text x="215" y="218" font-size="18" fill="#1f2937">Bei Unsicherheit soll sie gemacht werden.</text>
+<circle cx="190" cy="286" r="11" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="292" font-size="18" font-weight="700" fill="#1f2937" text-anchor="end">7 bis 10 Tage</text>
+<text x="215" y="282" font-size="18" fill="#1f2937">Komplette axonale Läsion: distal keine</text>
+<text x="215" y="306" font-size="18" fill="#1f2937">Antwort mehr in der Neurografie.</text>
+<circle cx="190" cy="374" r="11" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="380" font-size="18" font-weight="700" fill="#1f2937" text-anchor="end">ab 2 Wochen</text>
+<text x="215" y="370" font-size="18" fill="#1f2937">Nadel-EMG: Spontanaktivität heißt Axonschaden.</text>
+<text x="215" y="394" font-size="18" fill="#1f2937">Bei Unklarheit soll es nach 2 Wochen erfolgen.</text>
+<circle cx="190" cy="462" r="11" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="468" font-size="18" font-weight="700" fill="#1f2937" text-anchor="end">3 bis 4 Wochen</text>
+<text x="215" y="458" font-size="18" fill="#1f2937">Kontinuitätsläsion: der Verlauf entscheidet.</text>
+<text x="215" y="482" font-size="18" fill="#1f2937">Früh nervenchirurgisch vorstellen.</text>
+<circle cx="190" cy="550" r="11" fill="#c2410c" stroke="#ffffff" stroke-width="3"/>
+<text x="165" y="556" font-size="18" font-weight="700" fill="#1f2937" text-anchor="end">bis 6 Monate</text>
+<text x="215" y="546" font-size="18" fill="#1f2937">Ohne Regeneration Konzept festlegen (sollte),</text>
+<text x="215" y="570" font-size="18" fill="#1f2937">so früh wie möglich, ggf. Exploration.</text>
+<text x="400" y="660" font-size="18" fill="#1f2937" text-anchor="middle">Offene Wunde mit Nervenausfall: nicht abwarten, sofort Hintergrund.</text>
+</svg>

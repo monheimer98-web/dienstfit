@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1010" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg Umstellungsosteotomie, mediale Schlittenprothese oder Knie-TEP bei Varusgonarthrose, Schema</title>
+  <rect x="0" y="0" width="800" height="1010" fill="#ffffff"/>
+  <text x="40.0" y="44.0" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Osteotomie, Schlitten oder Knie-TEP? (Schema)</text>
+  <text x="40.0" y="76.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Gonarthrose mit O-Bein, konservative Therapie reicht nicht mehr</text>
+  <rect x="40" y="100" width="720" height="80" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+  <text x="56.0" y="130.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Schritt 1: Ist nur das innere Kompartiment betroffen?</text>
+  <text x="56.0" y="155.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Außen weitgehend gut, Bänder stabil</text>
+  <line x1="200.0" y1="180.0" x2="200.0" y2="250.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200.0 250.0 L193.0 237.9 L207.0 237.9 Z" fill="#334155"/>
+  <text x="214.0" y="222.0" font-size="19" font-weight="700" fill="#0f766e" text-anchor="start">ja</text>
+  <line x1="600.0" y1="180.0" x2="600.0" y2="250.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M600.0 250.0 L593.0 237.9 L607.0 237.9 Z" fill="#334155"/>
+  <text x="614.0" y="222.0" font-size="19" font-weight="700" fill="#0f766e" text-anchor="start">nein</text>
+  <rect x="420" y="250" width="340" height="130" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="436.0" y="280.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Mehrere Kompartimente</text>
+  <text x="436.0" y="305.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Kellgren-Lawrence 3 oder 4:</text>
+  <text x="436.0" y="330.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Knie-TEP prüfen nach den</text>
+  <text x="436.0" y="355.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">EKIT-Kriterien (S2k)</text>
+  <rect x="40" y="250" width="340" height="130" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+  <text x="56.0" y="280.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Schritt 2: Wo liegt die</text>
+  <text x="56.0" y="305.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Fehlstellung, wie weit</text>
+  <text x="56.0" y="330.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">ist die Arthrose?</text>
+  <text x="56.0" y="355.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Ganzbein im Stand, Winkel</text>
+  <line x1="130.0" y1="380.0" x2="130.0" y2="450.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M130.0 450.0 L123.0 437.9 L137.0 437.9 Z" fill="#334155"/>
+  <line x1="300.0" y1="380.0" x2="520.0" y2="450.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M520.0 450.0 L506.3 453.0 L510.6 439.7 Z" fill="#334155"/>
+  <rect x="40" y="450" width="340" height="205" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="56.0" y="480.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Umstellungsosteotomie</text>
+  <text x="56.0" y="505.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Fehlstellung außerhalb</text>
+  <text x="56.0" y="530.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">des Gelenks (meist Tibia),</text>
+  <text x="56.0" y="555.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Kellgren-Lawrence bis III</text>
+  <text x="56.0" y="580.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">S3: offen, „kann“</text>
+  <text x="56.0" y="605.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">eher jünger und aktiv</text>
+  <rect x="420" y="450" width="340" height="205" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="436.0" y="480.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Mediale Schlittenprothese</text>
+  <text x="436.0" y="505.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">isolierte hochgradige</text>
+  <text x="436.0" y="530.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">mediale Arthrose,</text>
+  <text x="436.0" y="555.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Bänder funktionell intakt</text>
+  <text x="436.0" y="580.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">S3: stark, „wir empfehlen“</text>
+  <text x="436.0" y="605.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">eher älter</text>
+  <rect x="40" y="690" width="720" height="130" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="56.0" y="720.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Grauzone: 55 bis 65 Jahre</text>
+  <text x="56.0" y="745.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">stabil, mäßiger Anspruch, leichter Varus, mittlere Arthrose</text>
+  <text x="56.0" y="770.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">innen: Beides ist möglich. Die Entscheidung treffen</text>
+  <text x="56.0" y="795.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Operateur und Patient gemeinsam.</text>
+  <text x="40.0" y="860.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Gegen eine Osteotomie (ESSKA-Konsens):</text>
+  <text x="40.0" y="888.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">deutliche Arthrose außen (KL 3 und 4); Fehlstellung</text>
+  <text x="40.0" y="912.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">nur durch Abrieb im Gelenk: Ergebnis unsicher.</text>
+  <text x="40.0" y="950.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Quellen: S3 187-050 (Empf. 48, 66), S2k 187-004, ESSKA</text>
+  <text x="40.0" y="976.0" font-size="18" font-weight="700" fill="#c2410c" text-anchor="start">Lernschema: Indikation durch Oberärztin oder Oberarzt</text>
+</svg>

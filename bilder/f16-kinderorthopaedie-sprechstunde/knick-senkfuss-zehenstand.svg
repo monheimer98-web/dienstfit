@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Flexibler Knick-Senkfuß von hinten: im Stand knickt die Ferse nach außen, beim Hochgehen in den Zehenstand dreht sie nach innen</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Rechter Fuß von hinten, innen im Bild links</text>
+<line x1="400" y1="50" x2="400" y2="550" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- Panel 1: Stand -->
+<text x="200" y="70" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Im Stand</text>
+<line x1="40" y1="440" x2="360" y2="440" stroke="#334155" stroke-width="3"/>
+<rect x="160" y="90" width="80" height="210" rx="30" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Innenknöchel höher (links), Außenknöchel tiefer (rechts) -->
+<circle cx="158" cy="285" r="13" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<circle cx="243" cy="305" r="13" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Ferse im Valgus: unteres Ende nach außen (rechts) -->
+<ellipse cx="214" cy="375" rx="40" ry="62" transform="rotate(-14 214 375)" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Achsen -->
+<line x1="200" y1="100" x2="200" y2="440" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="200" y1="315" x2="232" y2="440" stroke="#0f766e" stroke-width="4"/>
+<path d="M200,385 A70,70 0 0 0 218,384" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="70" y="420" font-size="18" fill="#1f2937" text-anchor="middle">innen</text>
+<text x="330" y="420" font-size="18" fill="#1f2937" text-anchor="middle">außen</text>
+<text x="200" y="480" font-size="18" fill="#1f2937" text-anchor="middle">Ferse nach außen</text>
+<text x="200" y="504" font-size="18" fill="#1f2937" text-anchor="middle">geknickt (Valgus),</text>
+<text x="200" y="528" font-size="18" fill="#1f2937" text-anchor="middle">Gewölbe flach</text>
+
+<!-- Panel 2: Zehenstand -->
+<text x="600" y="70" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Hochgehen in den Zehenstand</text>
+<line x1="440" y1="440" x2="760" y2="440" stroke="#334155" stroke-width="3"/>
+<rect x="560" y="92" width="80" height="200" rx="30" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<circle cx="558" cy="278" r="13" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<circle cx="643" cy="296" r="13" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Ferse angehoben, unteres Ende nach innen (links): Varus -->
+<ellipse cx="590" cy="352" rx="38" ry="52" transform="rotate(10 590 352)" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Vorfuß/Zehen am Boden angedeutet -->
+<path d="M548,440 Q600,395 662,440 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<line x1="600" y1="100" x2="600" y2="420" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="600" y1="305" x2="581" y2="402" stroke="#0f766e" stroke-width="4"/>
+<path d="M600,370 A70,70 0 0 1 588,369" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="470" y="420" font-size="18" fill="#1f2937" text-anchor="middle">innen</text>
+<text x="730" y="420" font-size="18" fill="#1f2937" text-anchor="middle">außen</text>
+<text x="600" y="480" font-size="18" fill="#1f2937" text-anchor="middle">Ferse dreht nach innen,</text>
+<text x="600" y="504" font-size="18" fill="#1f2937" text-anchor="middle">Gewölbe richtet sich auf:</text>
+<text x="600" y="528" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">flexibel</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Stufenschema Abführmittel bei Opioiden auf Station, mit Stopp bei Verdacht auf Darmverschluss</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Verstopfung unter Opioiden: Stufenschema</text>
+
+<!-- Stopp-Kasten oben -->
+<rect x="40" y="60" width="720" height="104" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="60" y="94" font-size="21" font-weight="700" fill="#c2410c">Zuerst: Ist es überhaupt nur Verstopfung?</text>
+<text x="60" y="124" font-size="19" fill="#1f2937">Erbrechen, geblähter Bauch, starke Schmerzen, Abwehrspannung:</text>
+<text x="60" y="150" font-size="19" font-weight="700" fill="#1f2937">kein Abführmittel, erst Ileus ausschließen</text>
+
+<!-- Treppe: Stufe 3 oben rechts -->
+<rect x="520" y="200" width="240" height="150" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="640" y="232" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Stufe 2</text>
+<text x="538" y="266" font-size="19" fill="#1f2937">reicht Stufe 1 nicht:</text>
+<text x="538" y="294" font-size="19" fill="#1f2937">PAMORA nach</text>
+<text x="538" y="322" font-size="19" fill="#1f2937">Rücksprache</text>
+
+<rect x="280" y="290" width="240" height="210" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="322" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Stufe 1b</text>
+<text x="298" y="356" font-size="19" fill="#1f2937">kein Stuhl trotz</text>
+<text x="298" y="384" font-size="19" fill="#1f2937">Macrogol: dazu</text>
+<text x="298" y="412" font-size="19" fill="#1f2937">Natriumpicosulfat</text>
+<text x="298" y="440" font-size="19" fill="#1f2937">oder Bisacodyl</text>
+
+<rect x="40" y="380" width="240" height="240" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="160" y="412" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Stufe 1a</text>
+<text x="58" y="446" font-size="19" fill="#1f2937">ab dem ersten</text>
+<text x="58" y="474" font-size="19" fill="#1f2937">Opioid: Macrogol</text>
+<text x="58" y="502" font-size="19" fill="#1f2937">regelmäßig, dazu</text>
+<text x="58" y="530" font-size="19" fill="#1f2937">trinken lassen</text>
+
+<!-- Pfeil die Treppe hinauf -->
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/>
+</marker>
+</defs>
+<path d="M 160 372 L 160 340 L 260 340" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#pfeil)"/>
+<path d="M 400 282 L 400 250 L 500 250" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<!-- rektal -->
+<rect x="40" y="650" width="720" height="104" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="60" y="684" font-size="21" font-weight="700" fill="#1f2937">Enddarm voll, Stuhl tastbar?</text>
+<text x="60" y="714" font-size="19" fill="#1f2937">rektal helfen: Bisacodyl-Zäpfchen oder CO₂-Zäpfchen</text>
+<text x="60" y="740" font-size="19" fill="#1f2937">Dosierungen: siehe Dosistabelle im Kapitel</text>
+
+<text x="400" y="796" font-size="18" fill="#334155" text-anchor="middle">nach S2k-Leitlinie Chronische Obstipation 2022, Schema, Dienstfit</text>
+</svg>

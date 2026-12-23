@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 770" font-family="system-ui, sans-serif">
+<title>AO-Spine-Einteilung thorakolumbal: A1 bis A4, B1 bis B3 und C, je drei Wirbel von der Seite (Schema)</title>
+<rect x="0" y="0" width="800" height="770" fill="#ffffff"/>
+<defs><marker id="pfw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker></defs>
+<text x="400" y="32" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">AO Spine thorakolumbal, Seitansicht (vorn links)</text>
+<rect x="8" y="60" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="34" y="128" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="34" y="182" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="30" y="86" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="120" y="94" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M142,90 L184,96 L190,122 L142,120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M30,154 L114,140 L114,180 L30,180 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="120" y="148" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M142,144 L184,150 L190,176 L142,174 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="30" y="194" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="120" y="202" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M142,198 L184,204 L190,230 L142,228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="30" y1="154" x2="80.4" y2="146" stroke="#c2410c" stroke-width="4"/>
+<text x="103" y="290" font-size="26" text-anchor="middle" fill="#0f766e" font-weight="700">A1</text>
+<text x="103" y="320" font-size="18" text-anchor="middle" fill="#1f2937">Keilbruch</text>
+<text x="103" y="344" font-size="18" text-anchor="middle" fill="#1f2937">eine Endplatte</text>
+<rect x="206" y="60" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="232" y="128" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="232" y="182" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="228" y="86" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="318" y="94" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M340,90 L382,96 L388,122 L340,120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="228" y="140" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="318" y="148" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M340,144 L382,150 L388,176 L340,174 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="228" y="194" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="318" y="202" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M340,198 L382,204 L388,230 L340,228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M266,140 L272,154 L264,166 L270,180" fill="none" stroke="#c2410c" stroke-width="4"/>
+<text x="301" y="290" font-size="26" text-anchor="middle" fill="#0f766e" font-weight="700">A2</text>
+<text x="301" y="320" font-size="18" text-anchor="middle" fill="#1f2937">Spaltbruch</text>
+<text x="301" y="344" font-size="18" text-anchor="middle" fill="#1f2937">beide Endplatten</text>
+<rect x="404" y="60" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="430" y="128" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="430" y="182" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="426" y="86" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="516" y="94" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M538,90 L580,96 L586,122 L538,120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M426,146 L468.0,150 L510,142 L518,158 L510,180 L426,180 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="516" y="148" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M538,144 L580,150 L586,176 L538,174 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="426" y="194" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="516" y="202" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M538,198 L580,204 L586,230 L538,228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M446,148 L478,162 L516,156" fill="none" stroke="#c2410c" stroke-width="4"/>
+<circle cx="514" cy="156" r="7" fill="none" stroke="#c2410c" stroke-width="3"/>
+<text x="499" y="290" font-size="26" text-anchor="middle" fill="#0f766e" font-weight="700">A3</text>
+<text x="499" y="320" font-size="18" text-anchor="middle" fill="#1f2937">inkomplette</text>
+<text x="499" y="344" font-size="18" text-anchor="middle" fill="#1f2937">Berstung</text>
+<rect x="602" y="60" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="628" y="128" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="628" y="182" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="624" y="86" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="714" y="94" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M736,90 L778,96 L784,122 L736,120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M624,146 L666.0,150 L708,142 L717,160.0 L708,178 L666.0,170 L624,174 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="714" y="148" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M736,144 L778,150 L784,176 L736,174 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="624" y="194" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="714" y="202" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M736,198 L778,204 L784,230 L736,228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M644,148 L674,160 L648,172" fill="none" stroke="#c2410c" stroke-width="4"/>
+<path d="M674,160 L716,160.0" fill="none" stroke="#c2410c" stroke-width="4"/>
+<circle cx="714" cy="160.0" r="7" fill="none" stroke="#c2410c" stroke-width="3"/>
+<text x="697" y="290" font-size="26" text-anchor="middle" fill="#0f766e" font-weight="700">A4</text>
+<text x="697" y="320" font-size="18" text-anchor="middle" fill="#1f2937">komplette</text>
+<text x="697" y="344" font-size="18" text-anchor="middle" fill="#1f2937">Berstung</text>
+<rect x="8" y="400" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="34" y="468" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="34" y="522" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="30" y="426" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="120" y="434" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M142,430 L184,436 L190,462 L142,460 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="30" y="480" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="120" y="488" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M142,484 L184,490 L190,516 L142,514 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="30" y="534" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="120" y="542" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M142,538 L184,544 L190,570 L142,568 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="30" y1="500" x2="194" y2="498" stroke="#c2410c" stroke-width="4"/>
+<text x="103" y="630" font-size="26" text-anchor="middle" fill="#c2410c" font-weight="700">B1</text>
+<text x="103" y="660" font-size="18" text-anchor="middle" fill="#1f2937">knöchern</text>
+<text x="103" y="684" font-size="18" text-anchor="middle" fill="#1f2937">durch den Wirbel</text>
+<rect x="206" y="400" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="232" y="468" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="232" y="522" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="228" y="426" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="318" y="426" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M340,422 L382,428 L388,454 L340,452 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="228" y="480" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="318" y="488" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M340,484 L382,490 L388,516 L340,514 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="228" y="534" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="318" y="542" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M340,538 L382,544 L388,570 L340,568 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M352,476 l6,-6 l6,6 l6,-6 l6,6 l6,-6" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+<line x1="228" y1="492" x2="312" y2="486" stroke="#c2410c" stroke-width="4"/>
+<text x="301" y="630" font-size="26" text-anchor="middle" fill="#c2410c" font-weight="700">B2</text>
+<text x="301" y="660" font-size="18" text-anchor="middle" fill="#1f2937">hintere</text>
+<text x="301" y="684" font-size="18" text-anchor="middle" fill="#1f2937">Zuggurtung</text>
+<rect x="404" y="400" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="430" y="468" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="430" y="522" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<path d="M426,418 L510,426 L510,466 L426,456 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="516" y="434" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M538,430 L580,436 L586,462 L538,460 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="426" y="480" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="516" y="488" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M538,484 L580,490 L586,516 L538,514 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="426" y="534" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="516" y="542" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M538,538 L580,544 L586,570 L538,568 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M424,458 l-6,5 l6,5 l-6,5" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+<text x="499" y="630" font-size="26" text-anchor="middle" fill="#c2410c" font-weight="700">B3</text>
+<text x="499" y="660" font-size="18" text-anchor="middle" fill="#1f2937">vordere</text>
+<text x="499" y="684" font-size="18" text-anchor="middle" fill="#1f2937">Zuggurtung</text>
+<rect x="602" y="400" width="190" height="320" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="628" y="468" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="628" y="522" width="76" height="10" fill="#e5e7eb" stroke="none"/>
+<rect x="602" y="426" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="692" y="434" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M714,430 L756,436 L762,462 L714,460 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="624" y="480" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="714" y="488" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M736,484 L778,490 L784,516 L736,514 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="624" y="534" width="84" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="714" y="542" width="22" height="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M736,538 L778,544 L784,570 L736,568 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="610" y1="473" x2="784" y2="473" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="697" y="630" font-size="26" text-anchor="middle" fill="#c2410c" font-weight="700">C</text>
+<text x="697" y="660" font-size="18" text-anchor="middle" fill="#1f2937">Verschiebung</text>
+<text x="697" y="684" font-size="18" text-anchor="middle" fill="#1f2937">(Translation)</text>
+<text x="400" y="756" font-size="18" text-anchor="middle" fill="#334155">Rot: Bruchlinie, Riss oder Verschiebung; Kreis: Hinterkante im Kanal</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Prinzip Einlage und Schuhzurichtung: Schuh von der Seite mit Einlage, Erhöhung, Absatzarbeit und Sohlenrolle, darunter die Aufgaben der Teile</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1f2937">Einlage und Schuhzurichtung</text>
+<text x="30" y="70" font-size="18" fill="#334155">Schuh von der Seite, Ferse links, Zehen rechts</text>
+
+<path d="M120 300 Q110 200 190 170 L330 160 Q420 150 520 210 L640 250 Q700 270 690 300 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<path d="M110 300 L700 300 L700 320 L110 320 Z" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<path d="M110 320 L700 320 Q720 330 700 345 L110 345 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M110 345 L250 345 L250 390 L110 390 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<path d="M110 390 L250 390 L250 405 L110 405 Z" fill="#fde68a" stroke="#b79f6e" stroke-width="2"/>
+<path d="M480 345 Q560 380 700 345" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+
+<line x1="400" y1="310" x2="400" y2="120" stroke="#0f766e" stroke-width="2"/>
+<text x="410" y="118" font-size="18" fill="#0f766e">1  Einlage</text>
+<line x1="180" y1="368" x2="60" y2="460" stroke="#0f766e" stroke-width="2"/>
+<text x="30" y="485" font-size="18" fill="#0f766e">2  Erhöhung</text>
+<line x1="180" y1="398" x2="300" y2="460" stroke="#0f766e" stroke-width="2"/>
+<text x="260" y="485" font-size="18" fill="#0f766e">3  Absatzarbeit</text>
+<line x1="600" y1="362" x2="600" y2="460" stroke="#0f766e" stroke-width="2"/>
+<text x="520" y="485" font-size="18" fill="#0f766e">4  Sohlenrolle</text>
+
+<rect x="30" y="510" width="740" height="230" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="542" font-size="20" font-weight="bold" fill="#1f2937">Was die Teile tun</text>
+<text x="48" y="574" font-size="18" fill="#1f2937">1  korrigieren, Druck verteilen, stützen, entlasten</text>
+<text x="48" y="604" font-size="18" fill="#1f2937">2  gleicht eine Beinlängendifferenz aus (Verkürzungsausgleich)</text>
+<text x="48" y="634" font-size="18" fill="#1f2937">3  z. B. Keilabsatz: stabilisiert, erleichtert das Abrollen</text>
+<text x="48" y="664" font-size="18" fill="#1f2937">4  entlastet Druckspitzen, lenkt das Abrollen</text>
+<text x="48" y="704" font-size="18" fill="#c2410c">Bei Gonarthrose und Kreuzschmerz nicht routinemäßig</text>
+</svg>

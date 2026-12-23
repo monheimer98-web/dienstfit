@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" font-family="system-ui, sans-serif">
+<title>Portale am Knie: Schema rechtes Knie von vorn mit drei markierten Hautschnitten</title>
+<rect x="0" y="0" width="800" height="650" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Kniearthroskopie: Wo liegen die Portale?</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema, rechtes Knie von vorn, gestreckt</text>
+<text x="110" y="104" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">lateral</text>
+<text x="690" y="104" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">medial</text>
+
+<!-- Fibulaköpfchen hinter der Tibia -->
+<ellipse cx="262" cy="432" rx="22" ry="28" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="248" y="452" width="26" height="148" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Femur -->
+<path d="M300,90 L500,90 L510,250 C540,270 555,300 552,335 L248,335 C245,300 260,270 290,250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Tibia -->
+<path d="M245,355 L555,355 C560,380 545,400 520,415 L505,600 L295,600 L280,415 C255,400 240,380 245,355 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Tuberositas tibiae -->
+<ellipse cx="400" cy="455" rx="30" ry="14" fill="#eadcbc" stroke="#b79f6e" stroke-width="3"/>
+<!-- Patellarsehne -->
+<path d="M376,312 L424,312 L416,452 L384,452 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+<!-- Patella -->
+<ellipse cx="400" cy="250" rx="62" ry="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Gelenkspalt -->
+<line x1="220" y1="345" x2="580" y2="345" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="590" y="351" font-size="18" fill="#1f2937">Gelenkspalt</text>
+
+<!-- Beschriftungen Anatomie -->
+<line x1="150" y1="160" x2="302" y2="160" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="166" font-size="18" fill="#1f2937">Femur</text>
+<line x1="600" y1="236" x2="462" y2="248" stroke="#334155" stroke-width="1.5"/>
+<text x="606" y="242" font-size="18" fill="#1f2937">Patella</text>
+<line x1="586" y1="400" x2="420" y2="396" stroke="#334155" stroke-width="1.5"/>
+<text x="592" y="406" font-size="18" fill="#1f2937">Patellarsehne</text>
+<line x1="586" y1="462" x2="430" y2="457" stroke="#334155" stroke-width="1.5"/>
+<text x="592" y="468" font-size="18" fill="#1f2937">Tuberositas tibiae</text>
+<line x1="176" y1="476" x2="244" y2="440" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="490" font-size="18" fill="#1f2937">Fibulaköpfchen</text>
+<line x1="150" y1="560" x2="298" y2="560" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="566" font-size="18" fill="#1f2937">Tibia</text>
+
+<!-- Portale (ohne Namen, für das Bildquiz) -->
+<circle cx="352" cy="315" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="455" cy="315" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="485" cy="170" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+
+<text x="400" y="636" font-size="18" fill="#334155" text-anchor="middle">Grüne Punkte: Hautschnitte für Optik, Instrumente und Abfluss</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="system-ui, sans-serif">
+<title>Verletzung des Schultereckgelenks nach Rockwood, Typ I bis VI, rechte Schulter von vorn, Schema</title>
+<rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+<text x="400" y="30" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Schultereckgelenk nach Rockwood, Schema</text>
+<text x="400" y="54" font-size="18" fill="#1f2937" text-anchor="middle">rechte Schulter von vorn: Akromion links, Klavikula nach rechts, Korakoid darunter</text>
+<g transform="translate(10,64)">
+<rect x="0" y="0" width="255" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="30" font-size="22" font-weight="bold" fill="#1f2937">Typ I</text>
+
+<path d="M185,205 Q178,165 150,152 L118,150 Q108,156 116,164 L142,168 Q162,176 165,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M20,88 Q20,80 28,80 L96,80 L96,110 L28,110 Q20,110 20,102 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="100" y="78" width="150" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="80" y1="80" x2="118" y2="78" stroke="#334155" stroke-width="5" stroke-dasharray="6 4"/><line x1="128" y1="150" x2="128" y2="106" stroke="#334155" stroke-width="5"/><line x1="150" y1="153" x2="165" y2="106" stroke="#334155" stroke-width="5"/>
+<text x="127" y="236" font-size="18" fill="#1f2937" text-anchor="middle">Bänder gezerrt,</text>
+<text x="127" y="258" font-size="18" fill="#1f2937" text-anchor="middle">Röntgen normal</text>
+</g>
+<g transform="translate(275,64)">
+<rect x="0" y="0" width="255" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="30" font-size="22" font-weight="bold" fill="#1f2937">Typ II</text>
+
+<path d="M185,205 Q178,165 150,152 L118,150 Q108,156 116,164 L142,168 Q162,176 165,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M20,88 Q20,80 28,80 L96,80 L96,110 L28,110 Q20,110 20,102 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="100" y="68" width="150" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="78" y1="80" x2="91" y2="79" stroke="#c2410c" stroke-width="5"/><line x1="106" y1="68" x2="120" y2="68" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="150" x2="128" y2="96" stroke="#334155" stroke-width="5" stroke-dasharray="6 4"/><line x1="150" y1="153" x2="165" y2="96" stroke="#334155" stroke-width="5" stroke-dasharray="6 4"/>
+<text x="127" y="236" font-size="18" fill="#1f2937" text-anchor="middle">AC-Band gerissen,</text>
+<text x="127" y="258" font-size="18" fill="#1f2937" text-anchor="middle">CC unter 25 % weiter</text>
+</g>
+<g transform="translate(540,64)">
+<rect x="0" y="0" width="255" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="30" font-size="22" font-weight="bold" fill="#1f2937">Typ III</text>
+
+<path d="M185,205 Q178,165 150,152 L118,150 Q108,156 116,164 L142,168 Q162,176 165,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M20,88 Q20,80 28,80 L96,80 L96,110 L28,110 Q20,110 20,102 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="100" y="48" width="150" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="78" y1="80" x2="91" y2="79" stroke="#c2410c" stroke-width="5"/><line x1="106" y1="48" x2="120" y2="48" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="150" x2="128" y2="137" stroke="#c2410c" stroke-width="5"/><line x1="150" y1="153" x2="153" y2="140" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="76" x2="128" y2="88" stroke="#c2410c" stroke-width="5"/><line x1="165" y1="76" x2="163" y2="88" stroke="#c2410c" stroke-width="5"/>
+<text x="127" y="236" font-size="18" fill="#1f2937" text-anchor="middle">AC und CC gerissen,</text>
+<text x="127" y="258" font-size="18" fill="#1f2937" text-anchor="middle">CC 25 bis 100 % weiter</text>
+</g>
+<g transform="translate(10,350)">
+<rect x="0" y="0" width="255" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="30" font-size="22" font-weight="bold" fill="#1f2937">Typ IV</text>
+<text x="100" y="30" font-size="18" fill="#1f2937">(im Axialbild)</text>
+<path d="M185,205 Q178,165 150,152 L118,150 Q108,156 116,164 L142,168 Q162,176 165,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M20,88 Q20,80 28,80 L96,80 L96,110 L28,110 Q20,110 20,102 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="100" y="78" width="150" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-dasharray="8 5" opacity="0.75"/><line x1="78" y1="80" x2="91" y2="79" stroke="#c2410c" stroke-width="5"/><line x1="106" y1="78" x2="120" y2="78" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="150" x2="128" y2="137" stroke="#c2410c" stroke-width="5"/><line x1="150" y1="153" x2="153" y2="140" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="106" x2="128" y2="118" stroke="#c2410c" stroke-width="5"/><line x1="165" y1="106" x2="163" y2="118" stroke="#c2410c" stroke-width="5"/><circle cx="215" cy="92" r="11" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><line x1="207" y1="84" x2="223" y2="100" stroke="#c2410c" stroke-width="3"/><line x1="223" y1="84" x2="207" y2="100" stroke="#c2410c" stroke-width="3"/>
+<text x="127" y="236" font-size="18" fill="#1f2937" text-anchor="middle">Klavikula nach hinten</text>
+<text x="127" y="258" font-size="18" fill="#1f2937" text-anchor="middle">in den Trapezius</text>
+</g>
+<g transform="translate(275,350)">
+<rect x="0" y="0" width="255" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="30" font-size="22" font-weight="bold" fill="#1f2937">Typ V</text>
+
+<path d="M185,205 Q178,165 150,152 L118,150 Q108,156 116,164 L142,168 Q162,176 165,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M20,88 Q20,80 28,80 L96,80 L96,110 L28,110 Q20,110 20,102 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="100" y="16" width="150" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="78" y1="80" x2="91" y2="79" stroke="#c2410c" stroke-width="5"/><line x1="106" y1="16" x2="120" y2="16" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="150" x2="128" y2="137" stroke="#c2410c" stroke-width="5"/><line x1="150" y1="153" x2="153" y2="140" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="44" x2="128" y2="56" stroke="#c2410c" stroke-width="5"/><line x1="165" y1="44" x2="163" y2="56" stroke="#c2410c" stroke-width="5"/>
+<text x="127" y="236" font-size="18" fill="#1f2937" text-anchor="middle">CC über 100 % weiter,</text>
+<text x="127" y="258" font-size="18" fill="#1f2937" text-anchor="middle">Klavikula subkutan</text>
+</g>
+<g transform="translate(540,350)">
+<rect x="0" y="0" width="255" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="30" font-size="22" font-weight="bold" fill="#1f2937">Typ VI</text>
+
+<path d="M185,205 Q178,165 150,152 L118,150 Q108,156 116,164 L142,168 Q162,176 165,205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M20,88 Q20,80 28,80 L96,80 L96,110 L28,110 Q20,110 20,102 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><rect x="46" y="113" width="150" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="78" y1="80" x2="91" y2="79" stroke="#c2410c" stroke-width="5"/><line x1="128" y1="150" x2="128" y2="145" stroke="#c2410c" stroke-width="5"/><line x1="150" y1="153" x2="152" y2="146" stroke="#c2410c" stroke-width="5"/>
+<text x="127" y="236" font-size="18" fill="#1f2937" text-anchor="middle">Klavikula unter</text>
+<text x="127" y="258" font-size="18" fill="#1f2937" text-anchor="middle">Akromion oder Korakoid</text>
+</g>
+<line x1="40" y1="650" x2="90" y2="650" stroke="#334155" stroke-width="5"/><text x="100" y="656" font-size="18" fill="#1f2937">Band intakt</text>
+<line x1="250" y1="650" x2="300" y2="650" stroke="#334155" stroke-width="5" stroke-dasharray="6 4"/><text x="310" y="656" font-size="18" fill="#1f2937">gezerrt</text>
+<line x1="420" y1="650" x2="440" y2="650" stroke="#c2410c" stroke-width="5"/><line x1="452" y1="650" x2="472" y2="650" stroke="#c2410c" stroke-width="5"/><text x="482" y="656" font-size="18" fill="#1f2937">gerissen</text>
+<circle cx="622" cy="650" r="10" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><line x1="615" y1="643" x2="629" y2="657" stroke="#c2410c" stroke-width="3"/><line x1="629" y1="643" x2="615" y2="657" stroke="#c2410c" stroke-width="3"/><text x="640" y="656" font-size="18" fill="#1f2937">nach hinten</text>
+</svg>

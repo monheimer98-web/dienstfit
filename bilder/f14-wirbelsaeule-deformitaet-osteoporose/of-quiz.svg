@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>OF-Klassifikation osteoporotischer Wirbelfrakturen, seitliches Schema (Übungsbild)</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<rect x="20" y="70" width="240" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="94" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 174 102 L 230 108 L 230 142 L 174 148 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 174 182 L 230 188 L 230 222 L 174 228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="60" y="174" width="100" height="62" rx="5" fill="#bfdbfe" stroke="#b79f6e" stroke-width="2.5"/>
+<circle cx="78" cy="197.0" r="5" fill="#2563eb" opacity="0.6"/>
+<circle cx="94" cy="213.0" r="5" fill="#2563eb" opacity="0.6"/>
+<circle cx="110" cy="197.0" r="5" fill="#2563eb" opacity="0.6"/>
+<circle cx="126" cy="213.0" r="5" fill="#2563eb" opacity="0.6"/>
+<circle cx="142" cy="197.0" r="5" fill="#2563eb" opacity="0.6"/>
+<rect x="60" y="254" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 174 262 L 230 268 L 230 302 L 174 308 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="280" y="70" width="240" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="320" y="94" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 434 102 L 490 108 L 490 142 L 434 148 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 434 182 L 490 188 L 490 222 L 434 228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 320 178 Q 355.0 200 390.0 184 L 420 174 L 420 236 L 320 236 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="320" y="254" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 434 262 L 490 268 L 490 302 L 434 308 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="540" y="70" width="240" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="580" y="94" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 694 102 L 750 108 L 750 142 L 694 148 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 694 182 L 750 188 L 750 222 L 694 228 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 580 180 Q 625.0 206 665.0 188 L 680 180 L 688 204 L 680 236 L 580 236 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="630.0" y1="200" x2="686" y2="208" stroke="#c2410c" stroke-width="3"/>
+<path d="M 678 182 L 688 204 L 678 232" fill="none" stroke="#c2410c" stroke-width="4"/>
+<rect x="580" y="254" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 694 262 L 750 268 L 750 302 L 694 308 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="150" y="430" width="240" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="190" y="454" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 304 462 L 360 468 L 360 502 L 304 508 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 304 542 L 360 548 L 360 582 L 304 588 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 190 546 Q 235.0 564 275.0 550 L 290 542 L 298 565.0 L 290 588 L 275.0 580 Q 235.0 566 190 584 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 288 544 L 298 565.0 L 288 586" fill="none" stroke="#c2410c" stroke-width="4"/>
+<line x1="202" y1="565.0" x2="290" y2="565.0" stroke="#c2410c" stroke-width="3"/>
+<rect x="190" y="614" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 304 622 L 360 628 L 360 662 L 304 668 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="410" y="430" width="240" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="450" y="454" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 564 452 L 620 458 L 620 492 L 564 498 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 564 542 L 620 548 L 620 582 L 564 588 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 450 546 Q 495.0 564 535.0 550 L 550 542 L 558 565.0 L 550 588 L 535.0 580 Q 495.0 566 450 584 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 548 544 L 558 565.0 L 548 586" fill="none" stroke="#c2410c" stroke-width="4"/>
+<line x1="462" y1="565.0" x2="550" y2="565.0" stroke="#c2410c" stroke-width="3"/>
+<rect x="450" y="614" width="100" height="62" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 564 622 L 620 628 L 620 662 L 564 668 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="592" y1="502" x2="592" y2="538" stroke="#c2410c" stroke-width="3"/>
+<polygon points="592,498 585,510 599,510" fill="#c2410c"/>
+<polygon points="592,542 585,530 599,530" fill="#c2410c"/>
+</svg>

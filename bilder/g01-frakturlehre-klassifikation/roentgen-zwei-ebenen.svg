@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Schema eines Röntgenbefunds beim Unterschenkelschaftbruch rechts: links die Aufnahme von vorn mit Wadenbein außen im Bild links und Innenknöchel im Bild rechts, rechts die seitliche Aufnahme; auf beiden sind Kniegelenk und oberes Sprunggelenk mit abgebildet</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<text x="400" y="34" font-size="23" font-weight="700" fill="#1f2937" text-anchor="middle">Schaftbruch: zwei Ebenen, Gelenke mit drauf</text>
+<!-- a.p. -->
+<rect x="90" y="60" width="250" height="640" rx="8" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+<text x="215" y="730" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">a.p. (von vorn)</text>
+<text x="215" y="754" font-size="18" fill="#1f2937" text-anchor="middle">rechter Unterschenkel</text>
+<text x="108" y="88" font-size="18" font-weight="700" fill="#0f766e">außen</text>
+<text x="322" y="88" font-size="18" font-weight="700" fill="#0f766e" text-anchor="end">innen</text>
+<!-- femur end -->
+<path d="M190,62 L240,62 L242,110 Q280,120 282,150 Q282,168 262,170 Q240,164 216,168 Q192,164 170,170 Q150,168 150,150 Q152,120 188,110 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- tibia -->
+<path d="M152,182 Q215,176 282,182 Q286,206 262,226 L250,250 L246,600 Q262,618 270,640 L272,668 Q262,676 254,664 L250,648 Q220,642 192,648 L190,620 L196,600 L194,250 L172,226 Q150,206 152,182 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- fibula, lateral = image left -->
+<path d="M136,206 Q132,190 148,192 Q162,196 160,214 L156,232 L162,600 Q172,628 170,660 Q166,682 152,680 Q140,676 142,656 L146,610 L144,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- talus -->
+<path d="M176,660 Q222,650 254,664 L256,690 L174,690 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- fracture lines -->
+<line x1="194" y1="430" x2="248" y2="402" stroke="#c2410c" stroke-width="4"/>
+<line x1="144" y1="370" x2="160" y2="362" stroke="#c2410c" stroke-width="4"/>
+<!-- lateral -->
+<rect x="460" y="60" width="250" height="640" rx="8" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+<text x="585" y="730" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">seitlich</text>
+<text x="585" y="754" font-size="18" fill="#1f2937" text-anchor="middle">die zweite Ebene</text>
+<text x="478" y="88" font-size="18" font-weight="700" fill="#0f766e">vorn</text>
+<text x="692" y="88" font-size="18" font-weight="700" fill="#0f766e" text-anchor="end">hinten</text>
+<path d="M556,62 L606,62 L612,110 Q646,126 640,156 Q630,172 600,170 Q570,170 548,160 Q536,140 552,116 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="538" cy="150" rx="12" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M650,226 Q646,210 662,210 Q672,216 668,232 L656,250 L660,600 Q664,640 662,662 L650,664 L644,600 L646,250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M540,182 Q600,174 648,186 Q652,210 640,226 L620,250 L618,600 Q632,622 628,648 L560,650 Q552,628 568,600 L566,250 Q548,230 540,206 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M556,654 Q600,642 636,656 L650,690 L548,690 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="566" y1="398" x2="618" y2="428" stroke="#c2410c" stroke-width="4"/>
+<line x1="646" y1="360" x2="658" y2="368" stroke="#c2410c" stroke-width="4"/>
+<!-- joint markers -->
+<path d="M342,110 L350,110 L350,230 L342,230" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M458,110 L450,110 L450,230 L458,230" stroke="#0f766e" stroke-width="3" fill="none"/>
+<text x="400" y="160" font-size="18" fill="#0f766e" text-anchor="middle">Knie</text>
+<text x="400" y="182" font-size="18" fill="#0f766e" text-anchor="middle">mit drauf</text>
+<path d="M342,630 L350,630 L350,694 L342,694" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M458,630 L450,630 L450,694 L458,694" stroke="#0f766e" stroke-width="3" fill="none"/>
+<text x="400" y="656" font-size="18" fill="#0f766e" text-anchor="middle">OSG</text>
+<text x="400" y="678" font-size="18" fill="#0f766e" text-anchor="middle">mit drauf</text>
+<text x="400" y="792" font-size="18" fill="#475569" text-anchor="middle">Schema, kein echtes Röntgenbild.</text>
+</svg>

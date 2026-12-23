@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Degenerative Wirbelsäule: wann sofort, wann bald, wann geplant, Entscheidungsschema</title>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="20" y="32" font-size="21" font-weight="700" fill="#1f2937">Rücken, Bein, Arm: Wie eilig ist es? (Schema)</text>
+  <rect x="20" y="52" width="760" height="172" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <rect x="20" y="52" width="14" height="172" fill="#c2410c"/>
+  <text x="50" y="86" font-size="21" font-weight="700" fill="#c2410c">Sofort: Hintergrund jetzt anrufen</text>
+  <text x="50" y="118" font-size="18" fill="#1f2937">Blase, Mastdarm oder Reithose neu gestört (Kauda-Zeichen)</text>
+  <text x="50" y="148" font-size="18" fill="#1f2937">Lähmung schwer (Kraftgrad 3 oder schlechter) oder rasch zunehmend</text>
+  <text x="50" y="178" font-size="18" fill="#1f2937">neue Gangstörung, Zeichen der langen Bahnen (akute Myelopathie)</text>
+  <text x="50" y="208" font-size="18" fill="#1f2937">→ MRT ohne Verzug (Kauda: spätestens 4 h nach Anforderung)</text>
+  <rect x="20" y="262" width="760" height="142" rx="12" fill="#fefce8" stroke="#b45309" stroke-width="3"/>
+  <rect x="20" y="262" width="14" height="142" fill="#b45309"/>
+  <text x="50" y="296" font-size="21" font-weight="700" fill="#b45309">Bald: mit Oberärztin oder Oberarzt besprechen</text>
+  <text x="50" y="328" font-size="18" fill="#1f2937">leichte Lähmung (Kraftgrad 4), neu oder unklar im Verlauf</text>
+  <text x="50" y="358" font-size="18" fill="#1f2937">Zeichen einer zervikalen Myelopathie ohne rasche Verschlechterung</text>
+  <text x="50" y="388" font-size="18" fill="#1f2937">Schmerz, der trotz Behandlung nicht beherrschbar ist</text>
+  <rect x="20" y="442" width="760" height="142" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <rect x="20" y="442" width="14" height="142" fill="#0f766e"/>
+  <text x="50" y="476" font-size="21" font-weight="700" fill="#0f766e">Geplant: konservativ, Verlauf in der Sprechstunde</text>
+  <text x="50" y="508" font-size="18" fill="#1f2937">Ischias ohne Lähmung: Verlauf, OP-Frage nach 6 bis 12 Wochen</text>
+  <text x="50" y="538" font-size="18" fill="#1f2937">Claudicatio, Wirbelgleiten ohne frische Lähmung: erst konservativ</text>
+  <text x="50" y="568" font-size="18" fill="#1f2937">Facetten, ISG: aufklären, aktivieren, Infiltration erst später</text>
+  <text x="20" y="622" font-size="18" fill="#1f2937">Fieber, Tumor, Trauma, Osteoporose: rote Flaggen wie im Kapitel Rückenschmerz</text>
+</svg>

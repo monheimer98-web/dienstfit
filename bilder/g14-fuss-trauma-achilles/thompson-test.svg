@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Thompson-Test als Schema: Patient in Bauchlage, Füße hängen über das Ende der Liege. Links bei intakter Achillessehne bewegt sich der Fuß beim Drücken der Wade in Spitzfuß, rechts bei gerissener Sehne mit Lücke bleibt der Fuß stehen.</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Thompson-Test: Bauchlage, Füße frei über dem Ende der Liege</text>
+<g transform="translate(0 0)">
+<text x="190" y="80" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Sehne intakt</text>
+<rect x="0" y="262" width="290" height="26" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="140" y="282" font-size="18" fill="#1f2937" text-anchor="middle">Liege</text>
+<path d="M286,202 C300,190 330,192 338,206 L342,290 C344,320 340,350 332,372 C324,390 302,390 296,372 L288,290 Z" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6" transform="rotate(-24 300 215)"/>
+<path d="M322,400 C352,396 372,380 380,356" fill="none" stroke="#0f766e" stroke-width="4"/>
+<polygon points="382,342 389,362 372,358" fill="#0f766e"/>
+<path d="M10,262 L10,196 C40,190 70,160 120,158 C170,156 200,176 230,198 L292,204 L292,262 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M286,202 C300,190 330,192 338,206 L342,290 C344,320 340,350 332,372 C324,390 302,390 296,372 L288,290 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M200,190 L296,204" stroke="#d6b48c" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="120" cy="140" rx="58" ry="22" fill="#e9b99a" stroke="#b07a5a" stroke-width="2.5"/>
+<path d="M120,100 L120,124" stroke="#0f766e" stroke-width="4"/><polygon points="120,134 111,118 129,118" fill="#0f766e"/>
+<text x="186" y="128" font-size="18" fill="#1f2937">Wade drücken</text>
+<text x="190" y="470" font-size="18" fill="#0f766e" text-anchor="middle" font-weight="700">Fuß bewegt sich in Spitzfuß</text>
+<text x="190" y="494" font-size="18" fill="#1f2937" text-anchor="middle">Test unauffällig</text>
+</g>
+<g transform="translate(410 0)">
+<text x="190" y="80" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Sehne gerissen</text>
+<rect x="0" y="262" width="290" height="26" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="140" y="282" font-size="18" fill="#1f2937" text-anchor="middle">Liege</text>
+<path d="M10,262 L10,196 C40,190 70,160 120,158 C170,156 200,176 230,198 L292,204 L292,262 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M286,202 C300,190 330,192 338,206 L342,290 C344,320 340,350 332,372 C324,390 302,390 296,372 L288,290 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M200,190 L238,196" stroke="#d6b48c" stroke-width="7" stroke-linecap="round"/>
+<path d="M258,199 L296,204" stroke="#d6b48c" stroke-width="7" stroke-linecap="round"/>
+<text x="248" y="186" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="700">Lücke</text>
+<ellipse cx="120" cy="140" rx="58" ry="22" fill="#e9b99a" stroke="#b07a5a" stroke-width="2.5"/>
+<path d="M120,100 L120,124" stroke="#0f766e" stroke-width="4"/><polygon points="120,134 111,118 129,118" fill="#0f766e"/>
+<text x="186" y="128" font-size="18" fill="#1f2937">Wade drücken</text>
+<text x="190" y="470" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="700">Fuß bleibt stehen</text>
+<text x="190" y="494" font-size="18" fill="#1f2937" text-anchor="middle">Test positiv: Riss</text>
+</g>
+<line x1="400" y1="60" x2="400" y2="530" stroke="#cbd5e1" stroke-width="2"/>
+<text x="400" y="550" font-size="18" fill="#1f2937" text-anchor="middle">Seitenansicht, Knie links, Ferse oben rechts. Schema. Immer mit der Gegenseite vergleichen.</text>
+</svg>

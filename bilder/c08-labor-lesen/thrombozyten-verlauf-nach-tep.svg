@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, sans-serif">
+  <title>Thrombozyten nach Hüft- oder Knie-TEP, Schema: unkomplizierter Verlauf und HIT-Muster</title>
+  <rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Thrombozyten nach TEP (Schema, % des Ausgangswerts)</text>
+  <rect x="332.9" y="70" width="437.1" height="310" fill="#fed7aa" fill-opacity="0.35"/>
+  <g stroke="#e5e7eb" stroke-width="1.5">
+    <line x1="90" y1="283.1" x2="770" y2="283.1"/>
+    <line x1="90" y1="186.3" x2="770" y2="186.3"/>
+    <line x1="90" y1="89.4" x2="770" y2="89.4"/>
+  </g>
+  <line x1="90" y1="283.1" x2="770" y2="283.1" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="90" y1="380" x2="775" y2="380" stroke="#334155" stroke-width="3"/>
+  <line x1="90" y1="380" x2="90" y2="65" stroke="#334155" stroke-width="3"/>
+  <g font-size="18" fill="#1f2937" text-anchor="end">
+    <text x="82" y="289.1">50 %</text>
+    <text x="82" y="192.3">100 %</text>
+    <text x="82" y="95.4">150 %</text>
+    <text x="82" y="386">0</text>
+  </g>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="90.0" y="406">0</text>
+    <text x="187.1" y="406">2</text>
+    <text x="284.3" y="406">4</text>
+    <text x="381.4" y="406">6</text>
+    <text x="478.6" y="406">8</text>
+    <text x="575.7" y="406">10</text>
+    <text x="672.9" y="406">12</text>
+    <text x="770.0" y="406">14</text>
+  </g>
+  <text x="430" y="432" text-anchor="middle" font-size="18" fill="#1f2937">Tage nach der OP</text>
+  <path d="M90.0,186.3 L138.6,215.3 L187.1,232.8 L235.7,213.4 L284.3,186.3 L381.4,147.5 L478.6,112.6 L575.7,108.8 L672.9,128.1 L770.0,151.4" fill="none" stroke="#0f766e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M284.3,186.3 L332.9,178.5 L381.4,215.3 L430.0,263.8 L478.6,298.6 L527.1,306.4" fill="none" stroke="#c2410c" stroke-width="5" stroke-dasharray="12 8" stroke-linejoin="round"/>
+  <circle cx="187.1" cy="232.8" r="7" fill="#0f766e"/>
+  <text x="110" y="262" font-size="18" fill="#1f2937">Tiefpunkt um Tag 2</text>
+  <text x="500" y="96" font-size="18" fill="#1f2937">Woche 2: oft erhöht</text>
+  <text x="545" y="304" font-size="18" font-weight="700" fill="#c2410c">HIT-Muster:</text>
+  <text x="545" y="326" font-size="18" fill="#c2410c">Abfall über 50 %</text>
+  <text x="342.9" y="368" font-size="18" fill="#9a3412">HIT-Fenster unter Heparin: Tag 5 bis 14</text>
+  <line x1="90" y1="470" x2="140" y2="470" stroke="#0f766e" stroke-width="5"/>
+  <text x="150" y="476" font-size="18" fill="#1f2937">unkompliziert</text>
+  <line x1="400" y1="470" x2="450" y2="470" stroke="#c2410c" stroke-width="5" stroke-dasharray="12 8"/>
+  <text x="460" y="476" font-size="18" fill="#1f2937">HIT (Beispiel), Kapitel D02</text>
+</svg>

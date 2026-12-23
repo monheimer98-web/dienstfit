@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Wegeunfall: welcher Weg versichert ist (Schema nach § 8 Abs. 2 SGB VII und DGUV)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<defs>
+  <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/>
+  </marker>
+  <marker id="pw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/>
+  </marker>
+</defs>
+<text x="400" y="36" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">Wegeunfall: welcher Weg zählt?</text>
+
+<!-- Haus -->
+<polygon points="30,230 125,160 220,230" fill="#e5e7eb" stroke="#334155" stroke-width="2.5"/>
+<rect x="40" y="230" width="170" height="160" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="125" y="262" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Wohnung</text>
+<text x="125" y="292" font-size="18" fill="#c2410c" text-anchor="middle">Treppenhaus:</text>
+<text x="125" y="314" font-size="18" fill="#c2410c" text-anchor="middle">nicht versichert</text>
+<rect x="190" y="330" width="20" height="60" fill="#0f766e"/>
+<text x="125" y="420" font-size="18" fill="#0f766e" text-anchor="middle">Außenhaustür:</text>
+<text x="125" y="442" font-size="18" fill="#0f766e" text-anchor="middle">hier beginnt der Schutz</text>
+
+<!-- Arbeit -->
+<rect x="600" y="260" width="170" height="100" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="685" y="300" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Arbeit,</text>
+<text x="685" y="326" font-size="18" fill="#1f2937" text-anchor="middle">Schule, Kita,</text>
+<text x="685" y="348" font-size="18" fill="#1f2937" text-anchor="middle">Hochschule</text>
+
+<!-- direkter Weg -->
+<line x1="212" y1="360" x2="596" y2="310" stroke="#0f766e" stroke-width="5" marker-end="url(#pf)"/>
+<text x="480" y="366" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">direkter Weg: versichert</text>
+
+<!-- Umweg Kinderbetreuung -->
+<rect x="300" y="430" width="230" height="104" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="415" y="460" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Kind in Betreuung</text>
+<text x="415" y="484" font-size="18" fill="#1f2937" text-anchor="middle">bringen, Fahr-</text>
+<text x="415" y="508" font-size="18" fill="#1f2937" text-anchor="middle">gemeinschaft</text>
+<path d="M 214 380 Q 250 470 296 476" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#pf)"/>
+<path d="M 532 470 Q 600 450 640 364" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#pf)"/>
+<text x="660" y="440" font-size="18" fill="#0f766e" text-anchor="middle">Umweg:</text>
+<text x="660" y="462" font-size="18" fill="#0f766e" text-anchor="middle">versichert</text>
+
+<!-- privater Abstecher -->
+<rect x="300" y="70" width="230" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="415" y="102" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Privater Abstecher</text>
+<text x="415" y="126" font-size="18" fill="#1f2937" text-anchor="middle">(Einkauf für sich,</text>
+<text x="415" y="150" font-size="18" fill="#1f2937" text-anchor="middle">Besuch)</text>
+<path d="M 330 344 Q 300 250 360 170" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="4 6" marker-end="url(#pw)"/>
+<text x="660" y="104" font-size="18" fill="#c2410c" text-anchor="middle">im Regelfall</text>
+<text x="660" y="126" font-size="18" fill="#c2410c" text-anchor="middle">nicht versichert,</text>
+<text x="660" y="148" font-size="18" fill="#c2410c" text-anchor="middle">UV-Träger prüft</text>
+</svg>

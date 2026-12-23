@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="system-ui, sans-serif">
+<title>Knochenverlust am vorderen unteren Pfannenrand einer rechten Schulter und das Prinzip des Glenoid-Track, Schema</title>
+<rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Knochenverlust an der Pfanne und Glenoid-Track</text>
+<text x="400" y="60" font-size="18" fill="#1f2937" text-anchor="middle">rechte Pfanne von lateral gesehen, Kopf entfernt, Schema, nicht maßstäblich</text>
+<path d="M 300 125 C 350 125 372 190 390 270 A 110 110 0 1 1 210 270 C 228 190 250 125 300 125 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polygon points="395.3,278.2 450,278.2 450,470 328.5,470 328.5,439.4" fill="#ffffff"/>
+<line x1="395.3" y1="278.2" x2="328.5" y2="439.4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 395.3 278.2 A 110 110 0 0 1 328.5 439.4" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="300" cy="333.2" r="110" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 6"/>
+<line x1="190" y1="333.2" x2="372.5" y2="333.2" stroke="#1f2937" stroke-width="3"/>
+<line x1="372.5" y1="333.2" x2="410" y2="333.2" stroke="#c2410c" stroke-width="5"/>
+<text x="270" y="322" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">D</text>
+<text x="392" y="364" font-size="22" font-weight="bold" fill="#c2410c" text-anchor="middle">d</text>
+<text x="300" y="112" font-size="20" fill="#1f2937" text-anchor="middle">oben</text>
+<text x="300" y="482" font-size="20" fill="#1f2937" text-anchor="middle">unten</text>
+<text x="100" y="340" font-size="20" fill="#1f2937">hinten</text>
+<text x="462" y="340" font-size="20" fill="#1f2937">vorn</text>
+<g font-size="20" fill="#1f2937">
+<text x="530" y="150">D: Durchmesser des</text>
+<text x="530" y="176">unteren Kreises</text>
+<text x="530" y="202">(Gegenseite oder Kreis)</text>
+<text x="530" y="242" fill="#c2410c">d: Breite des Defekts</text>
+<text x="530" y="282">Defekt in % = d / D</text>
+<text x="530" y="322" font-weight="bold">Track = 0,83 × D − d</text>
+<text x="530" y="362">Der Track wird auf</text>
+<text x="530" y="388">den Kopf übertragen</text>
+<text x="530" y="414">(Blick von hinten).</text>
+</g>
+<text x="40" y="520" font-size="18" fill="#1f2937">on-track: die Hill-Sachs-Delle liegt ganz im Track</text>
+<rect x="140" y="532" width="300" height="30" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="190" y="540" width="180" height="14" fill="#c2410c"/>
+<text x="40" y="600" font-size="18" fill="#1f2937">off-track: die Delle reicht über den Track hinaus</text>
+<rect x="140" y="612" width="300" height="30" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="330" y="620" width="230" height="14" fill="#c2410c"/>
+<rect x="600" y="536" width="22" height="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="632" y="554" font-size="18" fill="#1f2937">Track</text>
+<rect x="600" y="616" width="22" height="22" fill="#c2410c"/>
+<text x="632" y="634" font-size="18" fill="#1f2937">Hill-Sachs</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg: Wer entscheidet über die Behandlung?</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Wer entscheidet über die Behandlung?</text>
+
+  <!-- Vorfrage -->
+  <rect x="30" y="58" width="740" height="44" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="400" y="87" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">Zuerst du: Was ist medizinisch angezeigt? (§ 1828 Abs. 1 BGB)</text>
+  <line x1="210" y1="102" x2="210" y2="126" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- Frage 1 -->
+  <rect x="30" y="130" width="360" height="86" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="210" y="164" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Einwilligungsfähig?</text>
+  <text x="210" y="192" text-anchor="middle" font-size="18" fill="#1f2937">versteht, wägt ab, entscheidet</text>
+  <line x1="390" y1="173" x2="426" y2="173" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="408" y="162" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">ja</text>
+  <rect x="430" y="130" width="340" height="86" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="600" y="157" text-anchor="middle" font-size="18" fill="#1f2937">Er entscheidet selbst,</text>
+  <text x="600" y="181" text-anchor="middle" font-size="18" fill="#1f2937">auch „unvernünftig“.</text>
+  <text x="600" y="205" text-anchor="middle" font-size="18" fill="#1f2937">Aufklären, dokumentieren.</text>
+  <line x1="210" y1="216" x2="210" y2="252" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="222" y="241" font-size="18" fill="#334155">nein</text>
+
+  <!-- Frage 2 -->
+  <rect x="30" y="256" width="360" height="86" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="210" y="290" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Notfall, keine Zeit,</text>
+  <text x="210" y="318" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Wille unbekannt?</text>
+  <line x1="390" y1="299" x2="426" y2="299" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="408" y="288" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">ja</text>
+  <rect x="430" y="256" width="340" height="86" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="600" y="283" text-anchor="middle" font-size="18" fill="#1f2937">Indizierte Behandlung,</text>
+  <text x="600" y="307" text-anchor="middle" font-size="18" fill="#1f2937">im Zweifel lebenserhaltend.</text>
+  <text x="600" y="331" text-anchor="middle" font-size="18" fill="#1f2937">Danach den Willen klären.</text>
+  <line x1="210" y1="342" x2="210" y2="378" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="222" y="367" font-size="18" fill="#334155">nein</text>
+
+  <!-- Frage 3 -->
+  <rect x="30" y="382" width="360" height="100" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="210" y="414" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Patientenverfügung,</text>
+  <text x="210" y="440" text-anchor="middle" font-size="18" fill="#1f2937">die genau auf diese</text>
+  <text x="210" y="464" text-anchor="middle" font-size="18" fill="#1f2937">Lage passt?</text>
+  <line x1="390" y1="432" x2="426" y2="432" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="408" y="421" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">ja</text>
+  <rect x="430" y="382" width="340" height="100" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="600" y="414" text-anchor="middle" font-size="18" fill="#1f2937">Sie gilt direkt (§ 1827).</text>
+  <text x="600" y="440" text-anchor="middle" font-size="18" fill="#1f2937">Du setzt sie um,</text>
+  <text x="600" y="466" text-anchor="middle" font-size="18" fill="#1f2937">kein Betreuer nötig.</text>
+  <line x1="210" y1="482" x2="210" y2="518" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="222" y="507" font-size="18" fill="#334155">nein</text>
+
+  <!-- Frage 4 -->
+  <rect x="30" y="522" width="360" height="116" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="210" y="555" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Vertreter erreichbar?</text>
+  <text x="210" y="583" text-anchor="middle" font-size="18" fill="#1f2937">Bevollmächtigter, Betreuer,</text>
+  <text x="210" y="609" text-anchor="middle" font-size="18" fill="#1f2937">Ehegatte (§ 1358)</text>
+  <line x1="390" y1="580" x2="426" y2="580" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="408" y="569" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">ja</text>
+  <rect x="430" y="522" width="340" height="116" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="600" y="551" text-anchor="middle" font-size="18" fill="#1f2937">Er entscheidet nach</text>
+  <text x="600" y="575" text-anchor="middle" font-size="18" fill="#1f2937">Behandlungswunsch oder</text>
+  <text x="600" y="599" text-anchor="middle" font-size="18" fill="#1f2937">mutmaßlichem Willen,</text>
+  <text x="600" y="623" text-anchor="middle" font-size="18" fill="#1f2937">im Gespräch mit dir.</text>
+  <line x1="210" y1="638" x2="210" y2="674" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="222" y="663" font-size="18" fill="#334155">nein</text>
+
+  <!-- Ende -->
+  <rect x="30" y="678" width="740" height="80" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="710" text-anchor="middle" font-size="18" fill="#1f2937">Niemand da: Betreuungsgericht informieren, Betreuer anregen.</text>
+  <text x="400" y="738" text-anchor="middle" font-size="18" fill="#1f2937">Bis dahin zählt der mutmaßliche Wille.</text>
+
+  <text x="400" y="800" text-anchor="middle" font-size="18" fill="#334155">Der aktuelle Wille des einwilligungsfähigen Patienten geht immer vor.</text>
+  <text x="400" y="830" text-anchor="middle" font-size="18" fill="#334155">Andere Angehörige sind Zeugen des Willens, keine Entscheider.</text>
+</svg>

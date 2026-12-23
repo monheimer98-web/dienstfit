@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Rechte Schulter von vorn, Schema für das Bildquiz (ohne Namen an den Punkten)</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+  <text x="30" y="40" font-size="24" font-weight="700" fill="#1f2937">Rechte Schulter von vorn (Schema)</text>
+  <text x="30" y="68" font-size="18" fill="#1f2937">links im Bild = außen (lateral), rechts = innen (medial)</text>
+
+  <!-- Skapula (hinter allem) -->
+  <path d="M345 215 L600 212 L622 245 L512 590 L474 572 L350 335 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Glenoid -->
+  <path d="M352 205 Q326 268 352 335" fill="none" stroke="#b79f6e" stroke-width="10" stroke-linecap="round"/>
+  <!-- Klavikula -->
+  <path d="M300 128 Q420 150 520 118 Q600 100 690 112 L692 140 Q600 132 522 148 Q420 180 296 156 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Akromion -->
+  <path d="M215 150 Q250 118 310 126 L300 160 Q250 156 222 176 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Humerus: Kopf und Schaft -->
+  <path d="M215 300 L230 590 L296 590 L296 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <circle cx="262" cy="262" r="78" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Processus coracoideus -->
+  <path d="M430 200 Q400 206 372 222 Q360 232 370 240 Q392 236 432 224 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+  <!-- M. subscapularis mit Sehne zum Tuberculum minus -->
+  <path d="M580 250 L600 300 L520 520 L470 470 L380 330 L318 300 L316 268 L378 262 Z" fill="#e7a6a0" stroke="#b45309" stroke-width="2" opacity="0.92"/>
+  <path d="M378 268 L318 272 L318 298 L382 322 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+
+  <!-- Conjoint-Sehne (kurzer Bizepskopf und M. coracobrachialis) -->
+  <path d="M364 236 L380 236 L390 575 L366 575 Z" fill="#e7a6a0" stroke="#b45309" stroke-width="2"/>
+
+  <!-- N. musculocutaneus: von medial zur Conjoint-Sehne, die er kreuzt -->
+  <path d="M590 300 Q480 330 386 372" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+  <!-- N. axillaris: unter dem Subscapularis nach außen um den Humerushals -->
+  <path d="M590 420 Q480 470 400 400 Q340 375 262 378" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+  <path d="M262 378 Q232 376 204 366" fill="none" stroke="#eab308" stroke-width="7" stroke-dasharray="10 8" stroke-linecap="round"/>
+
+  <!-- M. deltoideus, durchsichtig, außen -->
+  <path d="M212 146 Q160 220 168 330 Q178 450 236 540 L260 520 Q246 420 250 330 Q262 230 318 168 Q290 140 212 146 Z" fill="#e7a6a0" stroke="#b45309" stroke-width="2" opacity="0.45"/>
+  <!-- M. pectoralis major, durchsichtig, unten innen -->
+  <path d="M700 300 L700 560 L298 490 L298 452 Z" fill="#e7a6a0" stroke="#b45309" stroke-width="2" opacity="0.22"/>
+  <!-- V. cephalica in der deltopektoralen Rinne -->
+  <path d="M352 158 Q336 260 318 360 Q300 450 288 530" fill="none" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Legende -->
+  <rect x="30" y="612" width="18" height="18" fill="#e7a6a0" stroke="#b45309"/>
+  <text x="56" y="628" font-size="18" fill="#1f2937">Muskel (Deltamuskel und Brustmuskel durchsichtig)</text>
+  <line x1="30" y1="660" x2="70" y2="660" stroke="#eab308" stroke-width="7"/>
+  <text x="80" y="666" font-size="18" fill="#1f2937">Nerv</text>
+  <line x1="150" y1="660" x2="190" y2="660" stroke="#2563eb" stroke-width="7"/>
+  <text x="200" y="666" font-size="18" fill="#1f2937">Vene</text>
+  <line x1="270" y1="660" x2="310" y2="660" stroke="#eab308" stroke-width="7" stroke-dasharray="10 8"/>
+  <text x="320" y="666" font-size="18" fill="#1f2937">Nerv läuft nach hinten</text>
+</svg>

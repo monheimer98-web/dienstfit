@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Rechter proximaler Femur von vorn, Schema ohne Beschriftung: Hüftkopf, Schenkelhals, Gelenkkapsel, Trochanter major und minor, subtrochantäre Region</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechte Hüfte von vorn (Schema)</text>
+<text x="40" y="760" font-size="18" fill="#334155">außen (lateral)</text>
+<text x="760" y="760" font-size="18" fill="#334155" text-anchor="end">innen (medial)</text>
+
+<!-- Pfanne angedeutet -->
+<path d="M470 92 C 520 70 610 72 660 110 C 690 135 700 175 690 215" fill="none" stroke="#b79f6e" stroke-width="10" stroke-linecap="round"/>
+
+<!-- Femur -->
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Bruchkante unten (Schaft geht weiter) -->
+<path d="M 320 740 L 340 728 L 362 744 L 386 728 L 410 740" fill="none" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Gelenkkapsel (gestrichelt) -->
+<path d="M 388 192 C 430 120 500 88 565 96 C 640 104 650 190 625 240 C 600 280 520 290 452 330" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="12 9"/>
+
+<!-- Höhe Unterrand Trochanter minor -->
+<line x1="300" y1="390" x2="500" y2="390" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+</svg>

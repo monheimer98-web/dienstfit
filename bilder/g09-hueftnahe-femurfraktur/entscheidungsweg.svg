@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei hüftnaher Femurfraktur: Lage intra- oder extrakapsulär, dann Verschiebung und Alter beim Schenkelhals, Stabilität bei der pertrochantären Fraktur, mit dem jeweils typischen Implantat</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<text x="400" y="34" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Welches Implantat? Grober Weg (die Entscheidung trifft der Oberarzt)</text>
+<rect x="250" y="60" width="300" height="70" rx="10" fill="#f3f4f6" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="89" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Hüftnahe Femurfraktur</text>
+<text x="400.0" y="113" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Röntgen in 2 Ebenen</text>
+<line x1="330" y1="130" x2="200" y2="180" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="470" y1="130" x2="600" y2="180" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="40" y="180" width="320" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="200.0" y="209" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Schenkelhals (31B)</text>
+<text x="200.0" y="233" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">in der Kapsel</text>
+<rect x="440" y="180" width="320" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="600.0" y="209" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Trochanterregion (31A)</text>
+<text x="600.0" y="233" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">außerhalb der Kapsel</text>
+<line x1="100" y1="250" x2="100" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="110" y="285" font-size="18" font-weight="700" fill="#0f766e" text-anchor="start">nicht verschoben</text>
+<line x1="330" y1="250" x2="330" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="340" y="285" font-size="18" font-weight="700" fill="#0f766e" text-anchor="start">verschoben</text>
+<rect x="10" y="300" width="195" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="107.5" y="330" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Garden I/II</text>
+<text x="107.5" y="354" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Osteosynthese,</text>
+<text x="107.5" y="378" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">z. B. Schrauben,</text>
+<text x="107.5" y="402" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">oder Prothese</text>
+<rect x="215" y="300" width="170" height="120" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2.5"/>
+<text x="300.0" y="330" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Garden III/IV</text>
+<text x="300.0" y="354" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">jung, aktiv:</text>
+<text x="300.0" y="378" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Kopf erhalten,</text>
+<text x="300.0" y="402" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">dringlich</text>
+<rect x="215" y="440" width="170" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="300.0" y="470" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Garden III/IV</text>
+<text x="300.0" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">alt:</text>
+<text x="300.0" y="518" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Prothese,</text>
+<text x="300.0" y="542" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">zementiert</text>
+<line x1="300" y1="420" x2="300" y2="440" stroke="#334155" stroke-width="2.5"/>
+<line x1="520" y1="250" x2="520" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="680" y1="250" x2="680" y2="300" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="430" y="300" width="180" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="520.0" y="330" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">31A1 stabil</text>
+<text x="520.0" y="354" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Gleitschraube</text>
+<text x="520.0" y="378" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">oder kurzer</text>
+<text x="520.0" y="402" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Nagel</text>
+<rect x="620" y="300" width="160" height="120" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2.5"/>
+<text x="700.0" y="342" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">31A2/A3</text>
+<text x="700.0" y="366" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">instabil:</text>
+<text x="700.0" y="390" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Nagel, A3 lang</text>
+<rect x="430" y="440" width="350" height="120" rx="10" fill="#f3f4f6" stroke="#334155" stroke-width="2.5"/>
+<text x="605.0" y="482" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Prothese nur im Einzelfall</text>
+<text x="605.0" y="506" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">z. B. bei vorbestehender</text>
+<text x="605.0" y="530" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">zerstörter Hüfte (Arthrose)</text>
+<rect x="40" y="600" width="720" height="130" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400.0" y="635" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Gilt für alle Wege</text>
+<text x="400.0" y="659" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">OP früh, möglichst in 24 h ab Aufnahme</text>
+<text x="400.0" y="683" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">volle Belastung nach Schmerz (Ausnahme: junger Schenkelhals)</text>
+<text x="400.0" y="707" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">konservativ oder palliativ nur als gemeinsame Teamentscheidung</text>
+</svg>

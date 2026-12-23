@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Lagerung des Säuglings in Seitenlage in der Lagerungsschale, Blick von oben auf die rechte Seite, Schallkopf auf dem Trochanter major parallel zur Körperlängsachse</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="400.0" y="32.0" font-size="20" text-anchor="middle" font-weight="700" fill="#1f2937">Rechte Hüfte: Kind liegt auf der linken Seite, Blick von oben</text>
+<rect x="60" y="150" width="700" height="290" rx="120" fill="#e5e7eb" stroke="#475569" stroke-width="3"/>
+<text x="410.0" y="470.0" font-size="18" text-anchor="middle" font-weight="400" fill="#1f2937">Lagerungsschale: hält das Kind in Seitenlage</text>
+<text x="300.0" y="180.0" font-size="18" text-anchor="middle" font-weight="400" fill="#1f2937">Bauch</text>
+<text x="300.0" y="430.0" font-size="18" text-anchor="middle" font-weight="400" fill="#1f2937">Rücken</text>
+<g transform="matrix(1 0 0 -1 0 580)">
+<circle cx="165" cy="290" r="62" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+<ellipse cx="335" cy="290" rx="125" ry="85" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+<path d="M430 235 Q500 235 560 275 L612 318 Q630 345 600 362 L548 352 Q470 345 430 345 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+<path d="M596 322 Q650 320 700 330 Q722 340 712 362 Q660 368 600 362 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+<rect x="440" y="262" width="84" height="28" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<circle cx="482" cy="276" r="5" fill="#1f2937"/>
+</g>
+<line x1="200.0" y1="120.0" x2="640.0" y2="120.0" stroke="#0f766e" stroke-width="3"/>
+<path d="M640 120 L626 112 L626 128 Z" fill="#0f766e"/>
+<path d="M200 120 L214 112 L214 128 Z" fill="#0f766e"/>
+<text x="420.0" y="105.0" font-size="18" text-anchor="middle" font-weight="700" fill="#0f766e">Körperlängsachse: Schallkopf parallel dazu</text>
+<line x1="500.0" y1="318.0" x2="525.0" y2="366.0" stroke="#334155" stroke-width="2"/>
+<text x="470.0" y="386.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">Schallkopf senkrecht</text>
+<text x="470.0" y="408.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">auf dem Trochanter major</text>
+<text x="40.0" y="510.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">1. Kind in Seitenlage, Bein in Spontanhaltung, leicht innenrotiert.</text>
+<text x="40.0" y="536.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">2. Schallkopf senkrecht auf den Trochanter, Unterrand des Os ilium suchen.</text>
+<text x="40.0" y="562.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">3. Von dorsal nach ventral nachdrehen, bis das Os ilium gerade verläuft.</text>
+<text x="40.0" y="588.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">Schema, nicht maßstäblich. Der Punkt zeigt das Kabel, das senkrecht nach oben geht.</text>
+</svg>

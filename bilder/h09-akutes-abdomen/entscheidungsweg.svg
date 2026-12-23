@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg akuter Bauchschmerz in der Notaufnahme: instabil oder stabil, gefährliches Muster ja oder nein</title>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+
+<rect x="150" y="16" width="500" height="58" rx="10" fill="#0f766e"/>
+<text x="400" y="53" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Akuter Bauchschmerz in der Notaufnahme</text>
+<line x1="400" y1="74" x2="400" y2="104" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<rect x="150" y="108" width="500" height="84" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="140" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">ABCDE und Vitalzeichen: Schock?</text>
+<text x="400" y="172" font-size="18" fill="#1f2937" text-anchor="middle">Blutdruck, Puls, Atemfrequenz, Bewusstsein</text>
+
+<line x1="250" y1="192" x2="200" y2="226" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="196" y="214" font-size="18" font-weight="700" fill="#c2410c" text-anchor="end">ja</text>
+<line x1="550" y1="192" x2="600" y2="226" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="606" y="214" font-size="18" font-weight="700" fill="#0f766e">nein</text>
+
+<rect x="20" y="230" width="370" height="200" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="36" y="260" font-size="20" font-weight="700" fill="#c2410c">Instabil: sofort Hilfe</text>
+  <text x="36" y="290">Chirurg und Hintergrund jetzt</text>
+  <text x="36" y="316">zwei großlumige Zugänge</text>
+  <text x="36" y="342">Volumen, Blut bestellen</text>
+  <text x="36" y="368">Ultraschall am Bett:</text>
+  <text x="36" y="394">Aorta, freie Flüssigkeit</text>
+  <text x="36" y="420">nicht unbegleitet ins CT</text>
+</g>
+
+<rect x="410" y="230" width="370" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="426" y="260" font-size="20" font-weight="700" fill="#0f766e">Stabil: zügig, der Reihe nach</text>
+  <text x="426" y="290">Schmerzmittel geben</text>
+  <text x="426" y="316">Labor mit Lipase und Laktat</text>
+  <text x="426" y="342">Urin, Schwangerschaftstest</text>
+  <text x="426" y="368">EKG bei Oberbauchschmerz</text>
+  <text x="426" y="394">ganz untersuchen, rektal,</text>
+  <text x="426" y="420">Bruchpforten</text>
+</g>
+
+<line x1="595" y1="430" x2="520" y2="472" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<line x1="205" y1="430" x2="280" y2="472" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<rect x="150" y="476" width="500" height="150" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="400" y="508" font-size="20" font-weight="700">Gefährliches Muster?</text>
+  <text x="400" y="538">Schmerz stärker als der Tastbefund</text>
+  <text x="400" y="564">Peritonitis, Sepsis, freie Luft</text>
+  <text x="400" y="590">älter, Flanken- oder Rückenschmerz,</text>
+  <text x="400" y="614">tiefer Blutdruck: Aneurysma?</text>
+</g>
+
+<line x1="250" y1="626" x2="200" y2="662" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="196" y="650" font-size="18" font-weight="700" fill="#c2410c" text-anchor="end">ja</text>
+<line x1="550" y1="626" x2="600" y2="662" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="606" y="650" font-size="18" font-weight="700" fill="#0f766e">nein</text>
+
+<rect x="20" y="666" width="370" height="218" rx="10" fill="#c2410c"/>
+<g font-size="18" fill="#ffffff">
+  <text x="36" y="696" font-size="20" font-weight="700">Hintergrund jetzt</text>
+  <text x="36" y="726">stabil: CT ohne Verzögerung;</text>
+  <text x="36" y="752">bei Verdacht auf Ischämie</text>
+  <text x="36" y="778">CT-Angiographie, auch bei</text>
+  <text x="36" y="804">schlechter Nierenfunktion</text>
+  <text x="36" y="830">Antibiotika bei Sepsis</text>
+  <text x="36" y="856">oder Peritonitis</text>
+</g>
+
+<rect x="410" y="666" width="370" height="218" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="426" y="696" font-size="20" font-weight="700" fill="#0f766e">Ultraschall zuerst</text>
+  <text x="426" y="726">CT, wenn es unklar bleibt</text>
+  <text x="426" y="752">Diagnose mit Allgemein-</text>
+  <text x="426" y="778">chirurgie oder Gastroenterologie</text>
+  <text x="426" y="804">besprechen: OP oder</text>
+  <text x="426" y="830">konservativ entscheidet</text>
+  <text x="426" y="856">die Fachabteilung</text>
+</g>
+</svg>

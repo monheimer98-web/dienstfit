@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+  <title>Rückruf aus dem Labor, 23:05 Uhr (erfunden)</title>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Rückruf aus dem Labor, 23:05 Uhr (erfunden)</text>
+  <text x="400" y="68" text-anchor="middle" font-size="18" fill="#1f2937">76 Jahre, Knie-TEP heute Morgen, Blut um 22:15 abgenommen</text>
+  <rect x="15" y="85" width="490" height="370" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <g font-size="18" font-weight="700" fill="#1f2937">
+    <text x="30" y="115">Wert</text><text x="190" y="115">Ergebnis</text><text x="345" y="115">Referenz</text>
+  </g>
+  <line x1="15" y1="125" x2="505" y2="125" stroke="#334155" stroke-width="1.5"/>
+  <text x="30" y="155" font-size="18" fill="#1f2937">Kalium</text>
+  <text x="190" y="155" font-size="18" font-weight="700" fill="#c2410c">7,6 mmol/l</text>
+  <text x="345" y="155" font-size="18" fill="#1f2937">3,5 bis 5,1</text>
+  <text x="30" y="195" font-size="18" fill="#1f2937">Calcium</text>
+  <text x="190" y="195" font-size="18" font-weight="700" fill="#c2410c">1,24 mmol/l</text>
+  <text x="345" y="195" font-size="18" fill="#1f2937">2,25 bis 2,62</text>
+  <text x="30" y="235" font-size="18" fill="#1f2937">Magnesium</text>
+  <text x="190" y="235" font-size="18" fill="#1f2937">0,38 mmol/l</text>
+  <text x="345" y="235" font-size="18" fill="#1f2937">0,66 bis 1,07</text>
+  <text x="30" y="275" font-size="18" fill="#1f2937">Natrium</text>
+  <text x="190" y="275" font-size="18" fill="#1f2937">139 mmol/l</text>
+  <text x="345" y="275" font-size="18" fill="#1f2937">136 bis 145</text>
+  <text x="30" y="315" font-size="18" fill="#1f2937">Kreatinin</text>
+  <text x="190" y="315" font-size="18" fill="#1f2937">0,8 mg/dl</text>
+  <text x="345" y="315" font-size="18" fill="#1f2937">0,5 bis 1,0</text>
+  <text x="30" y="355" font-size="18" fill="#1f2937">Thrombozyten</text>
+  <text x="190" y="355" font-size="18" font-weight="700" fill="#c2410c">52 /nl</text>
+  <text x="345" y="355" font-size="18" fill="#1f2937">150 bis 400</text>
+  <text x="30" y="395" font-size="18" fill="#1f2937">aPTT</text>
+  <text x="190" y="395" font-size="18" font-weight="700" fill="#c2410c">68 s</text>
+  <text x="345" y="395" font-size="18" fill="#1f2937">25 bis 37</text>
+  <text x="30" y="435" font-size="18" fill="#1f2937">Hämolyse</text>
+  <text x="190" y="435" font-size="18" fill="#1f2937">nicht erhöht</text>
+  <text x="345" y="435" font-size="18" fill="#1f2937"></text>
+  <rect x="520" y="85" width="265" height="370" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="535" y="115" font-size="18" font-weight="700" fill="#1f2937">Am Bett:</text>
+  <text x="535" y="143" font-size="18" fill="#1f2937">wach, klar,</text>
+  <text x="535" y="171" font-size="18" fill="#1f2937">beschwerdefrei,</text>
+  <text x="535" y="199" font-size="18" fill="#1f2937">kein Kribbeln,</text>
+  <text x="535" y="227" font-size="18" fill="#1f2937">keine Krämpfe,</text>
+  <text x="535" y="255" font-size="18" fill="#1f2937">keine Blutung.</text>
+  <text x="535" y="283" font-size="18" fill="#1f2937">EKG: Sinusrhythmus,</text>
+  <text x="535" y="311" font-size="18" fill="#1f2937">schmaler QRS,</text>
+  <text x="535" y="339" font-size="18" fill="#1f2937">keine hohen T-Wellen.</text>
+  <text x="535" y="367" font-size="18" fill="#1f2937">Vor der OP: Kalium 4,2,</text>
+  <text x="535" y="395" font-size="18" fill="#1f2937">Thrombozyten 188.</text>
+  <text x="400" y="490" text-anchor="middle" font-size="18" fill="#1f2937">Referenzbereiche sind Beispiele; es gelten die deines Labors.</text>
+  <text x="400" y="514" text-anchor="middle" font-size="18" fill="#1f2937">Kalium, Calcium und Magnesium stammen aus demselben Röhrchen.</text>
+</svg>

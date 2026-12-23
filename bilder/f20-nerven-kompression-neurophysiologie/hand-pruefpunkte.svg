@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Linke Hand als Schema, links auf die Handfläche gesehen (Daumen links), rechts auf den Handrücken gesehen (Daumen rechts). Ohne Namen an den Prüfstellen</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Gefühl an der Hand prüfen: welcher Nerv?</text>
+<text x="205" y="72" font-size="18" fill="#1f2937" text-anchor="middle">Handfläche (palmar)</text>
+<text x="595" y="72" font-size="18" fill="#1f2937" text-anchor="middle">Handrücken (dorsal)</text>
+<line x1="400" y1="60" x2="400" y2="500" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+<g id="palmar" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3">
+  <rect x="150" y="405" width="110" height="105" rx="10"/>
+  <rect x="127" y="120" width="36" height="155" rx="18"/>
+  <rect x="167" y="98" width="38" height="177" rx="19"/>
+  <rect x="209" y="112" width="36" height="163" rx="18"/>
+  <rect x="249" y="150" width="32" height="125" rx="16"/>
+  <rect x="-19" y="-80" width="38" height="130" rx="19" transform="translate(108,345) rotate(-30)"/>
+  <rect x="125" y="250" width="160" height="170" rx="30"/>
+  <path d="M128 378 C150 360 165 330 168 300" fill="none" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M150 300 C190 292 240 296 282 300" fill="none" stroke="#b79f6e" stroke-width="2"/>
+</g>
+<g id="dorsal" transform="translate(800,0) scale(-1,1)">
+  <g fill="#f6d7c3" stroke="#b79f6e" stroke-width="3">
+    <rect x="150" y="405" width="110" height="105" rx="10"/>
+    <rect x="127" y="120" width="36" height="155" rx="18"/>
+    <rect x="167" y="98" width="38" height="177" rx="19"/>
+    <rect x="209" y="112" width="36" height="163" rx="18"/>
+    <rect x="249" y="150" width="32" height="125" rx="16"/>
+    <rect x="-19" y="-80" width="38" height="130" rx="19" transform="translate(108,345) rotate(-30)"/>
+    <rect x="125" y="250" width="160" height="170" rx="30"/>
+  </g>
+  <g fill="#fdf2e9" stroke="#b79f6e" stroke-width="2">
+    <rect x="133" y="126" width="24" height="24" rx="8"/>
+    <rect x="173" y="104" width="26" height="26" rx="8"/>
+    <rect x="215" y="118" width="24" height="24" rx="8"/>
+    <rect x="254" y="156" width="22" height="22" rx="7"/>
+    <rect x="-12" y="-74" width="24" height="24" rx="8" transform="translate(108,345) rotate(-30)"/>
+  </g>
+  <g fill="none" stroke="#b79f6e" stroke-width="2">
+    <path d="M145 255 L150 330"/>
+    <path d="M186 255 L190 335"/>
+    <path d="M227 255 L230 335"/>
+    <path d="M265 275 L268 335"/>
+  </g>
+</g>
+<text x="40" y="232" font-size="18" fill="#1f2937">Daumen</text>
+<text x="760" y="232" font-size="18" fill="#1f2937" text-anchor="end">Daumen</text>
+<text x="292" y="205" font-size="18" fill="#1f2937">Kleinfinger</text>
+<text x="400" y="545" font-size="18" fill="#1f2937" text-anchor="middle">Linke Hand. Links Handfläche, Daumen links.</text>
+<text x="400" y="575" font-size="18" fill="#1f2937" text-anchor="middle">Rechts Handrücken (Nägel sichtbar), Daumen rechts.</text>
+<g fill="#0f766e" stroke="#ffffff" stroke-width="2">
+  <circle cx="145" cy="142" r="9"/>
+  <circle cx="265" cy="170" r="9"/>
+  <circle cx="660" cy="325" r="9"/>
+  <circle cx="528" cy="360" r="9"/>
+</g>
+</svg>

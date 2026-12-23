@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Kinderorthopädie in der Sprechstunde: sofort, heute, geplant zum Zentrum, beruhigen und kontrollieren</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="32" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Kind in der Sprechstunde: wie dringend?</text>
+
+<rect x="20" y="52" width="760" height="140" rx="12" fill="#fff1e6" stroke="#c2410c" stroke-width="3"/>
+<text x="40" y="82" font-size="20" font-weight="700" fill="#c2410c">Sofort: Hintergrund anrufen</text>
+<text x="40" y="110" font-size="18" fill="#1f2937">Hinken mit Fieber oder krankem Kind. Verdacht auf Epiphyseolyse:</text>
+<text x="40" y="134" font-size="18" fill="#1f2937">nicht mehr belasten lassen. Kind im Gips mit starkem Schmerz,</text>
+<text x="40" y="158" font-size="18" fill="#1f2937">blassen oder blauen Zehen: Gips bis auf die Haut öffnen.</text>
+<text x="40" y="182" font-size="18" fill="#1f2937">Hergang passt nicht zur Verletzung (Kinderschutz).</text>
+
+<rect x="20" y="206" width="760" height="116" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="3"/>
+<text x="40" y="236" font-size="20" font-weight="700" fill="#a16207">Heute mit dem Oberarzt besprechen</text>
+<text x="40" y="264" font-size="18" fill="#1f2937">Nachtschmerz, Schmerz in Ruhe, Schwellung ohne Unfall, Kind wirkt</text>
+<text x="40" y="288" font-size="18" fill="#1f2937">krank, Gewichtsverlust. Neu aufgefallene Schwäche, Gefühlsstörung</text>
+<text x="40" y="312" font-size="18" fill="#1f2937">oder auffällige Reflexe bei der neurologischen Untersuchung.</text>
+
+<rect x="20" y="336" width="760" height="140" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+<text x="40" y="366" font-size="20" font-weight="700" fill="#0369a1">Geplant ins kinderorthopädische Zentrum</text>
+<text x="40" y="394" font-size="18" fill="#1f2937">Klumpfuß oder steifer Plattfuß beim Säugling: in den ersten Wochen.</text>
+<text x="40" y="418" font-size="18" fill="#1f2937">Morbus Perthes. Steifer oder schmerzhafter Plattfuß. Achse oder</text>
+<text x="40" y="442" font-size="18" fill="#1f2937">Drehung einseitig, zunehmend oder außerhalb der Norm für das Alter.</text>
+<text x="40" y="466" font-size="18" fill="#1f2937">Beinlängendifferenz, die zunimmt oder 2 cm erreicht.</text>
+
+<rect x="20" y="490" width="760" height="140" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="40" y="520" font-size="20" font-weight="700" fill="#0f766e">Beruhigen, erklären, Kontrolle vereinbaren</text>
+<text x="40" y="548" font-size="18" fill="#1f2937">Beidseits gleiches O-Bein unter 2 Jahren, X-Bein im Kindergartenalter.</text>
+<text x="40" y="572" font-size="18" fill="#1f2937">Flexibler, schmerzfreier Knick-Senkfuß. Einwärtsgang mit Werten</text>
+<text x="40" y="596" font-size="18" fill="#1f2937">im Normbereich für das Alter. Flexibler Sichelfuß.</text>
+<text x="40" y="620" font-size="18" fill="#1f2937">Eltern sagen, wann sie früher wiederkommen sollen.</text>
+</svg>

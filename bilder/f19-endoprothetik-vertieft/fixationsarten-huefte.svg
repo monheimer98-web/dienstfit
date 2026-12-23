@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+  <title>Drei Verankerungsarten der Hüft-TEP im Vergleich: zementfrei, Hybrid, zementiert, mit Anteilen und Alter aus dem Endoprothesenregister 2025 (Schema)</title>
+  <defs>
+    <!-- Becken und Femur, gemeinsam für alle drei Felder -->
+    <g id="knochen">
+      <path d="M 15 90 L 245 90 L 245 175 C 230 215 215 235 205 250 L 95 250 C 70 225 30 205 15 190 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M 70 262 C 52 300 70 340 88 372 L 100 650 L 182 650 L 190 390 C 196 360 214 336 226 318 C 210 300 196 286 182 262 L 168 248 L 122 260 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <!-- Schaft -->
+    <path id="schaft" d="M 150 205 L 160 214 L 152 290 L 160 300 L 150 560 L 136 560 L 116 300 L 126 282 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Zementmantel um den Schaft, mit Stopper -->
+    <g id="zementschaft">
+      <path d="M 162 270 L 172 300 L 162 598 L 124 598 L 104 300 L 118 272 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="120" y="600" width="46" height="14" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    </g>
+    <!-- Metallschale press-fit mit Inlay -->
+    <g id="metallpfanne">
+      <path d="M 92 200 A 58 58 0 0 1 208 200 L 196 200 A 46 46 0 0 0 104 200 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M 104 200 A 46 46 0 0 1 196 200 L 186 200 A 36 36 0 0 0 114 200 Z" fill="#dbeafe" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <!-- Zementierte PE-Pfanne -->
+    <g id="zementpfanne">
+      <path d="M 86 200 A 64 64 0 0 1 214 200 L 200 200 A 50 50 0 0 0 100 200 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M 100 200 A 50 50 0 0 1 200 200 L 186 200 A 36 36 0 0 0 114 200 Z" fill="#dbeafe" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <circle id="kopf" cx="150" cy="200" r="34" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+  </defs>
+  <rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+
+  <!-- Feld 1: zementfrei -->
+  <g transform="translate(0,0)">
+    <text x="130" y="50" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Zementfrei</text>
+    <use xlink:href="#knochen"/>
+    <use xlink:href="#schaft"/>
+    <use xlink:href="#metallpfanne"/>
+    <use xlink:href="#kopf"/>
+    <g font-size="18" fill="#1f2937" text-anchor="middle">
+      <text x="130" y="700">Pfanne press-fit</text>
+      <text x="130" y="726">Schaft eingeschlagen</text>
+      <text x="130" y="766" fill="#0f766e" font-weight="bold">Anteil 2025: 78,1 %</text>
+      <text x="130" y="792">Alter: 66 Jahre</text>
+    </g>
+  </g>
+
+  <!-- Feld 2: Hybrid -->
+  <g transform="translate(270,0)">
+    <text x="130" y="50" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Hybrid</text>
+    <use xlink:href="#knochen"/>
+    <use xlink:href="#zementschaft"/>
+    <use xlink:href="#schaft"/>
+    <use xlink:href="#metallpfanne"/>
+    <use xlink:href="#kopf"/>
+    <g font-size="18" fill="#1f2937" text-anchor="middle">
+      <text x="130" y="700">Pfanne press-fit</text>
+      <text x="130" y="726">Schaft im Zement</text>
+      <text x="130" y="766" fill="#0f766e" font-weight="bold">Anteil 2025: 19,0 %</text>
+      <text x="130" y="792">Alter: 79 Jahre</text>
+    </g>
+  </g>
+
+  <!-- Feld 3: zementiert -->
+  <g transform="translate(540,0)">
+    <text x="130" y="50" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Zementiert</text>
+    <use xlink:href="#knochen"/>
+    <use xlink:href="#zementschaft"/>
+    <use xlink:href="#schaft"/>
+    <use xlink:href="#zementpfanne"/>
+    <use xlink:href="#kopf"/>
+    <g font-size="18" fill="#1f2937" text-anchor="middle">
+      <text x="130" y="700">Pfanne im Zement</text>
+      <text x="130" y="726">Schaft im Zement</text>
+      <text x="130" y="766" fill="#0f766e" font-weight="bold">Anteil 2025: 2,3 %</text>
+      <text x="130" y="792">Alter: 82 Jahre</text>
+    </g>
+  </g>
+
+  <path d="M 265 80 L 265 800 M 535 80 L 535 800" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="20" y="842" font-size="18" fill="#1f2937">Schema. Blau: Polyethylen. Zahlen: elektive Hüft-TEP, EPRD 2025.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Rechte Hand von der Rückseite (Handrücken), Schema: sechs Strecksehnenfächer unter dem Retinaculum extensorum, Lister-Höcker und Tabatière, für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Strecksehnenfächer am Handgelenk (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">rechte Hand, Handrücken: Daumen links (radial), Kleinfinger rechts (ulnar)</text>
+<path d="M 300 760 L 300 560 Q 300 520 290 500 L 520 500 Q 512 530 512 560 L 512 760 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<path d="M 290 500 Q 270 420 278 300 L 532 300 Q 540 420 520 500 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<path d="M 282 310 L 282 136 Q 309 102 336 136 L 336 310 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<path d="M 340 310 L 340 112 Q 367 78 394 112 L 394 310 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<path d="M 400 310 L 400 126 Q 427 92 454 126 L 454 310 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<path d="M 460 310 L 460 176 Q 485 142 510 176 L 510 310 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<path d="M 292 470 Q 250 440 200 380 L 150 318 Q 136 290 162 280 Q 186 272 200 296 L 248 352 Q 270 372 286 380 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<line x1="309" y1="492" x2="309" y2="318" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+<line x1="367" y1="492" x2="367" y2="318" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+<line x1="427" y1="492" x2="427" y2="318" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+<line x1="485" y1="492" x2="485" y2="318" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+<line x1="292" y1="478" x2="196" y2="352" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+<path d="M 306 600 L 304 540 Q 300 500 284 470 L 226 392" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 306 600 L 304 540 Q 300 500 284 470 L 226 392" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 316 600 L 314 540 Q 310 505 292 478" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 316 600 L 314 540 Q 310 505 292 478" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 346 600 L 344 540 L 318 480" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 346 600 L 344 540 L 318 480" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 358 600 L 356 540 L 366 480" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 358 600 L 356 540 L 366 480" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 386 600 L 384 548 Q 380 520 352 506 Q 290 470 220 372 L 172 300" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 386 600 L 384 548 Q 380 520 352 506 Q 290 470 220 372 L 172 300" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 428 600 L 428 540 L 310 330 L 309 160" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 428 600 L 428 540 L 310 330 L 309 160" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 434 600 L 434 540 L 367 330 L 367 140" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 434 600 L 434 540 L 367 330 L 367 140" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 440 600 L 440 540 L 427 330 L 427 150" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 440 600 L 440 540 L 427 330 L 427 150" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 446 600 L 446 540 L 485 330 L 485 190" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 446 600 L 446 540 L 485 330 L 485 190" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 422 600 L 422 540 L 300 340" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 422 600 L 422 540 L 300 340" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 474 600 L 474 540 L 492 330 L 492 196" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 474 600 L 474 540 L 492 330 L 492 196" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 502 600 L 502 540 L 498 484" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+<path d="M 502 600 L 502 540 L 498 484" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="296" y="530" width="220" height="44" rx="6" fill="#0f766e" fill-opacity="0.16" stroke="#0f766e" stroke-width="2"/>
+<line x1="330" y1="531" x2="330" y2="573" stroke="#0f766e" stroke-width="2"/>
+<line x1="372" y1="531" x2="372" y2="573" stroke="#0f766e" stroke-width="2"/>
+<line x1="404" y1="531" x2="404" y2="573" stroke="#0f766e" stroke-width="2"/>
+<line x1="460" y1="531" x2="460" y2="573" stroke="#0f766e" stroke-width="2"/>
+<line x1="489" y1="531" x2="489" y2="573" stroke="#0f766e" stroke-width="2"/>
+<ellipse cx="372" cy="592" rx="10" ry="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="302" cy="472" rx="11" ry="7" fill="#e9c3ab" stroke="#c9a58c" stroke-width="1.5" transform="rotate(-55 302 472)"/>
+<text x="150" y="260" font-size="18" fill="#334155" text-anchor="middle">Daumen</text>
+<text x="560" y="552" font-size="18" fill="#0f766e" text-anchor="start">Retinaculum</text>
+<text x="560" y="576" font-size="18" fill="#0f766e" text-anchor="start">extensorum</text>
+<line x1="556" y1="558" x2="518" y2="552" stroke="#0f766e" stroke-width="2"/>
+<text x="220" y="650" font-size="18" fill="#334155" text-anchor="middle">radial</text>
+<text x="600" y="650" font-size="18" fill="#334155" text-anchor="middle">ulnar</text>
+<text x="400" y="740" font-size="18" fill="#334155" text-anchor="middle">Unterarm</text>
+<text x="640" y="140" font-size="18" fill="#334155" text-anchor="middle">Kleinfinger</text>
+<line x1="590" y1="146" x2="514" y2="196" stroke="#334155" stroke-width="1.5"/>
+</svg>

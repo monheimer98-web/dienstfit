@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Rechtes Knie von vorn, Schema: Oberschenkel, Kniescheibe, Quadrizepssehne, Patellasehne, Tuberositas tibiae, Wadenbeinköpfchen außen, innen der schräge Muskel des Vastus medialis und das mediale patellofemorale Band. Ohne Beschriftung der Strukturen, für das Bildquiz.</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechtes Knie von vorn, Schema</text>
+<text x="40" y="80" font-size="20" fill="#334155">lateral (außen)</text>
+<text x="760" y="80" font-size="20" fill="#334155" text-anchor="end">medial (innen)</text>
+<!-- Femur -->
+<path d="M330,100 L470,100 L475,300 C520,320 542,360 534,400 Q528,430 497,432 L420,430 Q400,420 380,430 L303,432 Q272,430 266,400 C258,360 280,320 325,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Vastus lateralis -->
+<path d="M214,100 C238,180 292,236 352,262 L362,242 C318,214 278,160 266,100 Z" fill="#e7a6a0" stroke="#b9766f" stroke-width="2"/>
+<!-- Vastus medialis obliquus -->
+<path d="M604,110 C594,200 542,252 454,280 L446,256 C506,232 550,186 558,110 Z" fill="#e7a6a0" stroke="#b9766f" stroke-width="2"/>
+<!-- Fibula (lateral = links) -->
+<path d="M252,472 Q268,458 288,470 Q298,490 287,512 L283,740 L262,740 L262,512 Q246,492 252,472 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tibia -->
+<path d="M285,446 L515,446 Q532,450 527,472 L502,520 Q472,546 466,582 L460,740 L345,740 L340,582 Q334,546 304,520 L279,472 Q274,450 285,446 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tuberositas tibiae -->
+<ellipse cx="400" cy="532" rx="30" ry="16" fill="#eadcba" stroke="#b79f6e" stroke-width="3"/>
+<!-- Quadrizepssehne -->
+<path d="M368,92 L432,92 L438,262 L362,262 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Laterales Retinaculum -->
+<path d="M348,292 L344,352 L276,388 L270,350 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- MPFL -->
+<path d="M452,288 L458,340 L522,386 L528,356 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Patella -->
+<ellipse cx="400" cy="320" rx="58" ry="72" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<!-- Patellasehne -->
+<path d="M378,386 L422,386 L418,522 L382,522 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Gelenkspalt angedeutet -->
+<line x1="300" y1="439" x2="372" y2="439" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="428" y1="439" x2="512" y2="439" stroke="#334155" stroke-width="2" stroke-dasharray="6 6"/>
+</svg>

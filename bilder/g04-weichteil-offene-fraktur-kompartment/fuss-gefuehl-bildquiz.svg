@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Rechter Fuß als Schema, links von oben (Großzehe links, Außenrand rechts), rechts von unten auf die Sohle gesehen (Großzehe rechts). Getönte Hautgebiete für die Prüfung des Gefühls, ohne Beschriftung der Gebiete</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Gefühl am Fuß prüfen: welcher Nerv?</text>
+<text x="200" y="76" font-size="18" fill="#1f2937" text-anchor="middle">rechter Fuß von oben</text>
+<text x="600" y="76" font-size="18" fill="#1f2937" text-anchor="middle">rechter Fuß von unten</text>
+<path d="M200 560 C150 560 138 520 140 470 C142 380 122 300 116 230 C112 200 130 188 160 186 L270 196 C292 200 296 220 290 250 C280 330 270 420 258 490 C250 540 236 560 200 560 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="138" cy="150" rx="24" ry="40" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="186" cy="146" rx="15" ry="28" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="216" cy="152" rx="13" ry="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="242" cy="162" rx="12" ry="21" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="266" cy="176" rx="11" ry="18" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M142 250 C150 230 240 232 262 250 C258 330 250 400 240 450 C210 470 170 470 150 450 C146 380 140 300 142 250 Z" fill="#fde68a" opacity="0.8"/>
+<path d="M156 182 L174 180 L182 204 L170 230 L154 220 Z" fill="#f59e0b" opacity="0.85"/>
+<path d="M286 236 C284 300 276 380 262 480 C256 520 248 540 238 552 L232 540 C246 500 256 420 262 330 C266 290 270 260 272 240 Z" fill="#fca5a5" opacity="0.9"/>
+<path d="M600 560 C650 560 662 520 660 470 C658 380 678 300 684 230 C688 200 670 188 640 186 L530 196 C508 200 504 220 510 250 C520 330 530 420 542 490 C550 540 564 560 600 560 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="662" cy="150" rx="24" ry="40" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="614" cy="146" rx="15" ry="28" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="584" cy="152" rx="13" ry="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="558" cy="162" rx="12" ry="21" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/><ellipse cx="534" cy="176" rx="11" ry="18" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M548 240 C580 228 640 228 668 246 C664 330 650 420 640 470 C620 520 580 520 560 480 C552 400 546 320 548 240 Z" fill="#bfdbfe" opacity="0.85"/>
+<text x="136" y="112" font-size="18" fill="#334155" text-anchor="middle">Großzehe</text>
+<text x="664" y="112" font-size="18" fill="#334155" text-anchor="middle">Großzehe</text>
+<text x="200" y="594" font-size="18" fill="#334155" text-anchor="middle">Ferse</text>
+<text x="600" y="594" font-size="18" fill="#334155" text-anchor="middle">Ferse</text>
+<text x="60" y="330" font-size="18" fill="#334155" text-anchor="middle">medial</text>
+<text x="340" y="330" font-size="18" fill="#334155" text-anchor="middle">lateral</text>
+<text x="460" y="330" font-size="18" fill="#334155" text-anchor="middle">lateral</text>
+<text x="740" y="330" font-size="18" fill="#334155" text-anchor="middle">medial</text>
+<text x="400" y="626" font-size="18" fill="#1f2937" text-anchor="middle">Im Seitenvergleich prüfen und mit Uhrzeit notieren</text>
+</svg>

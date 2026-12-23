@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Stufen der Heilbehandlung in der gesetzlichen Unfallversicherung: allgemeine und besondere Heilbehandlung, stationär DAV, VAV, SAV (Schema)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="36" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Heilbehandlung nach Arbeitsunfall: die Stufen</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">oben die schwersten Verletzungen, unten die meisten Fälle</text>
+
+<!-- SAV -->
+<polygon points="300,90 500,90 540,180 260,180" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="124" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">SAV</text>
+<text x="400" y="150" font-size="18" fill="#1f2937" text-anchor="middle">Ziffern mit (S)</text>
+<text x="400" y="172" font-size="18" fill="#1f2937" text-anchor="middle">schwerste Verletzungen</text>
+<!-- VAV -->
+<polygon points="260,190 540,190 580,280 220,280" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="222" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">VAV</text>
+<text x="400" y="248" font-size="18" fill="#1f2937" text-anchor="middle">Verletzungsartenverfahren:</text>
+<text x="400" y="270" font-size="18" fill="#1f2937" text-anchor="middle">Ziffern mit (V)</text>
+<!-- DAV stationär -->
+<polygon points="220,290 580,290 620,380 180,380" fill="#e0f2fe" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="322" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Stationäres D-Arzt-Verfahren (DAV)</text>
+<text x="400" y="348" font-size="18" fill="#1f2937" text-anchor="middle">stationär nötig, aber keine Ziffer</text>
+<text x="400" y="370" font-size="18" fill="#1f2937" text-anchor="middle">aus dem Verzeichnis</text>
+<!-- besondere HB -->
+<polygon points="180,390 620,390 660,480 140,480" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="422" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle">Besondere Heilbehandlung, ambulant</text>
+<text x="400" y="448" font-size="18" fill="#1f2937" text-anchor="middle">Art oder Schwere verlangen den Unfallchirurgen:</text>
+<text x="400" y="470" font-size="18" fill="#1f2937" text-anchor="middle">der D-Arzt behandelt selbst</text>
+<!-- allgemeine HB -->
+<polygon points="140,490 660,490 700,590 100,590" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="522" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Allgemeine Heilbehandlung (etwa 80 %)</text>
+<text x="400" y="548" font-size="18" fill="#1f2937" text-anchor="middle">beim Arzt, den der Patient benennt (oft Hausarzt);</text>
+<text x="400" y="572" font-size="18" fill="#1f2937" text-anchor="middle">der D-Arzt überwacht mit Nachschauterminen</text>
+
+<rect x="60" y="612" width="680" height="72" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="642" font-size="18" fill="#1f2937" text-anchor="middle">Zweifel, ob eine Ziffer zutrifft: im VAV- oder SAV-Haus vorstellen.</text>
+<text x="400" y="668" font-size="18" fill="#1f2937" text-anchor="middle">Passen VAV und SAV zugleich: immer SAV.</text>
+</svg>

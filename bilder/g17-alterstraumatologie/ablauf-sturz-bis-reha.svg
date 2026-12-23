@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 766" font-family="system-ui, sans-serif">
+<title>Ablauf vom Sturz bis zur Reha beim alten verletzten Menschen in fünf Stationen: Notaufnahme, Diagnose, Entscheiden, Station, Entlassung</title>
+<rect x="0" y="0" width="800" height="766" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Vom Sturz bis zur Reha (Schema)</text>
+<rect x="90" y="56" width="700" height="148" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+<circle cx="46" cy="130.0" r="26" fill="#0f766e"/>
+<text x="46" y="138.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="108" y="86" font-size="20" font-weight="700" fill="#0f766e">Notaufnahme</text>
+<text x="108" y="114" font-size="18" fill="#1f2937">Schmerz sofort behandeln, im Alter ohne NSAR</text>
+<text x="108" y="140" font-size="18" fill="#1f2937">Vertrauensperson zulassen, Vollmachten erfragen</text>
+<text x="108" y="166" font-size="18" fill="#1f2937">Gerinnungshemmer: was, wie viel, wann zuletzt</text>
+<text x="108" y="192" font-size="18" fill="#1f2937">Ab 70: geriatrisches Screening (zum Beispiel ISAR)</text>
+<line x1="46" y1="156.0" x2="46" y2="242.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="90" y="222" width="700" height="96" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+<circle cx="46" cy="270.0" r="26" fill="#0f766e"/>
+<text x="46" y="278.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="108" y="252" font-size="20" font-weight="700" fill="#0f766e">Diagnose</text>
+<text x="108" y="280" font-size="18" fill="#1f2937">Röntgen; Becken mit vorderem Bruch: CT</text>
+<text x="108" y="306" font-size="18" fill="#1f2937">Warum gestürzt? Kopf, lange Liegezeit, Medikamente</text>
+<line x1="46" y1="296.0" x2="46" y2="369.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="90" y="336" width="700" height="122" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+<circle cx="46" cy="397.0" r="26" fill="#0f766e"/>
+<text x="46" y="405.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="108" y="366" font-size="20" font-weight="700" fill="#0f766e">Entscheiden</text>
+<text x="108" y="394" font-size="18" fill="#1f2937">Ziele mit Patient und Angehörigen klären</text>
+<text x="108" y="420" font-size="18" fill="#1f2937">Hüfte: OP binnen 24 h planen (G-BA-Richtlinie)</text>
+<text x="108" y="446" font-size="18" fill="#1f2937">Becken I und II: zuerst konservativ mobilisieren</text>
+<line x1="46" y1="423.0" x2="46" y2="509.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="90" y="476" width="700" height="122" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+<circle cx="46" cy="537.0" r="26" fill="#0f766e"/>
+<text x="46" y="545.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="108" y="506" font-size="20" font-weight="700" fill="#0f766e">Station</text>
+<text x="108" y="534" font-size="18" fill="#1f2937">Orthogeriatrie bei positivem Screening, Delir prüfen</text>
+<text x="108" y="560" font-size="18" fill="#1f2937">Mobilisation spätestens am Tag nach der OP</text>
+<text x="108" y="586" font-size="18" fill="#1f2937">Belastung nach Schmerz: Teilbelastung klappt meist nicht</text>
+<line x1="46" y1="563.0" x2="46" y2="649.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="90" y="616" width="700" height="122" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+<circle cx="46" cy="677.0" r="26" fill="#0f766e"/>
+<text x="46" y="685.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="108" y="646" font-size="20" font-weight="700" fill="#0f766e">Entlassung</text>
+<text x="108" y="674" font-size="18" fill="#1f2937">Reha oder geriatrische Komplexbehandlung</text>
+<text x="108" y="700" font-size="18" fill="#1f2937">(Kurzzeitpflege ist keine Reha)</text>
+<text x="108" y="726" font-size="18" fill="#1f2937">Sturzprophylaxe, Osteoporosetherapie, Plan im Brief</text>
+</svg>

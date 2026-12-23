@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+  <title>Ablauf eines zweizeitigen Prothesenwechsels bei Infekt (Schema)</title>
+  <rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+  <text x="30" y="40" font-size="24" font-weight="700" fill="#1f2937">Zweizeitiger Wechsel bei Infekt (Schema)</text>
+  <text x="30" y="68" font-size="18" fill="#1f2937">orange: Operation; Zeiten als Richtwerte, es gilt der Plan des Operateurs</text>
+  <rect x="60" y="90" width="680" height="104" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="122" font-size="21" font-weight="700" fill="#1f2937">1 Verdacht auf Protheseninfekt</text>
+  <text x="84" y="152" font-size="18" fill="#1f2937">Punktion vor der Revision, Proben ins Labor.</text>
+  <text x="84" y="178" font-size="18" fill="#1f2937">Antibiotika möglichst 2 Wochen vorher pausieren.</text>
+  <path d="M400 198 L400 216" stroke="#0f766e" stroke-width="4"/>
+  <path d="M390 212 L400 224 L410 212 Z" fill="#0f766e"/>
+  <rect x="60" y="228" width="680" height="104" rx="12" fill="#fde7d9" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="260" font-size="21" font-weight="700" fill="#1f2937">2 Erste OP: Ausbau</text>
+  <text x="84" y="290" font-size="18" fill="#1f2937">Prothese raus, Débridement, mind. 5 Proben,</text>
+  <text x="84" y="316" font-size="18" fill="#1f2937">Implantat zur Sonikation, Spacer mit Antibiotikum.</text>
+  <path d="M400 336 L400 354" stroke="#0f766e" stroke-width="4"/>
+  <path d="M390 350 L400 362 L410 350 Z" fill="#0f766e"/>
+  <rect x="60" y="366" width="680" height="104" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="398" font-size="21" font-weight="700" fill="#1f2937">3 Intervall ohne Prothese</text>
+  <text x="84" y="428" font-size="18" fill="#1f2937">kurz 2 bis 4 oder lang 4 bis 6 Wochen;</text>
+  <text x="84" y="454" font-size="18" fill="#1f2937">Antibiotika nach Erreger; Belastung nach Operateur.</text>
+  <path d="M400 474 L400 492" stroke="#0f766e" stroke-width="4"/>
+  <path d="M390 488 L400 500 L410 488 Z" fill="#0f766e"/>
+  <rect x="60" y="504" width="680" height="104" rx="12" fill="#fde7d9" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="536" font-size="21" font-weight="700" fill="#1f2937">4 Zweite OP: Wiedereinbau</text>
+  <text x="84" y="566" font-size="18" fill="#1f2937">Spacer raus, erneut Proben,</text>
+  <text x="84" y="592" font-size="18" fill="#1f2937">neue (Revisions-)Prothese.</text>
+  <path d="M400 612 L400 630" stroke="#0f766e" stroke-width="4"/>
+  <path d="M390 626 L400 638 L410 626 Z" fill="#0f766e"/>
+  <rect x="60" y="642" width="680" height="104" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="84" y="674" font-size="21" font-weight="700" fill="#1f2937">5 Danach</text>
+  <text x="84" y="704" font-size="18" fill="#1f2937">Antibiotika weiter, insgesamt meist 12 Wochen;</text>
+  <text x="84" y="730" font-size="18" fill="#1f2937">Kulturen 14 Tage bebrütet: Befunde nachverfolgen.</text>
+</svg>

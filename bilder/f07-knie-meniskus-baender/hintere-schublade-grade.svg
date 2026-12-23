@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Hintere Schublade in 90 Grad Beugung, seitlich: Stufe zwischen Tibiakopf und Femurkondyle, normal und Grad I bis III (Schema)</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Hintere Schublade: wo steht der Tibiakopf?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Knie 90° gebeugt, von der Seite; vorn ist rechts; Schema</text>
+<text x="100" y="104" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">normal</text>
+<rect x="12" y="164" width="80" height="52" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="92" cy="190" r="42" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="20" y="166" width="70" height="48" fill="#f3e9d2"/>
+<rect x="82" y="236" width="72" height="150" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="134" y1="130" x2="134" y2="400" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="134" y1="250" x2="154" y2="250" stroke="#0f766e" stroke-width="4"/>
+<text x="100" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Tibia etwa</text>
+<text x="100" y="444" font-size="18" fill="#1f2937" text-anchor="middle">1 cm vor den</text>
+<text x="100" y="468" font-size="18" fill="#1f2937" text-anchor="middle">Kondylen</text>
+<line x1="200" y1="80" x2="200" y2="470" stroke="#e5e7eb" stroke-width="2"/>
+<text x="300" y="104" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Grad I</text>
+<rect x="212" y="164" width="80" height="52" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="292" cy="190" r="42" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="220" y="166" width="70" height="48" fill="#f3e9d2"/>
+<rect x="272" y="236" width="72" height="150" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="334" y1="130" x2="334" y2="400" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="334" y1="250" x2="344" y2="250" stroke="#0f766e" stroke-width="4"/>
+<text x="300" y="420" font-size="18" fill="#1f2937" text-anchor="middle">1 bis 5 mm zurück:</text>
+<text x="300" y="444" font-size="18" fill="#1f2937" text-anchor="middle">Tibia noch</text>
+<text x="300" y="468" font-size="18" fill="#1f2937" text-anchor="middle">vor den Kondylen</text>
+<line x1="400" y1="80" x2="400" y2="470" stroke="#e5e7eb" stroke-width="2"/>
+<text x="500" y="104" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Grad II</text>
+<rect x="412" y="164" width="80" height="52" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="492" cy="190" r="42" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="420" y="166" width="70" height="48" fill="#f3e9d2"/>
+<rect x="462" y="236" width="72" height="150" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="534" y1="130" x2="534" y2="400" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="500" y="420" font-size="18" fill="#1f2937" text-anchor="middle">6 bis 10 mm zurück:</text>
+<text x="500" y="444" font-size="18" fill="#1f2937" text-anchor="middle">bündig mit</text>
+<text x="500" y="468" font-size="18" fill="#1f2937" text-anchor="middle">den Kondylen</text>
+<line x1="600" y1="80" x2="600" y2="470" stroke="#e5e7eb" stroke-width="2"/>
+<text x="700" y="104" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Grad III</text>
+<rect x="612" y="164" width="80" height="52" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="692" cy="190" r="42" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="620" y="166" width="70" height="48" fill="#f3e9d2"/>
+<rect x="644" y="236" width="72" height="150" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="734" y1="130" x2="734" y2="400" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<line x1="734" y1="250" x2="716" y2="250" stroke="#c2410c" stroke-width="4"/>
+<text x="700" y="420" font-size="18" fill="#1f2937" text-anchor="middle">über 10 mm zurück:</text>
+<text x="700" y="444" font-size="18" fill="#1f2937" text-anchor="middle">Tibia hinter</text>
+<text x="700" y="468" font-size="18" fill="#1f2937" text-anchor="middle">den Kondylen</text>
+<line x1="20" y1="490" x2="780" y2="490" stroke="#e5e7eb" stroke-width="2"/>
+<text x="400" y="520" font-size="18" fill="#334155" text-anchor="middle">Grün gestrichelt: Vorderkante der Femurkondyle. Gemessen im Seitenvergleich.</text>
+<text x="400" y="556" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Gehaltene Aufnahme (Seitenvergleich), eine Übersichtsarbeit:</text>
+<text x="400" y="586" font-size="18" fill="#1f2937" text-anchor="middle">unter 8 mm teilweise · 8 bis 12 mm komplett · über 12 mm kombiniert</text>
+<text x="400" y="616" font-size="18" fill="#c2410c" text-anchor="middle">Die Grenzen unterscheiden sich je nach Quelle.</text>
+</svg>

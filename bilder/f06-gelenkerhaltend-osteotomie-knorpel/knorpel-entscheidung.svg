@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg bei umschriebenem Knorpelschaden am Knie nach Defektart und Größe, Schema</title>
+  <rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+  <text x="40.0" y="44.0" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Knorpelschaden am Knie: welches Verfahren?</text>
+  <text x="40.0" y="76.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Schema nach der AG Klinische Geweberegeneration (2023)</text>
+  <rect x="40" y="100" width="720" height="185" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="56.0" y="130.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Erst die Voraussetzungen prüfen</text>
+  <text x="56.0" y="155.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Bänder stabil · Achse höchstens 5° abweichend</text>
+  <text x="56.0" y="180.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Meniskus erhalten (bei Defekten zwischen Femur und Tibia)</text>
+  <text x="56.0" y="205.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Gegenfläche intakt · keine fortgeschrittene Arthrose</text>
+  <text x="56.0" y="230.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Fehlt etwas: mitbehandeln oder kein Knorpeleingriff</text>
+  <line x1="220.0" y1="285.0" x2="220.0" y2="340.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M220.0 340.0 L213.0 327.9 L227.0 327.9 Z" fill="#334155"/>
+  <line x1="580.0" y1="285.0" x2="580.0" y2="340.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M580.0 340.0 L573.0 327.9 L587.0 327.9 Z" fill="#334155"/>
+  <rect x="40" y="340" width="360" height="70" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="56.0" y="370.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">nur Knorpel betroffen</text>
+  <text x="56.0" y="395.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">(chondraler Defekt)</text>
+  <rect x="420" y="340" width="340" height="70" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="436.0" y="370.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Knochen mitbetroffen</text>
+  <text x="436.0" y="395.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">(osteochondraler Defekt)</text>
+  <line x1="220.0" y1="410.0" x2="220.0" y2="450.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M220.0 450.0 L213.0 437.9 L227.0 437.9 Z" fill="#334155"/>
+  <line x1="580.0" y1="410.0" x2="580.0" y2="450.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M580.0 450.0 L573.0 437.9 L587.0 437.9 Z" fill="#334155"/>
+  <rect x="40" y="450" width="360" height="330" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="56.0" y="480.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">bis 2 cm²:</text>
+  <text x="56.0" y="505.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Mikrofrakturierung möglich</text>
+  <text x="56.0" y="530.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start"></text>
+  <text x="56.0" y="555.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">1 bis 4,5 cm²:</text>
+  <text x="56.0" y="580.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">matrixaugmentierte</text>
+  <text x="56.0" y="605.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Knochenmarkstimulation</text>
+  <text x="56.0" y="630.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start"></text>
+  <text x="56.0" y="655.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">größere Defekte:</text>
+  <text x="56.0" y="680.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Knorpelzelltransplantation</text>
+  <text x="56.0" y="705.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">(ACT, matrixassoziiert)</text>
+  <text x="56.0" y="730.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">bevorzugt</text>
+  <rect x="420" y="450" width="340" height="330" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="436.0" y="480.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">kleinere Defekte:</text>
+  <text x="436.0" y="505.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Knorpel-Knochen-Transfer</text>
+  <text x="436.0" y="530.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">(OCT) oder</text>
+  <text x="436.0" y="555.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">matrixaugmentierte</text>
+  <text x="436.0" y="580.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Knochenmarkstimulation</text>
+  <text x="436.0" y="605.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start"></text>
+  <text x="436.0" y="630.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">größere Defekte:</text>
+  <text x="436.0" y="655.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">matrixassoziierte ACT</text>
+  <text x="436.0" y="680.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">mit Knochenaufbau</text>
+  <text x="40.0" y="830.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Bei Gonarthrose: keine Empfehlung für</text>
+  <text x="40.0" y="856.0" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Knorpelaufbau (S3, Statement 47).</text>
+  <text x="40.0" y="900.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Grenzen aus der Kurzfassung der Empfehlung.</text>
+  <text x="40.0" y="926.0" font-size="18" font-weight="700" fill="#c2410c" text-anchor="start">Welches Verfahren, entscheidet der Operateur.</text>
+</svg>

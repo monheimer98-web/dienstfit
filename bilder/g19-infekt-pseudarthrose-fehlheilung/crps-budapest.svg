@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+  <title>CRPS: Budapest-Kriterien als Schema, alle vier Punkte müssen erfüllt sein</title>
+  <rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="bold" fill="#1f2937">CRPS erkennen: Budapest-Kriterien (Schema)</text>
+  <text x="20" y="62" font-size="18" fill="#334155">Alle vier Punkte müssen erfüllt sein.</text>
+
+  <rect x="20" y="78" width="760" height="60" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="36" y="115" font-size="19" font-weight="bold" fill="#1f2937">1  Anhaltender Schmerz, der zum Trauma nicht mehr passt</text>
+
+  <!-- 4 Kategorien -->
+  <rect x="20" y="156" width="372" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="36" y="186" font-size="19" font-weight="bold" fill="#1f2937">a  Sensorik</text>
+  <text x="36" y="214" font-size="18" fill="#1f2937">Hyperalgesie, Allodynie,</text>
+  <text x="36" y="240" font-size="18" fill="#1f2937">Druckschmerz an Gelenken</text>
+
+  <rect x="408" y="156" width="372" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="424" y="186" font-size="19" font-weight="bold" fill="#1f2937">b  Vasomotorik</text>
+  <text x="424" y="214" font-size="18" fill="#1f2937">Hauttemperatur oder Hautfarbe</text>
+  <text x="424" y="240" font-size="18" fill="#1f2937">seitenungleich</text>
+
+  <rect x="20" y="290" width="372" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="36" y="320" font-size="19" font-weight="bold" fill="#1f2937">c  Schwitzen und Ödem</text>
+  <text x="36" y="348" font-size="18" fill="#1f2937">Schwitzen seitenungleich,</text>
+  <text x="36" y="374" font-size="18" fill="#1f2937">Schwellung</text>
+
+  <rect x="408" y="290" width="372" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="424" y="320" font-size="19" font-weight="bold" fill="#1f2937">d  Motorik und Trophik</text>
+  <text x="424" y="348" font-size="18" fill="#1f2937">Beweglichkeit, Schwäche, Tremor,</text>
+  <text x="424" y="374" font-size="18" fill="#1f2937">Dystonie, Haare, Nägel</text>
+
+  <!-- Regeln 2 und 3 -->
+  <rect x="20" y="428" width="372" height="110" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="36" y="460" font-size="19" font-weight="bold" fill="#1f2937">2  Anamnese</text>
+  <text x="36" y="488" font-size="18" fill="#1f2937">je 1 Symptom aus</text>
+  <text x="36" y="514" font-size="18" fill="#1f2937">mindestens 3 der 4 Gruppen</text>
+
+  <rect x="408" y="428" width="372" height="110" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="424" y="460" font-size="19" font-weight="bold" fill="#1f2937">3  Untersuchung heute</text>
+  <text x="424" y="488" font-size="18" fill="#1f2937">je 1 Zeichen aus</text>
+  <text x="424" y="514" font-size="18" fill="#1f2937">mindestens 2 der 4 Gruppen</text>
+
+  <!-- Regel 4 -->
+  <rect x="20" y="556" width="760" height="138" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="36" y="588" font-size="19" font-weight="bold" fill="#c2410c">4  Keine andere Erklärung</text>
+  <text x="36" y="616" font-size="18" fill="#1f2937">Erst ausschließen: Infekt nach OP, Kompartment, Thrombose,</text>
+  <text x="36" y="642" font-size="18" fill="#1f2937">Nervendruck, Rheuma. Das CRPS selbst erhöht CRP und BSG</text>
+  <text x="36" y="668" font-size="18" fill="#1f2937">nicht; bei erhöhten Werten an etwas anderes denken.</text>
+
+  <text x="20" y="730" font-size="18" fill="#334155">Seitenvergleich dokumentieren, Temperatur messen.</text>
+  <text x="20" y="758" font-size="18" fill="#334155">nach DGN-Leitlinie 030-116 (2018, abgelaufen, in Überarbeitung)</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Schlüsselbeinbruch: Einteilung nach Dritteln und die drei Typen am lateralen Ende, rechte Schulter von vorn, Schema</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schlüsselbein: wo ist der Bruch?</text>
+<text x="400" y="60" font-size="18" fill="#334155" text-anchor="middle">Rechte Schulter von vorn, Schema</text>
+<text x="30" y="96" font-size="18" fill="#334155">← lateral (Schulterhöhe)</text>
+<text x="770" y="96" font-size="18" fill="#334155" text-anchor="end">medial (Brustbein) →</text>
+
+<!-- Akromion -->
+<rect x="30" y="138" width="88" height="40" rx="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="30" y="206" font-size="18" fill="#1f2937">Akromion</text>
+<!-- Brustbein -->
+<rect x="700" y="128" width="72" height="140" rx="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="736" y="292" font-size="18" fill="#1f2937" text-anchor="middle">Brustbein</text>
+<!-- Klavikula -->
+<path d="M 125,143 C 250,125 330,150 420,150 C 520,150 600,134 695,146 L 695,188 C 600,174 520,188 420,188 C 330,188 250,164 125,177 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Korakoid und CC-Band -->
+<path d="M 150,250 C 160,228 190,222 228,226 L 230,242 C 200,240 178,244 168,256 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="180" y1="228" x2="176" y2="170" stroke="#334155" stroke-width="3"/>
+<line x1="205" y1="226" x2="212" y2="166" stroke="#334155" stroke-width="3"/>
+<text x="244" y="244" font-size="18" fill="#1f2937">Korakoid mit CC-Band</text>
+
+<!-- Drittel -->
+<line x1="313" y1="112" x2="313" y2="200" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="502" y1="112" x2="502" y2="200" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="219" y="300" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">laterales Drittel</text>
+<text x="219" y="324" font-size="18" fill="#1f2937" text-anchor="middle">Klasse B</text>
+<text x="219" y="348" font-size="18" fill="#1f2937" text-anchor="middle">etwa 15 %</text>
+<text x="407" y="300" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Schaftmitte</text>
+<text x="407" y="324" font-size="18" fill="#1f2937" text-anchor="middle">Klasse A</text>
+<text x="407" y="348" font-size="18" fill="#1f2937" text-anchor="middle">etwa 80 %</text>
+<text x="596" y="300" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">mediales Drittel</text>
+<text x="596" y="324" font-size="18" fill="#1f2937" text-anchor="middle">Klasse C</text>
+<text x="596" y="348" font-size="18" fill="#1f2937" text-anchor="middle">etwa 5 %</text>
+
+<line x1="20" y1="378" x2="780" y2="378" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="400" y="406" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Laterales Drittel (Klasse B): drei Typen</text>
+
+<!-- Typ I -->
+<g>
+  <rect x="30" y="448" width="50" height="30" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="86" y="448" width="164" height="28" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M 115,530 C 120,514 140,510 168,512 L 168,524 C 148,523 132,528 125,538 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="130" y1="514" x2="128" y2="476" stroke="#334155" stroke-width="2.5"/>
+  <line x1="152" y1="512" x2="158" y2="476" stroke="#334155" stroke-width="2.5"/>
+  <polyline points="104,446 98,456 108,464 100,478" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <text x="140" y="586" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Typ I</text>
+  <text x="140" y="610" font-size="18" fill="#1f2937" text-anchor="middle">nicht verschoben,</text>
+  <text x="140" y="634" font-size="18" fill="#1f2937" text-anchor="middle">CC-Band meist intakt</text>
+</g>
+<!-- Typ II -->
+<g>
+  <rect x="290" y="448" width="50" height="30" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="346" y="448" width="72" height="28" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="424" y="432" width="86" height="28" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M 375,530 C 380,514 400,510 428,512 L 428,524 C 408,523 392,528 385,538 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="392" y1="514" x2="391" y2="498" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="388" y1="488" x2="388" y2="476" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="414" y1="512" x2="418" y2="496" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="424" y1="476" x2="426" y2="462" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="400" y="586" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Typ II</text>
+  <text x="400" y="610" font-size="18" fill="#1f2937" text-anchor="middle">verschoben, mediales</text>
+  <text x="400" y="634" font-size="18" fill="#1f2937" text-anchor="middle">Stück steht hoch,</text>
+  <text x="400" y="658" font-size="18" fill="#c2410c" text-anchor="middle">CC-Band meist gerissen</text>
+</g>
+<!-- Typ III -->
+<g>
+  <rect x="550" y="448" width="50" height="30" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="606" y="448" width="164" height="28" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M 635,530 C 640,514 660,510 688,512 L 688,524 C 668,523 652,528 645,538 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="650" y1="514" x2="648" y2="476" stroke="#334155" stroke-width="2.5"/>
+  <line x1="672" y1="512" x2="678" y2="476" stroke="#334155" stroke-width="2.5"/>
+  <polyline points="606,468 614,460 620,464 630,446" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="603" cy="462" r="16" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="660" y="586" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Typ III</text>
+  <text x="660" y="610" font-size="18" fill="#1f2937" text-anchor="middle">ins Schultereckgelenk,</text>
+  <text x="660" y="634" font-size="18" fill="#1f2937" text-anchor="middle">später Arthrosegefahr</text>
+</g>
+<text x="400" y="700" font-size="18" fill="#334155" text-anchor="middle">Anteile und Typen nach MSD Manual (2025); grün: Bruchlinie</text>
+</svg>

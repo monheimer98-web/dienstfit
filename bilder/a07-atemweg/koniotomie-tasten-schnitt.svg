@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Koniotomie Schritt 1 und 2: Kehlkopf tasten, Querschnitt durch die Membran (Schema, Hals von vorn)</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="700" fill="#1f2937">Koniotomie: tasten und schneiden (Hals von vorn)</text>
+
+  <!-- ========== Panel 1 ========== -->
+  <text x="200" y="80" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">1  Kehlkopf festhalten</text>
+  <rect x="70" y="100" width="260" height="380" rx="30" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <path d="M 120 150 L 186 150 L 200 170 L 214 150 L 280 150 L 256 250 Q 200 262 144 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M 156 254 Q 200 264 244 254 L 244 284 L 156 284 Z" fill="#fde2e2" stroke="#e7a6a0" stroke-width="2"/>
+  <rect x="150" y="284" width="100" height="34" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <g fill="#f3e9d2" stroke="#b79f6e" stroke-width="2">
+    <rect x="164" y="328" width="72" height="12" rx="5"/>
+    <rect x="164" y="350" width="72" height="12" rx="5"/>
+    <rect x="164" y="372" width="72" height="12" rx="5"/>
+    <rect x="164" y="394" width="72" height="12" rx="5"/>
+    <rect x="164" y="416" width="72" height="12" rx="5"/>
+  </g>
+  <!-- Fingerkuppen -->
+  <ellipse cx="108" cy="205" rx="18" ry="28" fill="#f6d7c3" stroke="#0f766e" stroke-width="4"/>
+  <ellipse cx="292" cy="205" rx="18" ry="28" fill="#f6d7c3" stroke="#0f766e" stroke-width="4"/>
+  <ellipse cx="200" cy="269" rx="16" ry="20" fill="#f6d7c3" stroke="#0f766e" stroke-width="4"/>
+  <text x="20" y="520" font-size="18" fill="#1f2937">Daumen und Mittelfinger halten</text>
+  <text x="20" y="544" font-size="18" fill="#1f2937">den Schildknorpel seitlich fest. Der</text>
+  <text x="20" y="568" font-size="18" fill="#1f2937">Zeigefinger tastet die Lücke darunter.</text>
+
+  <line x1="400" y1="66" x2="400" y2="580" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- ========== Panel 2 ========== -->
+  <text x="560" y="80" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">2  Querschnitt</text>
+  <rect x="430" y="100" width="260" height="380" rx="30" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <path d="M 480 150 L 546 150 L 560 170 L 574 150 L 640 150 L 616 250 Q 560 262 504 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M 516 254 Q 560 264 604 254 L 604 284 L 516 284 Z" fill="#fde2e2" stroke="#e7a6a0" stroke-width="2"/>
+  <rect x="510" y="284" width="100" height="34" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <g fill="#f3e9d2" stroke="#b79f6e" stroke-width="2">
+    <rect x="524" y="328" width="72" height="12" rx="5"/>
+    <rect x="524" y="350" width="72" height="12" rx="5"/>
+    <rect x="524" y="372" width="72" height="12" rx="5"/>
+    <rect x="524" y="394" width="72" height="12" rx="5"/>
+    <rect x="524" y="416" width="72" height="12" rx="5"/>
+  </g>
+  <ellipse cx="468" cy="205" rx="18" ry="28" fill="#f6d7c3" stroke="#0f766e" stroke-width="4"/>
+  <ellipse cx="652" cy="205" rx="18" ry="28" fill="#f6d7c3" stroke="#0f766e" stroke-width="4"/>
+  <!-- Schnittlinie quer -->
+  <line x1="528" y1="270" x2="592" y2="270" stroke="#0f766e" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Beschriftungen rechts -->
+  <g font-size="18" fill="#1f2937">
+    <line x1="622" y1="170" x2="698" y2="166" stroke="#334155" stroke-width="1.5"/>
+    <text x="702" y="164">Schild-</text>
+    <text x="702" y="186">knorpel</text>
+    <line x1="604" y1="270" x2="700" y2="262" stroke="#334155" stroke-width="1.5"/>
+    <text x="702" y="258">Membran</text>
+    <line x1="610" y1="301" x2="700" y2="320" stroke="#334155" stroke-width="1.5"/>
+    <text x="702" y="320">Ring-</text>
+    <text x="702" y="342">knorpel</text>
+  </g>
+  <text x="420" y="520" font-size="18" fill="#1f2937">Ein querer Stich durch Haut und</text>
+  <text x="420" y="544" font-size="18" fill="#1f2937">Membran, Schneide zu dir. Die andere</text>
+  <text x="420" y="568" font-size="18" fill="#1f2937">Hand hält den Kehlkopf weiter fest.</text>
+</svg>

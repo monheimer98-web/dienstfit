@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 980" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei Verdacht auf osteoporotische Wirbelfraktur</title>
+<rect x="0" y="0" width="800" height="980" fill="#ffffff"/>
+<text x="400.0" y="36.0" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="bold"><tspan x="400.0" dy="0.0">Verdacht auf osteoporotische Wirbelfraktur</tspan></text>
+<rect x="160" y="60" width="480" height="84" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="88.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">Rückenschmerz über 65 oder mit Risiko,</tspan></text>
+<text x="400.0" y="112.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">nach Bagatellsturz oder ganz ohne Sturz</tspan></text>
+<line x1="400" y1="144" x2="400" y2="180" stroke="#334155" stroke-width="3"/>
+<polygon points="400,180 407.0,166.0 393.0,166.0" fill="#334155"/>
+<rect x="160" y="180" width="480" height="84" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400.0" y="208.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">Neue Lähmung, Taubheit,</tspan></text>
+<text x="400.0" y="232.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">Blase oder Darm gestört?</tspan></text>
+<line x1="640" y1="222" x2="690" y2="222" stroke="#c2410c" stroke-width="3"/>
+<line x1="690" y1="222" x2="690" y2="280" stroke="#c2410c" stroke-width="3"/>
+<polygon points="690,280 697.0,266.0 683.0,266.0" fill="#c2410c"/>
+<text x="700.0" y="258.0" font-size="18" text-anchor="start" fill="#c2410c" font-weight="bold"><tspan x="700.0" dy="0.0">ja</tspan></text>
+<rect x="560" y="280" width="220" height="150" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="670.0" y="308.0" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="bold"><tspan x="670.0" dy="0.0">sofort:</tspan></text>
+<text x="670.0" y="332.0" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="normal"><tspan x="670.0" dy="0.0">Hintergrund,</tspan></text>
+<text x="670.0" y="356.0" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="normal"><tspan x="670.0" dy="0.0">Bild, OP-Frage</tspan></text>
+<text x="670.0" y="380.0" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="normal"><tspan x="670.0" dy="0.0">innerhalb 24 h</tspan></text>
+<line x1="400" y1="264" x2="400" y2="300" stroke="#334155" stroke-width="3"/>
+<polygon points="400,300 407.0,286.0 393.0,286.0" fill="#334155"/>
+<text x="412.0" y="290.0" font-size="18" text-anchor="start" fill="#334155" font-weight="bold"><tspan x="412.0" dy="0.0">nein</tspan></text>
+<rect x="40" y="300" width="500" height="84" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="290.0" y="328.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="290.0" dy="0.0">Ganze Wirbelsäule untersuchen,</tspan></text>
+<text x="290.0" y="352.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="290.0" dy="0.0">Röntgen im Stehen, 2 Ebenen</tspan></text>
+<line x1="290" y1="384" x2="290" y2="420" stroke="#334155" stroke-width="3"/>
+<polygon points="290,420 297.0,406.0 283.0,406.0" fill="#334155"/>
+<rect x="40" y="420" width="500" height="84" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="290.0" y="448.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="290.0" dy="0.0">Formänderung oder dringender Verdacht:</tspan></text>
+<text x="290.0" y="472.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="290.0" dy="0.0">CT oder MRT, OF 1 bis 5 einteilen</tspan></text>
+<line x1="290" y1="504" x2="290" y2="540" stroke="#334155" stroke-width="3"/>
+<polygon points="290,540 297.0,526.0 283.0,526.0" fill="#334155"/>
+<rect x="40" y="540" width="500" height="60" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="290.0" y="568.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="290.0" dy="0.0">OF-Score bilden (Kapitel g15)</tspan></text>
+<line x1="140" y1="600" x2="140" y2="640" stroke="#0f766e" stroke-width="3"/>
+<polygon points="140,640 147.0,626.0 133.0,626.0" fill="#0f766e"/>
+<line x1="400" y1="600" x2="400" y2="640" stroke="#0f766e" stroke-width="3"/>
+<polygon points="400,640 407.0,626.0 393.0,626.0" fill="#0f766e"/>
+<line x1="540" y1="570" x2="660" y2="570" stroke="#0f766e" stroke-width="3"/>
+<line x1="660" y1="570" x2="660" y2="640" stroke="#0f766e" stroke-width="3"/>
+<polygon points="660,640 667.0,626.0 653.0,626.0" fill="#0f766e"/>
+<rect x="20" y="640" width="245" height="150" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="142.5" y="668.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold"><tspan x="142.5" dy="0.0">unter 6</tspan></text>
+<text x="142.5" y="692.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="142.5" dy="0.0">konservativ:</tspan></text>
+<text x="142.5" y="716.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="142.5" dy="0.0">mobilisieren,</tspan></text>
+<text x="142.5" y="740.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="142.5" dy="0.0">Schmerz nach WHO-</tspan></text>
+<text x="142.5" y="764.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="142.5" dy="0.0">Stufen</tspan></text>
+<rect x="278" y="640" width="245" height="150" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400.5" y="668.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold"><tspan x="400.5" dy="0.0">genau 6</tspan></text>
+<text x="400.5" y="692.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.5" dy="0.0">beides möglich,</tspan></text>
+<text x="400.5" y="716.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.5" dy="0.0">Oberärztin oder</tspan></text>
+<text x="400.5" y="740.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.5" dy="0.0">Oberarzt</tspan></text>
+<text x="400.5" y="764.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.5" dy="0.0">entscheidet</tspan></text>
+<rect x="536" y="640" width="245" height="150" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="658.5" y="668.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold"><tspan x="658.5" dy="0.0">über 6</tspan></text>
+<text x="658.5" y="692.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="658.5" dy="0.0">OP-Indikation</tspan></text>
+<text x="658.5" y="716.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="658.5" dy="0.0">laut Score:</tspan></text>
+<text x="658.5" y="740.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="658.5" dy="0.0">Vorstellung beim</tspan></text>
+<text x="658.5" y="764.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="658.5" dy="0.0">Wirbelsäulenteam</tspan></text>
+<rect x="20" y="820" width="760" height="130" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="848.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold"><tspan x="400.0" dy="0.0">Immer</tspan></text>
+<text x="400.0" y="872.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">Osteoporose abklären und behandeln (Kapitel c09).</tspan></text>
+<text x="400.0" y="896.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">Konservativ: Kontrollen mit Röntgen im Stehen, z. B. nach</tspan></text>
+<text x="400.0" y="920.0" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="normal"><tspan x="400.0" dy="0.0">1, 2, 4 und 6 Wochen; Score neu bilden, wenn sich etwas ändert.</tspan></text>
+</svg>

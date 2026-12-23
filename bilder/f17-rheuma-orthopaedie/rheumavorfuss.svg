@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Rheumatischer Vorfuß: Hallux valgus und Kleinzehe mit nach oben verrenktem Grundgelenk, Mittelfußköpfchen drückt nach unten (Schema)</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-weight="bold" fill="#1f2937">Der rheumatische Vorfuß (Schema)</text>
+<text x="20" y="68" font-size="19" fill="#1f2937">Kleinzehe von der Seite, Zehen zeigen nach rechts</text>
+<text x="40" y="118" font-size="21" font-weight="bold" fill="#1f2937">gesund</text>
+<path d="M 40,160 L 370,160 Q 412,162 412,202 L 412,230 L 40,250 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<path d="M 57.0,196.7 L 237.0,228.7 A 17.0 17.0 0 0 0 243.0,195.3 L 63.0,163.3 A 17.0 17.0 0 0 0 57.0,196.7 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 258.4,224.0 L 322.4,222.0 A 12.0 12.0 0 0 0 321.6,198.0 L 257.6,200.0 A 12.0 12.0 0 0 0 258.4,224.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 335.7,219.0 L 369.7,220.0 A 10.0 10.0 0 0 0 370.3,200.0 L 336.3,199.0 A 10.0 10.0 0 0 0 335.7,219.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 381.6,219.0 L 399.6,220.0 A 8.0 8.0 0 0 0 400.4,204.0 L 382.4,203.0 A 8.0 8.0 0 0 0 381.6,219.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="40" y="330" font-size="21" font-weight="bold" fill="#1f2937">rheumatischer Vorfuß</text>
+<path d="M 40,420 L 240,420 L 266,374 Q 302,362 330,386 L 362,438 Q 372,472 340,480 L 280,492 Q 245,530 210,516 L 40,510 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<path d="M 56.1,456.5 L 232.1,498.5 A 17.0 17.0 0 0 0 239.9,465.5 L 63.9,423.5 A 17.0 17.0 0 0 0 56.1,456.5 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 264.4,456.1 L 298.4,398.1 A 12.0 12.0 0 0 0 277.6,385.9 L 243.6,443.9 A 12.0 12.0 0 0 0 264.4,456.1 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 291.6,397.6 L 329.6,429.6 A 10.0 10.0 0 0 0 342.4,414.4 L 304.4,382.4 A 10.0 10.0 0 0 0 291.6,397.6 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 335.1,436.1 L 347.1,456.1 A 8.0 8.0 0 0 0 360.9,447.9 L 348.9,427.9 A 8.0 8.0 0 0 0 335.1,436.1 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="236" cy="518" rx="34" ry="7" fill="#c2410c" fill-opacity="0.8"/>
+<ellipse cx="286" cy="368" rx="20" ry="6" fill="#c2410c" fill-opacity="0.8" transform="rotate(-30 286 368)"/>
+<line x1="268" y1="424" x2="440" y2="338" stroke="#334155" stroke-width="2"/><text x="446" y="344" font-size="18" fill="#1f2937">Grundglied nach oben verrenkt</text>
+<line x1="352" y1="440" x2="440" y2="412" stroke="#334155" stroke-width="2"/><text x="446" y="418" font-size="18" fill="#1f2937">Krallen- oder Hammerzehe</text>
+<line x1="262" y1="368" x2="440" y2="376" stroke="#334155" stroke-width="2" stroke-opacity="0"/>
+<line x1="236" y1="482" x2="440" y2="482" stroke="#334155" stroke-width="2"/><text x="446" y="476" font-size="18" fill="#1f2937">Köpfchen drückt nach unten,</text><text x="446" y="500" font-size="18" fill="#1f2937">Schwiele unter dem Ballen</text>
+<ellipse cx="60" cy="580" rx="22" ry="6" fill="#c2410c" fill-opacity="0.8"/><text x="94" y="586" font-size="18" fill="#1f2937">Druckstelle, Schwiele</text>
+<text x="330" y="586" font-size="18" fill="#1f2937">Dazu oft: Hallux valgus an der Großzehe</text>
+<text x="20" y="282" font-size="18" fill="#1f2937">Mittelfußknochen</text><text x="230" y="282" font-size="18" fill="#1f2937">Grundglied</text><text x="380" y="282" font-size="18" fill="#1f2937">Mittel- und Endglied</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Ablauf einer Erythrozytentransfusion mit Bedside-Test</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Transfusion: acht Schritte, keiner fällt weg</text>
+
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+  <rect x="30" y="60" width="520" height="80" rx="10"/>
+  <rect x="30" y="160" width="520" height="80" rx="10"/>
+  <rect x="30" y="260" width="520" height="80" rx="10"/>
+  <rect x="30" y="360" width="520" height="80" rx="10"/>
+  <rect x="30" y="560" width="520" height="80" rx="10"/>
+  <rect x="30" y="660" width="520" height="80" rx="10"/>
+  <rect x="30" y="760" width="520" height="80" rx="10"/>
+</g>
+<rect x="30" y="460" width="520" height="80" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="4"/>
+
+<!-- Pfeile -->
+<g stroke="#334155" stroke-width="2">
+  <line x1="290" y1="140" x2="290" y2="158"/><line x1="290" y1="240" x2="290" y2="258"/>
+  <line x1="290" y1="340" x2="290" y2="358"/><line x1="290" y1="440" x2="290" y2="458"/>
+  <line x1="290" y1="540" x2="290" y2="558"/><line x1="290" y1="640" x2="290" y2="658"/>
+  <line x1="290" y1="740" x2="290" y2="758"/>
+</g>
+
+<g font-size="18" fill="#1f2937">
+  <text x="50" y="92" font-weight="700">1  Indikation prüfen und dokumentieren</text>
+  <text x="76" y="120">Hb, Klinik, Risiko, Begründung</text>
+
+  <text x="50" y="192" font-weight="700">2  Aufklären, Einwilligung dokumentieren</text>
+  <text x="76" y="220">mündlich durch die Ärztin</text>
+
+  <text x="50" y="292" font-weight="700">3  Kreuzblut abnehmen</text>
+  <text x="76" y="320">Röhrchen vorher beschriften, Name erfragen</text>
+
+  <text x="50" y="392" font-weight="700">4  Konserve am Bett prüfen</text>
+  <text x="76" y="420">Name, Nr., Blutgruppe, Verfall, Kreuzprobe</text>
+
+  <text x="50" y="492" font-weight="700" fill="#0f766e">5  Bedside-Test selbst, direkt am Patienten</text>
+  <text x="76" y="520">mit dem Befund vergleichen, dokumentieren</text>
+
+  <text x="50" y="592" font-weight="700">6  Transfusion selbst einleiten</text>
+  <text x="76" y="620">eigener Zugang, nichts zumischen</text>
+
+  <text x="50" y="692" font-weight="700">7  Überwachen</text>
+  <text x="76" y="720">Reaktion: stoppen, Zugang offen lassen</text>
+
+  <text x="50" y="792" font-weight="700">8  Danach</text>
+  <text x="76" y="820">Beutel 24 h kühl aufheben, Hb kontrollieren</text>
+</g>
+
+<!-- Bedside-Karte (Schema) -->
+<rect x="590" y="420" width="180" height="160" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="680" y="448" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Testkarte</text>
+<circle cx="635" cy="500" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<circle cx="725" cy="500" r="30" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="635" y="558" font-size="18" fill="#1f2937" text-anchor="middle">Anti-A</text>
+<text x="725" y="558" font-size="18" fill="#1f2937" text-anchor="middle">Anti-B</text>
+<line x1="550" y1="500" x2="588" y2="500" stroke="#0f766e" stroke-width="3"/>
+
+<rect x="590" y="600" width="180" height="120" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="680" y="630" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Unklar oder</text>
+<text x="680" y="654" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">abweichend?</text>
+<text x="680" y="684" font-size="18" fill="#1f2937" text-anchor="middle">Labor fragen,</text>
+<text x="680" y="706" font-size="18" fill="#1f2937" text-anchor="middle">nicht starten</text>
+<line x1="680" y1="580" x2="680" y2="598" stroke="#c2410c" stroke-width="2"/>
+
+<text x="400" y="878" font-size="18" fill="#334155" text-anchor="middle">Schema nach Richtlinie Hämotherapie. Es gilt der Hausstandard.</text>
+</svg>

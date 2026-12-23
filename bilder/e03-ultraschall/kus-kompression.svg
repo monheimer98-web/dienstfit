@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, sans-serif">
+<title>Schema der Kompressionssonografie in der Leiste im Querschnitt: Vene ohne Druck, normale Vene unter Druck, thrombosierte Vene unter Druck</title>
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Rechte Leiste im Querschnitt (Schema)</text>
+
+<!-- Schallköpfe mit Druckpfeil -->
+<rect x="80" y="58" width="100" height="22" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="340" y="58" width="100" height="22" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M390 46 L390 58" stroke="#0f766e" stroke-width="5"/>
+<path d="M381 48 L390 58 L399 48" fill="none" stroke="#0f766e" stroke-width="4"/>
+<rect x="600" y="58" width="100" height="22" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M650 46 L650 58" stroke="#0f766e" stroke-width="5"/>
+<path d="M641 48 L650 58 L659 48" fill="none" stroke="#0f766e" stroke-width="4"/>
+
+<!-- Feld 1: ohne Druck -->
+<rect x="20" y="82" width="240" height="260" fill="#4b5563"/>
+<circle cx="95" cy="200" r="34" fill="#0b0f14" stroke="#dc2626" stroke-width="5"/>
+<ellipse cx="180" cy="205" rx="46" ry="38" fill="#0b0f14" stroke="#2563eb" stroke-width="4"/>
+
+<!-- Feld 2: mit Druck, normal -->
+<rect x="280" y="82" width="240" height="260" fill="#4b5563"/>
+<circle cx="355" cy="190" r="33" fill="#0b0f14" stroke="#dc2626" stroke-width="5"/>
+<path d="M398 214 Q440 206 484 214" fill="none" stroke="#2563eb" stroke-width="5"/>
+
+<!-- Feld 3: mit Druck, Thrombose -->
+<rect x="540" y="82" width="240" height="260" fill="#4b5563"/>
+<ellipse cx="615" cy="195" rx="34" ry="30" fill="#0b0f14" stroke="#dc2626" stroke-width="5"/>
+<ellipse cx="705" cy="200" rx="50" ry="44" fill="#6b7280" stroke="#2563eb" stroke-width="4"/>
+<ellipse cx="700" cy="205" rx="30" ry="24" fill="#9ca3af" opacity="0.6"/>
+
+<!-- Legende im Bild -->
+<circle cx="40" cy="372" r="9" fill="#ffffff" stroke="#dc2626" stroke-width="4"/>
+<text x="58" y="378" font-size="18" fill="#1f2937">Arterie: bleibt rund</text>
+<circle cx="290" cy="372" r="9" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text x="308" y="378" font-size="18" fill="#1f2937">Vene</text>
+
+<text x="140" y="420" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">ohne Druck</text>
+<text x="140" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Vene liegt neben</text>
+<text x="140" y="468" font-size="18" fill="#1f2937" text-anchor="middle">der Arterie</text>
+
+<text x="400" y="420" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">mit Druck: normal</text>
+<text x="400" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Vene ganz zu,</text>
+<text x="400" y="468" font-size="18" fill="#1f2937" text-anchor="middle">Wände berühren sich</text>
+
+<text x="660" y="420" font-size="20" font-weight="bold" fill="#c2410c" text-anchor="middle">mit Druck: Thrombose</text>
+<text x="660" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Vene bleibt offen,</text>
+<text x="660" y="468" font-size="18" fill="#1f2937" text-anchor="middle">oft weit, Inhalt sichtbar</text>
+</svg>

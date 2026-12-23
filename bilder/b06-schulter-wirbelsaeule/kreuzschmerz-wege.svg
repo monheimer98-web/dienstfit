@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Kreuzschmerz einordnen: Entscheidungsweg nach roten Flaggen, Schema</title>
+  <defs>
+    <marker id="pk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <rect x="200" y="16" width="400" height="62" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <text x="400" y="42" font-size="20" font-weight="700">Kreuzschmerz</text>
+    <text x="400" y="66" font-size="18">Anamnese, Untersuchung, Neurostatus</text>
+
+    <line x1="400" y1="78" x2="400" y2="108" stroke="#334155" stroke-width="2.5" marker-end="url(#pk)"/>
+    <rect x="200" y="110" width="400" height="62" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+    <text x="400" y="136" font-size="20" font-weight="700">Rote Flagge?</text>
+    <text x="400" y="160" font-size="18">Neues neurologisches Defizit?</text>
+
+    <line x1="260" y1="172" x2="200" y2="214" stroke="#334155" stroke-width="2.5" marker-end="url(#pk)"/>
+    <text x="206" y="196" font-size="20" font-weight="700" fill="#c2410c">ja</text>
+    <line x1="540" y1="172" x2="600" y2="214" stroke="#334155" stroke-width="2.5" marker-end="url(#pk)"/>
+    <text x="598" y="196" font-size="20" font-weight="700" fill="#0f766e">nein</text>
+
+    <rect x="16" y="216" width="372" height="140" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+    <text x="202" y="244" font-size="20" font-weight="700" fill="#c2410c">Notfall</text>
+    <text x="202" y="270" font-size="18">Kauda-Zeichen oder</text>
+    <text x="202" y="292" font-size="18">zunehmende Lähmung:</text>
+    <text x="202" y="314" font-size="18">sofort MRT, Hintergrund rufen,</text>
+    <text x="202" y="336" font-size="18">nüchtern lassen</text>
+
+    <rect x="16" y="376" width="372" height="140" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="202" y="404" font-size="20" font-weight="700" fill="#c2410c">Gezielt abklären</text>
+    <text x="202" y="430" font-size="18">Fraktur, Infekt, Tumor,</text>
+    <text x="202" y="452" font-size="18">Aorta, Niere, Bauch:</text>
+    <text x="202" y="474" font-size="18">Bildgebung und Labor</text>
+    <text x="202" y="496" font-size="18">nach Verdacht</text>
+
+    <rect x="412" y="216" width="372" height="140" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+    <text x="598" y="244" font-size="20" font-weight="700" fill="#0f766e">Nicht-spezifisch</text>
+    <text x="598" y="270" font-size="18">keine Bildgebung,</text>
+    <text x="598" y="292" font-size="18">kein Routinelabor,</text>
+    <text x="598" y="314" font-size="18">aktiv bleiben, keine Bettruhe,</text>
+    <text x="598" y="336" font-size="18">NSAR kurz und niedrig</text>
+
+    <line x1="598" y1="356" x2="598" y2="374" stroke="#334155" stroke-width="2.5" marker-end="url(#pk)"/>
+    <rect x="412" y="376" width="372" height="140" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+    <text x="598" y="404" font-size="20" font-weight="700" fill="#0f766e">Im Verlauf</text>
+    <text x="598" y="430" font-size="18">ab 4 Wochen: Risiko für</text>
+    <text x="598" y="452" font-size="18">Chronifizierung erfassen;</text>
+    <text x="598" y="474" font-size="18">nach 4 bis 6 Wochen ohne</text>
+    <text x="598" y="496" font-size="18">Besserung: Bildgebung prüfen</text>
+
+    <text x="400" y="556" font-size="18" font-weight="700">Rote Flaggen bei jedem Kontakt neu prüfen.</text>
+    <text x="400" y="584" font-size="18" fill="#475569">Schema nach NVL Nicht-spezifischer Kreuzschmerz (2017, in Überarbeitung)</text>
+  </g>
+</svg>

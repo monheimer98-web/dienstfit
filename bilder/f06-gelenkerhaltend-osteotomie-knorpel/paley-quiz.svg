@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" font-family="system-ui, sans-serif">
+  <title>Schema eines rechten Beins von vorn mit Achsen und Winkelbögen, ohne Beschriftung, zum Üben</title>
+  <rect x="0" y="0" width="800" height="1100" fill="#ffffff"/>
+  <text x="40.0" y="44.0" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Achsanalyse (Schema zum Üben)</text>
+  <text x="40.0" y="76.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">rechtes Bein von vorn: lateral links, medial rechts</text>
+  <line x1="344.0" y1="658.0" x2="382.0" y2="996.0" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/><line x1="344.0" y1="658.0" x2="382.0" y2="996.0" stroke="#f3e9d2" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="344.0" cy="650.0" r="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <ellipse cx="382.0" cy="1004.0" rx="10" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="345.0" y1="228.0" x2="400.0" y2="566.0" stroke="#b79f6e" stroke-width="46" stroke-linecap="round"/><line x1="345.0" y1="228.0" x2="400.0" y2="566.0" stroke="#f3e9d2" stroke-width="40" stroke-linecap="round"/>
+  <line x1="385.0" y1="170.0" x2="351.0" y2="222.0" stroke="#b79f6e" stroke-width="36" stroke-linecap="round"/><line x1="385.0" y1="170.0" x2="351.0" y2="222.0" stroke="#f3e9d2" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="319.0" cy="214.0" r="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="325.0" y1="220.0" x2="345.0" y2="248.0" stroke="#b79f6e" stroke-width="32" stroke-linecap="round"/><line x1="325.0" y1="220.0" x2="345.0" y2="248.0" stroke="#f3e9d2" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="385.0" cy="170.0" r="32" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M338.0 560.0 Q334.0 602.0 370.0 602.0 Q400.0 604.0 400.0 592.0 Q400.0 604.0 430.0 602.0 Q466.0 602.0 462.0 560.0 Q430.0 538.0 400.0 538.0 Q370.0 538.0 338.0 560.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="400.0" y1="640.0" x2="422.0" y2="988.0" stroke="#b79f6e" stroke-width="44" stroke-linecap="round"/><line x1="400.0" y1="640.0" x2="422.0" y2="988.0" stroke="#f3e9d2" stroke-width="38" stroke-linecap="round"/>
+  <path d="M340.0 610.0 L460.0 610.0 Q464.0 636.0 430.0 662.0 L370.0 662.0 Q336.0 636.0 340.0 610.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="400.0" y1="650.0" x2="422.0" y2="980.0" stroke="#f3e9d2" stroke-width="36" stroke-linecap="round"/>
+  <ellipse cx="422.0" cy="1010.0" rx="30" ry="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="305.0" y1="602.0" x2="495.0" y2="602.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <line x1="305.0" y1="612.0" x2="495.0" y2="612.0" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <line x1="385.0" y1="170.0" x2="400.0" y2="602.0" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <line x1="400.0" y1="612.0" x2="422.0" y2="1010.0" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="385" cy="170" r="7" fill="#0f766e"/>
+  <circle cx="400" cy="607" r="7" fill="#0f766e"/>
+  <circle cx="422" cy="1010" r="7" fill="#0f766e"/>
+  <path d="M397.6 532.0 A70 70 0 0 0 330.0 602.0" fill="none" stroke="#c2410c" stroke-width="3"/>
+  <path d="M403.9 681.9 A70 70 0 0 0 470.0 612.0" fill="none" stroke="#c2410c" stroke-width="3"/>
+</svg>

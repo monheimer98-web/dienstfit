@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" font-family="system-ui, sans-serif">
+  <title>Aufbau eines Entlassbriefs nach Hüft- oder Knie-TEP: zehn Bausteine von oben nach unten</title>
+  <rect x="0" y="0" width="800" height="1040" fill="#ffffff"/>
+  <text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Der Entlassbrief: zehn Bausteine</text>
+  <rect x="40" y="70" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="110" r="20" fill="#0f766e"/>
+  <text x="78" y="117" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+  <text x="115" y="100" font-size="21" font-weight="700" fill="#1f2937">Kopf</text>
+  <text x="320" y="100" font-size="18" fill="#1f2937">vorläufig oder endgültig, Aufnahme-</text>
+  <text x="320" y="130" font-size="18" fill="#1f2937">und Entlassdatum, Ärztin, Rückruf-Nr.</text>
+  <rect x="40" y="160" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="200" r="20" fill="#0f766e"/>
+  <text x="78" y="207" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+  <text x="115" y="190" font-size="21" font-weight="700" fill="#1f2937">Diagnosen</text>
+  <text x="320" y="190" font-size="18" fill="#1f2937">Hauptdiagnose, alle Nebendiagnosen</text>
+  <text x="320" y="220" font-size="18" fill="#1f2937">Komplikationen, multiresistente Erreger</text>
+  <rect x="40" y="250" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="290" r="20" fill="#0f766e"/>
+  <text x="78" y="297" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+  <text x="115" y="280" font-size="21" font-weight="700" fill="#1f2937">Operation</text>
+  <text x="320" y="280" font-size="18" fill="#1f2937">Eingriff mit Datum und Seite, Zugang</text>
+  <text x="320" y="310" font-size="18" fill="#1f2937">Implantate laut OP-Bericht</text>
+  <rect x="40" y="340" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="380" r="20" fill="#0f766e"/>
+  <text x="78" y="387" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+  <text x="115" y="370" font-size="21" font-weight="700" fill="#1f2937">Verlauf</text>
+  <text x="320" y="370" font-size="18" fill="#1f2937">Wunde, Mobilisation, Komplikationen</text>
+  <text x="320" y="400" font-size="18" fill="#1f2937">Transfusion, Konsile, Besonderes</text>
+  <rect x="40" y="430" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="470" r="20" fill="#0f766e"/>
+  <text x="78" y="477" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">5</text>
+  <text x="115" y="460" font-size="21" font-weight="700" fill="#1f2937">Befunde</text>
+  <text x="320" y="460" font-size="18" fill="#1f2937">Röntgenkontrolle mit Messwerten</text>
+  <text x="320" y="490" font-size="18" fill="#1f2937">alle Laborbefunde</text>
+  <rect x="40" y="520" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="560" r="20" fill="#0f766e"/>
+  <text x="78" y="567" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">6</text>
+  <text x="115" y="550" font-size="21" font-weight="700" fill="#1f2937">Entlassbefund</text>
+  <text x="320" y="550" font-size="18" fill="#1f2937">Wunde, DMS, Gehfähigkeit, Schmerz</text>
+  <text x="320" y="580" font-size="18" fill="#1f2937">so, wie der Patient heute geht</text>
+  <rect x="40" y="610" width="720" height="80" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="78" cy="650" r="20" fill="#0f766e"/>
+  <text x="78" y="657" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">7</text>
+  <text x="115" y="640" font-size="21" font-weight="700" fill="#1f2937">Medikation</text>
+  <text x="320" y="640" font-size="18" fill="#1f2937">Wirkstoff, Stärke, Dosis, Dauer</text>
+  <text x="320" y="670" font-size="18" fill="#1f2937">Änderungen zur Aufnahme erklärt</text>
+  <rect x="40" y="700" width="720" height="80" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="78" cy="740" r="20" fill="#0f766e"/>
+  <text x="78" y="747" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">8</text>
+  <text x="115" y="730" font-size="21" font-weight="700" fill="#1f2937">Empfehlungen</text>
+  <text x="320" y="730" font-size="18" fill="#1f2937">Belastung, Prophylaxe bis Datum</text>
+  <text x="320" y="760" font-size="18" fill="#1f2937">Schmerzplan, Wunde, Kontrollen</text>
+  <rect x="40" y="790" width="720" height="80" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="78" cy="830" r="20" fill="#0f766e"/>
+  <text x="78" y="837" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">9</text>
+  <text x="115" y="820" font-size="21" font-weight="700" fill="#1f2937">Veranlasst</text>
+  <text x="320" y="820" font-size="18" fill="#1f2937">Rezepte, Hilfs- und Heilmittel, Transport</text>
+  <text x="320" y="850" font-size="18" fill="#1f2937">Arbeitsunfähigkeit bis Datum, Reha</text>
+  <rect x="40" y="880" width="720" height="80" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="78" cy="920" r="20" fill="#0f766e"/>
+  <text x="78" y="927" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">10</text>
+  <text x="115" y="910" font-size="21" font-weight="700" fill="#1f2937">Danach</text>
+  <text x="320" y="910" font-size="18" fill="#1f2937">Reha-Einrichtung oder Hausarzt</text>
+  <text x="320" y="940" font-size="18" fill="#1f2937">mitgegebene Befunde und Ausweise</text>
+  <rect x="40" y="975" width="28" height="22" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <text x="80" y="993" font-size="18" fill="#1f2937">Hier passieren die meisten Fehler: Dauer, Enddatum, Verordnungen</text>
+</svg>

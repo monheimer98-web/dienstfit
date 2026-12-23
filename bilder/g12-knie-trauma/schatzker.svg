@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Schatzker-Einteilung der Tibiakopffrakturen als Schema, rechtes Knie von vorn, Wadenbein links (lateral): I Spaltbruch lateral, II Spaltung mit Impression lateral, III reine Impression lateral, IV Bruch des medialen Tibiakopfs, V bikondylär mit Verbindung der Mitte zum Schaft, VI Trennung des Gelenkblocks vom Schaft</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Schatzker I bis VI · rechtes Knie von vorn</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">L = lateral (Seite des Wadenbeins), M = medial · Pfeil = Impression</text>
+<g transform="translate(20 90)">
+<rect x="0" y="0" width="250" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<g transform="translate(0 20)"><path d="M20,118 Q34,104 46,116 Q52,132 42,146 L40,262 L28,262 L28,146 Q16,132 20,118 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M40,62 Q40,55 50,55 L105,55 L115,42 L135,42 L145,55 L200,55 Q210,55 210,62 C210,110 170,150 165,200 L162,262 L88,262 L85,200 C80,150 40,110 40,62 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="88" y1="55" x2="61" y2="130" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/></g>
+<text x="14" y="30" font-size="18" font-weight="700" fill="#334155">L</text>
+<text x="236" y="30" font-size="18" font-weight="700" fill="#334155" text-anchor="end">M</text>
+<text x="14" y="312" font-size="19" font-weight="700" fill="#1f2937">I  Spaltbruch</text>
+<text x="14" y="338" font-size="19" fill="#1f2937">lateral</text>
+</g>
+<g transform="translate(282 90)">
+<rect x="0" y="0" width="250" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<g transform="translate(0 20)"><path d="M20,118 Q34,104 46,116 Q52,132 42,146 L40,262 L28,262 L28,146 Q16,132 20,118 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M40,62 Q40,55 50,55 L105,55 L115,42 L135,42 L145,55 L200,55 Q210,55 210,62 C210,110 170,150 165,200 L162,262 L88,262 L85,200 C80,150 40,110 40,62 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="80" y1="55" x2="58" y2="126" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/><rect x="80" y="51" width="26" height="12" fill="#ffffff"/><polyline points="80,55 82,72 104,72 106,55" fill="none" stroke="#c2410c" stroke-width="5" stroke-linejoin="round"/><line x1="93" y1="20" x2="93" y2="44" stroke="#0f766e" stroke-width="4"/><polygon points="86,40 100,40 93,50" fill="#0f766e"/></g>
+<text x="14" y="30" font-size="18" font-weight="700" fill="#334155">L</text>
+<text x="236" y="30" font-size="18" font-weight="700" fill="#334155" text-anchor="end">M</text>
+<text x="14" y="312" font-size="19" font-weight="700" fill="#1f2937">II  Spaltung und</text>
+<text x="14" y="338" font-size="19" fill="#1f2937">Impression lateral</text>
+</g>
+<g transform="translate(544 90)">
+<rect x="0" y="0" width="250" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<g transform="translate(0 20)"><path d="M20,118 Q34,104 46,116 Q52,132 42,146 L40,262 L28,262 L28,146 Q16,132 20,118 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M40,62 Q40,55 50,55 L105,55 L115,42 L135,42 L145,55 L200,55 Q210,55 210,62 C210,110 170,150 165,200 L162,262 L88,262 L85,200 C80,150 40,110 40,62 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="62" y="51" width="38" height="12" fill="#ffffff"/><polyline points="62,55 66,74 96,74 100,55" fill="none" stroke="#c2410c" stroke-width="5" stroke-linejoin="round"/><line x1="81" y1="20" x2="81" y2="44" stroke="#0f766e" stroke-width="4"/><polygon points="74,40 88,40 81,50" fill="#0f766e"/></g>
+<text x="14" y="30" font-size="18" font-weight="700" fill="#334155">L</text>
+<text x="236" y="30" font-size="18" font-weight="700" fill="#334155" text-anchor="end">M</text>
+<text x="14" y="312" font-size="19" font-weight="700" fill="#1f2937">III  reine Impression</text>
+<text x="14" y="338" font-size="19" fill="#1f2937">lateral</text>
+</g>
+<g transform="translate(20 465)">
+<rect x="0" y="0" width="250" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<g transform="translate(0 20)"><path d="M20,118 Q34,104 46,116 Q52,132 42,146 L40,262 L28,262 L28,146 Q16,132 20,118 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M40,62 Q40,55 50,55 L105,55 L115,42 L135,42 L145,55 L200,55 Q210,55 210,62 C210,110 170,150 165,200 L162,262 L88,262 L85,200 C80,150 40,110 40,62 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="128" y1="44" x2="189" y2="130" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/></g>
+<text x="14" y="30" font-size="18" font-weight="700" fill="#334155">L</text>
+<text x="236" y="30" font-size="18" font-weight="700" fill="#334155" text-anchor="end">M</text>
+<text x="14" y="312" font-size="19" font-weight="700" fill="#1f2937">IV  medialer</text>
+<text x="14" y="338" font-size="19" fill="#1f2937">Tibiakopf</text>
+</g>
+<g transform="translate(282 465)">
+<rect x="0" y="0" width="250" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<g transform="translate(0 20)"><path d="M20,118 Q34,104 46,116 Q52,132 42,146 L40,262 L28,262 L28,146 Q16,132 20,118 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M40,62 Q40,55 50,55 L105,55 L115,42 L135,42 L145,55 L200,55 Q210,55 210,62 C210,110 170,150 165,200 L162,262 L88,262 L85,200 C80,150 40,110 40,62 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="98" y1="55" x2="61" y2="130" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/><line x1="152" y1="55" x2="189" y2="130" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/></g>
+<text x="14" y="30" font-size="18" font-weight="700" fill="#334155">L</text>
+<text x="236" y="30" font-size="18" font-weight="700" fill="#334155" text-anchor="end">M</text>
+<text x="14" y="312" font-size="19" font-weight="700" fill="#1f2937">V  bikondylär,</text>
+<text x="14" y="338" font-size="19" fill="#1f2937">Mitte am Schaft</text>
+</g>
+<g transform="translate(544 465)">
+<rect x="0" y="0" width="250" height="355" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<g transform="translate(0 20)"><path d="M20,118 Q34,104 46,116 Q52,132 42,146 L40,262 L28,262 L28,146 Q16,132 20,118 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M40,62 Q40,55 50,55 L105,55 L115,42 L135,42 L145,55 L200,55 Q210,55 210,62 C210,110 170,150 165,200 L162,262 L88,262 L85,200 C80,150 40,110 40,62 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="78" y1="165" x2="171" y2="176" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/><line x1="122" y1="44" x2="119" y2="170" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/></g>
+<text x="14" y="30" font-size="18" font-weight="700" fill="#334155">L</text>
+<text x="236" y="30" font-size="18" font-weight="700" fill="#334155" text-anchor="end">M</text>
+<text x="14" y="312" font-size="19" font-weight="700" fill="#1f2937">VI  Gelenkblock</text>
+<text x="14" y="338" font-size="19" fill="#1f2937">vom Schaft getrennt</text>
+</g>
+<text x="400" y="845" font-size="19" fill="#0f766e" text-anchor="middle">I bis IV entsprechen etwa AO/OTA 41B, V und VI etwa 41C</text>
+</svg>

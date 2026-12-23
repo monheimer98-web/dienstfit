@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Bildquiz: rechte Hüfte von vorn mit einem eingezeichneten Winkel ohne Namen</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Rechte Hüfte von vorn (Beckenübersicht a.p.)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema: Welcher Winkel ist eingezeichnet?</text>
+<text x="30" y="104" font-size="20" font-weight="700" fill="#0f766e">← außen (lateral)</text>
+<text x="770" y="104" font-size="20" font-weight="700" fill="#0f766e" text-anchor="end">innen, zur Symphyse →</text>
+
+<!-- Becken: Darmbein und Pfanne -->
+<path d="M175,120 Q215,200 290,255 Q330,236 372,270 Q405,292 430,318 Q445,300 470,290 Q500,240 510,120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Tränenfigur -->
+<path d="M445,320 Q438,420 465,420 Q488,420 482,320" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<!-- Sitz- und Schambein mit Foramen obturatum -->
+<path d="M440,425 Q420,520 440,600 Q500,640 560,600 Q620,560 690,500 L690,450 Q600,440 520,430 Q480,425 470,425 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="520" cy="525" rx="48" ry="60" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/>
+<!-- Pfannendach (Sklerosezone) -->
+<path d="M290,255 Q330,236 372,270" fill="none" stroke="#7c6a45" stroke-width="6"/>
+
+<!-- Femur -->
+<path d="M215,740 L212,420 Q198,360 214,332 Q232,316 252,328 L292,280 L318,398 Q292,430 290,455 L306,470 L292,492 L290,740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="330" cy="330" r="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Tränenfigurenlinie -->
+<line x1="150" y1="420" x2="700" y2="420" stroke="#334155" stroke-width="2" stroke-dasharray="10 7"/>
+<!-- LCE: Senkrechte durch Kopfmitte und Linie zum Pfannenerker -->
+<line x1="330" y1="330" x2="330" y2="170" stroke="#0f766e" stroke-width="3"/>
+<line x1="330" y1="330" x2="282" y2="240" stroke="#0f766e" stroke-width="3"/>
+<path d="M330,275 A55,55 0 0 0 304.1,281.5" fill="none" stroke="#c2410c" stroke-width="5"/>
+<circle cx="330" cy="330" r="6" fill="#0f766e"/>
+<circle cx="290" cy="255" r="6" fill="#c2410c"/>
+</svg>

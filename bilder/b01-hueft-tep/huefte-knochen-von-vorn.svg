@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Rechte Hüfte von vorn: Becken und proximales Femur, Schema ohne Beschriftung</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="30" y="40" font-size="24" font-weight="bold" fill="#1f2937">Rechte Hüfte von vorn (Schema)</text>
+  <text x="30" y="72" font-size="18" fill="#1f2937">← außen (lateral)</text>
+  <text x="620" y="72" font-size="18" fill="#1f2937">innen →</text>
+
+  <!-- Becken: Darmbein, Pfanne, Scham- und Sitzbein -->
+  <path d="M 110 205 C 95 150 170 95 300 92 C 420 90 520 110 575 150
+           C 610 230 615 330 650 410 C 680 460 720 495 775 520
+           L 775 670 C 740 690 690 720 640 760
+           C 610 790 560 800 535 775 C 515 745 505 690 490 620
+           C 480 580 470 560 455 545
+           C 430 520 400 510 380 515
+           L 318 363 C 290 345 260 335 235 325
+           C 220 312 208 300 200 290 C 185 270 150 250 110 205 Z"
+        fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Foramen obturatum -->
+  <ellipse cx="625" cy="640" rx="88" ry="60" transform="rotate(-18 625 640)" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Pfannendach und Pfannenrand -->
+  <path d="M 318 363 A 100 100 0 0 1 494 455" fill="none" stroke="#8a7347" stroke-width="5"/>
+  <!-- Tränenfigur -->
+  <path d="M 500 452 C 494 500 500 540 520 545 C 540 548 548 515 540 458" fill="none" stroke="#8a7347" stroke-width="3"/>
+
+  <!-- Femur: Kopf, Hals, Trochanteren, Schaft -->
+  <path d="M 345 360 C 330 380 300 395 255 405 C 225 395 200 385 178 395
+           C 155 410 148 450 160 490 C 172 540 185 600 195 680 L 205 890
+           L 305 890 L 300 720 C 300 700 318 690 340 672
+           C 360 660 362 640 345 628 C 330 615 318 600 330 560
+           C 345 530 370 512 400 508 Z"
+        fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="400" cy="420" r="88" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Pfannenrand über dem Kopf noch einmal sichtbar -->
+  <path d="M 318 363 A 100 100 0 0 1 494 455" fill="none" stroke="#8a7347" stroke-width="5"/>
+  <!-- Fovea capitis -->
+  <ellipse cx="455" cy="440" rx="9" ry="6" fill="#e2d3ae" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Markraum angedeutet -->
+  <path d="M 228 640 L 236 890 M 276 640 L 270 890" stroke="#d8c59a" stroke-width="2" fill="none"/>
+</svg>

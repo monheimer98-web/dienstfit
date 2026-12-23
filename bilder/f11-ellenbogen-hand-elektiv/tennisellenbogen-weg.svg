@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Tennisellenbogen nach dem britischen Behandlungspfad: Warnzeichen zuerst, dann Beratung und Physiotherapie, Überweisung nach 12 bis 24 Wochen, Operation frühestens nach 3 bis 6 Monaten erwägen</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Tennisellenbogen: der Weg in der Sprechstunde</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">nach dem britischen Behandlungspfad (BESS 2023), Schema</text>
+<rect x="170" y="84" width="460" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="108" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Schmerz außen am Ellenbogen</text>
+<text x="400" y="132" font-size="18" fill="#1f2937" text-anchor="middle">Druckschmerz kurz unter dem Epicondylus,</text>
+<text x="400" y="156" font-size="18" fill="#1f2937" text-anchor="middle">Schmerz bei Streckung gegen Widerstand</text>
+<line x1="400" y1="168" x2="400" y2="196" stroke="#334155" stroke-width="2.5"/>
+<polygon points="400,206 393,194 407,194" fill="#334155"/>
+<rect x="110" y="206" width="580" height="132" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="242" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Warnzeichen? Dann nicht abwarten</text>
+<text x="400" y="266" font-size="18" fill="#1f2937" text-anchor="middle">Kind oder Jugendlicher, frisches Trauma,</text>
+<text x="400" y="290" font-size="18" fill="#1f2937" text-anchor="middle">Schwellung oder Knoten, mehrere Gelenke,</text>
+<text x="400" y="314" font-size="18" fill="#1f2937" text-anchor="middle">Fieber, Nervenausfall</text>
+<line x1="400" y1="338" x2="400" y2="366" stroke="#334155" stroke-width="2.5"/>
+<polygon points="400,376 393,364 407,364" fill="#334155"/>
+<text x="412" y="363" font-size="18" fill="#334155" text-anchor="start">nein</text>
+<rect x="110" y="376" width="580" height="132" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="412" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Erste 12 Wochen</text>
+<text x="400" y="436" font-size="18" fill="#1f2937" text-anchor="middle">Erklären: heilt meist von selbst, oft in 3 Monaten</text>
+<text x="400" y="460" font-size="18" fill="#1f2937" text-anchor="middle">Physiotherapie und Übungen, Belastung anpassen,</text>
+<text x="400" y="484" font-size="18" fill="#1f2937" text-anchor="middle">kurz NSAR (lokal bevorzugt), Spange möglich</text>
+<line x1="400" y1="508" x2="400" y2="536" stroke="#334155" stroke-width="2.5"/>
+<polygon points="400,546 393,534 407,534" fill="#334155"/>
+<text x="412" y="533" font-size="18" fill="#334155" text-anchor="start">nach 12 bis 24 Wochen nicht besser</text>
+<rect x="110" y="546" width="580" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="582" font-size="18" font-weight="700" fill="#334155" text-anchor="middle">Fachärztliche Abklärung</text>
+<text x="400" y="606" font-size="18" fill="#1f2937" text-anchor="middle">Diagnose prüfen: Halswirbelsäule, Radialtunnel,</text>
+<text x="400" y="630" font-size="18" fill="#1f2937" text-anchor="middle">Gelenk; Bildgebung nur bei unklarer Diagnose</text>
+<line x1="400" y1="654" x2="400" y2="682" stroke="#334155" stroke-width="2.5"/>
+<polygon points="400,692 393,680 407,680" fill="#334155"/>
+<text x="412" y="679" font-size="18" fill="#334155" text-anchor="start">nach 3 bis 6 Monaten weiter Beschwerden</text>
+<rect x="110" y="692" width="580" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="728" font-size="18" font-weight="700" fill="#334155" text-anchor="middle">Operation erwägen (Oberarzt)</text>
+<text x="400" y="752" font-size="18" fill="#1f2937" text-anchor="middle">offen oder arthroskopisch; ehrlich sagen:</text>
+<text x="400" y="776" font-size="18" fill="#1f2937" text-anchor="middle">kein sicherer Vorteil gegenüber Schein-OP belegt</text>
+<text x="400" y="838" font-size="18" fill="#c2410c" text-anchor="middle">Nicht empfohlen laut Pfad: Kortisonspritze, Stoßwelle, Eigenblut;</text>
+<text x="400" y="864" font-size="18" fill="#c2410c" text-anchor="middle">PRP ohne belegten Nutzen</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Stufen der Analgosedierung und wer sie überwacht (Schema nach der Entschließung von DGAI und BDA 2010)</title>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Wie tief, und wer passt auf?</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema nach DGAI und BDA 2010; die Übergänge sind fließend</text>
+
+  <!-- Pfeil Tiefe -->
+  <text x="40" y="104" font-size="18" fill="#334155">flach</text>
+  <text x="760" y="104" text-anchor="end" font-size="18" fill="#334155">tief</text>
+  <line x1="100" y1="98" x2="690" y2="98" stroke="#334155" stroke-width="2.5"/>
+  <polygon points="700,98 686,90 686,106" fill="#334155"/>
+
+  <!-- Stufen -->
+  <rect x="20" y="120" width="180" height="250" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="110" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">I minimal</text>
+  <text x="110" y="182" text-anchor="middle" font-size="18" fill="#1f2937">wach,</text>
+  <text x="110" y="206" text-anchor="middle" font-size="18" fill="#1f2937">entspannt</text>
+  <text x="110" y="238" text-anchor="middle" font-size="18" fill="#1f2937">antwortet</text>
+  <text x="110" y="262" text-anchor="middle" font-size="18" fill="#1f2937">normal</text>
+  <text x="110" y="300" text-anchor="middle" font-size="18" fill="#1f2937">Atmung und</text>
+  <text x="110" y="324" text-anchor="middle" font-size="18" fill="#1f2937">Reflexe normal</text>
+
+  <rect x="210" y="120" width="180" height="250" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="2"/>
+  <text x="300" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#a16207">II moderat</text>
+  <text x="300" y="182" text-anchor="middle" font-size="18" fill="#1f2937">schläfrig,</text>
+  <text x="300" y="206" text-anchor="middle" font-size="18" fill="#1f2937">erweckbar</text>
+  <text x="300" y="238" text-anchor="middle" font-size="18" fill="#1f2937">auf Ansprache</text>
+  <text x="300" y="262" text-anchor="middle" font-size="18" fill="#1f2937">oder Berührung</text>
+  <text x="300" y="300" text-anchor="middle" font-size="18" fill="#1f2937">Atmung meist</text>
+  <text x="300" y="324" text-anchor="middle" font-size="18" fill="#1f2937">ausreichend</text>
+
+  <rect x="400" y="120" width="180" height="250" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="490" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">III tief</text>
+  <text x="490" y="182" text-anchor="middle" font-size="18" fill="#1f2937">reagiert nur</text>
+  <text x="490" y="206" text-anchor="middle" font-size="18" fill="#1f2937">auf Schmerz</text>
+  <text x="490" y="238" text-anchor="middle" font-size="18" fill="#1f2937">Atemhilfe kann</text>
+  <text x="490" y="262" text-anchor="middle" font-size="18" fill="#1f2937">nötig werden</text>
+  <text x="490" y="300" text-anchor="middle" font-size="18" fill="#1f2937">Schutzreflexe</text>
+  <text x="490" y="324" text-anchor="middle" font-size="18" fill="#1f2937">können fehlen</text>
+
+  <rect x="590" y="120" width="190" height="250" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="685" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#b91c1c">IV Narkose</text>
+  <text x="685" y="182" text-anchor="middle" font-size="18" fill="#1f2937">bewusstlos</text>
+  <text x="685" y="238" text-anchor="middle" font-size="18" fill="#1f2937">Atemweg muss</text>
+  <text x="685" y="262" text-anchor="middle" font-size="18" fill="#1f2937">gesichert werden</text>
+  <text x="685" y="300" text-anchor="middle" font-size="18" fill="#1f2937">Reflexe</text>
+  <text x="685" y="324" text-anchor="middle" font-size="18" fill="#1f2937">aufgehoben</text>
+
+  <!-- Wer -->
+  <text x="20" y="410" font-size="20" font-weight="700" fill="#1f2937">Wer überwacht?</text>
+  <rect x="20" y="424" width="370" height="96" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="205" y="454" text-anchor="middle" font-size="18" fill="#1f2937">eine zweite, geschulte Person,</text>
+  <text x="205" y="478" text-anchor="middle" font-size="18" fill="#1f2937">die nur das tut (bis moderat auch</text>
+  <text x="205" y="502" text-anchor="middle" font-size="18" fill="#1f2937">qualifizierte Pflege)</text>
+  <rect x="400" y="424" width="380" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="590" y="454" text-anchor="middle" font-size="18" fill="#1f2937">tief geplant oder Risikopatient:</text>
+  <text x="590" y="478" text-anchor="middle" font-size="18" fill="#1f2937">Anästhesie; Narkose ist immer</text>
+  <text x="590" y="502" text-anchor="middle" font-size="18" fill="#1f2937">Sache der Anästhesie</text>
+
+  <text x="400" y="560" text-anchor="middle" font-size="18" fill="#1f2937">Ab moderat: Platz wie in der Anästhesie, Werte mindestens alle 5 Minuten,</text>
+  <text x="400" y="586" text-anchor="middle" font-size="18" fill="#1f2937">Zugang bleibt, bis der Patient ganz wach ist.</text>
+  <text x="400" y="620" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">Wer reponiert, kann nicht zugleich sedieren.</text>
+</svg>

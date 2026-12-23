@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>BE-FAST: Schlaganfall erkennen</title>
+<desc>Sechs Kacheln B, E, F, A, S, T mit dem, was man jeweils prüft.</desc>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="42" font-size="24" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">BE-FAST: Schlaganfall erkennen</tspan></text>
+<rect x="20" y="70" width="240" height="210" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<circle cx="64" cy="114" r="30" fill="#334155"/>
+<text x="64" y="129" font-size="40" text-anchor="middle" fill="#ffffff"><tspan x="64" dy="0" font-weight="bold">B</tspan></text>
+<text x="140.0" y="170" font-size="20" text-anchor="middle" fill="#1f2937"><tspan x="140.0" dy="0" font-weight="bold">Gleichgewicht</tspan></text>
+<text x="140.0" y="204" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="140.0" dy="0" font-weight="normal">Plötzlich unsicher</tspan><tspan x="140.0" dy="23.4" font-weight="normal">beim Stehen, Gehen,</tspan><tspan x="140.0" dy="23.4" font-weight="normal">Sitzen?</tspan></text>
+<rect x="280" y="70" width="240" height="210" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<circle cx="324" cy="114" r="30" fill="#334155"/>
+<text x="324" y="129" font-size="40" text-anchor="middle" fill="#ffffff"><tspan x="324" dy="0" font-weight="bold">E</tspan></text>
+<text x="368" y="122" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="368" dy="0" font-weight="bold">Augen</tspan></text>
+<text x="400.0" y="182" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400.0" dy="0" font-weight="normal">Plötzlich schlechter</tspan><tspan x="400.0" dy="23.4" font-weight="normal">sehen, Doppelbilder,</tspan><tspan x="400.0" dy="23.4" font-weight="normal">Gesichtsfeld weg?</tspan></text>
+<rect x="540" y="70" width="240" height="210" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<circle cx="584" cy="114" r="30" fill="#0f766e"/>
+<text x="584" y="129" font-size="40" text-anchor="middle" fill="#ffffff"><tspan x="584" dy="0" font-weight="bold">F</tspan></text>
+<text x="628" y="122" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="628" dy="0" font-weight="bold">Gesicht</tspan></text>
+<text x="660.0" y="182" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="660.0" dy="0" font-weight="normal">Lächeln lassen:</tspan><tspan x="660.0" dy="23.4" font-weight="normal">hängt ein</tspan><tspan x="660.0" dy="23.4" font-weight="normal">Mundwinkel?</tspan></text>
+<rect x="20" y="300" width="240" height="210" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<circle cx="64" cy="344" r="30" fill="#0f766e"/>
+<text x="64" y="359" font-size="40" text-anchor="middle" fill="#ffffff"><tspan x="64" dy="0" font-weight="bold">A</tspan></text>
+<text x="108" y="352" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="108" dy="0" font-weight="bold">Arme</tspan></text>
+<text x="140.0" y="412" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="140.0" dy="0" font-weight="normal">Arme vorhalten,</tspan><tspan x="140.0" dy="23.4" font-weight="normal">Augen zu: sinkt</tspan><tspan x="140.0" dy="23.4" font-weight="normal">ein Arm ab?</tspan></text>
+<rect x="280" y="300" width="240" height="210" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<circle cx="324" cy="344" r="30" fill="#0f766e"/>
+<text x="324" y="359" font-size="40" text-anchor="middle" fill="#ffffff"><tspan x="324" dy="0" font-weight="bold">S</tspan></text>
+<text x="368" y="352" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="368" dy="0" font-weight="bold">Sprache</tspan></text>
+<text x="400.0" y="412" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400.0" dy="0" font-weight="normal">Satz nachsprechen:</tspan><tspan x="400.0" dy="23.4" font-weight="normal">verwaschen, falsche</tspan><tspan x="400.0" dy="23.4" font-weight="normal">Wörter, stumm?</tspan></text>
+<rect x="540" y="300" width="240" height="210" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<circle cx="584" cy="344" r="30" fill="#0f766e"/>
+<text x="584" y="359" font-size="40" text-anchor="middle" fill="#ffffff"><tspan x="584" dy="0" font-weight="bold">T</tspan></text>
+<text x="628" y="352" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="628" dy="0" font-weight="bold">Zeit</tspan></text>
+<text x="660.0" y="412" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="660.0" dy="0" font-weight="normal">Uhrzeit zuletzt</tspan><tspan x="660.0" dy="23.4" font-weight="normal">gesund gesehen</tspan><tspan x="660.0" dy="23.4" font-weight="normal">notieren, sofort los</tspan></text>
+<text x="400" y="540" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">Grün: der klassische FAST-Test (Gesicht, Arme, Sprache, Zeit).</tspan><tspan x="400" dy="23.4" font-weight="normal">BE-FAST ergänzt Gleichgewicht und Augen, damit weniger übersehen wird.</tspan></text>
+</svg>

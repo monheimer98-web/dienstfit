@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Oberarmkopffraktur beim Erwachsenen: Entscheidungsweg konservativ, Osteosynthese oder Prothese, Schema</title>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarmkopffraktur: welcher Weg?</text>
+<text x="400" y="60" font-size="18" fill="#334155" text-anchor="middle">Erwachsene; entscheiden tun Hintergrund und Operateur</text>
+
+<rect x="170" y="78" width="460" height="56" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="104" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">pDMS mit N. axillaris, Haut, Wunde</text>
+<text x="400" y="126" font-size="18" fill="#1f2937" text-anchor="middle">Röntgen true a.p. und Y-Aufnahme oder axial</text>
+
+<line x1="400" y1="134" x2="400" y2="160" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="60" y="164" width="680" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="190" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Sofort Hintergrund, dringlich:</text>
+<text x="400" y="214" font-size="18" fill="#1f2937" text-anchor="middle">Gefäßverletzung, Luxationsfraktur, offene Fraktur,</text>
+<text x="400" y="238" font-size="18" fill="#1f2937" text-anchor="middle">schwerer Weichteilschaden, Nervenausfall</text>
+
+<line x1="400" y1="248" x2="400" y2="274" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="210" y="278" width="380" height="44" rx="22" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="307" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Nicht oder wenig verschoben?</text>
+
+<line x1="210" y1="300" x2="200" y2="300" stroke="#334155" stroke-width="2.5"/>
+<line x1="200" y1="300" x2="200" y2="350" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<text x="176" y="292" font-size="18" fill="#334155" text-anchor="middle">ja</text>
+<rect x="20" y="354" width="360" height="124" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="200" y="380" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Konservativ</text>
+<text x="200" y="404" font-size="18" fill="#1f2937" text-anchor="middle">kurz ruhig: Gilchrist, Desault</text>
+<text x="200" y="428" font-size="18" fill="#1f2937" text-anchor="middle">früh bewegen, Röntgenkontrollen</text>
+<text x="200" y="452" font-size="18" fill="#1f2937" text-anchor="middle">rutscht es ab: neu entscheiden</text>
+
+<line x1="590" y1="300" x2="600" y2="300" stroke="#334155" stroke-width="2.5"/>
+<line x1="600" y1="300" x2="600" y2="350" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<text x="626" y="292" font-size="18" fill="#334155" text-anchor="middle">nein</text>
+<rect x="420" y="354" width="360" height="124" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="600" y="380" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">CT, dann entscheidet der</text>
+<text x="600" y="404" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Hintergrund nach:</text>
+<text x="600" y="428" font-size="18" fill="#1f2937" text-anchor="middle">Stellung der Teile, Knochen,</text>
+<text x="600" y="452" font-size="18" fill="#1f2937" text-anchor="middle">Alter, Anspruch, Begleitumständen</text>
+
+<line x1="600" y1="478" x2="600" y2="510" stroke="#334155" stroke-width="2.5"/>
+<line x1="140" y1="510" x2="660" y2="510" stroke="#334155" stroke-width="2.5"/>
+<line x1="140" y1="510" x2="140" y2="548" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="400" y1="510" x2="400" y2="548" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="660" y1="510" x2="660" y2="548" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+
+<rect x="20" y="552" width="240" height="124" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/>
+<text x="140" y="578" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Osteosynthese</text>
+<text x="140" y="602" font-size="18" fill="#1f2937" text-anchor="middle">rekonstruierbar:</text>
+<text x="140" y="626" font-size="18" fill="#1f2937" text-anchor="middle">winkelstabile Platte</text>
+<text x="140" y="650" font-size="18" fill="#1f2937" text-anchor="middle">oder Nagel</text>
+
+<rect x="280" y="552" width="240" height="124" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="578" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Inverse Prothese</text>
+<text x="400" y="602" font-size="18" fill="#1f2937" text-anchor="middle">nicht rekonstruierbar,</text>
+<text x="400" y="626" font-size="18" fill="#1f2937" text-anchor="middle">ältere Patienten;</text>
+<text x="400" y="650" font-size="18" fill="#1f2937" text-anchor="middle">N. axillaris intakt</text>
+
+<rect x="540" y="552" width="240" height="124" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/>
+<text x="660" y="578" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Hemi, anatomisch</text>
+<text x="660" y="602" font-size="18" fill="#1f2937" text-anchor="middle">nicht rekonstruierbar,</text>
+<text x="660" y="626" font-size="18" fill="#1f2937" text-anchor="middle">jüngere Patienten;</text>
+<text x="660" y="650" font-size="18" fill="#1f2937" text-anchor="middle">nur zurückhaltend</text>
+
+<rect x="20" y="704" width="760" height="156" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="732" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Zum Abwägen (Leitlinie 2026, Studie PROFHER)</text>
+<text x="400" y="758" font-size="18" fill="#1f2937" text-anchor="middle">Über 65 mit mehreren Fragmenten kann operiert werden:</text>
+<text x="400" y="782" font-size="18" fill="#1f2937" text-anchor="middle">mehr Komplikationen, aber niedrigere Sterblichkeit nach 1 Jahr.</text>
+<text x="400" y="808" font-size="18" fill="#1f2937" text-anchor="middle">Verschobener chirurgischer Hals: In PROFHER war die Funktion</text>
+<text x="400" y="832" font-size="18" fill="#1f2937" text-anchor="middle">nach 2 Jahren mit und ohne OP nicht verschieden.</text>
+</svg>

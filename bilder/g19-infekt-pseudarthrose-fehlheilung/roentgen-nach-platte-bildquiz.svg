@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" font-family="system-ui, sans-serif">
+  <title>Röntgenschema rechter Unterschenkel a.p., fünf Monate nach Plattenosteosynthese, für das Bildquiz (ohne Beschriftung der Punkte)</title>
+  <rect x="0" y="0" width="800" height="920" fill="#ffffff"/>
+  <text x="20" y="34" font-size="22" font-weight="bold" fill="#1f2937">Unterschenkel rechts a.p. (Schema)</text>
+  <text x="20" y="60" font-size="18" fill="#334155">5 Monate nach Plattenosteosynthese, Belastungsschmerz</text>
+
+  <!-- Weichteilkontur -->
+  <path d="M290,80 Q280,300 300,520 Q310,700 330,880 L600,880 Q590,700 590,520 Q610,300 600,80 Z" fill="#fdf4ee" stroke="#f6d7c3" stroke-width="2"/>
+
+  <!-- Fibula (außen = Bildseite links beim rechten Bein a.p.) -->
+  <path d="M325,112 Q345,100 368,112 L362,150 L356,160 L352,780 Q362,820 360,872 Q344,884 330,872 Q330,820 336,780 L340,160 L332,150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+
+  <!-- Tibia -->
+  <path d="M392,92 L558,92 Q562,140 540,180 Q514,214 512,240 L512,760 Q520,790 530,812 L534,856 Q522,866 512,852 L500,838 Q470,842 440,838 Q424,836 420,820 Q424,790 430,760 L430,240 Q428,214 404,180 Q386,140 392,92 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+
+  <!-- Periostale Reaktion an der äußeren Kortikalis -->
+  <path d="M430,392 Q416,404 424,418 Q412,432 422,446 Q410,460 421,474 Q410,488 422,502 Q412,516 424,530 Q418,540 430,548" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M430,400 Q420,410 426,420 Q418,432 425,446 Q416,460 424,474 Q416,488 425,502 Q418,516 427,530 L430,540 Z" fill="#efe2c4" stroke="none"/>
+
+  <!-- Bruchspalt ohne Überbrückung -->
+  <polygon points="430,460 512,474 512,490 430,476" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Platte innen (Bildseite rechts) -->
+  <rect x="512" y="300" width="20" height="360" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+
+  <!-- Schrauben oberhalb -->
+  <rect x="434" y="326" width="98" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <rect x="434" y="376" width="98" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <rect x="434" y="426" width="98" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Schraube mit Lysesaum -->
+  <ellipse cx="478" cy="584" rx="50" ry="12" fill="#ffffff" stroke="#b79f6e" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="434" y="580" width="98" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <!-- Schrauben unterhalb -->
+  <rect x="434" y="530" width="98" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <!-- gebrochene Schraube -->
+  <rect x="434" y="633" width="40" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <rect x="484" y="630" width="48" height="8" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+
+  <text x="300" y="904" font-size="18" text-anchor="middle" fill="#334155">außen</text>
+  <text x="560" y="904" font-size="18" text-anchor="middle" fill="#334155">innen</text>
+</svg>

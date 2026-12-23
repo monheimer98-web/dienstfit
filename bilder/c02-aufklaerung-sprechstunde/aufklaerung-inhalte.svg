@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+  <title>Was eine Aufklärung vor Hüft- oder Knie-TEP enthalten muss (§ 630e BGB)</title>
+  <rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+  <text x="400" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Was die Aufklärung enthalten muss</text>
+  <text x="400" y="72" text-anchor="middle" font-size="18" fill="#334155">nach § 630e BGB, übertragen auf Hüft- und Knie-TEP</text>
+
+  <!-- Mitte -->
+  <rect x="300" y="350" width="200" height="110" rx="14" fill="#0f766e"/>
+  <text x="400" y="395" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Mündliches</text>
+  <text x="400" y="425" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Gespräch</text>
+
+  <!-- Linien -->
+  <g stroke="#334155" stroke-width="3">
+    <line x1="300" y1="370" x2="230" y2="250"/>
+    <line x1="500" y1="370" x2="570" y2="250"/>
+    <line x1="300" y1="405" x2="280" y2="405"/>
+    <line x1="500" y1="405" x2="520" y2="405"/>
+    <line x1="300" y1="440" x2="230" y2="560"/>
+    <line x1="500" y1="440" x2="570" y2="560"/>
+  </g>
+
+  <!-- links oben -->
+  <rect x="20" y="110" width="350" height="140" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <text x="36" y="142" font-size="21" font-weight="700" fill="#1f2937">Was und warum</text>
+  <text x="36" y="172" font-size="18" fill="#1f2937">Art, Umfang, Ablauf der OP</text>
+  <text x="36" y="198" font-size="18" fill="#1f2937">Notwendigkeit, Dringlichkeit</text>
+  <text x="36" y="224" font-size="18" fill="#1f2937">Narkose: Anästhesie</text>
+
+  <!-- rechts oben -->
+  <rect x="430" y="110" width="350" height="140" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <text x="446" y="142" font-size="21" font-weight="700" fill="#1f2937">Alternativen</text>
+  <text x="446" y="172" font-size="18" fill="#1f2937">konservativ weiter,</text>
+  <text x="446" y="198" font-size="18" fill="#1f2937">später operieren,</text>
+  <text x="446" y="224" font-size="18" fill="#1f2937">Teilprothese, wenn indiziert</text>
+
+  <!-- links mitte -->
+  <rect x="20" y="335" width="260" height="140" rx="10" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+  <text x="36" y="367" font-size="21" font-weight="700" fill="#1f2937">Risiken</text>
+  <text x="36" y="397" font-size="18" fill="#1f2937">allgemeine,</text>
+  <text x="36" y="423" font-size="18" fill="#1f2937">eingriffstypische,</text>
+  <text x="36" y="449" font-size="18" fill="#1f2937">persönliche</text>
+
+  <!-- rechts mitte -->
+  <rect x="520" y="335" width="260" height="140" rx="10" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+  <text x="536" y="367" font-size="21" font-weight="700" fill="#1f2937">Aussichten</text>
+  <text x="536" y="397" font-size="18" fill="#1f2937">Erfolg realistisch,</text>
+  <text x="536" y="423" font-size="18" fill="#1f2937">Restbeschwerden,</text>
+  <text x="536" y="449" font-size="18" fill="#1f2937">Haltbarkeit</text>
+
+  <!-- links unten -->
+  <rect x="20" y="560" width="350" height="140" rx="10" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+  <text x="36" y="592" font-size="21" font-weight="700" fill="#1f2937">Danach</text>
+  <text x="36" y="622" font-size="18" fill="#1f2937">Reha, Belastung, Thrombose,</text>
+  <text x="36" y="648" font-size="18" fill="#1f2937">Autofahren, Arbeit, Sport</text>
+  <text x="36" y="674" font-size="18" fill="#1f2937">(§ 630c BGB)</text>
+
+  <!-- rechts unten -->
+  <rect x="430" y="560" width="350" height="140" rx="10" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+  <text x="446" y="592" font-size="21" font-weight="700" fill="#1f2937">Form</text>
+  <text x="446" y="622" font-size="18" fill="#1f2937">rechtzeitig, verständlich,</text>
+  <text x="446" y="648" font-size="18" fill="#1f2937">Bogen nur ergänzend,</text>
+  <text x="446" y="674" font-size="18" fill="#1f2937">Kopie aushändigen</text>
+
+  <rect x="20" y="730" width="760" height="64" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+  <text x="400" y="771" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Was nicht dokumentiert ist, kannst du kaum beweisen</text>
+</svg>

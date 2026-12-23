@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 730" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg nach einer Injektion: fünf typische Beschwerdebilder links (Reizzustand, Infektzeichen, neue Schwäche nach Wirbelsäuleninjektion, Zeichen der Lokalanästhetika-Vergiftung, allergische Reaktion) und rechts was zu tun ist</title>
+<rect x="0" y="0" width="800" height="730" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#1f2937">Beschwerden nach der Injektion: was tun?</text>
+<rect x="30" y="64" width="360" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="46" y="113" font-size="18" fill="#1f2937">Stunden danach, kein Fieber,</text>
+<text x="46" y="137" font-size="18" fill="#1f2937">klingt in Tagen ab</text>
+<rect x="440" y="64" width="340" height="110" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="456" y="101" font-size="18" fill="#1f2937">Reizzustand: kühlen,</text>
+<text x="456" y="125" font-size="18" fill="#1f2937">Schmerzmittel nach Schema,</text>
+<text x="456" y="149" font-size="18" fill="#1f2937">Kontrolle</text>
+<line x1="390" y1="119" x2="436" y2="119" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="30" y="194" width="360" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="46" y="243" font-size="18" fill="#1f2937">Zunehmend, warm, Fieber</text>
+<text x="46" y="267" font-size="18" fill="#1f2937">oder länger als 2 bis 3 Tage</text>
+<rect x="440" y="194" width="340" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="456" y="231" font-size="18" fill="#1f2937">Infekt bis zum Beweis:</text>
+<text x="456" y="255" font-size="18" fill="#1f2937">punktieren, Labor, Oberarzt;</text>
+<text x="456" y="279" font-size="18" fill="#1f2937">Antibiotikum nach der Probe</text>
+<line x1="390" y1="249" x2="436" y2="249" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="30" y="324" width="360" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="46" y="361" font-size="18" fill="#1f2937">Neue Schwäche oder Blasen-</text>
+<text x="46" y="385" font-size="18" fill="#1f2937">störung nach Injektion</text>
+<text x="46" y="409" font-size="18" fill="#1f2937">an der Wirbelsäule</text>
+<rect x="440" y="324" width="340" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="456" y="361" font-size="18" fill="#1f2937">Notfall: Hintergrund sofort,</text>
+<text x="456" y="385" font-size="18" fill="#1f2937">MRT als Notfall,</text>
+<text x="456" y="409" font-size="18" fill="#1f2937">Kapitel Antikoagulation</text>
+<line x1="390" y1="379" x2="436" y2="379" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="30" y="454" width="360" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="46" y="503" font-size="18" fill="#1f2937">Ohrensausen, Metallgeschmack,</text>
+<text x="46" y="527" font-size="18" fill="#1f2937">Krampf, Rhythmusstörung</text>
+<rect x="440" y="454" width="340" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="456" y="491" font-size="18" fill="#1f2937">an Lokalanästhetika-</text>
+<text x="456" y="515" font-size="18" fill="#1f2937">Vergiftung denken:</text>
+<text x="456" y="539" font-size="18" fill="#1f2937">Kapitel Platzwunden</text>
+<line x1="390" y1="509" x2="436" y2="509" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="30" y="584" width="360" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="46" y="633" font-size="18" fill="#1f2937">Quaddeln, Atemnot,</text>
+<text x="46" y="657" font-size="18" fill="#1f2937">Blutdruckabfall</text>
+<rect x="440" y="584" width="340" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="456" y="633" font-size="18" fill="#1f2937">Anaphylaxie: Notfallteam,</text>
+<text x="456" y="657" font-size="18" fill="#1f2937">Kapitel Anaphylaxie</text>
+<line x1="390" y1="639" x2="436" y2="639" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+</svg>

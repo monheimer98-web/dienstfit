@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Stationsplan der Probenacht: 14 Betten, sieben davon vor der Nacht ansehen</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Deine Station heute Nacht (Schema)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Bett, Alter, Gelenk und Seite, Tag nach der OP, Stichwort</text>
+<rect x="17" y="90" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="70.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 1</text>
+<text x="70.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">81 J.</text>
+<text x="70.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte re.</text>
+<text x="70.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 4</text>
+<text x="70.0" y="232" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Delir</text>
+<rect x="127" y="90" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="180.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 2</text>
+<text x="180.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">74 J.</text>
+<text x="180.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Knie li.</text>
+<text x="180.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 1</text>
+<text x="180.0" y="232" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Diabetes</text>
+<rect x="237" y="90" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="290.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 3</text>
+<text x="290.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">68 J.</text>
+<text x="290.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte re.</text>
+<text x="290.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 0</text>
+<text x="290.0" y="232" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Prostata</text>
+<rect x="347" y="90" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 4</text>
+<text x="400.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">79 J.</text>
+<text x="400.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Knie re.</text>
+<text x="400.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 2</text>
+<text x="400.0" y="232" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">KHK</text>
+<rect x="457" y="90" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="510.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 5</text>
+<text x="510.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">62 J.</text>
+<text x="510.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Knie li.</text>
+<text x="510.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 1</text>
+<text x="510.0" y="232" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Schmerz</text>
+<rect x="567" y="90" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="620.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 6</text>
+<text x="620.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">77 J.</text>
+<text x="620.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte li.</text>
+<text x="620.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 2</text>
+<text x="620.0" y="232" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Hb offen</text>
+<rect x="677" y="90" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="730.0" y="120" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 7</text>
+<text x="730.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">85 J.</text>
+<text x="730.0" y="176" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte li.</text>
+<text x="730.0" y="202" font-size="18" fill="#1f2937" text-anchor="middle">Tag 3</text>
+<text x="730.0" y="232" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Sturz</text>
+<rect x="17" y="268" width="766" height="56" fill="#e5e7eb"/>
+<text x="400" y="303" font-size="20" fill="#334155" text-anchor="middle">Flur · Stationszimmer · Notfallwagen (wo genau: Hausfrage)</text>
+<rect x="17" y="334" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="70.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 8</text>
+<text x="70.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">58 J.</text>
+<text x="70.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Knie re.</text>
+<text x="70.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 1</text>
+<rect x="127" y="334" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="180.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 9</text>
+<text x="180.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">72 J.</text>
+<text x="180.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Knie re.</text>
+<text x="180.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 5</text>
+<text x="180.0" y="476" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">MRSA</text>
+<rect x="237" y="334" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="290.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 10</text>
+<text x="290.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">83 J.</text>
+<text x="290.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Knie li.</text>
+<text x="290.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 1</text>
+<text x="290.0" y="476" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Niere</text>
+<rect x="347" y="334" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="400.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 11</text>
+<text x="400.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">66 J.</text>
+<text x="400.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Knie re.</text>
+<text x="400.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 2</text>
+<text x="400.0" y="476" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Diabetes</text>
+<rect x="457" y="334" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="510.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 12</text>
+<text x="510.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">70 J.</text>
+<text x="510.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte re.</text>
+<text x="510.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 3</text>
+<text x="510.0" y="476" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Infekt</text>
+<rect x="567" y="334" width="106" height="160" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="620.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 13</text>
+<text x="620.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">69 J.</text>
+<text x="620.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte li.</text>
+<text x="620.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 1</text>
+<text x="620.0" y="476" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Mobil.</text>
+<rect x="677" y="334" width="106" height="160" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="730.0" y="364" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Bett 14</text>
+<text x="730.0" y="394" font-size="18" fill="#1f2937" text-anchor="middle">91 J.</text>
+<text x="730.0" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Hüfte re.</text>
+<text x="730.0" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Tag 6</text>
+<text x="730.0" y="476" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Palliativ</text>
+<rect x="40" y="530" width="36" height="28" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<text x="90" y="552" font-size="18" fill="#1f2937">vor der Nacht ansehen: Kurve, Medikamente, Therapieziel</text>
+<rect x="40" y="572" width="36" height="28" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="90" y="594" font-size="18" fill="#1f2937">bei Übergabe ohne Besonderheit (das kann sich ändern)</text>
+</svg>

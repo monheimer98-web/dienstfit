@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Acht Punkte für jeden Nachbehandlungsplan nach Fraktur</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Der Plan: acht Punkte, jeder mit Datum oder Bedingung</text>
+  <rect x="20" y="64" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="92" r="18" fill="#0f766e"/>
+  <text x="52" y="99" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">1</text>
+  <text x="86" y="99" font-size="19" font-weight="bold" fill="#1f2937">Belastung</text>
+  <text x="290" y="99" font-size="18" fill="#1f2937">je Bein, mit Grund; in kg oder als Tätigkeit</text>
+  <rect x="20" y="128" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="156" r="18" fill="#0f766e"/>
+  <text x="52" y="163" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">2</text>
+  <text x="86" y="163" font-size="19" font-weight="bold" fill="#1f2937">Bewegung</text>
+  <text x="290" y="163" font-size="18" fill="#1f2937">erlaubtes Ausmaß, Orthese, verbotene Bewegungen</text>
+  <rect x="20" y="192" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="220" r="18" fill="#0f766e"/>
+  <text x="52" y="227" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">3</text>
+  <text x="86" y="227" font-size="19" font-weight="bold" fill="#1f2937">Dauer</text>
+  <text x="290" y="227" font-size="18" fill="#1f2937">bis wann, was danach kommt</text>
+  <rect x="20" y="256" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="284" r="18" fill="#0f766e"/>
+  <text x="52" y="291" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">4</text>
+  <text x="86" y="291" font-size="19" font-weight="bold" fill="#1f2937">Hilfsmittel</text>
+  <text x="290" y="291" font-size="18" fill="#1f2937">Gehstützen, Rollstuhl, Orthese, wer verordnet</text>
+  <rect x="20" y="320" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="348" r="18" fill="#0f766e"/>
+  <text x="52" y="355" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">5</text>
+  <text x="86" y="355" font-size="19" font-weight="bold" fill="#1f2937">Kontrolle</text>
+  <text x="290" y="355" font-size="18" fill="#1f2937">wann, wo, mit oder ohne Röntgen</text>
+  <rect x="20" y="384" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="412" r="18" fill="#0f766e"/>
+  <text x="52" y="419" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">6</text>
+  <text x="86" y="419" font-size="19" font-weight="bold" fill="#1f2937">Thrombose</text>
+  <text x="290" y="419" font-size="18" fill="#1f2937">Mittel, Dosis, Ende als Bedingung</text>
+  <rect x="20" y="448" width="760" height="56" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="52" cy="476" r="18" fill="#0f766e"/>
+  <text x="52" y="483" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">7</text>
+  <text x="86" y="483" font-size="19" font-weight="bold" fill="#1f2937">Arbeit und Sport</text>
+  <text x="290" y="483" font-size="18" fill="#1f2937">Arbeitsunfähigkeit, erste Ziele</text>
+  <rect x="20" y="512" width="760" height="56" rx="8" fill="#f8fafc" stroke="#c2410c" stroke-width="2"/>
+  <circle cx="52" cy="540" r="18" fill="#c2410c"/>
+  <text x="52" y="547" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">8</text>
+  <text x="86" y="547" font-size="19" font-weight="bold" fill="#1f2937">Warnzeichen</text>
+  <text x="290" y="547" font-size="18" fill="#1f2937">wann sofort wiederkommen, wohin</text>
+  <text x="400" y="598" text-anchor="middle" font-size="18" fill="#1f2937">Nie „nach Maßgabe“: Wer den Plan liest, weiß weniger als der Operateur.</text>
+</svg>

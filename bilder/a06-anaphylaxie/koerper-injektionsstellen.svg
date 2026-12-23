@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Körper von vorn, Schema ohne Beschriftung der Punkte: Wo gehört die Adrenalin-Spritze hin?</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+
+  <!-- Arme -->
+  <path d="M318,165 C292,175 282,200 280,240 L268,400 L300,404 L312,250 L322,200 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M482,165 C508,175 518,200 520,240 L532,400 L500,404 L488,250 L478,200 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Rumpf -->
+  <path d="M325,150 L475,150 C485,220 478,300 470,385 L330,385 C322,300 315,220 325,150 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Hals und Kopf -->
+  <rect x="385" y="125" width="30" height="30" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <circle cx="400" cy="85" r="45" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Bauchnabel -->
+  <circle cx="400" cy="330" r="4" fill="#334155"/>
+  <!-- Hose -->
+  <path d="M330,385 L470,385 L474,440 L404,440 L400,425 L396,440 L326,440 Z" fill="#dbeafe" stroke="#334155" stroke-width="3"/>
+  <!-- Beine -->
+  <path d="M326,440 L396,440 L392,570 L388,680 L346,680 L338,570 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M404,440 L474,440 L462,570 L454,680 L412,680 L408,570 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Knie angedeutet -->
+  <path d="M348,572 Q366,582 384,572" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M416,572 Q434,582 452,572" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="250" y="560" text-anchor="end" font-size="18" fill="#1f2937">rechte Seite</text>
+  <text x="550" y="560" font-size="18" fill="#1f2937">linke Seite</text>
+</svg>

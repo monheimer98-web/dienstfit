@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg: mehrere Anrufe gleichzeitig, wer zuerst</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+  </marker>
+</defs>
+<text x="400" y="40" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">Mehrere Anrufe gleichzeitig: wer zuerst?</text>
+<text x="400" y="72" font-size="18" fill="#334155" text-anchor="middle">Stell dir für jeden Anruf drei Fragen, in dieser Reihenfolge</text>
+
+<!-- Frage 1 -->
+<rect x="20" y="100" width="380" height="150" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="136" font-size="21" font-weight="700" fill="#1f2937">1. Lebensgefahr jetzt?</text>
+<text x="40" y="168" font-size="19" fill="#1f2937">Atemweg, Atmung, Kreislauf</text>
+<text x="40" y="196" font-size="19" fill="#1f2937">gestört, Bewusstlosigkeit,</text>
+<text x="40" y="224" font-size="19" fill="#1f2937">Schockraum, Reanimation</text>
+<line x1="400" y1="175" x2="452" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="426" y="164" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Ja</text>
+<rect x="460" y="100" width="320" height="150" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="478" y="136" font-size="21" font-weight="700" fill="#c2410c">Du gehst dorthin.</text>
+<text x="478" y="168" font-size="19" fill="#1f2937">Für alle anderen Anrufe</text>
+<text x="478" y="196" font-size="19" fill="#1f2937">sofort Hilfe holen:</text>
+<text x="478" y="224" font-size="19" fill="#1f2937">Hintergrund, Anästhesie</text>
+
+<line x1="210" y1="250" x2="210" y2="292" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="226" y="279" font-size="18" fill="#334155">Nein</text>
+
+<!-- Frage 2 -->
+<rect x="20" y="300" width="380" height="200" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="336" font-size="21" font-weight="700" fill="#1f2937">2. Gefahr für Arm, Bein,</text>
+<text x="40" y="364" font-size="21" font-weight="700" fill="#1f2937">Nerv oder Rückenmark?</text>
+<text x="40" y="396" font-size="19" fill="#1f2937">Kompartmentverdacht, Puls weg,</text>
+<text x="40" y="424" font-size="19" fill="#1f2937">Gefühl oder Kraft neu gestört,</text>
+<text x="40" y="452" font-size="19" fill="#1f2937">offener Bruch, Kaudazeichen,</text>
+<text x="40" y="480" font-size="19" fill="#1f2937">Hüfte oder Knie ausgerenkt</text>
+<line x1="400" y1="400" x2="452" y2="400" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="426" y="389" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Ja</text>
+<rect x="460" y="300" width="320" height="200" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="478" y="336" font-size="21" font-weight="700" fill="#c2410c">Hintergrund sofort.</text>
+<text x="478" y="368" font-size="19" fill="#1f2937">Bis jemand da ist, etwa:</text>
+<text x="478" y="396" font-size="19" fill="#1f2937">Verband bis auf die Haut,</text>
+<text x="478" y="424" font-size="19" fill="#1f2937">auf Herzhöhe lagern,</text>
+<text x="478" y="452" font-size="19" fill="#1f2937">Befund mit Uhrzeit, Durch-</text>
+<text x="478" y="480" font-size="19" fill="#1f2937">blutung und Gefühl prüfen</text>
+
+<line x1="210" y1="500" x2="210" y2="542" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="226" y="529" font-size="18" fill="#334155">Nein</text>
+
+<!-- Frage 3 -->
+<rect x="20" y="550" width="380" height="140" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="586" font-size="21" font-weight="700" fill="#1f2937">3. Kann es sicher warten</text>
+<text x="40" y="614" font-size="21" font-weight="700" fill="#1f2937">oder jemand anders tun?</text>
+<text x="40" y="648" font-size="19" fill="#1f2937">Schmerzmittel nach Plan, Labor,</text>
+<text x="40" y="676" font-size="19" fill="#1f2937">Schlafmittel, Brief, Konsilfrage</text>
+<line x1="400" y1="620" x2="452" y2="620" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="426" y="609" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Ja</text>
+<rect x="460" y="550" width="320" height="140" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="478" y="586" font-size="21" font-weight="700" fill="#0f766e">Klarer Auftrag:</text>
+<text x="478" y="618" font-size="19" fill="#1f2937">was, bis wann, und ab</text>
+<text x="478" y="646" font-size="19" fill="#1f2937">welchem Wert sofort</text>
+<text x="478" y="674" font-size="19" fill="#1f2937">wieder anrufen</text>
+
+<!-- Fuß -->
+<rect x="20" y="716" width="760" height="124" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="40" y="750" font-size="19" font-weight="700" fill="#1f2937">Zweimal Ja bei Frage 1 oder 2 zur selben Zeit:</text>
+<text x="40" y="780" font-size="19" fill="#1f2937">nicht zwischen zwei Orten hin und her rennen, sondern Hilfe holen.</text>
+<text x="40" y="816" font-size="19" fill="#1f2937">Sonst: der Reihe nach, nach der Stufe der Ersteinschätzung.</text>
+</svg>

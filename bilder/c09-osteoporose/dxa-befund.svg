@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>DXA-Befund als Schema mit erfundenen Werten: fünf Messorte, T-Scores und eine Skala mit der Grenze minus 2,5</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">DXA-Befund (Schema, erfundene Werte)</text>
+<rect x="30" y="58" width="740" height="40" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="46" y="85" font-size="20" font-weight="700" fill="#1f2937">Messort</text>
+<text x="700" y="85" text-anchor="end" font-size="20" font-weight="700" fill="#1f2937">T-Score</text>
+<g font-size="20" fill="#1f2937">
+<rect x="30" y="98" width="740" height="62" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="46" y="124">LWS L1–L4 (Mittel der auswertbaren Wirbel)</text>
+<text x="46" y="149" font-size="18" fill="#c2410c">Spondylophyten L3/L4: Auswertung beeinträchtigt</text>
+<text x="700" y="136" text-anchor="end">−1,4</text>
+<rect x="30" y="160" width="740" height="40" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="46" y="187">Schenkelhals rechts</text>
+<text x="700" y="187" text-anchor="end">−2,6</text>
+<rect x="30" y="200" width="740" height="40" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="46" y="227">Gesamthüfte rechts</text>
+<text x="700" y="227" text-anchor="end">−2,2</text>
+<rect x="30" y="240" width="740" height="40" fill="#0f766e" fill-opacity="0.12" stroke="#0f766e" stroke-width="2"/>
+<text x="46" y="267" font-weight="700">Schenkelhals links</text>
+<text x="700" y="267" text-anchor="end" font-weight="700">−2,8</text>
+<rect x="30" y="280" width="740" height="40" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="46" y="307">Gesamthüfte links</text>
+<text x="700" y="307" text-anchor="end">−2,4</text>
+</g>
+<!-- Skala -->
+<text x="400" y="352" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">T-Score: Abstand zum Mittel junger Erwachsener (in SD)</text>
+<rect x="80" y="390" width="448" height="34" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<rect x="528" y="390" width="192" height="34" fill="#c2410c" fill-opacity="0.18" stroke="#c2410c" stroke-width="1.5"/>
+<line x1="528" y1="380" x2="528" y2="434" stroke="#c2410c" stroke-width="3"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+<text x="80" y="452">+1</text>
+<text x="208" y="452">0</text>
+<text x="336" y="452">−1</text>
+<text x="464" y="452">−2</text>
+<text x="592" y="452">−3</text>
+<text x="720" y="452">−4</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<line x1="208" y1="424" x2="208" y2="432"/>
+<line x1="336" y1="424" x2="336" y2="432"/>
+<line x1="464" y1="424" x2="464" y2="432"/>
+<line x1="592" y1="424" x2="592" y2="432"/>
+</g>
+<path d="M566,388 L556,370 L576,370 Z" fill="#0f766e"/>
+<text x="80" y="486" font-size="18" fill="#334155">über −2,5</text>
+<text x="720" y="486" text-anchor="end" font-size="18" font-weight="700" fill="#c2410c">≤ −2,5: Osteoporose nach Messwert (WHO)</text>
+<text x="566" y="514" text-anchor="middle" font-size="18" fill="#0f766e">niedrigster Wert: −2,8</text>
+<rect x="30" y="540" width="740" height="84" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<text x="46" y="570" font-size="18" fill="#1f2937">Für die DVO-Risikotabelle zählt der T-Score der Gesamthüfte.</text>
+<text x="46" y="600" font-size="18" fill="#1f2937">Die Diagnose stellt nie der Messwert allein (Osteomalazie ausschließen).</text>
+</svg>

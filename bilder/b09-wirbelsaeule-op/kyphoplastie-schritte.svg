@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <title>Kyphoplastie in drei Schritten: gebrochener Wirbel, Ballon schafft einen Hohlraum, Zement füllt ihn; Zement kann über Venen in die Lunge gelangen</title>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="20" y="40" font-size="20" font-weight="700" fill="#1f2937" font-family="system-ui, sans-serif">Wirbelkörperaugmentation von der Seite (Schema)</text>
+  <text x="780" y="40" text-anchor="end" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">links: vorn</text>
+  <g>
+  <rect x="60" y="120" width="160" height="70" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="65" y="196" width="150" height="16" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  
+  <rect x="65" y="294" width="150" height="16" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="60" y="316" width="160" height="70" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><polygon points="60,248 220,218 220,288 60,288" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M80,262 L120,252 L150,262 L190,246" fill="none" stroke="#c2410c" stroke-width="3"/><text x="140" y="94" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937" font-family="system-ui, sans-serif">1</text>
+  <text x="140" y="420" text-anchor="middle" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">Osteoporotischer</text>
+  <text x="140" y="446" text-anchor="middle" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">Bruch, vorn eingesunken</text></g>
+  <g>
+  <rect x="320" y="120" width="160" height="70" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="325" y="196" width="150" height="16" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="320,218 480,218 480,288 320,288" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="325" y="294" width="150" height="16" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="320" y="316" width="160" height="70" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="510" y1="236" x2="400" y2="252" stroke="#475569" stroke-width="8"/>
+  <ellipse cx="392" cy="254" rx="42" ry="22" fill="#dbeafe" stroke="#0f766e" stroke-width="3"/>
+  <g stroke="#0f766e" stroke-width="3" fill="#0f766e"><line x1="392" y1="230" x2="392" y2="214"/><polygon points="385,218 399,218 392,206"/></g><text x="400" y="94" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937" font-family="system-ui, sans-serif">2</text>
+  <text x="400" y="420" text-anchor="middle" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">Kyphoplastie: Ballon</text>
+  <text x="400" y="446" text-anchor="middle" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">schafft einen Hohlraum</text></g>
+  <g>
+  <rect x="580" y="120" width="160" height="70" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="585" y="196" width="150" height="16" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="580,218 740,218 740,288 580,288" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="585" y="294" width="150" height="16" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="580" y="316" width="160" height="70" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><line x1="770" y1="236" x2="670" y2="250" stroke="#475569" stroke-width="8"/>
+  <ellipse cx="656" cy="254" rx="52" ry="26" fill="#e5e7eb" stroke="#475569" stroke-width="3"/>
+  <g fill="#94a3b8"><circle cx="640" cy="250" r="4"/><circle cx="664" cy="260" r="4"/><circle cx="680" cy="246" r="4"/><circle cx="628" cy="262" r="4"/></g><text x="660" y="94" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937" font-family="system-ui, sans-serif">3</text>
+  <text x="660" y="420" text-anchor="middle" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">Zement (PMMA)</text>
+  <text x="660" y="446" text-anchor="middle" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">füllt den Hohlraum</text></g>
+  <rect x="20" y="474" width="760" height="70" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="36" y="503" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif"><tspan font-weight="700" fill="#c2410c">Achtung:</tspan> Zement kann über die Venen am Wirbel bis in die Lunge</text>
+  <text x="36" y="529" font-size="19" fill="#1f2937" font-family="system-ui, sans-serif">gelangen (Zementembolie), selten auch in den Wirbelkanal.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="system-ui, sans-serif">
+<title>Vier Fälle: wie eilig ist der Eingriff?</title>
+<rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+<text x="400" y="40" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Wie eilig ist der Eingriff?</text>
+<text x="400" y="72" font-size="18" fill="#334155" text-anchor="middle">Vier Patienten, vier Stufen der Dringlichkeit (erfundene Fälle)</text>
+
+<rect x="20" y="100" width="760" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="160" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="146" font-size="21" font-weight="700" fill="#1f2937">Knie, 71 Jahre, Arthrose seit Jahren</text>
+<text x="104" y="180" font-size="19" fill="#1f2937">Kommt mit Knieschmerz, steht auf der Warteliste</text>
+<text x="104" y="206" font-size="19" fill="#1f2937">für eine Knie-TEP, kein Unfall</text>
+
+<rect x="20" y="236" width="760" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="296" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="282" font-size="21" font-weight="700" fill="#1f2937">Unterschenkel, 34 Jahre, Sturz vom Rad</text>
+<text x="104" y="316" font-size="19" fill="#1f2937">Pralle Muskelloge, Schmerz trotz Opioid,</text>
+<text x="104" y="342" font-size="19" fill="#1f2937">starker Schmerz bei passiver Zehenbewegung</text>
+
+<rect x="20" y="372" width="760" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="432" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="418" font-size="21" font-weight="700" fill="#1f2937">Hand, 25 Jahre, Schnitt an einer Glasscheibe</text>
+<text x="104" y="452" font-size="19" fill="#1f2937">Strecksehne am Mittelfinger durchtrennt,</text>
+<text x="104" y="478" font-size="19" fill="#1f2937">Durchblutung und Gefühl normal</text>
+
+<rect x="20" y="508" width="760" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="568" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="554" font-size="21" font-weight="700" fill="#1f2937">Unterschenkelbruch, 46 Jahre, Motorrad</text>
+<text x="104" y="588" font-size="19" fill="#1f2937">Wunde über dem Bruch, Fußpulse tastbar,</text>
+<text x="104" y="614" font-size="19" fill="#1f2937">Gefühl normal, Kreislauf stabil</text>
+
+<text x="400" y="662" font-size="18" fill="#334155" text-anchor="middle">Die Stufe legt der operierende Facharzt fest, nicht du allein.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Schema für die Bildfrage: rechter Fuß von oben mit Keilbeinen, Würfelbein und Mittelfußknochen; die Mittelfußknochen 2 bis 5 stehen gegenüber den Fußwurzelknochen nach außen versetzt, zwischen C1 und Basis M2 liegt ein kleines Knochenstück</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="680" y="80" font-size="18" fill="#1f2937" text-anchor="middle">rechter Fuß</text>
+<text x="680" y="104" font-size="18" fill="#1f2937" text-anchor="middle">von oben</text>
+<text x="680" y="128" font-size="18" fill="#1f2937" text-anchor="middle">Großzehe links</text>
+<text x="680" y="152" font-size="18" fill="#1f2937" text-anchor="middle">Schema</text>
+<path d="M160,480 C200,465 380,462 425,478 L420,540 C360,560 210,560 165,540 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M150,330 L250,330 L250,474 L160,478 C150,440 148,380 150,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M256,374 L320,374 L322,470 L256,472 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M326,354 L424,354 L426,476 L328,470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M432,384 L560,384 C575,420 572,470 552,522 L432,522 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M152,326 L248,326 L238,240 L234,80 C234,58 166,58 166,80 L162,240 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(22 0)">
+<path d="M256,370 L320,370 L320,340 L306,300 L304,70 C304,50 272,50 272,70 L270,300 L256,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M330,350 L420,350 L410,300 L395,90 C395,70 360,70 358,90 L345,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M434,380 L494,380 L490,320 L482,120 C482,102 452,102 450,120 L440,320 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M500,380 L556,380 C580,388 600,404 604,418 C596,400 580,372 570,340 L560,150 C560,132 530,132 528,150 L512,320 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<text x="288" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M2</text>
+<text x="377" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M3</text>
+<text x="466" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M4</text>
+<text x="545" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M5</text>
+</g>
+<text x="200" y="220" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">M1</text>
+<text x="200" y="415" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">C1</text>
+<text x="289" y="430" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">C2</text>
+<text x="376" y="420" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">C3</text>
+<text x="494" y="462" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Würfelbein</text>
+<text x="292" y="518" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Kahnbein</text>
+<ellipse cx="264" cy="360" rx="7" ry="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+</svg>

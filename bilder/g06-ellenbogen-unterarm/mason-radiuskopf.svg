@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 445" font-family="system-ui, sans-serif">
+<title>Einteilung der Radiuskopffraktur nach Mason (modifiziert) als vier Schemata: Typ I unverschoben, Typ II verschoben über 2 mm, Typ III Trümmerbruch, Typ IV mit Ellenbogenluxation</title>
+<defs>
+<marker id="pfeilL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker>
+<marker id="pfeilA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker>
+<marker id="pfeilW" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="445" fill="#ffffff"/>
+<text x="100" y="40" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ I</text>
+<text x="100" y="340" font-size="18" fill="#1f2937" text-anchor="middle">unverschoben,</text>
+<text x="100" y="363" font-size="18" fill="#1f2937" text-anchor="middle">unter 2 mm,</text>
+<text x="100" y="386" font-size="18" fill="#1f2937" text-anchor="middle">keine Blockade</text>
+<text x="300" y="40" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ II</text>
+<text x="300" y="340" font-size="18" fill="#1f2937" text-anchor="middle">verschoben</text>
+<text x="300" y="363" font-size="18" fill="#1f2937" text-anchor="middle">über 2 mm,</text>
+<text x="300" y="386" font-size="18" fill="#1f2937" text-anchor="middle">Blockade möglich</text>
+<text x="500" y="40" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ III</text>
+<text x="500" y="340" font-size="18" fill="#1f2937" text-anchor="middle">Trümmerbruch,</text>
+<text x="500" y="363" font-size="18" fill="#1f2937" text-anchor="middle">meist Blockade</text>
+<text x="700" y="40" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ IV</text>
+<text x="700" y="340" font-size="18" fill="#1f2937" text-anchor="middle">mit Luxation</text>
+<text x="700" y="363" font-size="18" fill="#1f2937" text-anchor="middle">des Ellenbogens</text>
+<path d="M58,96 Q100,134 142,96" fill="none" stroke="#b79f6e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M60,125 Q100,140 140,125 L140,170 Q140,178 118,182 L114,215 L114,300 L86,300 L86,215 L82,182 Q60,178 60,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="113" y1="132" x2="110" y2="180" stroke="#c2410c" stroke-width="3"/>
+<text x="100" y="75" font-size="18" fill="#1f2937" text-anchor="middle">Capitulum</text>
+<path d="M258,96 Q300,134 342,96" fill="none" stroke="#b79f6e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M260,125 Q285,134 310,132 L308,182 L314,215 L314,300 L286,300 L286,215 L282,182 Q260,178 260,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M310,132 Q325,131 340,125 L340,170 Q340,178 318,182 L308,182 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" transform="translate(9,16)"/>
+<line x1="360" y1="128" x2="360" y2="146" stroke="#c2410c" stroke-width="2"/>
+<text x="366" y="120" font-size="18" fill="#c2410c">Stufe</text>
+<path d="M458,96 Q500,134 542,96" fill="none" stroke="#b79f6e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M484,186 L516,186 L514,215 L514,300 L486,300 L486,215 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M452,124 Q470,132 488,134 L484,170 L456,166 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M496,140 Q506,141 516,139 L512,178 L494,176 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M524,130 Q536,128 546,122 L550,160 L528,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M470,172 L492,180 L486,192 L466,186 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M710,56 Q752,94 794,56" fill="none" stroke="#b79f6e" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M660,125 Q685,134 710,132 L708,182 L714,215 L714,300 L686,300 L686,215 L682,182 Q660,178 660,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M710,132 Q725,131 740,125 L740,170 Q740,178 718,182 L708,182 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" transform="translate(8,12)"/>
+<line x1="720" y1="108" x2="750" y2="76" stroke="#c2410c" stroke-width="3" marker-end="url(#pfeilW)"/>
+<text x="400" y="428" font-size="18" fill="#1f2937" text-anchor="middle">Schema, Einteilung nach Mason (modifiziert): Blockade prüfst du klinisch</text>
+</svg>

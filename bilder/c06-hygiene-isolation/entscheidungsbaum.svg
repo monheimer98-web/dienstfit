@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" font-family="system-ui, sans-serif">
+  <title>Entscheidungsbaum Isolierung ja oder nein: Befund oder Verdacht; bei MRSA, 4MRGN, C. difficile, Norovirus, Influenza, COVID-19, RSV, Masern, offener Tuberkulose oder Skabies isolieren; bei 3MRGN oder VRE auf Normalstation Basishygiene oder Hausplan; sonst Basishygiene; danach Mitpatienten, Meldepflicht und Hygienefachkraft</title>
+  <rect x="0" y="0" width="800" height="780" fill="#ffffff"/>
+
+  <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Isolieren: ja oder nein?</text>
+
+  <!-- Start -->
+  <rect x="220" y="58" width="360" height="56" rx="28" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="400" y="93" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Befund oder Verdacht</text>
+  <line x1="400" y1="114" x2="400" y2="142" stroke="#334155" stroke-width="3"/>
+  <polygon points="400,148 393,136 407,136" fill="#334155"/>
+
+  <!-- Frage 1 -->
+  <rect x="60" y="150" width="680" height="110" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="400" y="182" text-anchor="middle" font-size="19" fill="#1f2937">MRSA, 4MRGN, C. difficile, Norovirus,</text>
+  <text x="400" y="210" text-anchor="middle" font-size="19" fill="#1f2937">Influenza, COVID-19, RSV, Masern,</text>
+  <text x="400" y="238" text-anchor="middle" font-size="19" fill="#1f2937">offene Tuberkulose oder Skabies?</text>
+
+  <!-- Ja 1 -->
+  <line x1="400" y1="260" x2="400" y2="292" stroke="#c2410c" stroke-width="3"/>
+  <polygon points="400,298 393,286 407,286" fill="#c2410c"/>
+  <text x="414" y="284" font-size="18" font-weight="700" fill="#c2410c">ja</text>
+  <rect x="60" y="300" width="680" height="84" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <text x="400" y="334" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Isolieren, schon beim begründeten Verdacht</text>
+  <text x="400" y="364" text-anchor="middle" font-size="18" fill="#1f2937">Einzelzimmer mit Nasszelle oder Kohorte mit gleichem Erreger</text>
+
+  <!-- Nein 1 -->
+  <path d="M740,205 L770,205 L770,430 L740,430" fill="none" stroke="#334155" stroke-width="3"/>
+  <polygon points="734,430 746,423 746,437" fill="#334155"/>
+  <text x="750" y="196" font-size="18" font-weight="700" fill="#334155">nein</text>
+
+  <!-- Frage 2 -->
+  <rect x="300" y="404" width="440" height="56" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="520" y="440" text-anchor="middle" font-size="19" fill="#1f2937">3MRGN oder VRE?</text>
+
+  <!-- Ja 2 -->
+  <line x1="400" y1="460" x2="400" y2="492" stroke="#0f766e" stroke-width="3"/>
+  <polygon points="400,498 393,486 407,486" fill="#0f766e"/>
+  <text x="414" y="484" font-size="18" font-weight="700" fill="#0f766e">ja</text>
+  <rect x="60" y="500" width="460" height="110" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <text x="290" y="532" text-anchor="middle" font-size="18" fill="#1f2937">Normalstation: 3MRGN meist</text>
+  <text x="290" y="558" text-anchor="middle" font-size="18" fill="#1f2937">Basishygiene; VRE nach</text>
+  <text x="290" y="584" text-anchor="middle" font-size="18" fill="#1f2937">Risikobewertung im Hygieneplan</text>
+
+  <!-- Nein 2 -->
+  <line x1="640" y1="460" x2="640" y2="492" stroke="#334155" stroke-width="3"/>
+  <polygon points="640,498 633,486 647,486" fill="#334155"/>
+  <text x="654" y="484" font-size="18" font-weight="700" fill="#334155">nein</text>
+  <rect x="540" y="500" width="200" height="110" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="640" y="560" text-anchor="middle" font-size="19" fill="#1f2937">Basishygiene</text>
+
+  <!-- Danach -->
+  <line x1="40" y1="342" x2="40" y2="690" stroke="#c2410c" stroke-width="3"/>
+  <line x1="40" y1="342" x2="60" y2="342" stroke="#c2410c" stroke-width="3"/>
+  <line x1="290" y1="610" x2="290" y2="642" stroke="#334155" stroke-width="3"/>
+  <line x1="640" y1="610" x2="640" y2="642" stroke="#334155" stroke-width="3"/>
+  <rect x="60" y="644" width="680" height="116" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <line x1="40" y1="690" x2="60" y2="690" stroke="#c2410c" stroke-width="3"/>
+  <text x="400" y="676" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Immer danach</text>
+  <text x="400" y="706" text-anchor="middle" font-size="18" fill="#1f2937">Mitpatienten im Zimmer? Meldepflicht prüfen.</text>
+  <text x="400" y="734" text-anchor="middle" font-size="18" fill="#1f2937">Hygienefachkraft am Morgen, Hintergrund bei Unklarheit.</text>
+</svg>

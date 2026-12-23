@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>PECARN-Kriterien nach leichtem Schädel-Hirn-Trauma bei Kindern unter 2 Jahren und ab 2 Jahren, wie die deutsche Kinder-Leitlinie sie wiedergibt</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Kind mit leichtem SHT (GCS 14 oder 15): PECARN</text>
+<text x="400" y="66" font-size="18" fill="#334155" text-anchor="middle">Je sechs Fragen. Eine einzige positive Antwort reicht.</text>
+
+<rect x="20" y="88" width="370" height="440" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<text x="205" y="122" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">unter 2 Jahren</text>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="160">1  GCS 14 (nicht 15), unruhig,</text>
+  <text x="66" y="184">auffällig müde oder langsam</text>
+  <text x="38" y="222">2  Beule an Schläfe, Scheitel</text>
+  <text x="66" y="246">oder Hinterkopf (nicht Stirn)</text>
+  <text x="38" y="284">3  länger als 5 s bewusstlos</text>
+  <text x="38" y="322">4  Schädelbruch tastbar</text>
+  <text x="66" y="346">oder fraglich</text>
+  <text x="38" y="384">5  schwerer Unfallhergang</text>
+  <text x="66" y="408">(z. B. Sturz über 1 m)</text>
+  <text x="38" y="446">6  Eltern: verhält sich</text>
+  <text x="66" y="470">nicht wie sonst</text>
+</g>
+
+<rect x="410" y="88" width="370" height="440" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<text x="595" y="122" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">ab 2 Jahren</text>
+<g font-size="18" fill="#1f2937">
+  <text x="428" y="160">1  GCS 14 (nicht 15), unruhig,</text>
+  <text x="456" y="184">auffällig müde oder langsam</text>
+  <text x="428" y="222">2  bewusstlos gewesen</text>
+  <text x="428" y="260">3  erbrochen</text>
+  <text x="428" y="298">4  Zeichen eines</text>
+  <text x="456" y="322">Schädelbasisbruchs</text>
+  <text x="428" y="360">5  schwerer Unfallhergang</text>
+  <text x="456" y="384">(z. B. Fahrrad ohne Helm</text>
+  <text x="456" y="408">gegen Auto)</text>
+  <text x="428" y="446">6  starke Kopfschmerzen</text>
+</g>
+
+<rect x="20" y="546" width="760" height="134" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="578"><tspan font-weight="700">Alles nein:</tspan> sehr niedriges Risiko für eine schwere Folge</text>
+  <text x="38" y="604">(unter 0,02 % bzw. unter 0,05 %), CT vermeidbar.</text>
+  <text x="38" y="638"><tspan font-weight="700" fill="#c2410c">Ein Ja:</tspan> nach Leitlinie Bildgebung; mit dem Hintergrund</text>
+  <text x="38" y="664">festlegen, MRT wenn ohne Zeitverlust. Kein Schädelröntgen.</text>
+</g>
+</svg>

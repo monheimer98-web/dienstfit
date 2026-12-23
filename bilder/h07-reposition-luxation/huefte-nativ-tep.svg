@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+  <title>Luxierte Hüfte in der Notaufnahme: eigene Hüfte nach Unfall oder Hüft-TEP, Unterschiede im Vorgehen (Schema)</title>
+  <rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Hüfte luxiert: eigene Hüfte oder TEP?</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema; reponiert wird in Sedierung oder Narkose, nicht allein</text>
+
+  <!-- gemeinsamer Kopf -->
+  <rect x="120" y="84" width="560" height="96" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="114" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Bein federnd fixiert</text>
+  <text x="400" y="140" text-anchor="middle" font-size="18" fill="#1f2937">hinten: kürzer, nach innen gedreht, herangezogen</text>
+  <text x="400" y="164" text-anchor="middle" font-size="18" fill="#1f2937">vorn: nach außen gedreht, abgespreizt</text>
+  <line x1="260" y1="180" x2="200" y2="220" stroke="#334155" stroke-width="2.5"/>
+  <line x1="540" y1="180" x2="600" y2="220" stroke="#334155" stroke-width="2.5"/>
+
+  <!-- Spalte eigene Hüfte -->
+  <rect x="20" y="222" width="370" height="640" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="205" y="256" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">Eigene Hüfte</text>
+  <text x="205" y="282" text-anchor="middle" font-size="18" fill="#1f2937">meist hoher Aufprall,</text>
+  <text x="205" y="306" text-anchor="middle" font-size="18" fill="#1f2937">z. B. Knie ans Armaturenbrett</text>
+  <text x="40" y="350" font-size="18" font-weight="700" fill="#1f2937">Zuerst</text>
+  <text x="40" y="376" font-size="18" fill="#1f2937">ABCDE, Schockraum nach</text>
+  <text x="40" y="400" font-size="18" fill="#1f2937">Hausregel, Blutung, Knie</text>
+  <text x="40" y="440" font-size="18" font-weight="700" fill="#1f2937">Begleitend häufig</text>
+  <text x="40" y="466" font-size="18" fill="#1f2937">Pfannenbruch, Kopfbruch,</text>
+  <text x="40" y="490" font-size="18" fill="#1f2937">Ischiasnerv (Fußheber!)</text>
+  <text x="40" y="534" font-size="18" font-weight="700" fill="#c2410c">Uhr läuft</text>
+  <text x="40" y="560" font-size="18" fill="#1f2937">so schnell wie möglich,</text>
+  <text x="40" y="584" font-size="18" fill="#1f2937">möglichst unter 6 Stunden:</text>
+  <text x="40" y="608" font-size="18" fill="#1f2937">sonst mehr Kopfnekrosen</text>
+  <text x="40" y="652" font-size="18" font-weight="700" fill="#1f2937">Danach</text>
+  <text x="40" y="678" font-size="18" fill="#1f2937">Röntgen, dann CT:</text>
+  <text x="40" y="702" font-size="18" fill="#1f2937">Fragmente im Gelenk?</text>
+  <text x="40" y="726" font-size="18" fill="#1f2937">steht der Kopf zentriert?</text>
+  <text x="40" y="770" font-size="18" font-weight="700" fill="#1f2937">Geschlossen misslungen</text>
+  <text x="40" y="796" font-size="18" fill="#1f2937">offene Reposition</text>
+  <text x="40" y="820" font-size="18" fill="#1f2937">als Notfall</text>
+
+  <!-- Spalte TEP -->
+  <rect x="410" y="222" width="370" height="640" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="595" y="256" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Hüft-TEP</text>
+  <text x="595" y="282" text-anchor="middle" font-size="18" fill="#1f2937">oft nach kleinem Anlass</text>
+  <text x="595" y="306" text-anchor="middle" font-size="18" fill="#1f2937">oder ganz ohne Unfall</text>
+  <text x="430" y="350" font-size="18" font-weight="700" fill="#1f2937">Zuerst</text>
+  <text x="430" y="376" font-size="18" fill="#1f2937">Sturzursache, Kopf,</text>
+  <text x="430" y="400" font-size="18" fill="#1f2937">Gerinnungshemmer</text>
+  <text x="430" y="440" font-size="18" font-weight="700" fill="#1f2937">Röntgen</text>
+  <text x="430" y="466" font-size="18" fill="#1f2937">Luxation oder Bruch um</text>
+  <text x="430" y="490" font-size="18" fill="#1f2937">die Prothese? Pfannentyp?</text>
+  <text x="430" y="534" font-size="18" font-weight="700" fill="#1f2937">Vorher fragen</text>
+  <text x="430" y="560" font-size="18" fill="#1f2937">Implantatpass, OP-Bericht,</text>
+  <text x="430" y="584" font-size="18" fill="#1f2937">Operateur oder Hintergrund</text>
+  <text x="430" y="608" font-size="18" fill="#1f2937">vor dem Reponieren</text>
+  <text x="430" y="652" font-size="18" font-weight="700" fill="#c2410c">Vorsicht</text>
+  <text x="430" y="678" font-size="18" fill="#1f2937">Dual-Mobility-Pfanne,</text>
+  <text x="430" y="702" font-size="18" fill="#1f2937">Bruch, wiederholte</text>
+  <text x="430" y="726" font-size="18" fill="#1f2937">Luxation: Operateur</text>
+  <text x="430" y="770" font-size="18" font-weight="700" fill="#1f2937">Danach</text>
+  <text x="430" y="796" font-size="18" fill="#1f2937">Röntgen, Nerv prüfen,</text>
+  <text x="430" y="820" font-size="18" fill="#1f2937">siehe Kapitel Komplikationen</text>
+</svg>

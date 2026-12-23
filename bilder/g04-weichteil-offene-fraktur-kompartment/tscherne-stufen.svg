@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Weichteilschaden nach Tscherne und Oestern: geschlossene Frakturen Grad 0 bis 3 und offene Frakturen Grad 1 bis 4, eigenes Schema</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Weichteilschaden nach Tscherne und Oestern</text>
+<text x="400" y="64" font-size="18" fill="#1f2937" text-anchor="middle">Auch ein geschlossener Bruch kann schwer geschädigte Weichteile haben</text>
+<text x="24" y="104" font-size="20" font-weight="700" fill="#334155">Geschlossen (G)</text>
+<g font-size="18" fill="#1f2937">
+<rect x="24" y="116" width="182" height="180" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="115" y="146" font-size="22" font-weight="700" text-anchor="middle">G0</text>
+<text x="34" y="176">kaum Schaden,</text><text x="34" y="200">indirekte</text><text x="34" y="224">Gewalt</text>
+<rect x="214" y="116" width="182" height="180" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="305" y="146" font-size="22" font-weight="700" text-anchor="middle">G1</text>
+<text x="224" y="176">Schürfung oder</text><text x="224" y="200">Prellung durch</text><text x="224" y="224">Fragmentdruck</text><text x="224" y="248">von innen</text>
+<rect x="404" y="116" width="182" height="180" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="495" y="146" font-size="22" font-weight="700" text-anchor="middle">G2</text>
+<text x="414" y="176">tiefe, schmutzige</text><text x="414" y="200">Schürfung,</text><text x="414" y="224">direkte Gewalt,</text><text x="414" y="248">drohendes</text><text x="414" y="272">Kompartment</text>
+<rect x="594" y="116" width="182" height="180" rx="8" fill="#fecaca" stroke="#c2410c" stroke-width="3"/>
+<text x="685" y="146" font-size="22" font-weight="700" text-anchor="middle">G3</text>
+<text x="604" y="176">Quetschung,</text><text x="604" y="200">Muskel zerstört,</text><text x="604" y="224">Kompartment</text><text x="604" y="248">manifest oder</text><text x="604" y="272">Gefäß verletzt</text>
+</g>
+<text x="24" y="340" font-size="20" font-weight="700" fill="#334155">Offen (O)</text>
+<g font-size="18" fill="#1f2937">
+<rect x="24" y="352" width="182" height="180" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="115" y="382" font-size="22" font-weight="700" text-anchor="middle">O1</text>
+<text x="34" y="412">Haut von innen</text><text x="34" y="436">durchspießt,</text><text x="34" y="460">wenig Schmutz</text>
+<rect x="214" y="352" width="182" height="180" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="305" y="382" font-size="22" font-weight="700" text-anchor="middle">O2</text>
+<text x="224" y="412">Haut durch-</text><text x="224" y="436">trennt, Prellung</text><text x="224" y="460">umschrieben,</text><text x="224" y="484">mäßig schmutzig</text>
+<rect x="404" y="352" width="182" height="180" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="495" y="382" font-size="22" font-weight="700" text-anchor="middle">O3</text>
+<text x="414" y="412">ausgedehnte</text><text x="414" y="436">Zerstörung, oft</text><text x="414" y="460">Gefäß und Nerv,</text><text x="414" y="484">stark schmutzig</text>
+<rect x="594" y="352" width="182" height="180" rx="8" fill="#fca5a5" stroke="#c2410c" stroke-width="3"/>
+<text x="685" y="382" font-size="22" font-weight="700" text-anchor="middle">O4</text>
+<text x="604" y="412">Teil- oder</text><text x="604" y="436">komplette</text><text x="604" y="460">Amputation</text>
+</g>
+<rect x="24" y="552" width="752" height="72" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="582" font-size="18" fill="#1f2937">Beim Mehrfachverletzten mit G3 oder O4: Erhaltungsversuch</text>
+<text x="40" y="608" font-size="18" fill="#1f2937">gemeinsam abwägen (Polytrauma-Leitlinie). Das entscheidet der Oberarzt.</text>
+</svg>

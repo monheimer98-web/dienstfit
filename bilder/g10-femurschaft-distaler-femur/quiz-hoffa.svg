@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema eines rechten Knies nach Sturz in zwei Ebenen. Links a.p.: Femurkondylen, Schienbeinkopf und Wadenbein lateral, ohne sicheren Bruch. Rechts seitlich: hinten am Femurkondylus läuft ein Bruch in der Frontalebene, das hintere Kondylenstück ist leicht nach oben verschoben, davor die Kniescheibe. Ohne Diagnose, für die Bildfrage.</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechtes Knie, zwei Ebenen, Schema</text>
+<text x="200" y="74" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">a.p.</text>
+<text x="600" y="74" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">seitlich</text>
+<text x="40" y="110" font-size="18" fill="#334155">lateral</text>
+<text x="370" y="110" font-size="18" fill="#334155" text-anchor="end">medial</text>
+<!-- a.p. Femur -->
+<path d="M165,90 L235,90 L238,250 C290,270 318,300 316,345 C314,372 292,380 268,376 C250,372 240,362 232,350 C222,344 210,344 200,350 C192,362 180,374 158,378 C130,382 108,368 108,340 C108,300 130,268 162,250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- a.p. Patella als Schatten -->
+<ellipse cx="212" cy="300" rx="38" ry="46" fill="none" stroke="#b79f6e" stroke-width="2" stroke-dasharray="6 6"/>
+<!-- a.p. Tibia -->
+<path d="M112,398 L318,398 C324,420 296,440 270,456 L262,600 L170,600 L164,456 C136,440 106,420 112,398 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- a.p. Fibula lateral -->
+<path d="M96,440 C104,424 126,424 132,440 C134,456 124,468 120,476 L118,600 L104,600 L102,476 C96,468 92,456 96,440 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- seitlich: Femur, vorn links -->
+<text x="440" y="110" font-size="18" fill="#334155">vorn</text>
+<text x="770" y="110" font-size="18" fill="#334155" text-anchor="end">hinten</text>
+<path d="M565,90 L625,90 L628,240 C660,250 690,280 692,318 C694,344 682,362 664,370 L628,326 C612,350 590,372 560,378 C530,382 506,360 506,330 C506,296 530,262 562,246 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- hinteres Kondylenstück, leicht nach oben verschoben -->
+<path d="M636,312 C650,296 666,282 684,278 C700,292 706,320 700,344 C694,362 680,370 666,366 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M630,318 L664,370" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<!-- Patella seitlich -->
+<path d="M486,268 C470,290 470,330 486,352 C498,346 504,312 498,276 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tibia seitlich -->
+<path d="M520,398 L690,398 C696,414 686,430 668,440 L660,600 L572,600 L566,446 C540,438 516,420 520,398 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M520,398 C506,410 502,430 512,444" fill="none" stroke="#b79f6e" stroke-width="4"/>
+<text x="790" y="630" font-size="18" fill="#334155" text-anchor="end">Schema</text>
+</svg>

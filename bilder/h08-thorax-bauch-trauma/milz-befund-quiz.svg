@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>CT-Schema Oberbauch mit Kontrastmittel: Riss in der Milz, 4 cm tief, keine Gefäßverletzung, kein Kontrastmittelaustritt</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">CT Oberbauch mit Kontrastmittel (Schema)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Querschnitt von unten gesehen: rechts (Patient) im Bild links</text>
+<text x="70" y="110" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">rechts</text>
+<text x="730" y="110" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">links</text>
+
+<!-- Körper -->
+<ellipse cx="400" cy="350" rx="310" ry="210" fill="#d1d5db" stroke="#4b5563" stroke-width="4"/>
+<ellipse cx="400" cy="350" rx="290" ry="190" fill="#9ca3af"/>
+<!-- Leber (rechts Patient = Bild links) -->
+<path d="M140,280 C170,200 290,170 380,200 C400,240 360,300 300,350 C250,400 180,430 140,400 C118,360 122,320 140,280 Z" fill="#6b7280"/>
+<!-- Magen -->
+<path d="M420,210 C480,190 540,210 560,250 C570,290 530,320 480,320 C440,318 410,290 410,250 Z" fill="#4b5563"/>
+<!-- Wirbelkörper und Aorta -->
+<circle cx="400" cy="470" r="44" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3"/>
+<circle cx="430" cy="410" r="18" fill="#f9fafb"/>
+<!-- Nieren -->
+<ellipse cx="290" cy="450" rx="34" ry="48" transform="rotate(25 290 450)" fill="#e5e7eb"/>
+<ellipse cx="520" cy="450" rx="34" ry="48" transform="rotate(-25 520 450)" fill="#e5e7eb"/>
+<!-- Milz (links Patient = Bild rechts, hinten seitlich) -->
+<path d="M560,330 C610,300 670,320 680,370 C690,420 660,470 610,480 C590,470 600,440 590,420 C575,400 555,380 560,330 Z" fill="#6b7280" stroke="#374151" stroke-width="2"/>
+<!-- Riss in der Milz -->
+<path d="M676,380 C660,384 646,392 636,404" stroke="#111827" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- Messung -->
+<line x1="680" y1="366" x2="636" y2="390" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="680" y1="366" x2="636" y2="390" stroke="none"/>
+<line x1="738" y1="298" x2="680" y2="364" stroke="#0f766e" stroke-width="2"/>
+<rect x="690" y="258" width="96" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="738" y="285" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">4 cm</text>
+
+<text x="400" y="612" font-size="18" fill="#1f2937" text-anchor="middle">Befund: Riss in der Milz, gemessen 4 cm tief. Kein Hämatom unter der Kapsel,</text>
+<text x="400" y="638" font-size="18" fill="#1f2937" text-anchor="middle">kein Kontrastmittelaustritt, keine Gefäßverletzung, Hilus unauffällig.</text>
+<text x="400" y="676" font-size="18" fill="#334155" text-anchor="middle">Schema, nicht maßstäblich; keine echte Aufnahme.</text>
+</svg>

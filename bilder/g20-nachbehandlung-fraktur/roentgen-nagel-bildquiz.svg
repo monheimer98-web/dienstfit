@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Röntgenschema rechter Unterschenkel a.p., 6 Wochen nach Marknagel</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Rechter Unterschenkel a.p., 6 Wochen nach Marknagel</text>
+  <text x="400" y="66" text-anchor="middle" font-size="18" fill="#1f2937">Schema, kein echtes Röntgenbild</text>
+  <!-- Seitenmarker -->
+  <rect x="40" y="95" width="44" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <text x="62" y="126" text-anchor="middle" font-size="26" font-weight="bold" fill="#1f2937">R</text>
+  <text x="40" y="165" font-size="18" fill="#1f2937">außen</text>
+  <text x="760" y="165" text-anchor="end" font-size="18" fill="#1f2937">innen</text>
+  <!-- Fibula (außen, im Bild links) -->
+  <path d="M332,150 Q330,135 348,134 Q368,134 368,150 L364,180 L362,690 Q376,706 372,730 Q366,748 350,746 Q334,744 334,724 Q334,706 344,690 L346,180 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Fibulafraktur mit Kallus -->
+  <ellipse cx="354" cy="472" rx="17" ry="26" fill="#ebdcb8" stroke="#b79f6e" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="344" y1="480" x2="364" y2="464" stroke="#334155" stroke-width="2"/>
+  <!-- Tibia -->
+  <path d="M380,120 Q380,105 400,105 L555,105 Q572,105 572,122 L565,150 Q545,200 518,260 L515,560 Q520,620 540,670 L542,722 Q538,732 528,728 L508,700 L415,696 Q405,690 408,676 Q420,620 425,560 L425,260 Q405,205 388,160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Kallus an der Fraktur -->
+  <ellipse cx="420" cy="430" rx="12" ry="34" fill="#ebdcb8" stroke="#b79f6e" stroke-width="2" stroke-dasharray="5 4"/>
+  <ellipse cx="523" cy="400" rx="12" ry="35" fill="#ebdcb8" stroke="#b79f6e" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Frakturlinie, schräg -->
+  <line x1="425" y1="440" x2="515" y2="395" stroke="#334155" stroke-width="3"/>
+  <!-- Marknagel -->
+  <rect x="460" y="110" width="20" height="562" rx="8" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <!-- proximale Verriegelung -->
+  <rect x="390" y="175" width="170" height="10" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="560" y="171" width="10" height="18" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="394" y="210" width="166" height="10" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="560" y="206" width="10" height="18" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <!-- distale Verriegelung -->
+  <rect x="412" y="605" width="118" height="10" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="530" y="601" width="10" height="18" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="414" y="635" width="120" height="10" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="534" y="631" width="10" height="18" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <!-- Gelenklinien angedeutet -->
+  <text x="610" y="118" font-size="18" fill="#1f2937">Kniegelenk</text>
+  <text x="590" y="712" font-size="18" fill="#1f2937">Sprunggelenk</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1034" font-family="system-ui, sans-serif">
+<title>Thoraxtrauma: Befund, Maßnahme und wen du rufst (Schema)</title>
+<rect x="0" y="0" width="800" height="1034" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<text x="400" y="36" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Thoraxtrauma: Befund und Maßnahme</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema. Eingriffe machen Geübte; du erkennst, sagst es laut und rufst.</text>
+<text x="205" y="100" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">Befund</text>
+<text x="595" y="100" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">Was folgt, wer kommt</text>
+<rect x="20" y="116" width="370" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="146" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Spannungspneumothorax</text>
+<text x="36" y="170" font-size="18" fill="#1f2937" text-anchor="start">Atemnot, Schock, eine Seite</text>
+<text x="36" y="194" font-size="18" fill="#1f2937" text-anchor="start">ohne Atemgeräusch</text>
+<line x1="392" y1="172.0" x2="410" y2="172.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="116" width="368" height="112" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="428" y="146" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Sofort entlasten</text>
+<text x="428" y="170" font-size="18" fill="#1f2937" text-anchor="start">Technik: Kapitel Thorax-Notfall</text>
+<text x="428" y="194" font-size="18" fill="#1f2937" text-anchor="start">Notfallteam, Hintergrund sofort</text>
+<rect x="20" y="240" width="370" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="270" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Offener Pneumothorax</text>
+<text x="36" y="294" font-size="18" fill="#1f2937" text-anchor="start">Wunde saugt Luft</text>
+<line x1="392" y1="296.0" x2="410" y2="296.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="240" width="368" height="112" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="428" y="270" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Ventilverband</text>
+<text x="428" y="294" font-size="18" fill="#1f2937" text-anchor="start">nie luftdicht zukleben, dann Drainage</text>
+<text x="428" y="318" font-size="18" fill="#1f2937" text-anchor="start">Oberarzt und Chirurgie sofort</text>
+<rect x="20" y="364" width="370" height="112" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="36" y="394" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Pneumo- oder Hämatothorax</text>
+<text x="36" y="418" font-size="18" fill="#1f2937" text-anchor="start">relevant oder zunehmend</text>
+<line x1="392" y1="420.0" x2="410" y2="420.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="364" width="368" height="112" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="428" y="394" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Thoraxdrainage</text>
+<text x="428" y="418" font-size="18" fill="#1f2937" text-anchor="start">instabil: 24 bis 32 Charrière</text>
+<text x="428" y="442" font-size="18" fill="#1f2937" text-anchor="start">stabil: ab 14 Charrière</text>
+<text x="428" y="466" font-size="18" fill="#1f2937" text-anchor="start">wer sie legt: Hausregel</text>
+<rect x="20" y="488" width="370" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="518" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Viel Blut aus der Drainage</text>
+<text x="36" y="542" font-size="18" fill="#1f2937" text-anchor="start">sofort (etwa 1500 ml) oder</text>
+<text x="36" y="566" font-size="18" fill="#1f2937" text-anchor="start">anhaltend hoch</text>
+<line x1="392" y1="544.0" x2="410" y2="544.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="488" width="368" height="112" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="428" y="518" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Thorakotomie oder</text>
+<text x="428" y="542" font-size="18" fill="#1f2937" text-anchor="start">Thorakoskopie erwägen</text>
+<text x="428" y="566" font-size="18" fill="#1f2937" text-anchor="start">Oberarzt, Thoraxchirurgie sofort</text>
+<rect x="20" y="612" width="370" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="642" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Herzbeuteltamponade</text>
+<text x="36" y="666" font-size="18" fill="#1f2937" text-anchor="start">in der eFAST, Kreislauf</text>
+<text x="36" y="690" font-size="18" fill="#1f2937" text-anchor="start">wird schlechter</text>
+<line x1="392" y1="668.0" x2="410" y2="668.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="612" width="368" height="112" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="428" y="642" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Perikard entlasten</text>
+<text x="428" y="666" font-size="18" fill="#1f2937" text-anchor="start">Oberarzt, Herz- oder</text>
+<text x="428" y="690" font-size="18" fill="#1f2937" text-anchor="start">Thoraxchirurgie sofort</text>
+<rect x="20" y="736" width="370" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="766" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Stich oder Schuss</text>
+<text x="36" y="790" font-size="18" fill="#1f2937" text-anchor="start">Kreislauf deshalb instabil</text>
+<line x1="392" y1="792.0" x2="410" y2="792.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="736" width="368" height="112" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="428" y="766" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Sofortige Thorakotomie</text>
+<text x="428" y="790" font-size="18" fill="#1f2937" text-anchor="start">Oberarzt und Chirurgie sofort</text>
+<text x="428" y="814" font-size="18" fill="#1f2937" text-anchor="start">Fremdkörper bleibt stecken</text>
+<rect x="20" y="860" width="370" height="112" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="36" y="890" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">Stabil, Hinweis auf</text>
+<text x="36" y="914" font-size="18" fill="#1f2937" text-anchor="start">schweres Thoraxtrauma</text>
+<line x1="392" y1="916.0" x2="410" y2="916.0" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="412" y="860" width="368" height="112" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="428" y="890" font-size="18" font-weight="700" fill="#1f2937" text-anchor="start">CT Thorax mit Kontrastmittel</text>
+<text x="428" y="914" font-size="18" fill="#1f2937" text-anchor="start">EKG; bei Verdacht auf</text>
+<text x="428" y="938" font-size="18" fill="#1f2937" text-anchor="start">Herzprellung hsTroponin</text>
+<rect x="20" y="990" width="22" height="18" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/><text x="50" y="1006" font-size="18" fill="#1f2937">sofort rufen</text>
+<rect x="200" y="990" width="22" height="18" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/><text x="230" y="1006" font-size="18" fill="#1f2937">dringlich, mit dem Hintergrund planen</text>
+</svg>

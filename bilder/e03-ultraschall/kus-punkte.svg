@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Schema: rechtes Bein von vorn und von hinten mit dem Verlauf der tiefen Beinvene von der Beckenvene bis zu den Unterschenkelvenen, für ein Bildquiz zu den Untersuchungspunkten</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="210" y="34" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">rechtes Bein von vorn</text>
+<text x="590" y="34" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">von hinten</text>
+
+<!-- Vorderansicht -->
+<path d="M120 60 Q210 40 320 60 L320 120 Q300 250 285 330 Q290 360 280 390 Q270 470 262 560 L200 560 Q196 470 180 390 Q165 360 170 330 Q150 240 120 120 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Leistenband -->
+<path d="M140 100 Q200 128 268 104" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="8 6"/>
+<!-- Kniescheibe -->
+<ellipse cx="232" cy="352" rx="24" ry="28" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Arterie und Vene vorn -->
+<path d="M226 62 L226 112 Q232 200 260 300" fill="none" stroke="#dc2626" stroke-width="5"/>
+<path d="M244 62 L244 112" fill="none" stroke="#2563eb" stroke-width="7" stroke-dasharray="10 6"/>
+<path d="M244 112 Q252 200 276 300" fill="none" stroke="#2563eb" stroke-width="7"/>
+<!-- V. saphena magna Mündung -->
+<path d="M246 140 Q262 160 268 210 Q272 300 262 420" fill="none" stroke="#2563eb" stroke-width="3"/>
+
+<!-- Rückansicht -->
+<path d="M480 60 Q590 40 700 60 L690 120 Q672 250 660 330 Q668 360 660 400 Q680 470 652 560 L568 560 Q540 470 560 400 Q552 360 560 330 Q548 250 490 120 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Kniekehle -->
+<ellipse cx="610" cy="345" rx="40" ry="34" fill="#efc4ab" stroke="#334155" stroke-width="1.5"/>
+<!-- V. poplitea und Unterschenkelvenen -->
+<path d="M600 230 Q606 300 610 380" fill="none" stroke="#2563eb" stroke-width="7"/>
+<path d="M610 380 Q596 450 588 540" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M610 380 Q618 450 626 540" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M618 232 Q622 300 624 380" fill="none" stroke="#dc2626" stroke-width="4"/>
+
+<text x="400" y="590" font-size="18" fill="#1f2937" text-anchor="middle">rot: Arterie, blau: Vene, gestrichelte Linie: Leistenband</text>
+</svg>

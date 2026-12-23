@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Seitenansicht: Venenverweilkanüle wird flach durch die Haut in eine Vene vorgeschoben, mit Winkelangabe (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Verweilkanüle legen: Winkel und Vorschieben</text>
+<rect x="0" y="200" width="800" height="35" fill="#f6d7c3"/>
+<rect x="0" y="235" width="800" height="145" fill="#fef3c7"/>
+<line x1="0" y1="200" x2="800" y2="200" stroke="#b79f6e" stroke-width="2"/>
+<rect x="300" y="300" width="500" height="46" rx="22" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<text x="40" y="224" font-size="18" fill="#1f2937">Haut</text>
+<text x="40" y="300" font-size="18" fill="#1f2937">Unterhaut</text>
+<text x="700" y="330" font-size="18" fill="#1f2937" text-anchor="middle">Vene</text>
+<line x1="185" y1="153" x2="540" y2="309" stroke="#94a3b8" stroke-width="12" stroke-linecap="round"/>
+<line x1="185" y1="153" x2="540" y2="309" stroke="#f8fafc" stroke-width="7" stroke-linecap="round"/>
+<line x1="110" y1="120" x2="560" y2="318" stroke="#475569" stroke-width="3"/>
+<g transform="rotate(23.7 150 138)">
+<rect x="92" y="124" width="110" height="28" rx="6" fill="#16a34a" stroke="#475569" stroke-width="2"/>
+<rect x="104" y="130" width="34" height="16" rx="3" fill="#dc2626"/>
+</g>
+<path d="M222,200 A70,70 0 0,1 227.9,171.9" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="214" y="194" font-size="20" fill="#0f766e" text-anchor="end">10–30°</text>
+<text x="40" y="76" font-size="18" fill="#1f2937">Rückfluss in der Kammer</text>
+<line x1="100" y1="84" x2="112" y2="110" stroke="#0f766e" stroke-width="3" marker-end="url(#pf)"/>
+<g font-size="20" fill="#1f2937">
+<text x="30" y="430">1  Stauen, desinfizieren, Haut spannen, flach einstechen.</text>
+<text x="30" y="465">2  Blut in der Kammer: Kanüle senken, 1 bis 2 mm weiter.</text>
+<text x="30" y="500">3  Katheter über die Nadel vorschieben, Stauung lösen.</text>
+<text x="30" y="535" fill="#c2410c">4  Nadel nie wieder in den Katheter zurückschieben.</text>
+</g>
+</svg>

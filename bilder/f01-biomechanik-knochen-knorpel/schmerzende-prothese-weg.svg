@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 850" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei Schmerz Monate oder Jahre nach Endoprothese: zuerst Warnzeichen, dann Röntgen mit Vergleich und CRP, Infekt ausschließen, erst dann aseptische Lockerung (Schema)</title>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect x="0" y="0" width="800" height="850" fill="#ffffff"/>
+<text x="20" y="36" font-size="24" font-weight="bold" fill="#1f2937">Die Prothese schmerzt Jahre später (Schema)</text>
+<rect x="150" y="60" width="500" height="60" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="84.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Neuer Schmerz an der Prothese</text>
+<text x="400.0" y="108.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Belastung, Anlaufschmerz, Wochen bis Monate</text>
+<line x1="400" y1="120" x2="400" y2="150" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="140" y="152" width="520" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400.0" y="182.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Erst: Warnzeichen?</text>
+<text x="400.0" y="206.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Sepsiszeichen, akuter Infekt mit Rötung oder Erguss,</text>
+<text x="400.0" y="230.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Sturz mit Fehlstellung, Bein nicht belastbar,</text>
+<text x="400.0" y="254.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Durchblutung, Motorik oder Gefühl gestört</text>
+<line x1="660" y1="212" x2="690" y2="212" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="700" y="190" font-size="18" font-weight="bold" fill="#c2410c">ja</text>
+<rect x="600" y="290" width="180" height="132" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="690.0" y="314.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Hintergrund</text>
+<text x="690.0" y="338.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">rufen: sofort;</text>
+<text x="690.0" y="362.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">akuter Infekt</text>
+<text x="690.0" y="386.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">noch heute.</text>
+<text x="690.0" y="410.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">DMS mit Uhrzeit</text>
+<line x1="720" y1="212" x2="720" y2="286" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="690" y1="212" x2="720" y2="212" stroke="#334155" stroke-width="2.5"/>
+<line x1="400" y1="272" x2="400" y2="310" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="412" y="298" font-size="18" font-weight="bold" fill="#0f766e">nein</text>
+<rect x="120" y="312" width="440" height="96" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="340.0" y="342.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Röntgen in zwei Ebenen, CRP</text>
+<text x="340.0" y="366.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">mit allen Voraufnahmen vergleichen:</text>
+<text x="340.0" y="390.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Saum, Osteolyse, Wanderung, Abrieb</text>
+<line x1="340" y1="408" x2="340" y2="440" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="80" y="442" width="520" height="120" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="340.0" y="472.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Infekt ausschließen, bevor man</text>
+<text x="340.0" y="496.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">„aseptisch“ sagt: Oberarzt am selben Tag,</text>
+<text x="340.0" y="520.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">kein Antibiotikum, Punktion nach Plan</text>
+<text x="340.0" y="544.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">(mindestens 2 Wochen ohne Antibiotikum)</text>
+<line x1="300" y1="562" x2="220" y2="600" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="380" y1="562" x2="520" y2="600" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="40" y="602" width="350" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="215.0" y="632.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Lockerung im Bild,</text>
+<text x="215.0" y="656.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Infekt ausgeschlossen:</text>
+<text x="215.0" y="680.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">aseptische Lockerung,</text>
+<text x="215.0" y="704.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Wechsel plant der Oberarzt</text>
+<rect x="410" y="602" width="350" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="585.0" y="632.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Prothese fest,</text>
+<text x="585.0" y="656.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Infekt ausgeschlossen:</text>
+<text x="585.0" y="680.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">andere Ursache suchen,</text>
+<text x="585.0" y="704.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">mit dem Oberarzt</text>
+<text x="20" y="790" font-size="18" fill="#1f2937">Eine frühe Lockerung spricht eher für einen versteckten Infekt.</text>
+<text x="20" y="818" font-size="18" fill="#1f2937">Auch bei „aseptisch“ fand eine Studie in 4 bis 13 % doch einen Infekt.</text>
+</svg>

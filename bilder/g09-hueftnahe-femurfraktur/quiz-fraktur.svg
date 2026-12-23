@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema einer rechten Hüfte von vorn mit einer Bruchlinie, die von unten außen durch die laterale Kortikalis unterhalb des Trochanter major schräg nach oben innen zum Trochanter minor zieht</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Welche Fraktur ist das? (Schema, rechte Hüfte von vorn)</text>
+<g transform="translate(50 20) scale(0.8)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<line x1="318" y1="428" x2="452" y2="322" stroke="#c2410c" stroke-width="7" stroke-linecap="round"/>
+</g>
+<text x="40" y="620" font-size="18" font-weight="400" fill="#334155" text-anchor="start">außen (lateral)</text>
+<text x="760" y="620" font-size="18" font-weight="400" fill="#334155" text-anchor="end">innen (medial)</text>
+</svg>

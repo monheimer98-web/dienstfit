@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Rechter Arm von der Beugeseite mit oberflächlichen Venen und Stauschlauch, Venen ohne Beschriftung (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Venen am Arm, Beugeseite (Schema)</text>
+<path d="M30,150 L300,158 Q340,162 380,168 L650,200 Q700,180 760,200 Q792,260 760,320 Q700,345 650,320 L380,352 Q340,358 300,362 L30,370 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<g stroke="#2563eb" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M720,215 L560,198 L380,186 L300,180 L40,172"/>
+<path d="M720,305 L560,322 L380,335 L300,338 L230,345"/>
+<path d="M392,187 L298,337"/>
+<path d="M610,262 L346,262"/>
+</g>
+<path d="M230,345 L40,352" stroke="#2563eb" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+<rect x="190" y="142" width="18" height="236" rx="4" fill="#0f766e" opacity="0.85"/>
+<text x="345" y="132" font-size="18" fill="#1f2937" text-anchor="middle">Ellenbeuge</text>
+<text x="690" y="168" font-size="18" fill="#1f2937" text-anchor="middle">Daumenseite</text>
+<text x="690" y="372" font-size="18" fill="#1f2937" text-anchor="middle">Kleinfingerseite</text>
+<line x1="212" y1="405" x2="330" y2="405" stroke="#0f766e" stroke-width="3" marker-start="url(#pf)" marker-end="url(#pf)"/>
+<text x="271" y="434" font-size="18" fill="#0f766e" text-anchor="middle">ca. 7,5 cm</text>
+<text x="400" y="476" font-size="18" fill="#1f2937" text-anchor="middle">Blutentnahme: Ellenbeuge ist erste Wahl.</text>
+<text x="400" y="504" font-size="18" fill="#1f2937" text-anchor="middle">Verweilkanüle für mehrere Tage: Unterarm oder Handrücken.</text>
+</svg>

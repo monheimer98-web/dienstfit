@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Checkliste Verlegung eines kritisch kranken Patienten: entscheiden und anmelden, mitgeben, bis zur Abholung</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Verlegung: Checkliste</text>
+<text x="400" y="66" font-size="18" fill="#334155" text-anchor="middle">Abhaken, während jemand anderes am Patienten bleibt</text>
+<!-- Gruppe 1 -->
+<rect x="20" y="86" width="760" height="40" fill="#0f766e"/>
+<text x="36" y="113" font-size="20" font-weight="700" fill="#ffffff">1  Entscheiden und anmelden</text>
+<g font-size="18" fill="#1f2937">
+<rect x="40" y="140" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="157">Hintergrund: Verlegung und Ziel abgestimmt</text>
+<rect x="40" y="174" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="191">Therapieziel geklärt (Wille, Verfügung, Vertreter)</text>
+<rect x="40" y="208" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="225">Zielklinik nimmt an: Arzt-zu-Arzt-Gespräch (SBAR)</text>
+<rect x="40" y="242" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="259">112: Notfallverlegung, Notarzt ja oder nein, Ziel</text>
+</g>
+<!-- Gruppe 2 -->
+<rect x="20" y="284" width="760" height="40" fill="#0f766e"/>
+<text x="36" y="311" font-size="20" font-weight="700" fill="#ffffff">2  Mitgeben</text>
+<g font-size="18" fill="#1f2937">
+<rect x="40" y="338" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="355">Verlegungsbrief: Diagnose, Verlauf, Grund der Verlegung</text>
+<rect x="40" y="372" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="389">Medikamentenplan mit letzten Gaben und Uhrzeit</text>
+<rect x="40" y="406" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="423" font-weight="700" fill="#c2410c">Gerinnungshemmer: welcher, wie viel, wann zuletzt</text>
+<rect x="40" y="440" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="457">Befunde: Labor, EKG, Bilder, OP-Bericht</text>
+<rect x="40" y="474" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="491">Verfügung, Vollmacht, Telefon der Angehörigen</text>
+<rect x="40" y="508" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="525">Versichertenkarte, Patientenaufkleber</text>
+</g>
+<!-- Gruppe 3 -->
+<rect x="20" y="550" width="760" height="40" fill="#0f766e"/>
+<text x="36" y="577" font-size="20" font-weight="700" fill="#ffffff">3  Bis zur Abholung</text>
+<g font-size="18" fill="#1f2937">
+<rect x="40" y="604" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="621">Monitor am Patienten, Werte mit Uhrzeit notieren</text>
+<rect x="40" y="638" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="655">Zugänge sicher, beschriftet; Infusionen aufs Nötige</text>
+<rect x="40" y="672" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="689">Sauerstoff, Lagerung, warm halten</text>
+<rect x="40" y="706" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="723">Angehörige informiert: wohin, warum, wer anruft</text>
+<rect x="40" y="740" width="20" height="20" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="74" y="757">Dokumentation mit Uhrzeiten, Übergabe am Bett</text>
+</g>
+</svg>

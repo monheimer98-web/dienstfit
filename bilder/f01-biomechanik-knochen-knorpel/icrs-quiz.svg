@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="system-ui, sans-serif">
+<title>Schnittbild eines Knorpelschadens zum Einordnen nach ICRS (Schema, ohne Lösung)</title>
+<rect x="0" y="0" width="800" height="380" fill="#ffffff"/>
+<text x="20" y="36" font-size="24" font-weight="bold" fill="#1f2937">Welcher Grad? (Schema)</text>
+<rect x="150" y="80" width="500" height="150" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="230" width="500" height="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="150" y="260" width="500" height="90" fill="#fbf7ee" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 175 260 C 189 285, 165 310, 180 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 239 260 C 253 285, 229 310, 244 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 303 260 C 317 285, 293 310, 308 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 367 260 C 381 285, 357 310, 372 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 431 260 C 445 285, 421 310, 436 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 495 260 C 509 285, 485 310, 500 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 559 260 C 573 285, 549 310, 564 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 623 260 C 637 285, 613 310, 628 350" stroke="#b79f6e" stroke-width="6" fill="none"/>
+<path d="M 310.0 80 L 330.0 230 L 466.0 230 L 486.0 80 Z" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="140" y="161.0" font-size="18" fill="#1f2937" text-anchor="end">Knorpel</text>
+<text x="140" y="251" font-size="18" fill="#1f2937" text-anchor="end">Platte</text>
+<text x="140" y="310" font-size="18" fill="#1f2937" text-anchor="end">Spongiosa</text>
+</svg>

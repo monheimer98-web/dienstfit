@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Schema eines Unterschenkels von der Seite mit Fixateur externe (je zwei Schanz-Schrauben oberhalb und unterhalb des Bruchs, Backen und Verbindungsstange) und temporärer Unterdrucktherapie über der Wunde (Schaumstoff, Folie, Schlauch zur Pumpe)</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Bis zur Deckung: Fixateur und temporärer Verband</text>
+<text x="400" y="62" font-size="18" fill="#1f2937" text-anchor="middle">Schema, Unterschenkel von der Seite, Knie links, Fuß rechts</text>
+<!-- Weichteilmantel -->
+<path d="M60 300 Q70 250 160 250 L620 268 Q690 272 700 300 L700 390 Q690 412 620 410 L160 420 Q70 420 60 380 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Tibia -->
+<rect x="80" y="296" width="290" height="36" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="400" y="300" width="290" height="34" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M370 296 L385 310 L372 322 L388 334" fill="none" stroke="#c2410c" stroke-width="3"/>
+<path d="M400 300 L414 312 L402 324 L416 334" fill="none" stroke="#c2410c" stroke-width="3"/>
+<!-- Wunde mit Schaum -->
+<path d="M300 258 Q385 236 470 262 L470 290 Q385 280 300 288 Z" fill="#475569" stroke="#334155" stroke-width="2"/>
+<!-- Folie -->
+<path d="M282 252 Q385 222 490 256 L492 296 Q385 300 280 296 Z" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="8 5"/>
+<!-- Schlauch -->
+<path d="M385 236 C390 200 520 200 560 170 L640 150" fill="none" stroke="#334155" stroke-width="6"/>
+<rect x="640" y="128" width="110" height="60" rx="8" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="695" y="164" font-size="18" fill="#1f2937" text-anchor="middle">Pumpe</text>
+<!-- Schanz-Schrauben -->
+<g stroke="#475569" stroke-width="3" fill="#94a3b8">
+<rect x="130" y="150" width="10" height="170"/>
+<rect x="210" y="150" width="10" height="170"/>
+<rect x="560" y="200" width="10" height="122"/>
+<rect x="630" y="210" width="10" height="112"/>
+</g>
+<!-- Backen und Stange -->
+<rect x="112" y="140" width="128" height="28" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="542" y="190" width="118" height="28" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<line x1="176" y1="144" x2="600" y2="194" stroke="#475569" stroke-width="12" stroke-linecap="round"/>
+<line x1="176" y1="144" x2="600" y2="194" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+<!-- Beschriftungen -->
+<g font-size="18" fill="#1f2937">
+<line x1="135" y1="236" x2="70" y2="470" stroke="#0f766e" stroke-width="2"/>
+<text x="30" y="494">Schanz-Schrauben im Knochen</text>
+<line x1="380" y1="170" x2="330" y2="110" stroke="#0f766e" stroke-width="2"/>
+<text x="210" y="104">Verbindungsstange</text>
+<line x1="176" y1="140" x2="60" y2="112" stroke="#0f766e" stroke-width="2"/>
+<text x="24" y="102">Backe</text>
+<line x1="392" y1="320" x2="392" y2="470" stroke="#0f766e" stroke-width="2"/>
+<text x="330" y="494">Bruch</text>
+<line x1="440" y1="272" x2="500" y2="472" stroke="#0f766e" stroke-width="2"/>
+<text x="430" y="494">Schaum in der Wunde</text>
+<line x1="491" y1="292" x2="700" y2="472" stroke="#0f766e" stroke-width="2"/>
+<text x="650" y="494">Folie, dicht</text>
+<text x="470" y="160">Schlauch</text>
+</g>
+<rect x="24" y="520" width="752" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="552" font-size="18" fill="#1f2937">Der Fixateur hält die Länge, ohne Metall in die Wunde zu bringen.</text>
+<text x="40" y="580" font-size="18" fill="#1f2937">Auch darunter kann ein Kompartment entstehen: pDMS und Schmerz verfolgen.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+  <title>Knie von der Seite mit Streckapparat, Hoffa-Fettkörper und Kniekehle (Schema)</title>
+  <rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+  <text x="40" y="44" font-size="26" font-weight="700" fill="#1f2937">Knie von der Seite (Schema)</text>
+  <text x="40" y="76" font-size="19" fill="#1f2937">Knie gestreckt, Kapsel vorn nicht gezeichnet</text>
+  <text x="40" y="122" font-size="20" font-weight="700" fill="#0f766e">← vorn</text>
+  <text x="660" y="122" font-size="20" font-weight="700" fill="#0f766e">hinten →</text>
+
+  <!-- Quadrizepsmuskel und -sehne -->
+  <path d="M250 150 Q300 140 340 150 L330 330 L292 450 L246 446 L262 330 Z" fill="#e7a6a0" stroke="#334155" stroke-width="2"/>
+  <path d="M262 330 L330 330 L292 452 L244 446 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+
+  <!-- Femur -->
+  <path d="M340 140 L450 140 L452 450 Q492 480 494 556 Q492 640 420 662 Q350 676 312 640 Q284 610 286 560 Q288 500 330 460 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Patella -->
+  <path d="M232 456 Q262 440 288 462 Q298 510 286 566 Q262 584 236 568 Q220 512 232 456 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+  <!-- Hoffa-Fettkörper -->
+  <path d="M262 584 Q286 572 300 600 Q312 630 312 660 L292 676 Q276 640 262 584 Z" fill="#fde68a" stroke="#b79f6e" stroke-width="2"/>
+
+  <!-- Patellarsehne -->
+  <path d="M240 566 L282 570 L300 740 L272 744 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+
+  <!-- Tibia mit nach hinten abfallendem Plateau -->
+  <path d="M292 672 L500 696 Q512 730 486 760 L452 800 L446 980 L330 980 L320 800 Q290 770 280 744 Q272 712 292 672 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Polyethylen-artiger Meniskus weggelassen; Gelenkspalt -->
+
+  <!-- hintere Kapsel -->
+  <path d="M470 470 Q520 560 508 700" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="8 6"/>
+
+  <!-- Gefäß-Nerven-Bündel Kniekehle -->
+  <path d="M556 160 Q548 450 532 700 Q526 820 520 980" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+  <path d="M584 160 Q578 450 562 700 Q556 820 552 980" fill="none" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+  <path d="M616 160 Q612 450 600 700 Q596 820 594 980" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Slope: Senkrechte zur Tibiaschaftachse und Plateaulinie -->
+  <line x1="388" y1="980" x2="388" y2="600" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="240" y1="670" x2="510" y2="670" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="240" y1="666" x2="510" y2="700" stroke="#0f766e" stroke-width="4"/>
+  <line x1="236" y1="668" x2="150" y2="800" stroke="#0f766e" stroke-width="2"/>
+  <text x="40" y="828" font-size="20" font-weight="700" fill="#0f766e">Slope</text>
+  <text x="40" y="854" font-size="18" fill="#1f2937">Plateau fällt nach</text>
+  <text x="40" y="878" font-size="18" fill="#1f2937">hinten ab</text>
+  <text x="40" y="950" font-size="18" fill="#1f2937">Winkel übertrieben</text>
+  <text x="40" y="976" font-size="18" fill="#1f2937">eigene Zeichnung</text>
+</svg>

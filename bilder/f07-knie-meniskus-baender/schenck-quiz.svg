@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="system-ui, sans-serif">
+<title>Quizbild: Befund nach Knieluxation, welche Bänder gerissen sind und ob Gefäß oder Nerv betroffen sind</title>
+<rect x="0" y="0" width="800" height="360" fill="#ffffff"/>
+<text x="400" y="38" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">MRT und Untersuchung nach Knieluxation</text>
+<text x="120" y="100" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">VKB</text>
+<rect x="40" y="116" width="160" height="70" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M104,135 L136,167 M136,135 L104,167" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<text x="305" y="100" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">HKB</text>
+<rect x="225" y="116" width="160" height="70" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M289,135 L321,167 M321,135 L289,167" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<text x="490" y="100" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Innenband</text>
+<rect x="410" y="116" width="160" height="70" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="490" y="158" font-size="20" fill="#334155" text-anchor="middle">intakt</text>
+<text x="675" y="100" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Außenband</text>
+<rect x="595" y="116" width="160" height="70" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M659,135 L691,167 M691,135 L659,167" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<text x="400" y="240" font-size="20" fill="#1f2937" text-anchor="middle">Kein Bruch. Knöchel-Arm-Index 1,0, CT-Angiografie unauffällig.</text>
+<text x="400" y="272" font-size="20" fill="#1f2937" text-anchor="middle">Fußheben kraftlos, Gefühl am Fußrücken vermindert.</text>
+<text x="400" y="320" font-size="18" fill="#334155" text-anchor="middle">orange mit Kreuz = gerissen</text>
+</svg>

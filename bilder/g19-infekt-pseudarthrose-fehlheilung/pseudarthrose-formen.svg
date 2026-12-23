@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 830" font-family="system-ui, sans-serif">
+  <title>Pseudarthrose: vier Formen im Röntgen nach Weber und Cech, vereinfachtes Schema</title>
+  <rect x="0" y="0" width="800" height="830" fill="#ffffff"/>
+  <text x="20" y="34" font-size="22" font-weight="bold" fill="#1f2937">Pseudarthrose: Formen im Röntgen (Schema)</text>
+  <text x="20" y="60" font-size="18" fill="#334155">Einteilung nach Weber und Cech, vereinfacht</text>
+
+  <!-- Panelrahmen -->
+  <rect x="10" y="76" width="385" height="330" rx="8" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="405" y="76" width="385" height="330" rx="8" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="10" y="416" width="385" height="330" rx="8" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="405" y="416" width="385" height="330" rx="8" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- A Elefantenfuß: cx=105, py=76 -->
+  <rect x="45" y="244" width="120" height="12" fill="#e5e7eb"/>
+  <path d="M77,106 L77,176 Q75,212 43,244 L167,244 Q135,212 133,176 L133,106 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <path d="M43,256 Q75,288 77,324 L77,386 L133,386 L133,324 Q135,288 167,256 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <text x="200" y="134" font-size="20" font-weight="bold" fill="#1f2937">A hypertroph</text>
+  <text x="200" y="162" font-size="18" fill="#1f2937">„Elefantenfuß“</text>
+  <text x="200" y="190" font-size="18" fill="#1f2937">viel Kallus,</text>
+  <text x="200" y="218" font-size="18" fill="#1f2937">gut durchblutet</text>
+  <text x="200" y="258" font-size="18" font-weight="bold" fill="#0f766e">fehlt: Ruhe</text>
+  <text x="200" y="286" font-size="18" fill="#0f766e">(Stabilität)</text>
+
+  <!-- B Pferdefuß: cx=500 -->
+  <rect x="456" y="244" width="88" height="12" fill="#e5e7eb"/>
+  <path d="M472,106 L472,186 Q470,222 456,244 L544,244 Q530,222 528,186 L528,106 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <path d="M456,256 Q470,278 472,314 L472,386 L528,386 L528,314 Q530,278 544,256 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <text x="595" y="134" font-size="20" font-weight="bold" fill="#1f2937">B hypertroph</text>
+  <text x="595" y="162" font-size="18" fill="#1f2937">„Pferdefuß“</text>
+  <text x="595" y="190" font-size="18" fill="#1f2937">weniger Kallus,</text>
+  <text x="595" y="218" font-size="18" fill="#1f2937">noch vital</text>
+  <text x="595" y="258" font-size="18" font-weight="bold" fill="#0f766e">fehlt: Ruhe</text>
+  <text x="595" y="286" font-size="18" fill="#0f766e">(Stabilität)</text>
+
+  <!-- C oligotroph: cx=105, py=416 -->
+  <rect x="77" y="584" width="56" height="14" fill="#e5e7eb"/>
+  <path d="M77,446 L77,578 Q77,584 83,584 L127,584 Q133,584 133,578 L133,446 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <path d="M83,598 Q77,598 77,604 L77,726 L133,726 L133,604 Q133,598 127,598 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <text x="200" y="474" font-size="20" font-weight="bold" fill="#1f2937">C oligotroph</text>
+  <text x="200" y="502" font-size="18" fill="#1f2937">kaum Kallus,</text>
+  <text x="200" y="530" font-size="18" fill="#1f2937">gilt als noch</text>
+  <text x="200" y="558" font-size="18" fill="#1f2937">durchblutet</text>
+  <text x="200" y="598" font-size="18" font-weight="bold" fill="#0f766e">Ursache suchen</text>
+
+  <!-- D atroph: cx=500 -->
+  <rect x="480" y="576" width="40" height="38" fill="#e5e7eb"/>
+  <path d="M472,446 L472,546 Q480,574 494,576 L506,576 Q520,574 528,546 L528,446 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <path d="M494,614 Q480,616 472,644 L472,726 L528,726 L528,644 Q520,616 506,614 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <text x="595" y="474" font-size="20" font-weight="bold" fill="#1f2937">D atroph</text>
+  <text x="595" y="502" font-size="18" fill="#1f2937">kein Kallus,</text>
+  <text x="595" y="530" font-size="18" fill="#1f2937">Enden verjüngt,</text>
+  <text x="595" y="558" font-size="18" fill="#1f2937">Spalt weit</text>
+  <text x="595" y="598" font-size="18" font-weight="bold" fill="#c2410c">fehlt: Biologie</text>
+  <text x="595" y="626" font-size="18" fill="#c2410c">(Durchblutung)</text>
+
+  <text x="20" y="782" font-size="18" fill="#1f2937">Infekt immer mitdenken: Bis zu 30 % der Pseudarthrosen</text>
+  <text x="20" y="808" font-size="18" fill="#1f2937">sind infektbedingt; das Röntgen kann das nicht ausschließen.</text>
+</svg>

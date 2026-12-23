@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Larsen-Stadien 0 bis 5 der rheumatoiden Gelenkzerstörung am Fingergelenk (Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-weight="bold" fill="#1f2937">Larsen-Stadien im Röntgen (Schema)</text>
+<text x="20" y="68" font-size="19" fill="#1f2937">Wie weit ist das Gelenk zerstört? 0 = normal, 5 = mutilierend</text>
+<g transform="translate(67 120) scale(0.82)"><path d="M -32,0 L -32,80 C -46,95 -44,128 0,130 C 44,128 46,95 32,80 L 32,0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M -44,126 C -30,150 30,150 44,126 C 42,168 30,188 28,198 L 28,268 L -28,268 L -28,198 C -30,188 -42,168 -44,126 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/></g>
+<text x="67" y="112" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">0</text>
+<text x="67" y="370" font-size="18" fill="#1f2937" text-anchor="middle">normal</text>
+<g transform="translate(200 120) scale(0.82)"><ellipse cx="0" cy="140" rx="74" ry="68" fill="#f6d7c3" fill-opacity="0.55" stroke="#334155" stroke-width="2" stroke-dasharray="7 6"/><path d="M -32,0 L -32,80 C -46,95 -44,128 0,130 C 44,128 46,95 32,80 L 32,0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M -44,126 C -30,150 30,150 44,126 C 42,168 30,188 28,198 L 28,268 L -28,268 L -28,198 C -30,188 -42,168 -44,126 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><ellipse cx="0" cy="100" rx="28" ry="26" fill="#ffffff" fill-opacity="0.65"/></g>
+<text x="200" y="112" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">1</text>
+<text x="200" y="370" font-size="18" fill="#1f2937" text-anchor="middle">Schwellung,</text>
+<text x="200" y="394" font-size="18" fill="#1f2937" text-anchor="middle">gelenknah hell</text>
+<g transform="translate(333 120) scale(0.82)"><path d="M -32,0 L -32,80 C -46,95 -44,128 0,130 C 44,128 46,95 32,80 L 32,0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M -44,124 C -30,148 30,148 44,124 C 42,166 30,186 28,196 L 28,266 L -28,266 L -28,196 C -30,186 -42,166 -44,124 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><circle cx="-42" cy="104" r="7" fill="#ffffff" stroke="#c2410c" stroke-width="3"/></g>
+<text x="333" y="112" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">2</text>
+<text x="333" y="370" font-size="18" fill="#1f2937" text-anchor="middle">kleine</text>
+<text x="333" y="394" font-size="18" fill="#1f2937" text-anchor="middle">Erosion</text>
+<g transform="translate(466 120) scale(0.82)"><path d="M -32,0 L -32,80 C -46,95 -44,128 0,130 C 44,128 46,95 32,80 L 32,0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M -44,116 C -30,140 30,140 44,116 C 42,158 30,178 28,188 L 28,258 L -28,258 L -28,188 C -30,178 -42,158 -44,116 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><circle cx="-42" cy="100" r="9" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="42" cy="100" r="9" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="-40" cy="132" r="9" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="40" cy="128" r="9" fill="#ffffff" stroke="#c2410c" stroke-width="3"/></g>
+<text x="466" y="112" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">3</text>
+<text x="466" y="370" font-size="18" fill="#1f2937" text-anchor="middle">deutliche</text>
+<text x="466" y="394" font-size="18" fill="#1f2937" text-anchor="middle">Erosionen,</text>
+<text x="466" y="418" font-size="18" fill="#1f2937" text-anchor="middle">Spalt schmal</text>
+<g transform="translate(599 120) scale(0.82)"><path d="M -32,0 L -32,80 C -46,95 -40,118 -22,124 L -10,112 L 4,128 L 22,118 C 40,118 46,95 32,80 L 32,0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M -44,112 L -24,132 L -8,124 L 8,134 L 26,124 L 44,112 C 42,150 30,170 28,180 L 28,250 L -28,250 L -28,180 C -30,170 -42,150 -44,112 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><circle cx="-38" cy="104" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="38" cy="104" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="-36" cy="134" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><circle cx="36" cy="134" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="3"/></g>
+<text x="599" y="112" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">4</text>
+<text x="599" y="370" font-size="18" fill="#1f2937" text-anchor="middle">große</text>
+<text x="599" y="394" font-size="18" fill="#1f2937" text-anchor="middle">Erosionen,</text>
+<text x="599" y="418" font-size="18" fill="#1f2937" text-anchor="middle">Spalt kaum</text>
+<g transform="translate(732 120) scale(0.82)"><path d="M -32,0 L -32,70 L -26,92 L -12,84 L -4,104 L 10,90 L 24,100 L 32,72 L 32,0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M -40,150 L -22,128 L -8,140 L 6,124 L 20,138 L 40,132 C 34,160 30,170 28,180 L 28,250 L -28,250 L -28,180 C -32,170 -36,160 -40,150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" transform="translate(14 0) rotate(8 0 180)"/></g>
+<text x="732" y="112" font-size="34" font-weight="bold" fill="#0f766e" text-anchor="middle">5</text>
+<text x="732" y="370" font-size="18" fill="#1f2937" text-anchor="middle">Gelenk-</text>
+<text x="732" y="394" font-size="18" fill="#1f2937" text-anchor="middle">flächen</text>
+<text x="732" y="418" font-size="18" fill="#1f2937" text-anchor="middle">zerstört</text>
+<text x="20" y="490" font-size="18" fill="#1f2937">Merke für die Radiosynoviorthese: bei RA laut Leitlinie zugelassen</text>
+<text x="20" y="516" font-size="18" fill="#1f2937">bis Stadium 2, ohne Randusuren.</text>
+</svg>

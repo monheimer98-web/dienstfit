@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Schema: absolute Stabilität mit Zugschraube und Schutzplatte, direkte Heilung ohne Kallus, gegenüber relativer Stabilität mit verriegeltem Marknagel und Kallus um die Trümmerzone; darunter ein Band von starr bis elastisch</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<!-- linke Hälfte -->
+<text x="205" y="40" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Absolute Stabilität</text>
+<text x="205" y="68" font-size="18" fill="#1f2937" text-anchor="middle">Zugschraube und Schutzplatte</text>
+<rect x="40" y="150" width="330" height="60" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="40" y="164" width="330" height="32" fill="#fbf6ea"/>
+<path d="M180 150 L193 166 L188 172 L214 190 L230 210" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="100" y="210" width="210" height="14" rx="4" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<g stroke="#475569" stroke-width="5" stroke-linecap="round">
+<line x1="120" y1="224" x2="120" y2="150"/>
+<line x1="148" y1="224" x2="148" y2="150"/>
+<line x1="262" y1="224" x2="262" y2="150"/>
+<line x1="290" y1="224" x2="290" y2="150"/>
+</g>
+<line x1="232" y1="150" x2="165" y2="206" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+<circle cx="234" cy="146" r="9" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="205" y="125" font-size="18" fill="#0f766e" text-anchor="middle">Zugschraube</text>
+<text x="205" y="262" font-size="18" fill="#1f2937" text-anchor="middle">kein Spiel im Bruchspalt</text>
+<text x="205" y="288" font-size="18" fill="#1f2937" text-anchor="middle">direkte Heilung, kein Kallus</text>
+<text x="205" y="314" font-size="18" fill="#1f2937" text-anchor="middle">z. B. Gelenkfläche</text>
+<!-- rechte Hälfte -->
+<text x="595" y="40" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Relative Stabilität</text>
+<text x="595" y="68" font-size="18" fill="#1f2937" text-anchor="middle">Marknagel, verriegelt</text>
+<ellipse cx="595" cy="180" rx="70" ry="50" fill="#f3e9d2" fill-opacity="0.6" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="430" y="150" width="125" height="60" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="635" y="150" width="125" height="60" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polygon points="560,150 585,150 578,175 556,170" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="590,152 628,150 624,168 596,172" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="558,190 590,186 594,210 560,210" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="600,184 630,190 630,210 598,210" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="440" y="173" width="310" height="14" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<g stroke="#475569" stroke-width="5" stroke-linecap="round">
+<line x1="462" y1="146" x2="462" y2="214"/>
+<line x1="490" y1="146" x2="490" y2="214"/>
+<line x1="700" y1="146" x2="700" y2="214"/>
+<line x1="728" y1="146" x2="728" y2="214"/>
+</g>
+<text x="595" y="118" font-size="18" fill="#0f766e" text-anchor="middle">Kallus</text>
+<text x="595" y="262" font-size="18" fill="#1f2937" text-anchor="middle">kleine Bewegung unter Last</text>
+<text x="595" y="288" font-size="18" fill="#1f2937" text-anchor="middle">Heilung über Kallus</text>
+<text x="595" y="314" font-size="18" fill="#1f2937" text-anchor="middle">z. B. Schaft mit Trümmerzone</text>
+<line x1="400" y1="20" x2="400" y2="330" stroke="#cbd5e1" stroke-width="2"/>
+<!-- Band -->
+<text x="60" y="390" font-size="20" font-weight="700" fill="#1f2937">starr</text>
+<text x="740" y="390" font-size="20" font-weight="700" fill="#1f2937" text-anchor="end">elastisch</text>
+<line x1="80" y1="412" x2="720" y2="412" stroke="#0f766e" stroke-width="4"/>
+<polygon points="60,412 82,402 82,422" fill="#0f766e"/>
+<polygon points="740,412 718,402 718,422" fill="#0f766e"/>
+<text x="60" y="448" font-size="18" fill="#1f2937">Zugschraube, Kompressionsplatte</text>
+<text x="740" y="478" font-size="18" fill="#1f2937" text-anchor="end">Brückenplatte, Nagel, Fixateur, Gips</text>
+<text x="400" y="510" font-size="18" fill="#64748b" text-anchor="middle">Schema, nicht maßstäblich</text>
+</svg>

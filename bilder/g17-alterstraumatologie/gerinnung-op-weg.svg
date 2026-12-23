@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Gerinnungshemmer vor der OP einer pertrochantären Femurfraktur nach S3-Leitlinie 187-009: Plättchenhemmer nicht grundsätzlich pausieren, Vitamin-K-Antagonist mit INR je nach Blutungsrisiko, DOAK je nach Blutungsrisiko mit Spiegelmessung und Teamentscheidung</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<rect x="40" y="20" width="720" height="84" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="52" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Hüftnahe Fraktur unter Gerinnungshemmer</text>
+<text x="400" y="84" font-size="18" fill="#1f2937" text-anchor="middle">Wirkstoff, Dosis, letzte Einnahme, Nierenfunktion: sofort klären</text>
+<line x1="140" y1="104" x2="140" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="15" y="154" width="250" height="70" rx="8" fill="#0f766e"/>
+<text x="140" y="183" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Plättchenhemmer</text>
+<text x="140" y="210" font-size="18" fill="#ffffff" text-anchor="middle">(z. B. ASS)</text>
+<rect x="15" y="236" width="250" height="168" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="27" y="264" font-size="18" fill="#1f2937">Nicht grundsätzlich</text>
+<text x="27" y="289" font-size="18" fill="#1f2937">unterbrechen.</text>
+<text x="27" y="314" font-size="18" fill="#1f2937">OP nicht deswegen</text>
+<text x="27" y="339" font-size="18" fill="#1f2937">aufschieben.</text>
+<text x="27" y="364" font-size="18" fill="#1f2937">(Empf. 29: soll)</text>
+<line x1="400" y1="104" x2="400" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="275" y="154" width="250" height="70" rx="8" fill="#0f766e"/>
+<text x="400" y="183" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Vitamin-K-</text>
+<text x="400" y="210" font-size="18" fill="#ffffff" text-anchor="middle">Antagonist</text>
+<rect x="275" y="236" width="250" height="168" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="287" y="264" font-size="18" fill="#1f2937">INR sofort bestimmen.</text>
+<text x="287" y="289" font-size="18" fill="#1f2937">Geringes Blutungs-</text>
+<text x="287" y="314" font-size="18" fill="#1f2937">risiko, geschlossene</text>
+<text x="287" y="339" font-size="18" fill="#1f2937">Reposition: Aufheben</text>
+<text x="287" y="364" font-size="18" fill="#1f2937">kann entfallen</text>
+<text x="287" y="389" font-size="18" fill="#1f2937">(Empf. 30: kann)</text>
+<rect x="275" y="418" width="250" height="168" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="287" y="446" font-size="18" fill="#1f2937">Hohes Blutungsrisiko</text>
+<text x="287" y="471" font-size="18" fill="#1f2937">(offen, Cerclage):</text>
+<text x="287" y="496" font-size="18" fill="#1f2937">pausieren, INR, ggf.</text>
+<text x="287" y="521" font-size="18" fill="#1f2937">Vitamin K, bei Bedarf</text>
+<text x="287" y="546" font-size="18" fill="#1f2937">PPSB zur Einleitung</text>
+<text x="287" y="571" font-size="18" fill="#1f2937">(Empf. 31: soll)</text>
+<line x1="660" y1="104" x2="660" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="535" y="154" width="250" height="70" rx="8" fill="#0f766e"/>
+<text x="660" y="183" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">DOAK</text>
+<text x="660" y="210" font-size="18" fill="#ffffff" text-anchor="middle">(Xa-Hemmer, Dabigatran)</text>
+<rect x="535" y="236" width="250" height="168" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="547" y="264" font-size="18" fill="#1f2937">Geringes Risiko,</text>
+<text x="547" y="289" font-size="18" fill="#1f2937">minimal-invasiv,</text>
+<text x="547" y="314" font-size="18" fill="#1f2937">Niere und Leber gut:</text>
+<text x="547" y="339" font-size="18" fill="#1f2937">OP kann erfolgen</text>
+<text x="547" y="364" font-size="18" fill="#1f2937">(Empf. 33: kann)</text>
+<rect x="535" y="418" width="250" height="168" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="547" y="446" font-size="18" fill="#1f2937">Höheres Risiko:</text>
+<text x="547" y="471" font-size="18" fill="#1f2937">unterbrechen, Spiegel</text>
+<text x="547" y="496" font-size="18" fill="#1f2937">messen, OP-Fähigkeit</text>
+<text x="547" y="521" font-size="18" fill="#1f2937">im Team (Empf. 34)</text>
+<text x="547" y="546" font-size="18" fill="#1f2937">Spiegel erst nach 24 h</text>
+<text x="547" y="571" font-size="18" fill="#1f2937">tief: Konsil (Empf. 35)</text>
+<text x="400" y="626" font-size="18" fill="#1f2937" text-anchor="middle">Gilt laut Leitlinie für die pertrochantäre Fraktur. Entscheidung: Oberarzt</text>
+<text x="400" y="652" font-size="18" fill="#1f2937" text-anchor="middle">mit Anästhesie. Kein Gegenmittel und keine Pause ohne Rücksprache.</text>
+<text x="400" y="690" font-size="18" fill="#c2410c" font-weight="700" text-anchor="middle">Wiederbeginn nach der OP: Zeitpunkt legt das Team fest</text>
+</svg>

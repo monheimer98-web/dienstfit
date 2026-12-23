@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 592" font-family="system-ui, sans-serif">
+<title>Schema-EKG B</title><desc>Schematisches 12-Kanal-EKG: ST-Hebung in V1 bis V4 (in V2 und V3 am stärksten), leichte ST-Senkung in III und aVF.</desc>
+<defs><pattern id="pk" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M4,0 L0,0 0,4" fill="none" stroke="#f5b5b5" stroke-width="0.4"/></pattern>
+<pattern id="pg" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="url(#pk)"/><path d="M20,0 L0,0 0,20" fill="none" stroke="#f5b5b5" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="800" height="592" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="600" fill="#1f2937">Schema-EKG B</text>
+<rect x="0" y="56" width="800" height="480" fill="#fde8e8"/>
+<rect x="0" y="56" width="800" height="480" fill="url(#pg)"/>
+<text x="8" y="80" font-size="20" font-weight="600" fill="#1f2937">I</text>
+<path d="M20,156 L28,156 Q33,144 38,156 L44,156 L48.8,128 L52,160 L54.8,156 L62.4,156 Q71.2,136 80,156 L100,156 L108,156 L116,156 Q121,144 126,156 L132,156 L136.8,128 L140,160 L142.8,156 L150.4,156 Q159.2,136 168,156 L188,156" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="200" y1="64" x2="200" y2="208" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="208" y="80" font-size="20" font-weight="600" fill="#1f2937">aVR</text>
+<path d="M220,156 L228,156 Q233,168 238,156 L244,156 L248.8,188 L252,152 L254.8,156 L262.4,156 Q271.2,176 280,156 L300,156 L308,156 L316,156 Q321,168 326,156 L332,156 L336.8,188 L340,152 L342.8,156 L350.4,156 Q359.2,176 368,156 L388,156" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="400" y1="64" x2="400" y2="208" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="408" y="80" font-size="20" font-weight="600" fill="#1f2937">V1</text>
+<path d="M420,156 L428,156 Q433,148 438,156 L444,156 L448.8,148 L452,184 L454.8,148 C461.6,138 469.6,138 478.4,156 L500,156 L508,156 L516,156 Q521,148 526,156 L532,156 L536.8,148 L540,184 L542.8,148 C549.6,138 557.6,138 566.4,156 L588,156" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="600" y1="64" x2="600" y2="208" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="608" y="80" font-size="20" font-weight="600" fill="#1f2937">V4</text>
+<path d="M620,156 L628,156 Q633,144 638,156 L644,156 L648.8,112 L652,168 L654.8,144 C661.6,130 669.6,130 678.4,156 L700,156 L708,156 L716,156 Q721,144 726,156 L732,156 L736.8,112 L740,168 L742.8,144 C749.6,130 757.6,130 766.4,156 L788,156" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<text x="8" y="240" font-size="20" font-weight="600" fill="#1f2937">II</text>
+<path d="M20,316 L28,316 Q33,304 38,316 L44,316 L48.8,276 L52,320 L54.8,316 L62.4,316 Q71.2,292 80,316 L100,316 L108,316 L116,316 Q121,304 126,316 L132,316 L136.8,276 L140,320 L142.8,316 L150.4,316 Q159.2,292 168,316 L188,316" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="200" y1="224" x2="200" y2="368" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="208" y="240" font-size="20" font-weight="600" fill="#1f2937">aVL</text>
+<path d="M220,316 L228,316 Q233,304 238,316 L244,316 L248.8,300 L252,324 L254.8,316 L262.4,316 Q271.2,308 280,316 L300,316 L308,316 L316,316 Q321,304 326,316 L332,316 L336.8,300 L340,324 L342.8,316 L350.4,316 Q359.2,308 368,316 L388,316" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="400" y1="224" x2="400" y2="368" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="408" y="240" font-size="20" font-weight="600" fill="#1f2937">V2</text>
+<path d="M420,316 L428,316 Q433,304 438,316 L444,316 L448.8,300 L452,348 L454.8,300 C461.6,284 469.6,284 478.4,316 L500,316 L508,316 L516,316 Q521,304 526,316 L532,316 L536.8,300 L540,348 L542.8,300 C549.6,284 557.6,284 566.4,316 L588,316" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="600" y1="224" x2="600" y2="368" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="608" y="240" font-size="20" font-weight="600" fill="#1f2937">V5</text>
+<path d="M620,316 L628,316 Q633,304 638,316 L644,316 L648.8,272 L652,324 L654.8,316 L662.4,316 Q671.2,292 680,316 L700,316 L708,316 L716,316 Q721,304 726,316 L732,316 L736.8,272 L740,324 L742.8,316 L750.4,316 Q759.2,292 768,316 L788,316" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<text x="8" y="400" font-size="20" font-weight="600" fill="#1f2937">III</text>
+<path d="M20,476 L28,476 Q33,464 38,476 L44,476 L48.8,456 L52,484 L54.8,480 L62.4,480 Q71.2,470 80,476 L100,476 L108,476 L116,476 Q121,464 126,476 L132,476 L136.8,456 L140,484 L142.8,480 L150.4,480 Q159.2,470 168,476 L188,476" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="200" y1="384" x2="200" y2="528" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="208" y="400" font-size="20" font-weight="600" fill="#1f2937">aVF</text>
+<path d="M220,476 L228,476 Q233,464 238,476 L244,476 L248.8,448 L252,480 L254.8,478 L262.4,478 Q271.2,467 280,476 L300,476 L308,476 L316,476 Q321,464 326,476 L332,476 L336.8,448 L340,480 L342.8,478 L350.4,478 Q359.2,467 368,476 L388,476" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="400" y1="384" x2="400" y2="528" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="408" y="400" font-size="20" font-weight="600" fill="#1f2937">V3</text>
+<path d="M420,476 L428,476 Q433,464 438,476 L444,476 L448.8,448 L452,496 L454.8,460 C461.6,444 469.6,444 478.4,476 L500,476 L508,476 L516,476 Q521,464 526,476 L532,476 L536.8,448 L540,496 L542.8,460 C549.6,444 557.6,444 566.4,476 L588,476" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<line x1="600" y1="384" x2="600" y2="528" stroke="#334155" stroke-width="1" opacity="0.5"/>
+<text x="608" y="400" font-size="20" font-weight="600" fill="#1f2937">V6</text>
+<path d="M620,476 L628,476 Q633,464 638,476 L644,476 L648.8,440 L652,480 L654.8,476 L662.4,476 Q671.2,456 680,476 L700,476 L708,476 L716,476 Q721,464 726,476 L732,476 L736.8,440 L740,480 L742.8,476 L750.4,476 Q759.2,456 768,476 L788,476" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<text x="20" y="572" font-size="18" fill="#1f2937">Schema, vereinfacht: 25 mm/s, 10 mm/mV, ein Kästchen 1 mm</text>
+</svg>

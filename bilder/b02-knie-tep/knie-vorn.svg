@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" font-family="system-ui, sans-serif">
+  <title>Rechtes Kniegelenk von vorn, Kapsel und Kniescheibe entfernt (Schema)</title>
+  <rect x="0" y="0" width="800" height="940" fill="#ffffff"/>
+  <text x="40" y="44" font-size="26" font-weight="700" fill="#1f2937">Rechtes Knie von vorn (Schema)</text>
+  <text x="40" y="76" font-size="19" fill="#1f2937">Kapsel und Kniescheibe entfernt, Knie gestreckt</text>
+  <text x="40" y="118" font-size="20" font-weight="700" fill="#0f766e">← lateral (außen)</text>
+  <text x="560" y="118" font-size="20" font-weight="700" fill="#0f766e">medial (innen) →</text>
+
+  <!-- Femur -->
+  <path d="M330 140 L470 140 L476 290 Q560 300 596 350 Q612 392 600 420 Q590 446 560 448 Q500 450 446 430 L440 350 Q400 326 360 350 L354 430 Q300 450 240 448 Q210 446 200 420 Q190 390 206 350 Q240 300 324 290 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Notch shading -->
+  <path d="M360 350 Q400 326 440 350 L446 430 Q400 420 354 430 Z" fill="#e9dcbc" stroke="#b79f6e" stroke-width="2"/>
+
+  <!-- Tibia -->
+  <path d="M196 470 Q400 458 604 470 Q612 500 590 530 Q520 560 486 600 L472 900 L328 900 L316 600 Q280 560 212 530 Q190 500 196 470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Tuberositas -->
+  <path d="M370 590 Q400 572 430 590 L426 640 Q400 650 374 640 Z" fill="#eadbb8" stroke="#b79f6e" stroke-width="2"/>
+
+  <!-- Fibula -->
+  <path d="M150 520 Q170 494 206 502 Q222 520 214 556 L202 900 L176 900 L170 560 Q146 548 150 520 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Menisken -->
+  <path d="M214 462 Q280 446 356 456 L352 470 Q290 462 222 476 Z" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <path d="M444 456 Q520 446 590 462 L582 476 Q512 462 448 470 Z" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+
+  <!-- Hinteres Kreuzband (hinten, blasser) -->
+  <path d="M432 352 L446 360 L402 472 L386 466 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Vorderes Kreuzband -->
+  <path d="M362 352 L380 346 L428 462 L408 470 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+
+  <!-- Innenband (MCL) -->
+  <path d="M590 318 L620 326 L606 640 L578 636 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <!-- Außenband (LCL) -->
+  <path d="M206 330 L222 334 L196 506 L182 502 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+
+  <!-- Patellarsehne (Ansatz, oben abgeschnitten) -->
+  <path d="M368 500 L432 500 L428 592 L372 592 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" opacity="0.9"/>
+  <line x1="362" y1="500" x2="438" y2="500" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- N. peroneus communis um das Fibulaköpfchen -->
+  <path d="M120 300 Q128 420 138 500 Q144 560 176 590 Q200 606 226 640" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Hinweis -->
+  <text x="40" y="900" font-size="18" fill="#1f2937">Gestrichelt: liegt weiter hinten</text>
+  <text x="520" y="900" font-size="18" fill="#1f2937">eigene Zeichnung</text>
+</svg>

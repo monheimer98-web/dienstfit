@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Schockzeichen am Bett: wo du hinschaust und hinfasst</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schock erkennen: Blutdruck allein reicht nicht</text>
+
+<!-- Figur -->
+<g stroke="#b79f6e" stroke-width="2">
+<circle cx="170" cy="130" r="42" fill="#f6d7c3"/>
+<rect x="152" y="170" width="36" height="22" fill="#f6d7c3"/>
+<path d="M110,195 L230,195 L240,420 L100,420 Z" fill="#f6d7c3"/>
+<path d="M110,200 L62,330 L52,430 L74,432 L88,340 L118,250 Z" fill="#f6d7c3"/>
+<path d="M230,200 L278,330 L288,430 L266,432 L252,340 L222,250 Z" fill="#f6d7c3"/>
+<path d="M106,420 L104,690 L150,690 L166,440 L174,440 L190,690 L236,690 L234,420 Z" fill="#f6d7c3"/>
+</g>
+<!-- Schmerz-/Bewusstseinsandeutung neutral: Augen und Mund -->
+<circle cx="156" cy="124" r="4" fill="#334155"/>
+<circle cx="184" cy="124" r="4" fill="#334155"/>
+<path d="M156,150 Q170,144 184,150" fill="none" stroke="#334155" stroke-width="2.5"/>
+
+<!-- Markierungen -->
+<g fill="none" stroke="#0f766e" stroke-width="3">
+<circle cx="170" cy="100" r="12"/>
+<circle cx="170" cy="250" r="14"/>
+<circle cx="86" cy="338" r="13"/>
+<circle cx="276" cy="420" r="13"/>
+<circle cx="170" cy="398" r="14"/>
+<circle cx="214" cy="672" r="14"/>
+</g>
+<g stroke="#0f766e" stroke-width="2">
+<line x1="182" y1="100" x2="340" y2="92"/>
+<line x1="184" y1="250" x2="340" y2="200"/>
+<line x1="99" y1="338" x2="340" y2="304"/>
+<line x1="289" y1="420" x2="340" y2="408"/>
+<line x1="184" y1="398" x2="340" y2="512"/>
+<line x1="228" y1="672" x2="340" y2="616"/>
+</g>
+
+<!-- Texte rechts -->
+<text x="350" y="90" font-size="20" font-weight="700" fill="#1f2937">Bewusstsein</text>
+<text x="350" y="116" font-size="18" fill="#1f2937">unruhig, verwirrt, schläfrig</text>
+
+<text x="350" y="194" font-size="20" font-weight="700" fill="#1f2937">Atmung</text>
+<text x="350" y="220" font-size="18" fill="#1f2937">Atemfrequenz erhöht</text>
+
+<text x="350" y="282" font-size="20" font-weight="700" fill="#1f2937">Puls und Blutdruck</text>
+<text x="350" y="308" font-size="18" fill="#1f2937">systolisch unter 90 mmHg, Puls schnell</text>
+<text x="350" y="334" font-size="18" fill="#1f2937">Schockindex = Puls ÷ RR systolisch</text>
+<text x="350" y="360" font-size="18" font-weight="700" fill="#c2410c">über 0,9: Warnsignal</text>
+
+<text x="350" y="400" font-size="20" font-weight="700" fill="#1f2937">Rekapillarisierung</text>
+<text x="350" y="426" font-size="18" fill="#1f2937">Fingerkuppe auf Herzhöhe 5 s drücken:</text>
+<text x="350" y="452" font-size="18" fill="#1f2937">normal unter 2 s</text>
+
+<text x="350" y="504" font-size="20" font-weight="700" fill="#1f2937">Urin</text>
+<text x="350" y="530" font-size="18" fill="#1f2937">unter 0,5 ml pro kg und Stunde</text>
+<text x="350" y="556" font-size="18" fill="#1f2937">(mit Blasenkatheter messbar)</text>
+
+<text x="350" y="610" font-size="20" font-weight="700" fill="#1f2937">Hände und Füße</text>
+<text x="350" y="636" font-size="18" fill="#1f2937">kühl bei schnellem Puls</text>
+
+<rect x="350" y="672" width="410" height="66" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="366" y="700" font-size="20" font-weight="700" fill="#1f2937">Blutgasanalyse: Laktat</text>
+<text x="366" y="726" font-size="18" fill="#1f2937">über 2 mmol/l: Minderperfusion</text>
+</svg>

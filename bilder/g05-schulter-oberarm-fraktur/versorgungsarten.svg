@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="system-ui, sans-serif">
+<title>Operative Versorgung der Oberarmkopffraktur: winkelstabile Platte, Marknagel, inverse Prothese, rechte Schulter von vorn, Schema</title>
+<rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarmkopf: drei Wege im OP</text>
+<text x="400" y="60" font-size="18" fill="#334155" text-anchor="middle">Rechte Schulter von vorn, Schema: links lateral, rechts die Pfanne</text>
+<path d="M 220,150 Q 203,215 220,280 L 260,292 L 260,140 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 110,470 L 110,330 C 107,300 91,275 91,240 C 91,205 101,185 125,176 A 52 52 0 1 1 193,258 C 175,275 155,295 151,330 L 151,470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polyline points="105,300 120,290 133,302 147,290 161,298" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M 81,178 L 97,172 L 113,460 L 101,462 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<line x1="91" y1="195" x2="181" y2="198" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="91" y1="215" x2="187" y2="222" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="91" y1="235" x2="183" y2="244" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="91" y1="255" x2="173" y2="266" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="105" y1="370" x2="155" y2="370" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="105" y1="410" x2="155" y2="410" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="105" y1="445" x2="155" y2="445" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<path d="M 480,150 Q 463,215 480,280 L 520,292 L 520,140 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 370,470 L 370,330 C 367,300 351,275 351,240 C 351,205 361,185 385,176 A 52 52 0 1 1 453,258 C 435,275 415,295 411,330 L 411,470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polyline points="365,300 380,290 393,302 407,290 421,298" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="384" y="160" width="14" height="295" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<line x1="347" y1="198" x2="447" y2="214" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="349" y1="232" x2="441" y2="250" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<line x1="365" y1="425" x2="417" y2="425" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+<path d="M 740,150 Q 723,215 740,280 L 780,292 L 780,140 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 630,470 L 630,330 C 627,300 611,275 611,240 C 611,212 621,196 639,190 L 685,228 C 685,262 675,295 671,330 L 671,470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 731,175 A 40 40 0 0 0 731,255 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M 675,180 L 695,180 A 42 42 0 0 0 695,250 L 675,250 Z" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+<path d="M 671,196 L 681,196 L 679,240 L 658,282 L 658,440 L 644,440 L 644,282 L 667,236 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<circle cx="625" cy="230" r="4" fill="#0f766e"/>
+<circle cx="631" cy="262" r="4" fill="#0f766e"/>
+<text x="140" y="510" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Winkelstabile Platte</text>
+<text x="140" y="536" font-size="18" fill="#1f2937" text-anchor="middle">Platte außen, Schrauben</text>
+<text x="140" y="560" font-size="18" fill="#1f2937" text-anchor="middle">im Kopf, unten auch</text>
+<text x="140" y="584" font-size="18" fill="#1f2937" text-anchor="middle">am Kalkar</text>
+<text x="400" y="510" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Marknagel</text>
+<text x="400" y="536" font-size="18" fill="#1f2937" text-anchor="middle">von oben eingeschlagen,</text>
+<text x="400" y="560" font-size="18" fill="#1f2937" text-anchor="middle">oben und unten</text>
+<text x="400" y="584" font-size="18" fill="#1f2937" text-anchor="middle">verriegelt</text>
+<text x="660" y="510" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Inverse Prothese</text>
+<text x="660" y="536" font-size="18" fill="#1f2937" text-anchor="middle">Kugel an der Pfanne,</text>
+<text x="660" y="560" font-size="18" fill="#1f2937" text-anchor="middle">Schale am Oberarm;</text>
+<text x="660" y="584" font-size="18" fill="#1f2937" text-anchor="middle">der Deltamuskel hebt</text>
+<text x="400" y="656" font-size="18" fill="#334155" text-anchor="middle">Grün: Bruchlinie am chirurgischen Hals; Punkte: Fäden an den Tuberkula</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1626" font-family="system-ui, sans-serif">
+<title>Zeitstrahl der Probenacht von 19 bis 7 Uhr mit Dringlichkeit je Anruf</title>
+<rect x="0" y="0" width="800" height="1626" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Die Nacht im Überblick</text>
+<circle cx="72" cy="64" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="90" y="70" font-size="18" fill="#1f2937">sofort</text>
+<circle cx="342" cy="64" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="360" y="70" font-size="18" fill="#1f2937">dringend selbst</text>
+<circle cx="72" cy="94" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="90" y="100" font-size="18" fill="#1f2937">anordnen, beobachten</text>
+<circle cx="342" cy="94" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="360" y="100" font-size="18" fill="#1f2937">Übergabe, Tod</text>
+<g transform="translate(0,30)">
+<line x1="130" y1="110" x2="130" y2="1556" stroke="#334155" stroke-width="3"/>
+<text x="108" y="126" font-size="18" fill="#1f2937" text-anchor="end">19:00</text>
+<circle cx="130" cy="120" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="155" y="126" font-size="18" fill="#1f2937">Übergabe: Liste lesen, Risiken markieren</text>
+<text x="108" y="172" font-size="18" fill="#1f2937" text-anchor="end">19:40</text>
+<circle cx="130" cy="166" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="172" font-size="18" fill="#1f2937">Bett 5: Schmerz 8 von 10</text>
+<text x="108" y="218" font-size="18" fill="#1f2937" text-anchor="end">20:05</text>
+<circle cx="130" cy="212" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="218" font-size="18" fill="#1f2937">Station 2, Bett 1: heißes Knie, 38,1 °C</text>
+<text x="108" y="264" font-size="18" fill="#1f2937" text-anchor="end">20:30</text>
+<circle cx="130" cy="258" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="264" font-size="18" fill="#1f2937">Bett 3: Blutdruck 192/100, volle Blase</text>
+<text x="108" y="310" font-size="18" fill="#1f2937" text-anchor="end">20:50</text>
+<circle cx="130" cy="304" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="310" font-size="18" fill="#1f2937">Station 2, Bett 3: blasse Zehe nach Fuß-OP</text>
+<text x="108" y="356" font-size="18" fill="#1f2937" text-anchor="end">21:15</text>
+<circle cx="130" cy="350" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="356" font-size="18" fill="#1f2937">Bett 2: Blutzucker 52 mg/dl, wach</text>
+<text x="108" y="402" font-size="18" fill="#1f2937" text-anchor="end">21:45</text>
+<circle cx="130" cy="396" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="155" y="402" font-size="18" fill="#1f2937">Station 2, Bett 5: 4MRGN im Doppelzimmer</text>
+<text x="108" y="448" font-size="18" fill="#1f2937" text-anchor="end">22:05</text>
+<circle cx="130" cy="442" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="155" y="448" font-size="18" fill="#1f2937">Bett 8: Fieber 38,6 °C, wirkt nicht krank</text>
+<text x="108" y="494" font-size="18" fill="#1f2937" text-anchor="end">22:25</text>
+<circle cx="130" cy="488" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="494" font-size="18" fill="#1f2937">Station 2, Bett 10: nekrotisierende Fasziitis</text>
+<text x="108" y="540" font-size="18" fill="#1f2937" text-anchor="end">22:45</text>
+<circle cx="130" cy="534" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="540" font-size="18" fill="#1f2937">Bett 9: knallrot unter Vancomycin</text>
+<text x="108" y="586" font-size="18" fill="#1f2937" text-anchor="end">23:30</text>
+<circle cx="130" cy="580" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="586" font-size="18" fill="#1f2937">Bett 12 Anaphylaxie und Bett 7 Sturz zugleich</text>
+<text x="108" y="632" font-size="18" fill="#1f2937" text-anchor="end">00:10</text>
+<circle cx="130" cy="626" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="632" font-size="18" fill="#1f2937">Bett 7: Platzwunde und Kopfanprall</text>
+<text x="108" y="678" font-size="18" fill="#1f2937" text-anchor="end">00:25</text>
+<circle cx="130" cy="672" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="678" font-size="18" fill="#1f2937">Station 2, Bett 13: Spannungspneumothorax</text>
+<text x="108" y="724" font-size="18" fill="#1f2937" text-anchor="end">00:40</text>
+<circle cx="130" cy="718" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="724" font-size="18" fill="#1f2937">Station 2, Bett 2: ICD-Schock</text>
+<text x="108" y="770" font-size="18" fill="#1f2937" text-anchor="end">01:20</text>
+<circle cx="130" cy="764" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="770" font-size="18" fill="#1f2937">Bett 6: Vorhofflimmern, Hb-Abfall</text>
+<text x="108" y="816" font-size="18" fill="#1f2937" text-anchor="end">01:35</text>
+<circle cx="130" cy="810" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="816" font-size="18" fill="#1f2937">Station 2, Bett 12: Beine schwach, Metastase</text>
+<text x="108" y="862" font-size="18" fill="#1f2937" text-anchor="end">01:50</text>
+<circle cx="130" cy="856" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="862" font-size="18" fill="#1f2937">Station 2, Bett 8: Schmerz trotz Schmerzkatheter</text>
+<text x="108" y="908" font-size="18" fill="#1f2937" text-anchor="end">02:10</text>
+<circle cx="130" cy="902" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="908" font-size="18" fill="#1f2937">Station 2, Bett 14: Parese nach Wirbelsäulen-OP</text>
+<text x="108" y="954" font-size="18" fill="#1f2937" text-anchor="end">02:30</text>
+<circle cx="130" cy="948" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="954" font-size="18" fill="#1f2937">Drei Anrufe: Bett 10 schnarcht, SpO2 86 %</text>
+<text x="108" y="1000" font-size="18" fill="#1f2937" text-anchor="end">02:55</text>
+<circle cx="130" cy="994" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="1000" font-size="18" fill="#1f2937">Bett 6: Schüttelfrost unter dem EK</text>
+<text x="108" y="1046" font-size="18" fill="#1f2937" text-anchor="end">03:05</text>
+<circle cx="130" cy="1040" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="1046" font-size="18" fill="#1f2937">Station 2, Bett 15: Schock, kein venöser Zugang</text>
+<text x="108" y="1092" font-size="18" fill="#1f2937" text-anchor="end">03:25</text>
+<circle cx="130" cy="1086" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="1092" font-size="18" fill="#1f2937">Bett 1: unruhig, will nach Hause</text>
+<text x="108" y="1138" font-size="18" fill="#1f2937" text-anchor="end">03:45</text>
+<circle cx="130" cy="1132" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="1138" font-size="18" fill="#1f2937">Station 2, Bett 11: betrunken und aggressiv</text>
+<text x="108" y="1184" font-size="18" fill="#1f2937" text-anchor="end">04:00</text>
+<circle cx="130" cy="1178" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="155" y="1184" font-size="18" fill="#1f2937">Bett 14: verstorben, „ganz natürlich“?</text>
+<text x="108" y="1230" font-size="18" fill="#1f2937" text-anchor="end">04:15</text>
+<circle cx="130" cy="1224" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="1230" font-size="18" fill="#1f2937">Labor: Station 2, Bett 4, Thrombozyten 45/nl</text>
+<text x="108" y="1276" font-size="18" fill="#1f2937" text-anchor="end">04:40</text>
+<circle cx="130" cy="1270" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="1276" font-size="18" fill="#1f2937">Bett 11: Übelkeit, dahinter eine Ketoazidose</text>
+<text x="108" y="1322" font-size="18" fill="#1f2937" text-anchor="end">05:05</text>
+<circle cx="130" cy="1316" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="1322" font-size="18" fill="#1f2937">Station 2, Bett 9: Nasenbluten unter Apixaban</text>
+<text x="108" y="1368" font-size="18" fill="#1f2937" text-anchor="end">05:30</text>
+<circle cx="130" cy="1362" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="1368" font-size="18" fill="#1f2937">Bett 4: „Sodbrennen“, dahinter ein Infarkt</text>
+<text x="108" y="1414" font-size="18" fill="#1f2937" text-anchor="end">05:50</text>
+<circle cx="130" cy="1408" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="155" y="1414" font-size="18" fill="#1f2937">Station 2, Bett 16: Treppensturz mit Schock</text>
+<text x="108" y="1460" font-size="18" fill="#1f2937" text-anchor="end">06:20</text>
+<circle cx="130" cy="1454" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="155" y="1460" font-size="18" fill="#1f2937">Bett 13: Hüfte luxiert</text>
+<text x="108" y="1506" font-size="18" fill="#1f2937" text-anchor="end">06:45</text>
+<circle cx="130" cy="1500" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="155" y="1506" font-size="18" fill="#1f2937">Müde, zwei Anrufe: Bett 8 und Kalium Station 2</text>
+<text x="108" y="1552" font-size="18" fill="#1f2937" text-anchor="end">07:00</text>
+<circle cx="130" cy="1546" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="155" y="1552" font-size="18" fill="#1f2937">Frühübergabe</text>
+</g>
+</svg>

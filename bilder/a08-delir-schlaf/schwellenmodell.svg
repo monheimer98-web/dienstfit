@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="system-ui, sans-serif">
+  <title>Schwellenmodell des Delirs: vorbestehende Anfälligkeit und Auslöser</title>
+  <rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Schwellenmodell: Wann kippt ein Patient ins Delir?</text>
+  <!-- Grundlinie -->
+  <line x1="70" y1="440" x2="730" y2="440" stroke="#334155" stroke-width="3"/>
+  <!-- Schwelle -->
+  <line x1="70" y1="170" x2="730" y2="170" stroke="#c2410c" stroke-width="3" stroke-dasharray="12 8"/>
+  <text x="390" y="160" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Delir-Schwelle</text>
+  <!-- Patient A -->
+  <rect x="110" y="360" width="200" height="80" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <text x="210" y="397" text-anchor="middle" font-size="18" fill="#1f2937">65 Jahre, fit,</text>
+  <text x="210" y="421" text-anchor="middle" font-size="18" fill="#1f2937">geistig klar</text>
+  <rect x="110" y="210" width="200" height="150" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+  <text x="210" y="262" text-anchor="middle" font-size="18" fill="#1f2937">Hüft-TEP,</text>
+  <text x="210" y="286" text-anchor="middle" font-size="18" fill="#1f2937">Schmerz gut</text>
+  <text x="210" y="310" text-anchor="middle" font-size="18" fill="#1f2937">behandelt</text>
+  <text x="210" y="472" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Patient A</text>
+  <text x="210" y="498" text-anchor="middle" font-size="18" fill="#0f766e">bleibt unter der Schwelle</text>
+  <!-- Patient B -->
+  <rect x="470" y="210" width="200" height="230" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <text x="570" y="275" text-anchor="middle" font-size="18" fill="#1f2937">85 Jahre</text>
+  <text x="570" y="301" text-anchor="middle" font-size="18" fill="#1f2937">Demenz</text>
+  <text x="570" y="327" text-anchor="middle" font-size="18" fill="#1f2937">Delir früher</text>
+  <text x="570" y="353" text-anchor="middle" font-size="18" fill="#1f2937">Brille fehlt</text>
+  <text x="570" y="379" text-anchor="middle" font-size="18" fill="#1f2937">Hörgerät fehlt</text>
+  <rect x="470" y="100" width="200" height="110" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+  <text x="570" y="136" text-anchor="middle" font-size="18" fill="#1f2937">Knie-TEP</text>
+  <text x="570" y="162" text-anchor="middle" font-size="18" fill="#1f2937">Harnwegsinfekt</text>
+  <text x="570" y="188" text-anchor="middle" font-size="18" fill="#1f2937">Tramadol</text>
+  <text x="570" y="472" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Patient B</text>
+  <text x="570" y="498" text-anchor="middle" font-size="18" fill="#c2410c">überschreitet: Delir</text>
+  <!-- Legende -->
+  <rect x="110" y="526" width="26" height="26" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <text x="146" y="546" font-size="18" fill="#1f2937">vorbestehende Anfälligkeit</text>
+  <rect x="470" y="526" width="26" height="26" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+  <text x="506" y="546" font-size="18" fill="#1f2937">Auslöser</text>
+</svg>

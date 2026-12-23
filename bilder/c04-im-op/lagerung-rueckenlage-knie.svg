@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+  <title>Rückenlage zur Knie-TEP von oben: Arme, Blutsperre und Fibulaköpfchen (Schema)</title>
+  <rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+  <text x="40" y="42" font-size="25" font-weight="700" fill="#1f2937">Rückenlage zur Knie-TEP rechts (Schema)</text>
+  <text x="40" y="72" font-size="19" fill="#1f2937">Blick von oben, Kopf links; worauf du beim Lagern achtest</text>
+
+  <!-- Tisch -->
+  <rect x="60" y="300" width="700" height="150" rx="10" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Armbretter -->
+  <rect x="196" y="150" width="50" height="172" rx="8" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="196" y="428" width="50" height="172" rx="8" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+
+  <g fill="#f6d7c3" stroke="#b07a5a" stroke-width="2">
+    <!-- Kopf -->
+    <circle cx="110" cy="375" r="42"/>
+    <!-- Rumpf -->
+    <rect x="150" y="318" width="290" height="114" rx="40"/>
+    <!-- Arme, abgespreizt unter 90 Grad -->
+    <path d="M200 322 L214 170 Q222 156 236 166 L234 322 Z"/>
+    <path d="M200 428 L214 580 Q222 594 236 584 L234 428 Z"/>
+    <!-- linkes Bein gestreckt (oben im Bild) -->
+    <path d="M440 330 L720 336 Q740 340 740 354 Q740 366 720 368 L440 372 Z"/>
+    <!-- rechtes Bein (unten im Bild), Knie gebeugt im Beinhalter -->
+    <path d="M440 380 L600 390 Q616 392 616 408 Q616 424 600 426 L440 428 Z"/>
+    <path d="M600 392 L660 396 Q676 400 676 416 Q674 428 660 428 L600 426 Z"/>
+  </g>
+  <!-- Fußstütze / Beinhalter -->
+  <rect x="664" y="392" width="20" height="44" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="598" y="430" width="70" height="16" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+
+  <!-- Blutsperrenmanschette am rechten Oberschenkel -->
+  <rect x="470" y="374" width="58" height="60" rx="8" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Markierungen in Akzentfarbe -->
+  <g fill="none" stroke="#0f766e" stroke-width="3">
+    <path d="M300 318 A 90 90 0 0 0 226 230" />
+    <circle cx="220" cy="236" r="16"/>
+    <circle cx="499" cy="404" r="40"/>
+    <circle cx="640" cy="426" r="16"/>
+  </g>
+  <g stroke="#0f766e" stroke-width="2">
+    <line x1="300" y1="250" x2="360" y2="200"/>
+    <line x1="210" y1="226" x2="150" y2="170"/>
+    <line x1="480" y1="440" x2="400" y2="618"/>
+    <line x1="640" y1="442" x2="600" y2="522"/>
+  </g>
+
+  <g font-size="19" fill="#1f2937">
+    <text x="364" y="164">Arm höchstens 90° abspreizen</text>
+    <text x="364" y="190">(Plexus brachialis)</text>
+    <text x="40" y="118">Ellbogen gepolstert, nicht zu fest;</text>
+    <text x="40" y="144">Unterarm neutral oder Handfläche oben</text>
+    <text x="270" y="642">Blutsperre: Manschette breit genug,</text>
+    <text x="270" y="668">auf dünner glatter Polsterung,</text>
+    <text x="270" y="694">gegen Desinfektionsmittel abgedichtet</text>
+    <text x="540" y="546">Fibulaköpfchen frei</text>
+    <text x="540" y="572">von Druck durch Stütze</text>
+    <text x="540" y="598">(N. peroneus)</text>
+    <text x="40" y="746">Blutdruckmanschette nicht am Unterarm unterhalb der Ellenbeuge.</text>
+    <text x="40" y="776">Lagerung vor dem Abdecken gemeinsam kontrollieren und dokumentieren.</text>
+  </g>
+</svg>

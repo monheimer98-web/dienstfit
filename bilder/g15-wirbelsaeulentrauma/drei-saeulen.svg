@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 609" font-family="system-ui, sans-serif">
+<title>Drei-Säulen-Modell nach Denis an einem Wirbel von der Seite (Schema)</title>
+<rect x="0" y="0" width="800" height="609" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">Drei Säulen (nach Denis), Wirbel von der Seite</text>
+<rect x="140" y="120" width="150.0" height="170" fill="#dbeafe" stroke="#b79f6e" stroke-width="3"/>
+<rect x="290.0" y="120" width="150.0" height="170" fill="#fef3c7" stroke="#b79f6e" stroke-width="3"/>
+<rect x="444" y="130" width="44" height="150" fill="#ffffff" stroke="#334155" stroke-dasharray="6 5" stroke-width="2"/>
+<rect x="456" y="130" width="20" height="150" fill="#eab308" opacity="0.8"/>
+<path d="M488,140 L530,140 L650,170 L660,250 L530,270 L488,270 Z" fill="#dcfce7" stroke="#b79f6e" stroke-width="3"/>
+<line x1="134" y1="90" x2="134" y2="320" stroke="#0f766e" stroke-width="5"/>
+<line x1="442" y1="90" x2="442" y2="320" stroke="#0f766e" stroke-width="5"/>
+<text x="215.0" y="211.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">vorn</text>
+<text x="365.0" y="211.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">Mitte</text>
+<text x="580" y="216" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">hinten</text>
+<text x="290.0" y="80" font-size="18" text-anchor="middle" fill="#334155">Wirbelkörper</text>
+<text x="466" y="342" font-size="18" text-anchor="middle" fill="#334155">Kanal</text>
+<rect x="20" y="370" width="240" height="140" rx="10" fill="#dbeafe" stroke="#b79f6e" stroke-width="2"/>
+<text x="140" y="401" font-size="18" text-anchor="middle" fill="#1f2937">Vordere Säule:</text>
+<text x="140" y="423" font-size="18" text-anchor="middle" fill="#1f2937">vorderer Teil des</text>
+<text x="140" y="446" font-size="18" text-anchor="middle" fill="#1f2937">Wirbelkörpers mit</text>
+<text x="140" y="468" font-size="18" text-anchor="middle" fill="#1f2937">Bandscheibe,</text>
+<text x="140" y="491" font-size="18" text-anchor="middle" fill="#1f2937">vorderes Längsband</text>
+<rect x="280" y="370" width="240" height="140" rx="10" fill="#fef3c7" stroke="#b79f6e" stroke-width="2"/>
+<text x="400" y="401" font-size="18" text-anchor="middle" fill="#1f2937">Mittlere Säule:</text>
+<text x="400" y="423" font-size="18" text-anchor="middle" fill="#1f2937">hintere Hälfte von</text>
+<text x="400" y="446" font-size="18" text-anchor="middle" fill="#1f2937">Wirbelkörper und</text>
+<text x="400" y="468" font-size="18" text-anchor="middle" fill="#1f2937">Bandscheibe,</text>
+<text x="400" y="491" font-size="18" text-anchor="middle" fill="#1f2937">hinteres Längsband</text>
+<rect x="540" y="370" width="240" height="140" rx="10" fill="#dcfce7" stroke="#b79f6e" stroke-width="2"/>
+<text x="660" y="401" font-size="18" text-anchor="middle" fill="#1f2937">Hintere Säule:</text>
+<text x="660" y="423" font-size="18" text-anchor="middle" fill="#1f2937">Bogenwurzeln,</text>
+<text x="660" y="446" font-size="18" text-anchor="middle" fill="#1f2937">Wirbelgelenke,</text>
+<text x="660" y="468" font-size="18" text-anchor="middle" fill="#1f2937">Bogen, Dornfortsatz,</text>
+<text x="660" y="491" font-size="18" text-anchor="middle" fill="#1f2937">Bänder dazwischen</text>
+<rect x="20" y="528" width="760" height="65" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="555" font-size="18" text-anchor="middle" fill="#1f2937">Denis: instabil, wenn mindestens zwei Säulen verletzt sind. Heute</text>
+<text x="400" y="578" font-size="18" text-anchor="middle" fill="#1f2937">teilt man mit AO Spine ein (A, B, C).</text>
+</svg>

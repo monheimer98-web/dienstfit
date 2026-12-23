@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Becken und Oberschenkel von vorn, Schema ohne Beschriftung der Punkte: Wo sitzt die Beckenschlinge?</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Becken von vorn (Schema), Patient liegt auf dem Rücken</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Wo liegt die Mitte der Beckenschlinge, worauf achtest du?</text>
+<!-- Haut: Unterbauch, Hüften, Oberschenkel -->
+<path d="M232,96 C222,180 198,260 190,340 C186,420 196,560 204,712 L386,712 L396,430 Q400,420 404,430 L414,712 L596,712 C604,560 614,420 610,340 C602,260 578,180 568,96 Z" fill="#f6d7c3" stroke="#c9a189" stroke-width="2"/>
+<!-- Darmbeinschaufeln -->
+<path d="M302,168 C256,176 236,232 258,292 L330,334 L382,302 L390,204 C366,186 334,170 302,168 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M498,168 C544,176 564,232 542,292 L470,334 L418,302 L410,204 C434,186 466,170 498,168 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Kreuzbein -->
+<path d="M376,196 L424,196 L416,298 L400,322 L384,298 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Scham- und Sitzbein mit Foramen obturatum -->
+<path d="M318,340 C322,392 352,420 394,412 L394,364 C368,366 350,352 344,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M482,340 C478,392 448,420 406,412 L406,364 C432,366 450,352 456,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="358" cy="384" rx="18" ry="14" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="442" cy="384" rx="18" ry="14" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Symphyse -->
+<rect x="394" y="362" width="12" height="50" fill="#e5e7eb" stroke="#b79f6e" stroke-width="2"/>
+<!-- Hüftköpfe -->
+<circle cx="304" cy="332" r="27" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="496" cy="332" r="27" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Schenkelhals, Trochanter major, Schaft links -->
+<path d="M292,318 L238,340 C226,350 226,384 240,394 L262,402 L302,690 L346,690 L300,382 L316,350 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- rechts -->
+<path d="M508,318 L562,340 C574,350 574,384 560,394 L538,402 L498,690 L454,690 L500,382 L484,350 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Kniegelenke angedeutet -->
+<ellipse cx="324" cy="694" rx="34" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="476" cy="694" rx="34" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Nabel als Orientierung -->
+<circle cx="400" cy="128" r="5" fill="#c9a189"/>
+<text x="400" y="746" font-size="18" fill="#334155" text-anchor="middle">Schema, nicht maßstäblich. Die Punkte bitte in der Abfrage zuordnen.</text>
+</svg>

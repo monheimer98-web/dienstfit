@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" font-family="system-ui, sans-serif">
+<title>Rechte Hüfte im Röntgenbild a.p., Schema ohne Beschriftung der Linien</title>
+<rect x="0" y="0" width="800" height="690" fill="#ffffff"/>
+<path d="M 245,432 C 218,446 188,452 160,458 C 138,474 142,508 163,522 L 175,680 L 252,680 L 252,585 C 254,563 263,550 274,541 C 288,520 305,490 335,456 Z" fill="#faf5ea" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 600,118 L 790,108 L 790,420 C 720,400 650,335 603,300 Z" fill="#faf5ea" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 225.5,357 L 175,320 C 150,300 125,280 118,255 C 140,160 240,85 370,80 C 450,78 520,100 560,128 L 585,330 C 520,352 468,372 452,392 C 446,405 452,414 470,415 C 540,440 640,445 745,450 L 750,592 C 650,605 520,615 440,650 C 400,665 350,660 335,630 C 320,590 300,520 290,495 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="565" cy="535" rx="118" ry="60" fill="#ffffff" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 560,128 L 585,330" stroke="#b79f6e" stroke-width="2.5" fill="none"/><path d="M 578,124 L 602,318" stroke="#b79f6e" stroke-width="2.5" fill="none"/>
+<circle cx="300" cy="400" r="72" fill="#faf5ea" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M 565,190 C 520,250 465,300 450,345 C 440,375 445,400 470,415 C 540,440 640,445 745,450" stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M 455,330 C 435,390 425,440 425,500 C 425,550 420,590 410,620" stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M 390,412 C 388,452 392,490 405,500 C 416,506 421,482 420,445 L 420,414" stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M 225.5,357 A 86,86 0 0,1 365.9,344.7" stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M 225.5,357 C 252,385 300,410 330,438 C 350,455 380,465 470,476" stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M 225.5,357 C 228,420 255,480 330,530" stroke="#334155" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#1f2937">R</text>
+<text x="24" y="66" font-size="18" fill="#334155">außen</text>
+<text x="776" y="660" font-size="18" fill="#334155" text-anchor="end">Mitte</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 664" font-family="system-ui, sans-serif">
+<title>Welche Ableitung schaut auf welche Wand (Schema)</title>
+<desc>12 Ableitungen im üblichen Ausdruck, farbig nach Herzwand gruppiert, mit Legende.</desc>
+<rect x="0" y="0" width="800" height="664" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="600" fill="#1f2937">Welche Ableitung schaut auf welche Wand</text>
+<rect x="20" y="60" width="180" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="110" y="104" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">I</text>
+<rect x="212" y="60" width="180" height="70" rx="8" fill="#e5e7eb" stroke="#334155" stroke-width="2.5"/>
+<text x="302" y="104" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">aVR</text>
+<rect x="404" y="60" width="180" height="70" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="494" y="104" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">V1</text>
+<rect x="596" y="60" width="180" height="70" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="686" y="104" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">V4</text>
+<rect x="20" y="142" width="180" height="70" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+<text x="110" y="186" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">II</text>
+<rect x="212" y="142" width="180" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="302" y="186" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">aVL</text>
+<rect x="404" y="142" width="180" height="70" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="494" y="186" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">V2</text>
+<rect x="596" y="142" width="180" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="686" y="186" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">V5</text>
+<rect x="20" y="224" width="180" height="70" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+<text x="110" y="268" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">III</text>
+<rect x="212" y="224" width="180" height="70" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+<text x="302" y="268" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">aVF</text>
+<rect x="404" y="224" width="180" height="70" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="494" y="268" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">V3</text>
+<rect x="596" y="224" width="180" height="70" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="686" y="268" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">V6</text>
+<rect x="20" y="308" width="34" height="30" rx="5" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+<text x="68" y="330" font-size="20" fill="#1f2937">Inferior (Unterwand): II, III, aVF</text>
+<rect x="20" y="352" width="34" height="30" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="68" y="374" font-size="20" fill="#1f2937">Lateral (Seitenwand): I, aVL, V5, V6</text>
+<rect x="20" y="396" width="34" height="30" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="68" y="418" font-size="20" fill="#1f2937">Vorderwand und Septum: V1 bis V4</text>
+<rect x="20" y="440" width="34" height="30" rx="5" fill="#e5e7eb" stroke="#334155" stroke-width="2.5"/>
+<text x="68" y="462" font-size="20" fill="#1f2937">aVR: Hebung zusammen mit breiter ST-Senkung</text>
+<text x="68" y="506" font-size="20" fill="#1f2937">an Hauptstamm oder Mehrgefäß denken</text>
+<text x="20" y="560" font-size="20" font-weight="600" fill="#1f2937">Zusatzableitungen</text>
+<text x="20" y="600" font-size="20" fill="#1f2937">V7 bis V9: echte Hinterwand (Spiegelbild in V1 bis V3)</text>
+<text x="20" y="640" font-size="20" fill="#1f2937">V3R, V4R: rechter Ventrikel, bei jedem inferioren Infarkt</text>
+</svg>

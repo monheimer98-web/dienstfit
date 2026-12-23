@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Einteilung der Knöchelbrüche nach Weber und AO/OTA 44 als Schema: Typ A Bruch des Außenknöchels unterhalb der Syndesmose, Typ B Bruch in Höhe der Syndesmose, Typ C Bruch oberhalb der Syndesmose mit Verletzung der Innenseite</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Weber: Wo bricht die Fibula im Verhältnis zur Syndesmose?</text>
+<g transform="translate(44 70) scale(0.62)">
+<path d="M130,0 L290,0 L292,200 C300,240 325,260 330,300 L332,370 Q330,388 314,388 Q300,386 298,370 L292,330 Q200,318 112,326 L104,300 C100,260 122,240 128,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M40,0 L72,0 L74,200 C78,260 92,300 92,340 L88,420 Q80,440 62,436 Q42,430 40,410 L34,330 C30,290 36,240 40,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round" transform="translate(0 0)"/>
+<path d="M118,334 Q200,318 290,336 L292,372 Q296,420 260,440 L150,444 Q100,440 96,400 L98,360 Q104,340 118,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<line x1="84" y1="258" x2="112" y2="262" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="85.56" y1="271" x2="111.35" y2="275" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="87.12" y1="284" x2="110.7" y2="288" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="88.68" y1="297" x2="110.05" y2="301" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="90.24" y1="310" x2="109.4" y2="314" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<line x1="34" y1="385" x2="90" y2="372" stroke="#c2410c" stroke-width="7" stroke-linecap="round"/>
+</g>
+<line x1="30" y1="225" x2="260" y2="225" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="30" y1="272.12" x2="260" y2="272.12" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="145" y="380" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Typ A (AO 44A)</text>
+<text x="145" y="410" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">unterhalb der Syndesmose</text>
+<text x="145" y="438" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">isoliert meist stabil</text>
+<g transform="translate(304 70) scale(0.62)">
+<path d="M130,0 L290,0 L292,200 C300,240 325,260 330,300 L332,370 Q330,388 314,388 Q300,386 298,370 L292,330 Q200,318 112,326 L104,300 C100,260 122,240 128,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M40,0 L72,0 L74,200 C78,260 92,300 92,340 L88,420 Q80,440 62,436 Q42,430 40,410 L34,330 C30,290 36,240 40,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round" transform="translate(0 0)"/>
+<path d="M118,334 Q200,318 290,336 L292,372 Q296,420 260,440 L150,444 Q100,440 96,400 L98,360 Q104,340 118,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<line x1="84" y1="258" x2="112" y2="262" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="85.56" y1="271" x2="111.35" y2="275" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="87.12" y1="284" x2="110.7" y2="288" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="88.68" y1="297" x2="110.05" y2="301" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="90.24" y1="310" x2="109.4" y2="314" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<line x1="90" y1="330" x2="38" y2="245" stroke="#c2410c" stroke-width="7" stroke-linecap="round"/>
+</g>
+<line x1="290" y1="225" x2="520" y2="225" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="290" y1="272.12" x2="520" y2="272.12" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="405" y="380" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Typ B (AO 44B)</text>
+<text x="405" y="410" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">in Höhe der Syndesmose</text>
+<text x="405" y="438" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Stabilität prüfen</text>
+<g transform="translate(564 70) scale(0.62)">
+<path d="M130,0 L290,0 L292,200 C300,240 325,260 330,300 L332,370 Q330,388 314,388 Q300,386 298,370 L292,330 Q200,318 112,326 L104,300 C100,260 122,240 128,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M40,0 L72,0 L74,200 C78,260 92,300 92,340 L88,420 Q80,440 62,436 Q42,430 40,410 L34,330 C30,290 36,240 40,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round" transform="translate(0 0)"/>
+<path d="M118,334 Q200,318 290,336 L292,372 Q296,420 260,440 L150,444 Q100,440 96,400 L98,360 Q104,340 118,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<line x1="84" y1="258" x2="112" y2="262" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="85.56" y1="271" x2="111.35" y2="275" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="87.12" y1="284" x2="110.7" y2="288" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="88.68" y1="297" x2="110.05" y2="301" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="90.24" y1="310" x2="109.4" y2="314" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<line x1="74" y1="120" x2="38" y2="185" stroke="#c2410c" stroke-width="7" stroke-linecap="round"/><line x1="296" y1="352" x2="334" y2="338" stroke="#c2410c" stroke-width="7" stroke-linecap="round"/>
+</g>
+<line x1="550" y1="225" x2="780" y2="225" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="550" y1="272.12" x2="780" y2="272.12" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="665" y="380" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Typ C (AO 44C)</text>
+<text x="665" y="410" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">oberhalb der Syndesmose</text>
+<text x="665" y="438" font-size="18" font-weight="400" fill="#c2410c" text-anchor="middle">instabil: Syndesmose</text>
+<text x="665" y="462" font-size="18" font-weight="400" fill="#c2410c" text-anchor="middle">und Innenseite verletzt</text>
+<line x1="60" y1="512" x2="110" y2="512" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/><text x="122" y="518" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Höhe der Syndesmose (Schema)</text>
+<line x1="60" y1="550" x2="110" y2="550" stroke="#c2410c" stroke-width="7" stroke-linecap="round"/><text x="122" y="556" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Bruchlinie</text>
+<text x="400" y="600" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle">Die Höhe sagt viel, aber nicht alles: Entscheidend ist, ob die Innenseite hält.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Schienen am Arm: welche Abschnitte sie einschließen (Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schienen am Arm: was sie einschließen</text>
+
+<!-- Spalten -->
+<g fill="#f8fafc" stroke="#cbd5e1" stroke-width="1">
+  <rect x="40" y="56" width="123" height="430"/>
+  <rect x="163" y="56" width="123" height="430"/>
+  <rect x="286" y="56" width="123" height="430"/>
+  <rect x="409" y="56" width="123" height="430"/>
+  <rect x="532" y="56" width="123" height="430"/>
+  <rect x="655" y="56" width="123" height="430"/>
+</g>
+<g font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">
+  <text x="101" y="80">Finger</text>
+  <text x="224" y="80">Mittelhand</text>
+  <text x="347" y="80">Handgelenk</text>
+  <text x="470" y="80">Unterarm</text>
+  <text x="593" y="80">Ellenbogen</text>
+  <text x="716" y="80">Oberarm</text>
+</g>
+
+<!-- Zeile 1: volare Unterarmschiene -->
+<text x="48" y="122" font-size="18" fill="#1f2937"><tspan font-weight="700">Volare Unterarmschiene:</tspan> Handgelenk 10–20° gestreckt</text>
+<rect x="205" y="132" width="270" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="150" font-size="18" fill="#334155">Finger frei</text>
+
+<!-- Zeile 2: Daumen-Spica -->
+<text x="48" y="196" font-size="18" fill="#1f2937"><tspan font-weight="700">Daumen-Spica-Schiene:</tspan> Daumen bis zum Endgelenk</text>
+<rect x="110" y="206" width="365" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="224" font-size="18" fill="#334155">nur</text>
+<text x="48" y="248" font-size="18" fill="#334155">Daumen</text>
+
+<!-- Zeile 3: Ulnarisrinne -->
+<text x="48" y="282" font-size="18" fill="#1f2937"><tspan font-weight="700">Ulnarisrinnenschiene:</tspan> 4. und 5. Finger, Grundgelenke 70–90°</text>
+<rect x="70" y="292" width="420" height="24" rx="6" fill="#0f766e"/>
+
+<!-- Zeile 4: Zuckerzange -->
+<text x="48" y="352" font-size="18" fill="#1f2937"><tspan font-weight="700">Zuckerzangen-Armschiene:</tspan> U um den Ellenbogen, 90°</text>
+<rect x="205" y="362" width="440" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="380" font-size="18" fill="#334155">Finger frei</text>
+
+<!-- Zeile 5: Oberarmschiene -->
+<text x="48" y="422" font-size="18" fill="#1f2937"><tspan font-weight="700">Oberarmschiene hinten:</tspan> Ellenbogen 90°, Unterarm supiniert</text>
+<rect x="205" y="432" width="545" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="450" font-size="18" fill="#334155">Finger frei</text>
+
+<!-- Legende -->
+<rect x="40" y="504" width="34" height="18" rx="4" fill="#0f766e"/>
+<text x="84" y="519" font-size="18" fill="#1f2937">Bereich, den die Schiene einschließt</text>
+<text x="40" y="546" font-size="18" fill="#334155">Schema; Länge und Stellung legt im Einzelfall der Operateur fest.</text>
+</svg>

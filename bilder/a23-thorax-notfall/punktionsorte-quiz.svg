@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Brustkorb von vorn, Schema: nummerierte Punkte für das Bildquiz zu Punktionsorten der Entlastung und Gefahrenzonen</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Brustkorb von vorn: wo entlasten, wo nicht?</text>
+<path d="M 330 64 L 330 92 Q 250 96 175 120 Q 150 135 155 180 L 175 640 L 625 640 L 645 180 Q 650 135 625 120 Q 550 96 470 92 L 470 64 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<path d="M 372 152 Q 290 158 195 202" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 372 194 Q 290 200 195 244" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 372 236 Q 290 242 195 286" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 372 278 Q 290 284 195 328" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 372 320 Q 290 326 195 370" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 372 362 Q 290 368 195 412" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 372 404 Q 290 410 195 454" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 152 Q 510 158 605 202" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 194 Q 510 200 605 244" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 236 Q 510 242 605 286" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 278 Q 510 284 605 328" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 320 Q 510 326 605 370" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 362 Q 510 368 605 412" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 428 404 Q 510 410 605 454" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linecap="round"/>
+<path d="M 388 118 Q 320 98 225 112" fill="none" stroke="#b79f6e" stroke-width="10" stroke-linecap="round"/>
+<path d="M 412 118 Q 480 98 575 112" fill="none" stroke="#b79f6e" stroke-width="10" stroke-linecap="round"/>
+<rect x="384" y="122" width="32" height="300" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 395 300 Q 470 270 520 330 Q 540 390 470 430 Q 420 440 390 410 Z" fill="#e7a6a0" fill-opacity="0.35" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="352" y1="125" x2="352" y2="420" stroke="#dc2626" stroke-width="3"/>
+<line x1="448" y1="125" x2="448" y2="420" stroke="#dc2626" stroke-width="3"/>
+<path d="M 180 470 Q 300 450 395 470 L 395 560 Q 280 590 185 560 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="300" y1="100" x2="300" y2="630" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 7"/>
+<line x1="222" y1="140" x2="222" y2="630" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="622" y="208" font-size="18" fill="#475569">1</text>
+<text x="622" y="250" font-size="18" fill="#475569">2</text>
+<text x="622" y="292" font-size="18" fill="#475569">3</text>
+<text x="622" y="334" font-size="18" fill="#475569">4</text>
+<text x="622" y="376" font-size="18" fill="#475569">5</text>
+<text x="622" y="418" font-size="18" fill="#475569">6</text>
+<text x="622" y="460" font-size="18" fill="#475569">7</text>
+<text x="628" y="96" font-size="18" fill="#475569">Rippe</text>
+<text x="60" y="380" font-size="20" font-weight="700" fill="#1f2937">rechts</text>
+<text x="680" y="380" font-size="20" font-weight="700" fill="#1f2937">links</text>
+<circle cx="300" cy="228" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="300" y="235" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">1</text>
+<circle cx="222" cy="337" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="222" y="344" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">2</text>
+<circle cx="352" cy="300" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="352" y="307" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">3</text>
+<circle cx="260" cy="505" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<text x="260" y="512" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">4</text>
+<text x="400" y="672" text-anchor="middle" font-size="18" fill="#1f2937">Schema, Ansicht von vorn. Rot: A. thoracica interna und Herz.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Schwerverletzter von vorn in Rückenlage mit eingezeichneten Verletzungen, ohne Beschriftung der Quizpunkte</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<text x="120" y="40" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">rechts</text>
+<text x="120" y="64" font-size="18" fill="#334155" text-anchor="middle">(Patient)</text>
+<text x="680" y="40" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">links</text>
+<text x="680" y="64" font-size="18" fill="#334155" text-anchor="middle">(Patient)</text>
+
+<!-- Körper: Haut -->
+<!-- Kopf -->
+<circle cx="400" cy="88" r="46" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- Hals -->
+<rect x="382" y="130" width="36" height="34" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- Rumpf -->
+<path d="M300,166 L500,166 Q512,170 512,190 L492,470 L308,470 L288,190 Q288,170 300,166 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- rechter Arm (Bildseite links) -->
+<path d="M300,170 L280,176 L216,470 L246,476 L304,232 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<ellipse cx="228" cy="494" rx="20" ry="26" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- linker Arm (Bildseite rechts) -->
+<path d="M500,170 L520,176 L584,470 L554,476 L496,232 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<ellipse cx="572" cy="494" rx="20" ry="26" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- rechtes Bein (Bildseite links) -->
+<path d="M310,466 L396,466 L388,640 L378,800 L340,800 L330,640 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<ellipse cx="356" cy="814" rx="26" ry="16" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- linkes Bein (Bildseite rechts) -->
+<path d="M404,466 L490,466 L470,640 L460,800 L422,800 L412,640 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<ellipse cx="444" cy="814" rx="26" ry="16" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+
+<!-- Knochen schematisch -->
+<!-- Becken -->
+<ellipse cx="400" cy="440" rx="80" ry="34" fill="none" stroke="#b79f6e" stroke-width="9"/>
+<!-- Femur rechts mit Bruch -->
+<line x1="362" y1="476" x2="358" y2="540" stroke="#b79f6e" stroke-width="12" stroke-linecap="round"/>
+<line x1="356" y1="566" x2="358" y2="628" stroke="#b79f6e" stroke-width="12" stroke-linecap="round"/>
+<polyline points="344,546 352,560 360,544 368,560" fill="none" stroke="#c2410c" stroke-width="4"/>
+<!-- Femur links -->
+<line x1="438" y1="476" x2="442" y2="628" stroke="#b79f6e" stroke-width="12" stroke-linecap="round"/>
+<!-- Knie links verschoben (Luxation) -->
+<circle cx="441" cy="640" r="14" fill="none" stroke="#b79f6e" stroke-width="6"/>
+<line x1="452" y1="656" x2="448" y2="790" stroke="#b79f6e" stroke-width="10" stroke-linecap="round"/>
+<path d="M425,628 Q441,606 457,628" fill="none" stroke="#c2410c" stroke-width="4"/>
+<!-- Unterschenkel links geschwollen -->
+<path d="M418,680 Q404,730 420,780 L470,780 Q484,730 468,680 Z" fill="#fecaca" fill-opacity="0.7" stroke="#c2410c" stroke-width="3" stroke-dasharray="6 4"/>
+<!-- Tibia rechts -->
+<line x1="356" y1="656" x2="358" y2="790" stroke="#b79f6e" stroke-width="10" stroke-linecap="round"/>
+<!-- Wunde Unterarm links -->
+<ellipse cx="546" cy="392" rx="10" ry="22" fill="#dc2626" stroke="#7f1d1d" stroke-width="2" transform="rotate(-12 546 392)"/>
+<!-- Bauch: Bluterguss -->
+<ellipse cx="400" cy="330" rx="56" ry="36" fill="#c4b5fd" fill-opacity="0.55" stroke="#7c3aed" stroke-width="2"/>
+<!-- Nabel -->
+<circle cx="400" cy="372" r="4" fill="#b07a5a"/>
+
+<text x="400" y="848" font-size="18" fill="#334155" text-anchor="middle">Schema, Ansicht von vorn, Patient liegt auf dem Rücken</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Schema eines rechten Knies von vorn (a.p.). Links das Wadenbein. Ein Bruch läuft von der Gelenkfläche zwischen den Eminentiae schräg zur medialen Kortikalis, das mediale Fragment ist nach unten verschoben, die laterale Seite ist intakt. Ohne Diagnose, für die Bildfrage.</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechtes Knie a.p., Schema</text>
+<text x="60" y="80" font-size="20" font-weight="700" fill="#334155">lateral</text>
+<text x="740" y="80" font-size="20" font-weight="700" fill="#334155" text-anchor="end">medial</text>
+<!-- Femur -->
+<path d="M330,60 L470,60 L476,200 C560,220 600,270 596,320 Q592,350 560,352 L520,350 Q500,330 470,340 L420,346 Q400,330 380,346 L330,340 Q300,330 280,350 L240,352 Q208,350 204,320 C200,270 240,220 324,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Fibula -->
+<path d="M176,420 Q200,400 222,418 Q230,440 216,462 L212,690 L190,690 L190,462 Q170,440 176,420 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tibia lateral und Mitte (intakt) -->
+<path d="M206,372 Q206,364 216,364 L370,364 L384,346 L404,346 L418,364 L440,364 L420,420 L470,520 L480,560 L476,690 L330,690 L326,560 C320,500 230,460 206,372 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- mediales Fragment, nach unten verschoben -->
+<path d="M452,382 L584,382 Q596,382 596,392 C596,440 540,480 500,524 L486,540 L466,500 L438,436 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Bruchlinie betont -->
+<path d="M440,364 L420,420 L470,520" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="790" y="690" font-size="18" fill="#334155" text-anchor="end">Schema</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Schema einer seitlichen Knieaufnahme rechts, etwa 30 Grad gebeugt, vorn ist rechts. Die Kniescheibe ist mit P gleich 40 Millimeter vermessen, die Patellasehne vom unteren Pol bis zur Tuberositas mit T gleich 56 Millimeter. Ohne Diagnose, für die Bildfrage.</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Seitaufnahme rechtes Knie, etwa 30° gebeugt (Schema)</text>
+<text x="40" y="80" font-size="20" fill="#334155">hinten</text>
+<text x="760" y="80" font-size="20" fill="#334155" text-anchor="end">vorn</text>
+<g transform="translate(0,40)">
+<path d="M263,45 L413,305 A76,76 0 1,1 299,344 L177,95 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M290,458 L465,458 Q482,460 486,476 L488,498 Q470,530 458,565 L450,680 L330,680 L326,580 Q322,530 296,500 Q282,480 290,458 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M414,256.6 L433,245.6 L338,80 L319,91 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M469,343 L487,350 L492,498 L475,496 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="451" cy="298.7" rx="26" ry="55" transform="rotate(-30 451 298.7)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<line x1="462.5" y1="228.6" x2="517.5" y2="323.8" stroke="#0f766e" stroke-width="4"/>
+<line x1="423.5" y1="251.1" x2="467" y2="226" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="478.5" y1="346.3" x2="522" y2="321" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="532" y="276" font-size="22" font-weight="700" fill="#0f766e">P = 40 mm</text>
+<line x1="523.5" y1="344.7" x2="529" y2="496.4" stroke="#0f766e" stroke-width="4"/>
+<line x1="478.5" y1="346.3" x2="526" y2="344.6" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="484" y1="498" x2="532" y2="496.3" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="546" y="430" font-size="22" font-weight="700" fill="#0f766e">T = 56 mm</text>
+</g>
+</svg>

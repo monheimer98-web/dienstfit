@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Rechter Fuß von oben, quer gelegt mit den Zehen nach rechts, Schema: Knochen, Rückfuß, Mittelfuß und Vorfuß mit Chopart- und Lisfranc-Gelenklinie</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechter Fuß von oben, Zehen nach rechts (Schema)</text>
+<text x="40" y="84" font-size="18" fill="#334155">oben: innen (medial)</text>
+<text x="40" y="478" font-size="18" fill="#334155">unten: außen (lateral)</text>
+
+<!-- Hautumriss -->
+<path d="M70,212 C140,180 220,112 330,100 L520,96 C600,98 670,106 720,110 C772,110 796,124 795,146 C794,168 770,178 732,180 L768,190 C786,196 786,220 766,224 L756,240 C774,248 772,272 754,278 L742,294 C758,302 754,328 732,332 L712,352 C722,366 716,388 696,392 C650,420 560,440 470,448 C350,456 200,456 92,446 C42,440 22,380 24,320 C26,262 38,226 70,212 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2" opacity="0.6"/>
+
+<!-- Fersenbein (hinten außen) -->
+<path d="M332,298 L332,428 C250,442 130,442 72,422 C36,400 34,262 70,236 C120,214 200,226 250,252 C290,270 312,284 332,298 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Sprungbein (liegt innen oben auf dem Fersenbein) -->
+<path d="M130,170 C160,130 240,124 290,138 C322,144 346,160 347,186 C349,216 336,240 302,248 C272,256 252,286 222,300 C182,316 136,302 126,270 C116,240 116,196 130,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Kahnbein -->
+<path d="M354,112 C382,104 412,108 420,120 L420,262 C404,276 376,274 354,266 C368,226 368,156 354,112 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Würfelbein -->
+<path d="M337,282 L424,276 L452,298 L452,422 L337,428 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Keilbeine: innen, mittel, außen -->
+<rect x="424" y="106" width="76" height="82" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="424" y="192" width="56" height="40" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="424" y="236" width="66" height="38" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+
+<!-- Mittelfußknochen und Zehen: Rand, dann Füllung -->
+<g stroke-linecap="round">
+  <line x1="512" y1="148" x2="684" y2="142" stroke="#b79f6e" stroke-width="46"/>
+  <line x1="512" y1="148" x2="684" y2="142" stroke="#f3e9d2" stroke-width="41"/>
+  <line x1="494" y1="212" x2="682" y2="206" stroke="#b79f6e" stroke-width="26"/>
+  <line x1="494" y1="212" x2="682" y2="206" stroke="#f3e9d2" stroke-width="21"/>
+  <line x1="504" y1="256" x2="672" y2="262" stroke="#b79f6e" stroke-width="24"/>
+  <line x1="504" y1="256" x2="672" y2="262" stroke="#f3e9d2" stroke-width="19"/>
+  <line x1="466" y1="310" x2="658" y2="318" stroke="#b79f6e" stroke-width="24"/>
+  <line x1="466" y1="310" x2="658" y2="318" stroke="#f3e9d2" stroke-width="19"/>
+  <line x1="466" y1="388" x2="640" y2="372" stroke="#b79f6e" stroke-width="28"/>
+  <line x1="466" y1="388" x2="640" y2="372" stroke="#f3e9d2" stroke-width="23"/>
+  <line x1="720" y1="141" x2="752" y2="140" stroke="#b79f6e" stroke-width="40"/>
+  <line x1="720" y1="141" x2="752" y2="140" stroke="#f3e9d2" stroke-width="35"/>
+  <line x1="772" y1="140" x2="780" y2="140" stroke="#b79f6e" stroke-width="32"/>
+  <line x1="772" y1="140" x2="780" y2="140" stroke="#f3e9d2" stroke-width="27"/>
+  <line x1="704" y1="205" x2="756" y2="207" stroke="#b79f6e" stroke-width="18"/>
+  <line x1="704" y1="205" x2="756" y2="207" stroke="#f3e9d2" stroke-width="13"/>
+  <line x1="694" y1="263" x2="744" y2="266" stroke="#b79f6e" stroke-width="17"/>
+  <line x1="694" y1="263" x2="744" y2="266" stroke="#f3e9d2" stroke-width="12"/>
+  <line x1="680" y1="320" x2="726" y2="324" stroke="#b79f6e" stroke-width="16"/>
+  <line x1="680" y1="320" x2="726" y2="324" stroke="#f3e9d2" stroke-width="11"/>
+  <line x1="662" y1="372" x2="696" y2="376" stroke="#b79f6e" stroke-width="16"/>
+  <line x1="662" y1="372" x2="696" y2="376" stroke="#f3e9d2" stroke-width="11"/>
+</g>
+
+<!-- Gelenklinien in Akzentfarbe -->
+<path d="M351,104 C360,160 360,220 350,270 L334,284 L334,436" fill="none" stroke="#0f766e" stroke-width="4.5" stroke-dasharray="10 6"/>
+<path d="M504,100 L504,190 L486,190 L486,234 L496,234 L496,278 L458,278 L458,434" fill="none" stroke="#0f766e" stroke-width="4.5" stroke-dasharray="10 6"/>
+
+<!-- Regionen unten -->
+<g fill="none" stroke="#334155" stroke-width="2">
+  <path d="M30,494 L30,506 L328,506 L328,494"/>
+  <path d="M340,494 L340,506 L452,506 L452,494"/>
+  <path d="M464,494 L464,506 L790,506 L790,494"/>
+</g>
+<text x="179" y="536" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Rückfuß</text>
+<text x="179" y="560" font-size="18" fill="#334155" text-anchor="middle">Sprungbein, Fersenbein</text>
+<text x="396" y="536" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Mittelfuß</text>
+<text x="396" y="560" font-size="18" fill="#334155" text-anchor="middle">Fußwurzel</text>
+<text x="396" y="582" font-size="18" fill="#334155" text-anchor="middle">vorn</text>
+<text x="627" y="536" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Vorfuß</text>
+<text x="627" y="560" font-size="18" fill="#334155" text-anchor="middle">Zehen, Mittelfußknochen</text>
+
+<text x="400" y="624" font-size="18" fill="#334155" text-anchor="middle"><tspan fill="#0f766e">gestrichelt: Gelenklinien</tspan>. Schema, nicht maßstäblich</text>
+</svg>

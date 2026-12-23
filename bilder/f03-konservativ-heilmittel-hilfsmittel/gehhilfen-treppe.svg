@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Treppenregel mit Gehhilfen: hinauf zuerst das gesunde Bein, dann Stützen und operiertes Bein; hinunter zuerst Stützen und operiertes Bein, dann das gesunde Bein. Dazu Gehstock in der Hand der gesunden Seite</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1f2937">Treppe mit Gehhilfen</text>
+<text x="30" y="70" font-size="18" fill="#334155">Merksatz: Die Guten gehen nach oben, die Bösen nach unten</text>
+
+<rect x="30" y="95" width="360" height="400" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="128" font-size="20" font-weight="bold" fill="#1f2937">Hinauf</text>
+<path d="M60 470 L140 470 L140 410 L220 410 L220 350 L300 350 L300 290 L370 290" fill="none" stroke="#334155" stroke-width="4"/>
+<line x1="180" y1="400" x2="250" y2="320" stroke="#0f766e" stroke-width="3" marker-end="url(#pf)"/>
+<text x="48" y="170" font-size="18" fill="#1f2937">1  gesundes Bein</text>
+<text x="48" y="198" font-size="18" fill="#1f2937">2  Stützen und</text>
+<text x="48" y="222" font-size="18" fill="#1f2937">    operiertes Bein</text>
+
+<rect x="410" y="95" width="360" height="400" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="428" y="128" font-size="20" font-weight="bold" fill="#1f2937">Hinunter</text>
+<path d="M420 290 L490 290 L490 350 L570 350 L570 410 L650 410 L650 470 L760 470" fill="none" stroke="#334155" stroke-width="4"/>
+<line x1="530" y1="320" x2="600" y2="400" stroke="#c2410c" stroke-width="3" marker-end="url(#pf)"/>
+<text x="428" y="170" font-size="18" fill="#1f2937">1  Stützen und</text>
+<text x="428" y="194" font-size="18" fill="#1f2937">    operiertes Bein</text>
+<text x="428" y="222" font-size="18" fill="#1f2937">2  gesundes Bein</text>
+
+<rect x="30" y="515" width="740" height="290" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="48" y="548" font-size="20" font-weight="bold" fill="#0f766e">Einstellen und halten</text>
+<text x="48" y="580" font-size="18" fill="#1f2937">Gehstock: in der Hand der gesunden Seite</text>
+<text x="48" y="608" font-size="18" fill="#1f2937">Griff etwa auf Höhe der Handgelenksfalte</text>
+<text x="48" y="636" font-size="18" fill="#1f2937">Ellenbogen leicht gebeugt, Gewicht auf den Händen</text>
+<text x="48" y="676" font-size="18" fill="#1f2937">Achselstützen: Polster 2,5 bis 5 cm unter der Achsel,</text>
+<text x="48" y="704" font-size="18" fill="#1f2937">nie auf die Achsel stützen, sonst Nervenschaden</text>
+<text x="48" y="744" font-size="18" fill="#1f2937">Rollator und Gehwagen: keine Treppe</text>
+<text x="48" y="772" font-size="18" fill="#1f2937">Unterarmstützen: Höhe mit der Physiotherapie einstellen</text>
+</svg>

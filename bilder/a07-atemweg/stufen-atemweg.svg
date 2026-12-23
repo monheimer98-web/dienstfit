@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Atemweg in Stufen: vom Einfachen zum Invasiven</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="20" y="40" font-size="26" font-weight="700" fill="#1f2937">Atemweg in Stufen</text>
+  <text x="20" y="70" font-size="18" fill="#1f2937">Reicht eine Stufe nicht: nächste Stufe, und Hilfe ist schon gerufen.</text>
+
+  <!-- Stufen von unten links nach oben rechts -->
+  <g font-size="19" fill="#1f2937">
+    <rect x="20" y="520" width="400" height="56" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="36" y="555"><tspan font-weight="700">1</tspan>  Kopf überstrecken, Esmarch</text>
+
+    <rect x="75" y="456" width="400" height="56" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="91" y="491"><tspan font-weight="700">2</tspan>  Absaugen, O₂ 15 l Reservoir</text>
+
+    <rect x="130" y="392" width="400" height="56" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="146" y="427"><tspan font-weight="700">3</tspan>  Guedel- oder Wendl-Tubus</text>
+
+    <rect x="185" y="328" width="400" height="56" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="201" y="363"><tspan font-weight="700">4</tspan>  Beutel-Maske, zu zweit</text>
+
+    <rect x="240" y="264" width="400" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="256" y="299"><tspan font-weight="700">5</tspan>  Larynxmaske / Larynxtubus</text>
+
+    <rect x="295" y="200" width="400" height="56" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="311" y="235"><tspan font-weight="700">6</tspan>  Intubation: nur Geübte</text>
+
+    <rect x="350" y="136" width="430" height="56" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="3"/>
+    <text x="366" y="171" font-weight="700" fill="#c2410c">7  Koniotomie (CICO)</text>
+  </g>
+
+  <!-- Pfeil nach oben -->
+  <path d="M 30 505 L 30 120 L 320 120" fill="none" stroke="#0f766e" stroke-width="4"/>
+  <path d="M 320 110 L 338 120 L 320 130 Z" fill="#0f766e"/>
+  <text x="44" y="150" font-size="18" fill="#0f766e">invasiver,</text>
+  <text x="44" y="174" font-size="18" fill="#0f766e">seltener</text>
+
+  <!-- Legende -->
+  <rect x="560" y="440" width="22" height="22" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="590" y="458" font-size="18" fill="#1f2937">kannst du sofort</text>
+  <rect x="560" y="476" width="22" height="22" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="590" y="494" font-size="18" fill="#1f2937">nur mit Übung</text>
+  <rect x="560" y="512" width="22" height="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="590" y="530" font-size="18" fill="#1f2937">letzte Maßnahme</text>
+</svg>

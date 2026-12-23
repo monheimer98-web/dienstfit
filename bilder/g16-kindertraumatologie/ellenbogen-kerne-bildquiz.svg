@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Schema eines rechten kindlichen Ellenbogens, links von vorn (a.p.), rechts seitlich, mit den Knochenkernen ohne Beschriftung für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechter Ellenbogen eines etwa 11-jährigen Kindes (Schema)</text>
+<text x="210" y="66" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">von vorn (a.p.)</text>
+<text x="610" y="66" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">seitlich</text>
+<!-- Panel A: a.p. -->
+<!-- Knorpelumriss (im Röntgen unsichtbar) -->
+<path d="M175,290 C150,300 100,305 92,330 C86,352 104,380 132,386 L292,388 C330,384 362,350 358,318 C354,296 300,294 268,290 Z" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="7 6"/>
+<!-- Humerus: Schaft und Metaphyse -->
+<path d="M190,80 L250,80 L254,250 C262,275 300,282 318,300 L300,318 C280,330 258,332 240,334 L196,334 C176,332 150,330 128,322 L112,312 C130,290 176,276 186,250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Kerne a.p. -->
+<ellipse cx="165" cy="360" rx="32" ry="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<ellipse cx="248" cy="364" rx="26" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<ellipse cx="335" cy="322" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<ellipse cx="108" cy="338" rx="8" ry="15" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Radius a.p. -->
+<ellipse cx="165" cy="410" rx="27" ry="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<path d="M142,428 L188,428 L184,450 L182,480 L150,480 L148,450 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Ulna a.p. -->
+<path d="M214,396 C230,388 270,388 292,398 L276,440 L268,480 L228,480 L224,440 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<text x="40" y="200" font-size="18" fill="#1f2937">außen</text>
+<text x="40" y="222" font-size="18" fill="#1f2937">(radial)</text>
+<text x="300" y="200" font-size="18" fill="#1f2937">innen</text>
+<text x="300" y="222" font-size="18" fill="#1f2937">(ulnar)</text>
+<!-- Trennlinie -->
+<line x1="420" y1="80" x2="420" y2="540" stroke="#cbd5e1" stroke-width="2"/>
+<!-- Panel B: seitlich, vorn rechts -->
+<text x="700" y="112" font-size="18" fill="#1f2937">vorn</text>
+<text x="456" y="112" font-size="18" fill="#1f2937">hinten</text>
+<!-- Humerus seitlich -->
+<path d="M560,80 L620,80 L622,260 C626,285 640,300 640,318 L560,324 C552,300 556,280 558,260 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Capitulum seitlich -->
+<circle cx="624" cy="350" r="28" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<!-- Ulna seitlich mit Olekranon -->
+<path d="M548,330 C540,370 556,420 590,428 L780,430 L780,462 L590,462 C548,458 522,410 526,362 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="530" cy="340" rx="13" ry="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<!-- Radius seitlich -->
+<ellipse cx="664" cy="394" rx="9" ry="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3.5"/>
+<path d="M678,378 L780,384 L780,412 L678,412 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- vordere Humeruslinie -->
+<line x1="620" y1="90" x2="626" y2="400" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="610" y="512" font-size="18" fill="#1f2937" text-anchor="middle">grüne Linie: entlang der</text><text x="610" y="536" font-size="18" fill="#1f2937" text-anchor="middle">vorderen Kortikalis des Humerus</text>
+<text x="210" y="512" font-size="18" fill="#1f2937" text-anchor="middle">gestrichelt: Knorpel,</text><text x="210" y="536" font-size="18" fill="#1f2937" text-anchor="middle">im Röntgen unsichtbar</text>
+</svg>

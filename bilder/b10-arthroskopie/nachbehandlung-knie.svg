@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" font-family="system-ui, sans-serif">
+<title>Nachbehandlung am Knie in Phasen: Meniskusteilresektion, Meniskusnaht nach Rissform, vordere Kreuzbandplastik</title>
+<rect x="0" y="0" width="800" height="650" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Knie: Was darf der Patient wann?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Orange: nicht belasten. Grün: belasten und aufbauen nach Plan</text>
+
+<!-- Achse -->
+<text x="20" y="102" font-size="18" fill="#334155">Woche nach OP</text>
+<line x1="260" y1="108" x2="780" y2="108" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#334155" text-anchor="middle">
+  <text x="260" y="98">0</text><text x="390" y="98">4</text><text x="520" y="98">8</text><text x="650" y="98">12</text><text x="770" y="98">16</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+  <line x1="260" y1="104" x2="260" y2="114"/><line x1="390" y1="104" x2="390" y2="114"/><line x1="520" y1="104" x2="520" y2="114"/><line x1="650" y1="104" x2="650" y2="114"/><line x1="780" y1="104" x2="780" y2="114"/>
+</g>
+<g stroke="#e5e7eb" stroke-width="1.5" stroke-dasharray="4 6">
+  <line x1="390" y1="118" x2="390" y2="600"/><line x1="455" y1="118" x2="455" y2="600"/><line x1="520" y1="118" x2="520" y2="600"/><line x1="650" y1="118" x2="650" y2="600"/>
+</g>
+
+<!-- Zeile 1 -->
+<text x="20" y="152" font-size="18" font-weight="700" fill="#1f2937">Meniskus-</text>
+<text x="20" y="174" font-size="18" font-weight="700" fill="#1f2937">Teilresektion</text>
+<rect x="260" y="134" width="390" height="26" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="260" y="182" font-size="18" fill="#1f2937">voll belasten, Beugung frei</text>
+<text x="260" y="204" font-size="18" fill="#1f2937">Rückkehr nach Kriterien, meist 4 bis 12 Wochen</text>
+
+<!-- Zeile 2 -->
+<text x="20" y="247" font-size="18" font-weight="700" fill="#1f2937">Naht: stabiler</text>
+<text x="20" y="269" font-size="18" font-weight="700" fill="#1f2937">Längsriss</text>
+<rect x="260" y="229" width="520" height="26" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="260" y="277" font-size="18" fill="#1f2937">voll belasten; tiefe Hocke, Sprünge, Drehen</text>
+<text x="260" y="299" font-size="18" fill="#1f2937">mindestens 4 Monate meiden</text>
+
+<!-- Zeile 3 -->
+<text x="20" y="342" font-size="18" font-weight="700" fill="#1f2937">Naht: radiär</text>
+<text x="20" y="364" font-size="18" font-weight="700" fill="#1f2937">oder schräg</text>
+<rect x="260" y="324" width="195" height="26" rx="6" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<rect x="455" y="324" width="325" height="26" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="260" y="372" font-size="18" fill="#1f2937">bis Woche 4 bis 6: nicht belasten, Beugung 0–90°</text>
+<text x="260" y="394" font-size="18" fill="#1f2937">danach Aufbau; insgesamt 6 bis 9 Monate</text>
+
+<!-- Zeile 4 -->
+<text x="20" y="437" font-size="18" font-weight="700" fill="#1f2937">Naht: Meniskus-</text>
+<text x="20" y="459" font-size="18" font-weight="700" fill="#1f2937">wurzel</text>
+<rect x="260" y="419" width="195" height="26" rx="6" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<rect x="455" y="419" width="325" height="26" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="260" y="467" font-size="18" fill="#1f2937">6 Wochen nicht belasten, 4 Wochen 0–90°</text>
+<text x="260" y="489" font-size="18" fill="#1f2937">danach Aufbau; insgesamt 6 bis 9 Monate</text>
+
+<!-- Zeile 5 -->
+<text x="20" y="532" font-size="18" font-weight="700" fill="#1f2937">Vordere</text>
+<text x="20" y="554" font-size="18" font-weight="700" fill="#1f2937">Kreuzbandplastik</text>
+<rect x="260" y="514" width="520" height="26" rx="6" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<line x1="390" y1="510" x2="390" y2="544" stroke="#0f766e" stroke-width="3"/>
+<text x="260" y="562" font-size="18" fill="#1f2937">Woche 1: Belastung schrittweise nach Operateur</text>
+<text x="260" y="584" font-size="18" fill="#1f2937">ab Woche 4 offene Kette 90–45°; Sport nach Tests</text>
+
+<text x="400" y="632" font-size="18" fill="#334155" text-anchor="middle">Orientierung aus Konsens und Leitlinie. Es gilt der OP-Bericht.</text>
+</svg>

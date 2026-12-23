@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 890" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg: Röntgenbild nach Osteosynthese in fünf Fragen lesen (Stellung, Implantat, Spalt, Verlauf, Patient), danach entweder befunden und nach OP-Bericht weiter oder Oberarzt rufen, sofort bei den genannten Warnzeichen</title>
+<rect x="0" y="0" width="800" height="890" fill="#ffffff"/>
+<rect x="40" y="20" width="720" height="76" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="52" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Röntgen nach Osteosynthese</text>
+<text x="400" y="80" font-size="18" fill="#1f2937" text-anchor="middle">zwei Ebenen, OP-Bericht und Voraufnahme daneben</text>
+<g font-size="18" fill="#1f2937">
+<rect x="40" y="120" width="720" height="72" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="76" cy="156" r="18" fill="#0f766e"/><text x="76" y="162" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="110" y="150" font-weight="700">Stellung</text>
+<text x="110" y="176">Länge, Achse, Rotation, Stufe in der Gelenkfläche</text>
+<rect x="40" y="208" width="720" height="72" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="76" cy="244" r="18" fill="#0f766e"/><text x="76" y="250" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="110" y="238" font-weight="700">Implantat</text>
+<text x="110" y="264">Lage, Schraubenlänge, keine Schraube im Gelenk</text>
+<rect x="40" y="296" width="720" height="72" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="76" cy="332" r="18" fill="#0f766e"/><text x="76" y="338" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="110" y="326" font-weight="700">Spalt und Heilung</text>
+<text x="110" y="352">absolut stabil: Spalt zu; relativ stabil: Kallus erwartet</text>
+<rect x="40" y="384" width="720" height="72" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="76" cy="420" r="18" fill="#0f766e"/><text x="76" y="426" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="110" y="414" font-weight="700">Verlauf gegenüber dem letzten Bild</text>
+<text x="110" y="440">Saum um Schrauben, Bruch, Wandern, Stellungsverlust</text>
+<rect x="40" y="472" width="720" height="72" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="76" cy="508" r="18" fill="#0f766e"/><text x="76" y="514" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="110" y="502" font-weight="700">Patient</text>
+<text x="110" y="528">Wunde, Sekretion, Durchblutung, Motorik, Gefühl, Schmerz</text>
+</g>
+<line x1="220" y1="556" x2="220" y2="594" stroke="#334155" stroke-width="3"/><polygon points="211,590 229,590 220,604" fill="#334155"/>
+<line x1="580" y1="556" x2="580" y2="594" stroke="#334155" stroke-width="3"/><polygon points="571,590 589,590 580,604" fill="#334155"/>
+<rect x="40" y="610" width="340" height="150" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<g font-size="18" fill="#1f2937">
+<text x="210" y="642" font-weight="700" text-anchor="middle">alles wie geplant</text>
+<text x="60" y="672">befunden und dokumentieren;</text>
+<text x="60" y="698">Belastung und Kontrollen</text>
+<text x="60" y="724">nach OP-Bericht und</text>
+<text x="60" y="750">Hausstandard</text>
+</g>
+<rect x="420" y="610" width="340" height="256" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+<text x="590" y="642" font-weight="700" fill="#c2410c" text-anchor="middle">auffällig: Oberarzt</text>
+<text x="440" y="672" font-weight="700">sofort bei</text>
+<text x="440" y="698">Schraube im Gelenk</text>
+<text x="440" y="724">Stellungsverlust</text>
+<text x="440" y="750">Implantat gebrochen</text>
+<text x="440" y="776">Eiter, Fistel, offene Wunde</text>
+<text x="440" y="802">Verdacht Kompartment</text>
+<text x="440" y="828">neue Lähmung, Puls weg</text>
+</g>
+</svg>

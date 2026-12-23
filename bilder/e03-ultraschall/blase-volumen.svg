@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Schema: Harnblase im Querschnitt und Längsschnitt über der Symphyse mit den drei Messstrecken für die Volumenschätzung</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Blasenvolumen schätzen (Schema)</text>
+
+<!-- Querschnitt -->
+<text x="200" y="70" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Querschnitt</text>
+<path d="M110 90 Q200 110 290 90 L360 360 Q200 400 40 360 Z" fill="#4b5563"/>
+<rect x="95" y="160" width="210" height="140" rx="40" fill="#0b0f14" stroke="#d1d5db" stroke-width="3"/>
+<path d="M110 300 L290 300 L300 360 L100 360 Z" fill="#9ca3af" opacity="0.5"/>
+<rect x="95" y="160" width="210" height="140" rx="40" fill="#0b0f14" stroke="#d1d5db" stroke-width="3"/>
+<line x1="98" y1="230" x2="302" y2="230" stroke="#0f766e" stroke-width="4"/>
+<line x1="200" y1="163" x2="200" y2="297" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="120" y="222" font-size="18" fill="#ffffff">Breite</text>
+<text x="208" y="285" font-size="18" fill="#ffffff">Tiefe</text>
+<text x="40" y="400" font-size="18" fill="#1f2937">rechte Patientenseite</text>
+<text x="40" y="422" font-size="18" fill="#1f2937">links im Bild</text>
+
+<!-- Längsschnitt -->
+<text x="600" y="70" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Längsschnitt</text>
+<path d="M510 90 Q600 110 690 90 L760 360 Q600 400 440 360 Z" fill="#4b5563"/>
+<path d="M500 180 Q530 155 620 162 Q690 172 705 230 Q690 296 600 296 Q530 296 510 268 Q490 230 500 180 Z" fill="#0b0f14" stroke="#d1d5db" stroke-width="3"/>
+<line x1="496" y1="226" x2="706" y2="226" stroke="#0f766e" stroke-width="4"/>
+<text x="560" y="216" font-size="18" fill="#ffffff">Länge</text>
+<text x="450" y="400" font-size="18" fill="#1f2937">kopfwärts links im Bild</text>
+
+<!-- Formel -->
+<rect x="40" y="448" width="720" height="96" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="60" y="482" font-size="20" fill="#1f2937">Volumen (ml) ≈ Breite × Tiefe × Länge (cm) × Faktor</text>
+<text x="60" y="512" font-size="18" fill="#1f2937">Faktor je nach Quelle 0,5 bis 0,75.</text>
+<text x="60" y="534" font-size="18" fill="#1f2937">Grobe Schätzung, kein Wert auf den Milliliter.</text>
+</svg>

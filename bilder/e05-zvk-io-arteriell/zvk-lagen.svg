@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Schema der herznahen Venen von vorn mit einem ZVK über die rechte V. jugularis interna und drei möglichen Spitzenlagen A, B und C: A im unteren Drittel der oberen Hohlvene auf Höhe der Carina, B tief im rechten Vorhof, C umgeschlagen in die rechte V. subclavia (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wo liegt die ZVK-Spitze? (Schema)</text>
+<text x="40" y="64" font-size="18" fill="#334155">rechts</text>
+<text x="760" y="64" font-size="18" fill="#334155" text-anchor="end">links</text>
+<!-- Trachea und Hauptbronchien -->
+<g fill="none" stroke="#cbd5e1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M420,60 L420,350 L392,412 M420,350 L486,410" stroke-width="30"/>
+</g>
+<!-- Herz -->
+<path d="M330,410 Q300,470 340,530 Q420,590 520,540 Q600,490 560,420 Q520,380 440,392 Z" fill="#fde2e2" stroke="#e7a6a0" stroke-width="3"/>
+<ellipse cx="368" cy="448" rx="52" ry="46" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<!-- Venen -->
+<g fill="none" stroke="#2563eb" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300,70 L322,205"/>
+<path d="M500,70 L482,205"/>
+<path d="M120,210 L322,208"/>
+<path d="M680,210 L482,208"/>
+<path d="M322,208 L346,258"/>
+<path d="M482,208 L346,258"/>
+<path d="M346,258 L350,404"/>
+</g>
+<!-- Katheter -->
+<g fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M262,96 L304,118 L320,204"/>
+<path d="M320,204 L344,256 L348,360"/>
+</g>
+<g fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 7">
+<path d="M348,360 L356,470"/>
+<path d="M320,204 L200,209"/>
+</g>
+<g fill="#0f766e" stroke="#ffffff" stroke-width="2">
+<circle cx="348" cy="360" r="9"/>
+<circle cx="356" cy="470" r="9"/>
+<circle cx="200" cy="209" r="9"/>
+</g>
+<g font-size="24" font-weight="700" fill="#0f766e">
+<text x="296" y="368">A</text>
+<text x="304" y="478">B</text>
+<text x="190" y="248">C</text>
+</g>
+<!-- Beschriftung Anatomie -->
+<g font-size="18" fill="#1f2937">
+<text x="286" y="82" text-anchor="end">V. jugularis interna</text>
+<text x="110" y="196">V. subclavia</text>
+<text x="330" y="310" text-anchor="end">V. cava superior</text>
+<text x="368" y="578" text-anchor="middle">Rechter Vorhof</text>
+<line x1="368" y1="558" x2="368" y2="496" stroke="#334155" stroke-width="1.5"/>
+<text x="446" y="130">Trachea</text>
+<text x="510" y="352">Carina</text>
+<line x1="506" y1="347" x2="438" y2="350" stroke="#334155" stroke-width="1.5"/>
+<text x="520" y="290">V. brachiocephalica links</text>
+<line x1="516" y1="285" x2="440" y2="230" stroke="#334155" stroke-width="1.5"/>
+<text x="262" y="140" text-anchor="end">ZVK</text>
+</g>
+<text x="400" y="610" font-size="18" fill="#334155" text-anchor="middle">Patientenseite rechts ist im Bild links</text>
+</svg>

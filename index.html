@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>Dienstfit</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='9' fill='%230f766e'/%3E%3Cpath d='M5.5 17.5h5l2.3-6 3.7 10.5 2.8-8 1.6 3.5h5.6' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="app/app.css">
+  <style>
+    .tor { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f7f6; color: #12211f; }
+    .tor-karte { width: 100%; max-width: 400px; background: #fff; border-radius: 20px; padding: 32px 28px; box-sizing: border-box;
+      box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 12px 40px rgba(15,118,110,.12); text-align: center; }
+    .tor-zeichen { width: 60px; height: 60px; margin: 0 auto 14px; display: block; }
+    .tor h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -.01em; }
+    .tor p { margin: 0 0 18px; line-height: 1.5; color: #4a5a57; font-size: 15px; }
+    .tor label.tor-feldname { display: block; text-align: left; font-size: 13px; font-weight: 600; margin: 0 0 6px; color: #33423f; }
+    .tor input[type=text] { width: 100%; box-sizing: border-box; font: inherit; font-size: 20px; letter-spacing: .08em; text-align: center;
+      padding: 13px 12px; border-radius: 12px; border: 1.5px solid #c5d2cf; background: #fff; color: inherit; }
+    .tor input[type=text]:focus { outline: 3px solid rgba(15,118,110,.3); border-color: #0f766e; }
+    .tor-merken { display: flex; align-items: center; gap: 8px; margin: 14px 0 18px; font-size: 14px; color: #4a5a57; text-align: left; }
+    .tor-merken input { width: 18px; height: 18px; accent-color: #0f766e; }
+    .tor button { width: 100%; font: inherit; font-size: 17px; font-weight: 600; padding: 13px; border: 0; border-radius: 12px; background: #0f766e; color: #fff; cursor: pointer; }
+    .tor button:hover { background: #0c5f59; }
+    .tor button:disabled { opacity: .6; cursor: default; }
+    .tor-meldung { min-height: 1.4em; margin: 14px 0 0 !important; font-size: 14px; }
+    .tor-meldung.fehler { color: #b42318; font-weight: 600; }
+    .tor-fuss { margin: 18px 0 0 !important; font-size: 12.5px; color: #7a8a87; }
+    @media (prefers-color-scheme: dark) {
+      .tor { background: #0e1716; color: #e6efed; }
+      .tor-karte { background: #16211f; box-shadow: 0 12px 40px rgba(0,0,0,.4); }
+      .tor p, .tor-merken { color: #a5b5b1; }
+      .tor label.tor-feldname { color: #c5d2cf; }
+      .tor input[type=text] { background: #0e1716; border-color: #2c3b38; }
+      .tor button { background: #14958b; }
+      .tor-meldung.fehler { color: #ff8a7a; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="tor" role="status"><div class="tor-karte"><p style="margin:0">Dienstfit wird geladen …</p></div></div>
+    <noscript><p>Dienstfit braucht JavaScript. Bitte im Browser einschalten.</p></noscript>
+  </div>
+  <script>
+  (function () {
+    "use strict";
+    var CFG = { salz: "OlVIsQGaMjdiRs5HnF36cw==", iter: 600000, bau: "d9237a9a13ba", stand: "23.12.2026", briefe: 2 };
+    var MERK = "dienstfit.web.schluessel";
+    var app = document.getElementById("app");
+
+    function merkLesen() {
+      try { var a = window.localStorage.getItem(MERK); if (a) return a; } catch (e) {}
+      try { var b = window.sessionStorage.getItem(MERK); if (b) return b; } catch (e) {}
+      return null;
+    }
+    function merkSetzen(wert, dauerhaft) {
+      try { window.sessionStorage.setItem(MERK, wert); } catch (e) {}
+      try { if (dauerhaft) window.localStorage.setItem(MERK, wert); else window.localStorage.removeItem(MERK); } catch (e) {}
+    }
+    function merkLoeschen() {
+      try { window.localStorage.removeItem(MERK); } catch (e) {}
+      try { window.sessionStorage.removeItem(MERK); } catch (e) {}
+    }
+
+    // Für die App: zeigt in den Einstellungen „Dieses Gerät abmelden“.
+    window.DIENSTFIT_WEB = {
+      bau: CFG.bau,
+      abmelden: function () { merkLoeschen(); window.location.replace(window.location.pathname); }
+    };
+
+    function b64ZuBytes(s) { var r = atob(s), a = new Uint8Array(r.length); for (var i = 0; i < r.length; i++) a[i] = r.charCodeAt(i); return a; }
+    function bytesZuB64(a) { var s = ""; for (var i = 0; i < a.length; i++) s += String.fromCharCode(a[i]); return btoa(s); }
+    function norm(code) { return String(code).toLowerCase().replace(/[^a-z0-9]/g, ""); }
+
+    function schluesselAusCode(code) {
+      return window.crypto.subtle.importKey("raw", new TextEncoder().encode(norm(code)), "PBKDF2", false, ["deriveBits"]).then(function (k) {
+        return window.crypto.subtle.deriveBits({ name: "PBKDF2", salt: b64ZuBytes(CFG.salz), iterations: CFG.iter, hash: "SHA-256" }, k, 256);
+      }).then(function (bits) { return new Uint8Array(bits); });
+    }
+
+    function fehler(art) { var e = new Error(art); e.art = art; return e; }
+    function holen(adresse) {
+      return fetch(adresse).then(function (r) { if (!r.ok) throw fehler("netz"); return r.arrayBuffer(); }, function () { throw fehler("netz"); });
+    }
+    function entschluesseln(schluesselBytes, buf) {
+      return window.crypto.subtle.importKey("raw", schluesselBytes, "AES-GCM", false, ["decrypt"]).then(function (k) {
+        var alles = new Uint8Array(buf);
+        return window.crypto.subtle.decrypt({ name: "AES-GCM", iv: alles.subarray(0, 12) }, k, alles.subarray(12));
+      });
+    }
+
+    // Je Person liegt ein kleiner Brief bereit (daten/k-<bau>-<n>.bin), verschlüsselt mit dem Schlüssel aus ihrem Code.
+    // Darin: der Schlüssel fürs Paket, welches Paket, die Voreinstellungen und die Ablage für den Abgleich.
+    function briefHolen(schluesselBytes) {
+      function versuch(n) {
+        if (n >= CFG.briefe) return Promise.reject(fehler("code"));
+        return holen("daten/k-" + CFG.bau + "-" + n + ".bin").then(function (buf) {
+          return entschluesseln(schluesselBytes, buf).then(function (klar) { return JSON.parse(new TextDecoder().decode(klar)); }, function () { return versuch(n + 1); });
+        });
+      }
+      return versuch(0);
+    }
+
+    function paketHolen(brief) {
+      var gepackt = typeof window.DecompressionStream === "function";
+      return holen("daten/" + (gepackt ? "g" : "b") + (brief.paket || "") + "-" + CFG.bau + ".bin").then(function (buf) {
+        return entschluesseln(b64ZuBytes(brief.ck), buf).catch(function () { throw fehler("code"); });
+      }).then(function (klar) {
+        if (!gepackt) return klar;
+        return new Response(new Blob([klar]).stream().pipeThrough(new window.DecompressionStream("gzip"))).arrayBuffer();
+      }).then(function (klar) { return { brief: brief, dateien: JSON.parse(new TextDecoder().decode(klar)) }; });
+    }
+    function oeffnen(schluesselBytes) { return briefHolen(schluesselBytes).then(paketHolen); }
+
+    function ausfuehren(code) {
+      var s = document.createElement("script");
+      s.textContent = code;
+      document.head.appendChild(s);
+    }
+
+    function starten(inhalt) {
+      var dateien = inhalt.dateien, brief = inhalt.brief || {};
+      if (brief.profil) window.DIENSTFIT_PROFIL = brief.profil;
+      if (brief.abgleich) window.DIENSTFIT_ABGLEICH = brief.abgleich;
+      window.DIENSTFIT_LADER = function (src, fertig) {
+        var name = src;
+        try { name = decodeURIComponent(src); } catch (e) {}
+        var code = dateien[name];
+        Promise.resolve().then(function () {
+          if (typeof code !== "string") { fertig(false, "Datei fehlt"); return; }
+          try { ausfuehren(code); fertig(true); } catch (e) { fertig(false, "Fehler beim Laden"); }
+        });
+      };
+      app.innerHTML = '<div class="notseite notseite--laden" role="status"><p>Dienstfit wird geladen …</p></div>';
+      ausfuehren(dateien["kapitel/index.js"]);
+      ausfuehren(dateien["app/app.js"]);
+    }
+
+    function tor(meldung, istFehler) {
+      app.innerHTML =
+        '<div class="tor"><form class="tor-karte" autocomplete="off">' +
+        '<svg class="tor-zeichen" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="#0f766e"/><path d="M5.5 17.5h5l2.3-6 3.7 10.5 2.8-8 1.6 3.5h5.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+        '<h1>Dienstfit</h1><p>Diese Seite ist privat. Bitte gib deinen Zugangscode ein.</p>' +
+        '<label class="tor-feldname" for="tor-code">Zugangscode</label>' +
+        '<input type="text" id="tor-code" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" placeholder="xxxx-xxxx-xxxx">' +
+        '<label class="tor-merken"><input type="checkbox" id="tor-merken" checked> Auf diesem Gerät merken</label>' +
+        '<button type="submit">Öffnen</button>' +
+        '<p class="tor-meldung" role="alert"></p>' +
+        '<p class="tor-fuss">An einem Rechner, den auch andere nutzen: Häkchen herausnehmen.</p>' +
+        '</form></div>';
+      var form = app.querySelector("form"), feld = app.querySelector("#tor-code"), merken = app.querySelector("#tor-merken");
+      var knopf = app.querySelector("button"), text = app.querySelector(".tor-meldung");
+      function sag(t, fehler) { text.textContent = t || ""; text.className = "tor-meldung" + (fehler ? " fehler" : ""); }
+      sag(meldung, istFehler);
+      try { feld.focus(); } catch (e) {}
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var code = norm(feld.value);
+        if (code.length < 6) { sag("Der Code ist zu kurz.", true); return; }
+        knopf.disabled = true; sag("Wird geöffnet …");
+        oeffnenMitCode(code, merken.checked).catch(function (e) {
+          knopf.disabled = false;
+          if (e && e.art === "netz") sag("Keine Verbindung zur Seite. Bitte noch einmal versuchen.", true);
+          else { sag("Dieser Code stimmt nicht.", true); try { feld.select(); } catch (x) {} }
+        });
+      });
+    }
+
+    function oeffnenMitCode(code, dauerhaft) {
+      return schluesselAusCode(code).then(function (bytes) {
+        return oeffnen(bytes).then(function (inhalt) { merkSetzen(bytesZuB64(bytes), dauerhaft); starten(inhalt); });
+      });
+    }
+
+    function los() {
+      if (!window.crypto || !window.crypto.subtle || !window.TextDecoder || !window.fetch) {
+        app.innerHTML = '<div class="tor"><div class="tor-karte"><h1>Dienstfit</h1><p style="margin:0">Dieser Browser ist zu alt für die geschützte Seite. Bitte nimm einen aktuellen Browser (Edge, Chrome, Firefox oder Safari).</p></div></div>';
+        return;
+      }
+      if (/[?&]abmelden\b/.test(window.location.search)) { merkLoeschen(); window.history.replaceState(null, "", window.location.pathname); }
+
+      // Link mit Code: …/#code=xxxx-xxxx-xxxx . Der Teil hinter # wird nie an den Server geschickt.
+      var m = /^#code=([A-Za-z0-9-]+)$/.exec(window.location.hash);
+      if (m) {
+        window.history.replaceState(null, "", window.location.pathname);
+        oeffnenMitCode(m[1], true).catch(function (e) {
+          if (e && e.art === "netz") tor("Keine Verbindung zur Seite. Bitte noch einmal versuchen.", true);
+          else tor("Der Code im Link stimmt nicht.", true);
+        });
+        return;
+      }
+
+      var gemerkt = merkLesen();
+      if (gemerkt) {
+        var bytes;
+        try { bytes = b64ZuBytes(gemerkt); } catch (e) { merkLoeschen(); tor(); return; }
+        oeffnen(bytes).then(starten).catch(function (e) {
+          if (e && e.art === "netz") { tor("Keine Verbindung zur Seite. Bitte noch einmal versuchen.", true); return; }
+          merkLoeschen(); tor("Der Zugangscode wurde geändert. Bitte neu eingeben.", true);
+        });
+        return;
+      }
+      tor();
+    }
+    los();
+  })();
+  </script>
+</body>
+</html>

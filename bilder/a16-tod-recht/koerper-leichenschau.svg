@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Körperschema von vorn und von hinten für die Leichenschau (ohne Beschriftung der Prüfstellen)</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Leichenschau: Wo schaust du hin?</text>
+
+  <!-- Vorderseite, Mitte x = 220 -->
+  <g fill="#f6d7c3" stroke="#334155" stroke-width="2">
+    <circle cx="220" cy="112" r="50"/>
+    <ellipse cx="168" cy="114" rx="7" ry="14"/>
+    <ellipse cx="272" cy="114" rx="7" ry="14"/>
+    <rect x="203" y="158" width="34" height="30"/>
+    <rect x="150" y="185" width="140" height="285" rx="26"/>
+    <rect x="106" y="195" width="40" height="275" rx="18"/>
+    <rect x="294" y="195" width="40" height="275" rx="18"/>
+    <ellipse cx="126" cy="494" rx="22" ry="28"/>
+    <ellipse cx="314" cy="494" rx="22" ry="28"/>
+    <rect x="160" y="462" width="54" height="360" rx="22"/>
+    <rect x="226" y="462" width="54" height="360" rx="22"/>
+    <ellipse cx="184" cy="838" rx="30" ry="14"/>
+    <ellipse cx="256" cy="838" rx="30" ry="14"/>
+  </g>
+  <!-- Gesicht schematisch -->
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <ellipse cx="202" cy="104" rx="9" ry="5"/>
+    <ellipse cx="238" cy="104" rx="9" ry="5"/>
+    <path d="M206,138 Q220,146 234,138"/>
+  </g>
+  <!-- Verband an der rechten Hüfte des Patienten (im Bild links) -->
+  <rect x="152" y="420" width="40" height="52" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="220" y="882" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">von vorn</text>
+
+  <!-- Rückseite, Mitte x = 580 -->
+  <g fill="#f6d7c3" stroke="#334155" stroke-width="2">
+    <circle cx="580" cy="112" r="50"/>
+    <ellipse cx="528" cy="114" rx="7" ry="14"/>
+    <ellipse cx="632" cy="114" rx="7" ry="14"/>
+    <rect x="563" y="158" width="34" height="30"/>
+    <rect x="510" y="185" width="140" height="285" rx="26"/>
+    <rect x="466" y="195" width="40" height="275" rx="18"/>
+    <rect x="654" y="195" width="40" height="275" rx="18"/>
+    <ellipse cx="486" cy="494" rx="22" ry="28"/>
+    <ellipse cx="674" cy="494" rx="22" ry="28"/>
+    <rect x="520" y="462" width="54" height="360" rx="22"/>
+    <rect x="586" y="462" width="54" height="360" rx="22"/>
+    <ellipse cx="547" cy="838" rx="30" ry="14"/>
+    <ellipse cx="613" cy="838" rx="30" ry="14"/>
+  </g>
+  <!-- Haar am Hinterkopf -->
+  <path d="M532,96 Q580,48 628,96 Q620,70 580,64 Q540,70 532,96 z" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+  <!-- Schulterblätter und Wirbelsäule angedeutet -->
+  <g stroke="#334155" stroke-width="1.5" fill="none">
+    <line x1="580" y1="195" x2="580" y2="440"/>
+    <path d="M535,215 Q548,260 560,240"/>
+    <path d="M625,215 Q612,260 600,240"/>
+    <path d="M560,470 L580,455 L600,470"/>
+  </g>
+  <!-- Totenflecke am Rücken in Rückenlage (schematisch) -->
+  <g fill="#c4b5fd" opacity="0.8">
+    <ellipse cx="545" cy="360" rx="22" ry="34"/>
+    <ellipse cx="615" cy="360" rx="22" ry="34"/>
+  </g>
+  <text x="580" y="882" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">von hinten</text>
+</svg>

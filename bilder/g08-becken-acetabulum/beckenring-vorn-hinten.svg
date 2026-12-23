@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Beckenring vorn und hinten, Schema von vorn</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Der Beckenring: vorn und hinten</text>
+<text x="30" y="70" font-size="18" fill="#1f2937">rechts</text><text x="770" y="70" font-size="18" fill="#1f2937" text-anchor="end">links</text>
+<g transform="translate(0,110)"><g ><path d="M 345,160 C 280,75 160,80 108,170 L 118,212 C 140,232 158,250 172,272 L 182,360 C 190,395 205,420 215,440 C 222,452 228,470 240,478 C 300,500 360,480 388,470 L 388,420 C 360,412 330,405 300,402 C 270,395 255,370 262,345 C 275,320 320,300 357,292 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><ellipse cx="300" cy="430" rx="42" ry="26" fill="#ffffff" stroke="#b79f6e" stroke-width="2.5"/></g><g ><g transform="translate(800,0) scale(-1,1)"><path d="M 345,160 C 280,75 160,80 108,170 L 118,212 C 140,232 158,250 172,272 L 182,360 C 190,395 205,420 215,440 C 222,452 228,470 240,478 C 300,500 360,480 388,470 L 388,420 C 360,412 330,405 300,402 C 270,395 255,370 262,345 C 275,320 320,300 357,292 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><ellipse cx="300" cy="430" rx="42" ry="26" fill="#ffffff" stroke="#b79f6e" stroke-width="2.5"/></g></g><path d="M 350,158 L 450,158 L 444,290 C 430,330 415,350 400,362 C 385,350 370,330 356,290 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><circle cx="212" cy="325" r="30" fill="#faf5ea" stroke="#b79f6e" stroke-width="2.5"/><circle cx="588" cy="325" r="30" fill="#faf5ea" stroke="#b79f6e" stroke-width="2.5"/><path d="M 345,160 L 357,292 M 455,160 L 443,292 M 350,158 L 450,158" stroke="#0f766e" stroke-width="12" stroke-opacity="0.45" fill="none" stroke-linecap="round"/><path d="M 356,292 C 370,330 385,350 400,362 C 415,350 430,330 444,292" stroke="#0f766e" stroke-width="12" stroke-opacity="0.45" fill="none" stroke-linecap="round"/><path d="M 300,402 C 330,405 360,412 388,420 L 412,420 C 440,412 470,405 500,402" stroke="#c2410c" stroke-width="12" stroke-opacity="0.45" fill="none" stroke-linecap="round"/><path d="M 388,420 L 388,470 M 412,420 L 412,470" stroke="#c2410c" stroke-width="10" stroke-opacity="0.45" fill="none"/></g>
+<line x1="515" y1="170" x2="452" y2="300" stroke="#0f766e" stroke-width="2.5"/>
+<text x="520" y="102" font-size="20" font-weight="700" fill="#0f766e">hinterer Ring</text>
+<text x="520" y="128" font-size="18" fill="#1f2937">Kreuzbein,</text>
+<text x="520" y="152" font-size="18" fill="#1f2937">Iliosakralgelenke (ISG),</text>
+<text x="520" y="176" font-size="18" fill="#1f2937">hinteres Darmbein</text>
+<line x1="250" y1="615" x2="345" y2="518" stroke="#c2410c" stroke-width="2.5"/>
+<text x="30" y="632" font-size="20" font-weight="700" fill="#c2410c">vorderer Ring</text>
+<text x="30" y="656" font-size="18" fill="#1f2937">Schambeinäste und Symphyse</text>
+<rect x="420" y="604" width="350" height="76" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="436" y="634" font-size="18" fill="#1f2937">Der hintere Ring trägt das Gewicht.</text>
+<text x="436" y="662" font-size="18" fill="#1f2937">Ist er zerrissen: instabil.</text>
+<text x="212" y="402" font-size="18" fill="#334155" text-anchor="middle">Pfanne</text>
+</svg>

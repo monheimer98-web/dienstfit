@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Hohe Tibiaosteotomie aufklappend medial und zuklappend lateral, rechtes Knie von vorn, Schema</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="40.0" y="44.0" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Hohe Tibiaosteotomie: auf- oder zuklappend</text>
+  <text x="40.0" y="76.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">rechtes Knie von vorn: lateral links, medial rechts (Schema)</text>
+  <text x="200.0" y="120.0" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">aufklappend medial</text>
+  <text x="200.0" y="146.0" font-size="18" font-weight="400" fill="#334155" text-anchor="middle">(Open Wedge)</text>
+  <line x1="200.0" y1="182.0" x2="200.0" y2="210.0" stroke="#b79f6e" stroke-width="46" stroke-linecap="round"/><line x1="200.0" y1="182.0" x2="200.0" y2="210.0" stroke="#f3e9d2" stroke-width="40" stroke-linecap="round"/>
+  <path d="M138 220 Q134 262 170 262 Q200 264 200 252 Q200 264 230 262 Q266 262 262 220 Q230 198 200 198 Q170 198 138 220 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="144.0" y1="320.0" x2="138.0" y2="620.0" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/><line x1="144.0" y1="320.0" x2="138.0" y2="620.0" stroke="#f3e9d2" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="144" cy="312" r="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M140 270 L260 270 Q264 300 226 350 L220 640 L180 640 L174 350 Q136 300 140 270 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M166 310 L244 346 L240 376 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="166" cy="310" r="7" fill="#c2410c"/>
+  <rect x="244" y="300" width="12" height="190" rx="4" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <line x1="250.0" y1="320.0" x2="190.0" y2="316.0" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <line x1="250.0" y1="360.0" x2="190.0" y2="356.0" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <line x1="250.0" y1="430.0" x2="190.0" y2="426.0" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <line x1="250.0" y1="470.0" x2="190.0" y2="466.0" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <text x="600.0" y="120.0" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">zuklappend lateral</text>
+  <text x="600.0" y="146.0" font-size="18" font-weight="400" fill="#334155" text-anchor="middle">(Closed Wedge)</text>
+  <line x1="600.0" y1="182.0" x2="600.0" y2="210.0" stroke="#b79f6e" stroke-width="46" stroke-linecap="round"/><line x1="600.0" y1="182.0" x2="600.0" y2="210.0" stroke="#f3e9d2" stroke-width="40" stroke-linecap="round"/>
+  <path d="M538 220 Q534 262 570 262 Q600 264 600 252 Q600 264 630 262 Q666 262 662 220 Q630 198 600 198 Q570 198 538 220 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="544.0" y1="320.0" x2="538.0" y2="620.0" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/><line x1="544.0" y1="320.0" x2="538.0" y2="620.0" stroke="#f3e9d2" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="544" cy="312" r="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M540 270 L660 270 Q664 300 626 350 L620 640 L580 640 L574 350 Q536 300 540 270 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M556 316 L634 340 L560 360 Z" fill="#fde2d4" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="634" cy="340" r="7" fill="#c2410c"/>
+  <line x1="525.0" y1="410.0" x2="548.0" y2="422.0" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+  <rect x="542" y="300" width="12" height="170" rx="4" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <text x="40.0" y="720.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Säge von medial, Scharnier lateral</text>
+  <text x="40.0" y="746.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">nahe dem Fibulaköpfchen;</text>
+  <text x="40.0" y="772.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Spalt öffnet sich innen</text>
+  <text x="40.0" y="798.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Bein im Mittel etwa 5,5 mm länger</text>
+  <text x="40.0" y="824.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Fibula bleibt unberührt</text>
+  <text x="440.0" y="720.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Keil lateral entnommen,</text>
+  <text x="440.0" y="746.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Scharnier medial;</text>
+  <text x="440.0" y="772.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Fibula wird mitbehandelt</text>
+  <text x="440.0" y="798.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Bein im Mittel 2,7 mm kürzer</text>
+  <text x="440.0" y="824.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">N. peroneus eher gefährdet</text>
+  <circle cx="54" cy="680" r="7" fill="#c2410c"/>
+  <text x="70.0" y="686.0" font-size="18" font-weight="700" fill="#c2410c" text-anchor="start">Scharnier (Drehpunkt)</text>
+  <text x="440.0" y="686.0" font-size="18" font-weight="700" fill="#475569" text-anchor="start">grau: winkelstabile Platte</text>
+  <text x="40.0" y="870.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Längenwerte aus einer Studie, im ESSKA-Konsens 2022 zitiert.</text>
+</svg>

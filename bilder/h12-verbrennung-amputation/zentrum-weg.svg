@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg: Schockraum, Brandverletztenzentrum oder eigene Versorgung</title>
+  <rect width="800" height="820" fill="#ffffff"/>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <!-- Start -->
+  <rect x="120" y="16" width="560" height="74" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="47" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Verbrennung in der Notaufnahme</text>
+  <text x="400" y="75" font-size="18" fill="#1f2937" text-anchor="middle">xABCDE, dann Fläche, Tiefe, Ort, Begleitverletzung</text>
+  <line x1="400" y1="90" x2="400" y2="124" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <!-- Schockraum -->
+  <rect x="40" y="128" width="720" height="128" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <text x="60" y="160" font-size="20" font-weight="bold" fill="#c2410c">1. Lebensgefahr? Schockraum, Hintergrund sofort</text>
+  <text x="60" y="190" font-size="18" fill="#1f2937">Atemweg bedroht, Ruß, Stridor, Heiserkeit; Schock;</text>
+  <text x="60" y="216" font-size="18" fill="#1f2937">Begleitverletzung; über 20 % ab Grad 2b (Kapitel h02);</text>
+  <text x="60" y="242" font-size="18" fill="#1f2937">zirkulär tief mit Atemnot oder schlechter Durchblutung</text>
+  <line x1="400" y1="256" x2="400" y2="290" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <!-- Zentrum -->
+  <rect x="40" y="294" width="720" height="290" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <text x="60" y="326" font-size="20" font-weight="bold" fill="#0f766e">2. Vorstellung im Brandverletztenzentrum (soll)</text>
+  <g font-size="18" fill="#1f2937">
+    <text x="60" y="358">Grad 2 ab 15 % oder Grad 3 ab 10 %</text>
+    <text x="60" y="386">Gesicht, Hals, Hände, Füße, Anogenital, Achsel,</text>
+    <text x="80" y="410">über großen Gelenken</text>
+    <text x="60" y="438">zirkulär; Strom und Blitz; Chemikalien</text>
+    <text x="60" y="466">Inhalationstrauma mit äußerer Verbrennung</text>
+    <text x="60" y="494">unter 8 oder über 60 Jahre; Begleiterkrankung,</text>
+    <text x="80" y="518">Kombinationsverletzung, Bedarf an Psychotherapie</text>
+    <text x="60" y="550" font-style="italic">Kinder: schon Grad 2 ab 10 % oder Grad 3 ab 5 %</text>
+    <text x="60" y="574" font-style="italic">Im Zweifel über Tiefe oder Fläche: vorstellen</text>
+  </g>
+  <line x1="400" y1="584" x2="400" y2="618" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <!-- Eigene Versorgung -->
+  <rect x="40" y="622" width="720" height="104" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="60" y="654" font-size="20" font-weight="bold" fill="#1f2937">3. Kein Kriterium: hier versorgen</text>
+  <text x="60" y="684" font-size="18" fill="#1f2937">trocken, steril, nicht haftend abdecken, Schmerz, Tetanus,</text>
+  <text x="60" y="710" font-size="18" fill="#1f2937">Kontrolle festlegen; die Tiefe zeigt sich oft erst später</text>
+  <!-- Verlegen -->
+  <rect x="40" y="742" width="720" height="64" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="400" y="770" font-size="18" fill="#1f2937" text-anchor="middle">Verlegen nicht immer sofort: erst stabilisieren, Zustand,</text>
+  <text x="400" y="795" font-size="18" fill="#1f2937" text-anchor="middle">Strecke und Transportrisiko abwägen, Arzt-zu-Arzt-Gespräch</text>
+</svg>

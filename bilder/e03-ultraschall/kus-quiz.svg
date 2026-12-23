@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="system-ui, sans-serif">
+<title>Schema für ein Bildquiz: Kniekehle im Querschnitt, links ohne Druck, rechts mit kräftigem Druck des Schallkopfs</title>
+<rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Kniekehle, Querschnitt (Schema)</text>
+<rect x="100" y="56" width="140" height="20" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="520" y="56" width="140" height="20" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M590 42 L590 56" stroke="#0f766e" stroke-width="5"/>
+<path d="M581 44 L590 56 L599 44" fill="none" stroke="#0f766e" stroke-width="4"/>
+<rect x="40" y="78" width="320" height="270" fill="#4b5563"/>
+<rect x="440" y="78" width="320" height="270" fill="#4b5563"/>
+<!-- ohne Druck: Vene oben (oberflächlich), Arterie tiefer -->
+<ellipse cx="200" cy="165" rx="48" ry="40" fill="#6b7280" stroke="#2563eb" stroke-width="4"/>
+<ellipse cx="196" cy="168" rx="28" ry="22" fill="#9ca3af" opacity="0.6"/>
+<circle cx="200" cy="258" r="30" fill="#0b0f14" stroke="#dc2626" stroke-width="5"/>
+<!-- mit Druck: Vene unverändert -->
+<ellipse cx="600" cy="168" rx="50" ry="37" fill="#6b7280" stroke="#2563eb" stroke-width="4"/>
+<ellipse cx="596" cy="170" rx="29" ry="20" fill="#9ca3af" opacity="0.6"/>
+<ellipse cx="600" cy="256" rx="32" ry="26" fill="#0b0f14" stroke="#dc2626" stroke-width="5"/>
+<text x="200" y="384" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">A: ohne Druck</text>
+<text x="600" y="384" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">B: mit kräftigem Druck</text>
+<text x="400" y="420" font-size="18" fill="#1f2937" text-anchor="middle">rot umrandet: Arterie, blau umrandet: Vene</text>
+</svg>

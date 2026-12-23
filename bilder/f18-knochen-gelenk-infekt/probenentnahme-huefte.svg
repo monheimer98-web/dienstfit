@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Schema einer linken Hüft-TEP von vorn mit Gelenkhöhle, Pseudokapsel, Pfanne, Schaft und einer Fistel zur Haut; Orte der Probenentnahme ohne Beschriftung</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Hüft-TEP mit Fistel (Schema, linke Hüfte von vorn)</text>
+
+  <!-- Haut lateral -->
+  <path d="M 690 70 C 700 250 705 450 690 740" fill="none" stroke="#e8b89a" stroke-width="16"/>
+  <path d="M 698 70 C 708 250 713 450 698 740 L 800 740 L 800 70 Z" fill="#f6d7c3"/>
+
+  <!-- Becken -->
+  <path d="M 40 80 L 420 80 C 470 120 470 190 430 230 C 410 250 400 300 380 340 L 300 360 C 230 380 160 420 120 480 L 40 480 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Pseudokapsel -->
+  <ellipse cx="350" cy="300" rx="175" ry="120" fill="#fde68a" fill-opacity="0.35" stroke="#b45309" stroke-width="3" stroke-dasharray="12 8"/>
+
+  <!-- Pfanne (Metallschale mit Polyethylen) -->
+  <path d="M 250 300 A 90 90 0 0 1 430 300 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <path d="M 268 300 A 72 72 0 0 1 412 300 Z" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+  <!-- Membran Pfanne-Knochen -->
+  <path d="M 244 300 A 96 96 0 0 1 436 300" fill="none" stroke="#c2410c" stroke-width="4"/>
+
+  <!-- Femur -->
+  <path d="M 420 330 C 470 330 540 340 560 370 C 575 395 560 430 530 450 C 520 520 515 620 520 740 L 410 740 C 412 620 418 520 420 460 C 400 430 395 380 420 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Schaft und Hals -->
+  <path d="M 335 300 L 360 285 L 480 400 C 490 470 480 560 470 650 L 450 650 C 445 560 440 480 430 420 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Membran Schaft-Knochen distal -->
+  <path d="M 488 470 C 492 540 485 600 478 660" fill="none" stroke="#c2410c" stroke-width="4"/>
+
+  <!-- Kopf -->
+  <circle cx="340" cy="300" r="62" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+
+  <!-- Gelenkspalt mit Erguss -->
+  <path d="M 268 300 A 72 72 0 0 1 412 300" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- Fistelgang zur Haut -->
+  <path d="M 500 300 C 560 290 620 300 700 320" fill="none" stroke="#c2410c" stroke-width="6" stroke-dasharray="10 7"/>
+  <circle cx="704" cy="320" r="9" fill="#c2410c"/>
+
+  <text x="20" y="560" font-size="18" fill="#334155">Rot: Grenze Implantat und Knochen,</text>
+  <text x="20" y="586" font-size="18" fill="#334155">gestrichelt rot: Fistel.</text>
+  <text x="20" y="612" font-size="18" fill="#334155">Gelb gestrichelt: Pseudokapsel.</text>
+  <text x="20" y="638" font-size="18" fill="#334155">Blau gestrichelt: Gelenkhöhle.</text>
+</svg>

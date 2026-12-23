@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Rechte Hüfte in der Beckenübersicht von vorn, Schema: lateraler Zentrum-Erker-Winkel (LCE, Wiberg), Acetabular-Index (Tönnis-Winkel) und CCD-Winkel</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Rechte Hüfte von vorn (Beckenübersicht a.p.)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema mit drei Winkeln, nicht maßstäblich</text>
+<text x="30" y="104" font-size="20" font-weight="700" fill="#0f766e">← außen (lateral)</text>
+<text x="770" y="104" font-size="20" font-weight="700" fill="#0f766e" text-anchor="end">innen, zur Symphyse →</text>
+
+<!-- Becken: Darmbein und Pfanne -->
+<path d="M175,120 Q215,200 290,255 Q330,236 372,270 Q405,292 430,318 Q445,300 470,290 Q500,240 510,120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Tränenfigur -->
+<path d="M445,320 Q438,420 465,420 Q488,420 482,320" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<!-- Sitz- und Schambein mit Foramen obturatum -->
+<path d="M440,425 Q420,520 440,600 Q500,640 560,600 Q620,560 690,500 L690,450 Q600,440 520,430 Q480,425 470,425 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="520" cy="525" rx="48" ry="60" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/>
+<!-- Pfannendach (Sklerosezone) -->
+<path d="M290,255 Q330,236 372,270" fill="none" stroke="#7c6a45" stroke-width="6"/>
+
+<!-- Femur -->
+<path d="M215,740 L212,420 Q198,360 214,332 Q232,316 252,328 L292,280 L318,398 Q292,430 290,455 L306,470 L292,492 L290,740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="330" cy="330" r="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Tränenfigurenlinie -->
+<line x1="150" y1="420" x2="700" y2="420" stroke="#334155" stroke-width="2" stroke-dasharray="10 7"/>
+<!-- LCE: Senkrechte durch Kopfmitte und Linie zum Pfannenerker -->
+<line x1="330" y1="330" x2="330" y2="170" stroke="#0f766e" stroke-width="3"/>
+<line x1="330" y1="330" x2="282" y2="240" stroke="#0f766e" stroke-width="3"/>
+<path d="M330,275 A55,55 0 0 0 304.1,281.5" fill="none" stroke="#c2410c" stroke-width="5"/>
+<circle cx="330" cy="330" r="6" fill="#0f766e"/>
+<circle cx="290" cy="255" r="6" fill="#c2410c"/>
+<!-- Pfannendachwinkel: Waagerechte am inneren Ende des Pfannendachs und Linie zum Erker -->
+<line x1="372" y1="270" x2="250" y2="270" stroke="#0f766e" stroke-width="3"/>
+<line x1="372" y1="270" x2="270" y2="251.4" stroke="#0f766e" stroke-width="3"/>
+<path d="M282,270 A90,90 0 0 1 283.5,253.8" fill="none" stroke="#c2410c" stroke-width="5"/>
+<circle cx="372" cy="270" r="6" fill="#0f766e"/>
+<!-- CCD: Halsachse und Schaftachse -->
+<line x1="330" y1="330" x2="250" y2="400" stroke="#0f766e" stroke-width="3"/>
+<line x1="250" y1="400" x2="254" y2="720" stroke="#0f766e" stroke-width="3"/>
+<path d="M280.1,373.7 A40,40 0 0 1 250.5,440" fill="none" stroke="#c2410c" stroke-width="5"/>
+
+<!-- Nummern an den Winkeln -->
+<circle cx="312" cy="300" r="14" fill="#c2410c"/><text x="312" y="307" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="258" cy="262" r="14" fill="#c2410c"/><text x="258" y="269" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="324" cy="458" r="14" fill="#c2410c"/><text x="324" y="465" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<!-- Beschriftungen -->
+<text x="30" y="146" font-size="20" font-weight="700" fill="#c2410c">1 LCE-Winkel (Wiberg)</text>
+<text x="30" y="170" font-size="18" fill="#1f2937">Senkrechte durch die Kopfmitte</text>
+<text x="30" y="192" font-size="18" fill="#1f2937">gegen Linie zum Pfannenerker</text>
+
+<text x="30" y="246" font-size="20" font-weight="700" fill="#c2410c">2 Acetabular-Index</text>
+<text x="30" y="270" font-size="18" fill="#1f2937">(Tönnis-Winkel) am</text>
+<text x="30" y="292" font-size="18" fill="#1f2937">tragenden Pfannendach</text>
+
+<text x="30" y="490" font-size="20" font-weight="700" fill="#c2410c">3 CCD-Winkel</text>
+<text x="30" y="514" font-size="18" fill="#1f2937">Halsachse gegen</text>
+<text x="30" y="536" font-size="18" fill="#1f2937">Schaftachse</text>
+
+<line x1="296" y1="252" x2="560" y2="180" stroke="#334155" stroke-width="1.5"/>
+<text x="566" y="176" font-size="20" fill="#1f2937">Pfannenerker außen</text>
+<line x1="378" y1="268" x2="560" y2="238" stroke="#334155" stroke-width="1.5"/>
+<text x="566" y="234" font-size="20" fill="#1f2937">inneres Ende</text>
+<text x="566" y="256" font-size="18" fill="#1f2937">des Pfannendachs</text>
+<line x1="336" y1="334" x2="560" y2="330" stroke="#334155" stroke-width="1.5"/>
+<text x="566" y="336" font-size="20" fill="#1f2937">Hüftkopfmitte</text>
+<line x1="486" y1="370" x2="560" y2="374" stroke="#334155" stroke-width="1.5"/>
+<text x="566" y="380" font-size="20" fill="#1f2937">Tränenfigur</text>
+<text x="566" y="412" font-size="18" fill="#334155">Tränenfigurenlinie</text>
+<line x1="232" y1="340" x2="150" y2="400" stroke="#334155" stroke-width="1.5"/>
+<text x="30" y="412" font-size="18" fill="#1f2937">Trochanter major</text>
+<line x1="304" y1="474" x2="400" y2="680" stroke="#334155" stroke-width="1.5"/>
+<text x="406" y="700" font-size="18" fill="#1f2937">Trochanter minor (innen)</text>
+</svg>

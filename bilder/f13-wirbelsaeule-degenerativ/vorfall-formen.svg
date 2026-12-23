@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 730" font-family="system-ui, sans-serif">
+  <title>Formen des Bandscheibenvorfalls im seitlichen Schema: Vorwölbung, Protrusion, Extrusion, Sequester</title>
+  <rect x="0" y="0" width="800" height="730" fill="#ffffff"/>
+  <text x="20" y="30" font-size="20" font-weight="700" fill="#1f2937">Bandscheibe von der Seite (Schema): vorn links, Wirbelkanal rechts</text>
+  <line x1="400" y1="70" x2="400" y2="710" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="20" y1="385" x2="780" y2="385" stroke="#cbd5e1" stroke-width="2"/>
+  <g transform="translate(0,60)">
+    <text x="24" y="30" font-size="20" font-weight="700" fill="#1f2937">1 Vorwölbung (Bulging)</text>
+    <rect x="285" y="50" width="42" height="210" fill="#fef3c7" stroke="#eab308" stroke-width="2"/>
+    <rect x="60" y="50" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="175" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M60,135 L250,135 C276,142 276,168 250,175 L60,175 Z" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="150" cy="155" rx="52" ry="11" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+    <text x="24" y="290" font-size="18" fill="#1f2937">breit, über 25 % des Umfangs</text>
+    <text x="24" y="314" font-size="18" fill="#1f2937">(im Querschnitt); gilt nicht als Vorfall</text>
+  </g>
+  <g transform="translate(400,60)">
+    <text x="24" y="30" font-size="20" font-weight="700" fill="#1f2937">2 Protrusion</text>
+    <rect x="285" y="50" width="42" height="210" fill="#fef3c7" stroke="#eab308" stroke-width="2"/>
+    <rect x="60" y="50" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="175" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="135" width="190" height="40" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="150" cy="155" rx="52" ry="11" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+    <path d="M250,138 C284,144 286,166 250,172 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="24" y="290" font-size="18" fill="#1f2937">Basis breiter als die Kuppe</text>
+    <text x="24" y="314" font-size="18" fill="#1f2937">Form zählt, nicht der Faserring</text>
+  </g>
+  <g transform="translate(0,390)">
+    <text x="24" y="30" font-size="20" font-weight="700" fill="#1f2937">3 Extrusion</text>
+    <rect x="285" y="50" width="42" height="210" fill="#fef3c7" stroke="#eab308" stroke-width="2"/>
+    <rect x="60" y="50" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="175" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="135" width="190" height="40" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="150" cy="155" rx="52" ry="11" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+    <path d="M250,150 L262,150 C270,112 300,108 304,140 C306,170 290,178 270,162 L262,160 L250,160 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="24" y="290" font-size="18" fill="#1f2937">Kuppe breiter als die Basis</text>
+    <text x="24" y="314" font-size="18" fill="#1f2937">meist mit Riss im Faserring</text>
+  </g>
+  <g transform="translate(400,390)">
+    <text x="24" y="30" font-size="20" font-weight="700" fill="#1f2937">4 Sequester</text>
+    <rect x="285" y="50" width="42" height="210" fill="#fef3c7" stroke="#eab308" stroke-width="2"/>
+    <rect x="60" y="50" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="175" width="190" height="85" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="60" y="135" width="190" height="40" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="150" cy="155" rx="52" ry="11" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+    <path d="M250,150 L258,152 L258,160 L250,162 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <ellipse cx="276" cy="216" rx="17" ry="26" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <path d="M300,170 L300,186" stroke="#0f766e" stroke-width="3"/><path d="M293,180 L300,192 L307,180" fill="none" stroke="#0f766e" stroke-width="3"/>
+    <text x="24" y="290" font-size="18" fill="#1f2937">ohne Verbindung zur Bandscheibe,</text>
+    <text x="24" y="314" font-size="18" fill="#1f2937">oft nach oben oder unten gewandert</text>
+  </g>
+</svg>

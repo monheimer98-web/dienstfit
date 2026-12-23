@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Schema: vorderer Hüftgelenkrecessus im schrägen Längsschnitt entlang dem Schenkelhals, mit Erguss und der Messstrecke zwischen Kapsel und Schenkelhals</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Hüfte, Schnitt entlang dem Schenkelhals (Schema)</text>
+<rect x="40" y="56" width="720" height="300" fill="#4b5563"/>
+<rect x="40" y="56" width="720" height="18" fill="#6b7280"/>
+<!-- Muskeln (Iliopsoas) angedeutet -->
+<path d="M40 110 Q400 96 760 120" fill="none" stroke="#6b7280" stroke-width="3"/>
+<path d="M40 140 Q400 128 760 150" fill="none" stroke="#6b7280" stroke-width="3"/>
+<!-- Pfannenrand -->
+<path d="M40 210 Q90 200 120 226" fill="none" stroke="#f9fafb" stroke-width="8"/>
+<!-- Hüftkopf und Schenkelhals -->
+<path d="M120 270 Q150 196 250 200 Q320 206 360 250 Q470 270 760 262" fill="none" stroke="#f9fafb" stroke-width="9"/>
+<path d="M120 276 Q150 204 250 206 Q320 212 360 256 Q470 276 760 268 L760 356 L120 356 Z" fill="#111827"/>
+<!-- Kapsel und Erguss -->
+<path d="M250 176 Q330 168 400 200 Q520 224 700 230" fill="none" stroke="#e5e7eb" stroke-width="5"/>
+<path d="M300 186 Q350 182 400 204 Q520 228 690 234 Q560 250 450 258 Q390 250 362 246 Q330 212 300 190 Z" fill="#0b0f14"/>
+<path d="M250 176 Q330 168 400 200 Q520 224 700 230" fill="none" stroke="#e5e7eb" stroke-width="5"/>
+<!-- Messstrecke -->
+<line x1="470" y1="219" x2="470" y2="266" stroke="#0f766e" stroke-width="5"/>
+<line x1="455" y1="219" x2="485" y2="219" stroke="#0f766e" stroke-width="4"/>
+<line x1="455" y1="266" x2="485" y2="266" stroke="#0f766e" stroke-width="4"/>
+
+<!-- Beschriftungen -->
+<text x="60" y="390" font-size="18" fill="#1f2937">Hüftkopf</text>
+<line x1="100" y1="374" x2="170" y2="240" stroke="#334155" stroke-width="2"/>
+<text x="560" y="390" font-size="18" fill="#1f2937">Schenkelhals</text>
+<line x1="620" y1="374" x2="620" y2="268" stroke="#334155" stroke-width="2"/>
+<text x="200" y="420" font-size="18" fill="#1f2937">Kapsel, darunter Erguss</text>
+<line x1="300" y1="404" x2="380" y2="226" stroke="#334155" stroke-width="2"/>
+<text x="420" y="452" font-size="18" fill="#0f766e">Messung: Kapsel bis Schenkelhals</text>
+<line x1="470" y1="436" x2="470" y2="272" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="40" y="490" font-size="18" fill="#1f2937">Natives Gelenk Erwachsener: Erguss wahrscheinlich ab 7 mm</text>
+<text x="40" y="512" font-size="18" fill="#1f2937">oder ab 1 mm Unterschied zur Gegenseite.</text>
+</svg>

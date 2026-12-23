@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640">
+  <title>Kennbewegungen der Nervenwurzeln L3 bis S1 und C5 bis C8 mit Kennreflexen, Schema</title>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="400" y="26" font-size="20" font-weight="700">Bein: im Seitenvergleich gegen Widerstand prüfen</text>
+    <text x="400" y="336" font-size="20" font-weight="700">Arm: im Seitenvergleich gegen Widerstand prüfen</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="2">
+    <line x1="200" y1="44" x2="200" y2="304"/><line x1="400" y1="44" x2="400" y2="304"/><line x1="600" y1="44" x2="600" y2="304"/>
+    <line x1="200" y1="352" x2="200" y2="630"/><line x1="400" y1="352" x2="400" y2="630"/><line x1="600" y1="352" x2="600" y2="630"/>
+    <line x1="10" y1="314" x2="790" y2="314"/>
+  </g>
+
+  <!-- L3/L4: Knie strecken -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="28" y1="130" x2="100" y2="130" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="28" y1="130" x2="100" y2="130" stroke="#f6d7c3" stroke-width="22"/>
+    <line x1="100" y1="130" x2="176" y2="130" stroke="#94a3b8" stroke-width="22" stroke-dasharray="6 6"/>
+    <line x1="100" y1="130" x2="100" y2="222" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="100" y1="130" x2="100" y2="222" stroke="#f6d7c3" stroke-width="22"/>
+    <path d="M114 214 Q166 206 172 152" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="100" y="72" font-size="22" font-weight="700">L3/L4</text>
+    <text x="100" y="268" font-size="18">Knie strecken</text>
+    <text x="100" y="292" font-size="18">Reflex: PSR</text>
+  </g>
+
+  <!-- L4/L5: Fuß heben -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="270" y1="96" x2="270" y2="214" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="270" y1="96" x2="270" y2="214" stroke="#f6d7c3" stroke-width="22"/>
+    <line x1="270" y1="222" x2="344" y2="222" stroke="#b79f6e" stroke-width="22"/>
+    <line x1="270" y1="222" x2="344" y2="222" stroke="#f6d7c3" stroke-width="16"/>
+    <path d="M356 226 Q376 196 356 168" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="300" y="72" font-size="22" font-weight="700">L4/L5</text>
+    <text x="300" y="268" font-size="18">Fuß heben</text>
+  </g>
+
+  <!-- L5: Großzehe heben -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="470" y1="96" x2="470" y2="214" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="470" y1="96" x2="470" y2="214" stroke="#f6d7c3" stroke-width="22"/>
+    <line x1="470" y1="222" x2="534" y2="222" stroke="#b79f6e" stroke-width="22"/>
+    <line x1="470" y1="222" x2="534" y2="222" stroke="#f6d7c3" stroke-width="16"/>
+    <line x1="540" y1="222" x2="562" y2="222" stroke="#0f766e" stroke-width="12"/>
+    <line x1="560" y1="208" x2="560" y2="162" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="500" y="72" font-size="22" font-weight="700">L5</text>
+    <text x="500" y="268" font-size="18">Großzehe heben</text>
+  </g>
+
+  <!-- S1: Fuß senken -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="670" y1="96" x2="670" y2="186" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="670" y1="96" x2="670" y2="186" stroke="#f6d7c3" stroke-width="22"/>
+    <line x1="670" y1="196" x2="724" y2="222" stroke="#b79f6e" stroke-width="22"/>
+    <line x1="670" y1="196" x2="724" y2="222" stroke="#f6d7c3" stroke-width="16"/>
+    <path d="M738 194 Q758 212 744 240" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="700" y="72" font-size="22" font-weight="700">S1</text>
+    <text x="700" y="268" font-size="18">Fuß senken</text>
+    <text x="700" y="292" font-size="18">Reflex: ASR</text>
+  </g>
+
+  <!-- C5: Ellenbogen beugen -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="70" y1="400" x2="70" y2="490" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="70" y1="400" x2="70" y2="490" stroke="#f6d7c3" stroke-width="22"/>
+    <line x1="70" y1="490" x2="128" y2="430" stroke="#94a3b8" stroke-width="20" stroke-dasharray="6 6"/>
+    <line x1="70" y1="490" x2="156" y2="490" stroke="#b79f6e" stroke-width="24"/>
+    <line x1="70" y1="490" x2="156" y2="490" stroke="#f6d7c3" stroke-width="18"/>
+    <path d="M170 476 Q172 438 146 420" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="100" y="380" font-size="22" font-weight="700">C5 (C6)</text>
+    <text x="100" y="560" font-size="18">Ellenbogen</text>
+    <text x="100" y="582" font-size="18">beugen</text>
+    <text x="100" y="608" font-size="18">Reflex: BSR</text>
+  </g>
+
+  <!-- C6: Handgelenk strecken -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="224" y1="480" x2="316" y2="480" stroke="#b79f6e" stroke-width="24"/>
+    <line x1="224" y1="480" x2="316" y2="480" stroke="#f6d7c3" stroke-width="18"/>
+    <line x1="318" y1="480" x2="360" y2="480" stroke="#94a3b8" stroke-width="18" stroke-dasharray="6 6"/>
+    <line x1="318" y1="480" x2="346" y2="440" stroke="#b79f6e" stroke-width="22"/>
+    <line x1="318" y1="480" x2="346" y2="440" stroke="#f6d7c3" stroke-width="16"/>
+    <path d="M372 470 Q378 440 360 420" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="300" y="380" font-size="22" font-weight="700">C6</text>
+    <text x="300" y="560" font-size="18">Handgelenk</text>
+    <text x="300" y="582" font-size="18">strecken</text>
+    <text x="300" y="608" font-size="18">Reflex: RPR</text>
+  </g>
+
+  <!-- C7: Ellenbogen strecken -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="470" y1="400" x2="470" y2="490" stroke="#b79f6e" stroke-width="28"/>
+    <line x1="470" y1="400" x2="470" y2="490" stroke="#f6d7c3" stroke-width="22"/>
+    <line x1="470" y1="490" x2="556" y2="490" stroke="#94a3b8" stroke-width="18" stroke-dasharray="6 6"/>
+    <line x1="470" y1="490" x2="530" y2="428" stroke="#b79f6e" stroke-width="24"/>
+    <line x1="470" y1="490" x2="530" y2="428" stroke="#f6d7c3" stroke-width="18"/>
+    <path d="M548 424 Q574 446 568 476" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="500" y="380" font-size="22" font-weight="700">C7</text>
+    <text x="500" y="560" font-size="18">Ellenbogen</text>
+    <text x="500" y="582" font-size="18">strecken</text>
+    <text x="500" y="608" font-size="18">Reflex: TSR</text>
+  </g>
+
+  <!-- C8: Finger beugen -->
+  <g stroke-linecap="round" fill="none">
+    <rect x="650" y="410" width="56" height="64" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M660 474 L660 498 Q660 512 672 510" stroke="#b79f6e" stroke-width="12"/>
+    <path d="M660 474 L660 498 Q660 512 672 510" stroke="#f6d7c3" stroke-width="7"/>
+    <path d="M676 474 L676 500 Q676 514 688 512" stroke="#b79f6e" stroke-width="12"/>
+    <path d="M676 474 L676 500 Q676 514 688 512" stroke="#f6d7c3" stroke-width="7"/>
+    <path d="M692 474 L692 498 Q692 512 704 510" stroke="#b79f6e" stroke-width="12"/>
+    <path d="M692 474 L692 498 Q692 512 704 510" stroke="#f6d7c3" stroke-width="7"/>
+    <path d="M706 474 L706 494 Q706 506 716 504" stroke="#b79f6e" stroke-width="12"/>
+    <path d="M706 474 L706 494 Q706 506 716 504" stroke="#f6d7c3" stroke-width="7"/>
+    <path d="M730 500 Q736 524 712 530" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="700" y="380" font-size="22" font-weight="700">C8</text>
+    <text x="700" y="560" font-size="18">Finger beugen,</text>
+    <text x="700" y="582" font-size="18">Handmuskeln</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Hb-Verlauf nach Hüft- oder Knie-TEP: erwarteter Abfall und Nachblutung (Schema)</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Hb nach TEP: Schema, keine Normwerte</text>
+
+<!-- Achsen: x 100..760 (Tag 0..6, 110 px je Tag), y 90..470 (Hb 14..6, 47.5 px je g/dl) -->
+<line x1="100" y1="470" x2="760" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+
+<g font-size="18" fill="#1f2937" text-anchor="end">
+  <text x="90" y="101">14</text>
+  <text x="90" y="196">12</text>
+  <text x="90" y="291">10</text>
+  <text x="90" y="386">8</text>
+  <text x="90" y="476">6</text>
+</g>
+<g stroke="#e5e7eb" stroke-width="1">
+  <line x1="100" y1="95" x2="760" y2="95"/>
+  <line x1="100" y1="190" x2="760" y2="190"/>
+  <line x1="100" y1="285" x2="760" y2="285"/>
+</g>
+<text x="30" y="280" font-size="18" fill="#1f2937" transform="rotate(-90 30 280)" text-anchor="middle">Hb in g/dl</text>
+
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="100" y="496">OP</text>
+  <text x="210" y="496">1</text>
+  <text x="320" y="496">2</text>
+  <text x="430" y="496">3</text>
+  <text x="540" y="496">4</text>
+  <text x="650" y="496">5</text>
+  <text x="760" y="496">6</text>
+</g>
+<text x="430" y="524" font-size="18" fill="#1f2937" text-anchor="middle">Tage nach der Operation</text>
+
+<!-- Schwellen 8 und 7 g/dl -->
+<line x1="100" y1="380" x2="760" y2="380" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="756" y="372" font-size="18" fill="#334155" text-anchor="end">8: über 65 Jahre oder krankes Herz</text>
+<line x1="100" y1="427.5" x2="760" y2="427.5" stroke="#334155" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="756" y="455" font-size="18" fill="#334155" text-anchor="end">7: sonst</text>
+
+<!-- Erwarteter Verlauf (Akzent) -->
+<polyline points="100,142.5 210,209 320,256.5 430,275.5 540,266 650,256.5 760,247" fill="none" stroke="#0f766e" stroke-width="4"/>
+<g fill="#0f766e">
+  <circle cx="100" cy="142.5" r="5"/><circle cx="210" cy="209" r="5"/><circle cx="320" cy="256.5" r="5"/>
+  <circle cx="430" cy="275.5" r="5"/><circle cx="540" cy="266" r="5"/><circle cx="650" cy="256.5" r="5"/><circle cx="760" cy="247" r="5"/>
+</g>
+<text x="560" y="214" font-size="18" font-weight="700" fill="#0f766e">erwarteter Abfall,</text>
+<text x="560" y="236" font-size="18" font-weight="700" fill="#0f766e">flacht ab</text>
+
+<!-- Nachblutung (Warnung) -->
+<polyline points="100,142.5 210,228 320,408.5" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="210" cy="228" r="6" fill="#c2410c"/>
+<circle cx="320" cy="408.5" r="6" fill="#c2410c"/>
+<text x="150" y="238" font-size="18" fill="#c2410c">11,2</text>
+<text x="334" y="414" font-size="18" fill="#c2410c">7,4</text>
+<text x="345" y="320" font-size="18" font-weight="700" fill="#c2410c">steiler Abfall:</text>
+<text x="345" y="342" font-size="18" font-weight="700" fill="#c2410c">Blutung suchen</text>
+
+<rect x="40" y="540" width="720" height="48" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="571" font-size="18" fill="#1f2937" text-anchor="middle">Nicht die Zahl allein: Kreislauf, Klinik und Tempo zählen.</text>
+</svg>

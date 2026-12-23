@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 740" font-family="system-ui, sans-serif">
+<title>Lendenwirbel von oben, Schema: Wirbelkörper vorn, Wirbelkanal mit Duralsack, Bogen mit Dornfortsatz hinten, Querfortsätze seitlich; links das Facettengelenk zwischen dem oberen Gelenkfortsatz dieses Wirbels und dem unteren Gelenkfortsatz des Wirbels darüber; Zielpunkt für den Medial-branch-Block am Übergang von oberem Gelenkfortsatz und Querfortsatz</title>
+<rect x="0" y="0" width="800" height="740" fill="#ffffff"/>
+<text x="30" y="38" font-size="22" font-weight="bold" fill="#1f2937">Lendenwirbel von oben (Schema)</text>
+<text x="370" y="76" font-size="18" fill="#1f2937">vorn</text>
+<text x="370" y="724" font-size="18" fill="#1f2937">hinten</text>
+<!-- Wirbelkörper -->
+<ellipse cx="400" cy="200" rx="170" ry="100" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Bogen, Bogenwurzeln, Querfortsätze, Dornfortsatz -->
+<path d="M300 270 L270 360 L130 380 L126 420 L262 414 L300 500 L370 560 L380 660 L420 660 L430 560 L500 500 L538 414 L674 420 L670 380 L530 360 L500 270 L450 290 L470 360 L460 440 L400 480 L340 440 L330 360 L350 290 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Wirbelkanal -->
+<path d="M350 300 Q400 290 450 300 L470 360 L460 440 L400 476 L340 440 L330 360 Z" fill="#ffffff" stroke="#b79f6e" stroke-width="2"/>
+<!-- Duralsack -->
+<ellipse cx="400" cy="380" rx="52" ry="58" fill="#fef9c3" stroke="#eab308" stroke-width="3"/>
+<!-- obere Gelenkfortsätze (dieser Wirbel) -->
+<path d="M262 414 Q240 440 252 486 L292 500 L300 470 Z" fill="#ead9b4" stroke="#b79f6e" stroke-width="3"/>
+<path d="M538 414 Q560 440 548 486 L508 500 L500 470 Z" fill="#ead9b4" stroke="#b79f6e" stroke-width="3"/>
+<!-- untere Gelenkfortsätze des Wirbels darüber, hinten-innen -->
+<path d="M300 520 Q262 520 244 500 L256 490 L298 504 L330 530 Z" fill="#e5e7eb" stroke="#475569" stroke-width="3"/>
+<path d="M500 520 Q538 520 556 500 L544 490 L502 504 L470 530 Z" fill="#e5e7eb" stroke="#475569" stroke-width="3"/>
+<!-- Gelenkspalt links hervorgehoben -->
+<path d="M250 488 L296 502" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<!-- Zielpunkt Medial branch links -->
+<circle cx="258" cy="410" r="10" fill="#0f766e"/>
+<!-- Beschriftungen -->
+<text x="330" y="208" font-size="20" fill="#1f2937">Wirbelkörper</text>
+<text x="379" y="388" font-size="18" fill="#1f2937">Dura</text>
+<line x1="140" y1="396" x2="80" y2="320" stroke="#334155" stroke-width="2"/>
+<text x="40" y="310" font-size="20" fill="#1f2937">Querfortsatz</text>
+<line x1="300" y1="320" x2="210" y2="260" stroke="#334155" stroke-width="2"/>
+<text x="40" y="252" font-size="20" fill="#1f2937">Bogenwurzel</text>
+<line x1="250" y1="414" x2="215" y2="450" stroke="#0f766e" stroke-width="2"/>
+<text x="20" y="470" font-size="18" fill="#0f766e">Ziel Ramus medialis:</text>
+<text x="20" y="494" font-size="18" fill="#0f766e">Übergang oberer</text>
+<text x="20" y="518" font-size="18" fill="#0f766e">Gelenkfortsatz und</text>
+<text x="20" y="542" font-size="18" fill="#0f766e">Querfortsatz</text>
+<line x1="272" y1="500" x2="175" y2="600" stroke="#0f766e" stroke-width="2"/>
+<text x="20" y="620" font-size="18" fill="#0f766e">Facettengelenk</text>
+<text x="20" y="644" font-size="18" fill="#0f766e">(Gelenkspalt)</text>
+<line x1="548" y1="460" x2="640" y2="520" stroke="#334155" stroke-width="2"/>
+<text x="560" y="548" font-size="18" fill="#1f2937">oberer Gelenkfortsatz</text>
+<line x1="520" y1="520" x2="600" y2="600" stroke="#334155" stroke-width="2"/>
+<text x="520" y="626" font-size="18" fill="#1f2937">unterer Gelenkfortsatz</text>
+<text x="520" y="650" font-size="18" fill="#1f2937">des Wirbels darüber</text>
+<line x1="420" y1="640" x2="520" y2="690" stroke="#334155" stroke-width="2"/>
+<text x="530" y="698" font-size="18" fill="#1f2937">Dornfortsatz</text>
+</svg>

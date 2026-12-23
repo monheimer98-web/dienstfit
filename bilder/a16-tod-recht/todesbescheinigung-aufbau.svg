@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" font-family="system-ui, sans-serif">
+  <title>Aufbau der Todesbescheinigung in Nordrhein-Westfalen (Schema)</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="1040" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Todesbescheinigung NRW: zwei Teile</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema nach der NRW-Anleitung; den Vordruck im Haus ansehen</text>
+
+  <!-- Nichtvertraulicher Teil -->
+  <rect x="30" y="86" width="355" height="500" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <text x="207" y="120" text-anchor="middle" font-size="20" font-weight="700" fill="#14532d">Nichtvertraulicher Teil</text>
+  <text x="207" y="146" text-anchor="middle" font-size="18" fill="#14532d">Blatt 1, hellgrün</text>
+  <g font-size="18" fill="#1f2937">
+    <rect x="50" y="166" width="315" height="44" rx="6" fill="#ffffff" stroke="#15803d"/>
+    <text x="64" y="195">Personalien</text>
+    <rect x="50" y="220" width="315" height="70" rx="6" fill="#ffffff" stroke="#15803d"/>
+    <text x="64" y="249">Sterbezeitpunkt</text>
+    <text x="64" y="275">(sonst Auffindezeit)</text>
+    <rect x="50" y="300" width="315" height="44" rx="6" fill="#ffffff" stroke="#15803d"/>
+    <text x="64" y="329">Sterbeort</text>
+    <rect x="50" y="354" width="315" height="70" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="64" y="383" font-weight="700" fill="#c2410c">Todesart, Hinweise auf</text>
+    <text x="64" y="409" font-weight="700" fill="#c2410c">nicht natürlichen Tod</text>
+    <rect x="50" y="434" width="315" height="70" rx="6" fill="#ffffff" stroke="#15803d"/>
+    <text x="64" y="463">Warnhinweise zum Umgang,</text>
+    <text x="64" y="489">z. B. Infektionsgefahr</text>
+    <rect x="50" y="514" width="315" height="44" rx="6" fill="#ffffff" stroke="#15803d"/>
+    <text x="64" y="543">Unterschrift, Stempel</text>
+  </g>
+
+  <!-- Vertraulicher Teil -->
+  <rect x="415" y="86" width="355" height="500" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="592" y="120" text-anchor="middle" font-size="20" font-weight="700" fill="#7f1d1d">Vertraulicher Teil</text>
+  <text x="592" y="146" text-anchor="middle" font-size="18" fill="#7f1d1d">Blätter 2 bis 4, zugeklebt</text>
+  <g font-size="18" fill="#1f2937">
+    <rect x="435" y="166" width="315" height="44" rx="6" fill="#ffffff" stroke="#b91c1c"/>
+    <text x="449" y="195">Todesfeststellung</text>
+    <rect x="435" y="220" width="315" height="190" rx="6" fill="#ffffff" stroke="#b91c1c"/>
+    <text x="449" y="248" font-weight="700">Todesursache</text>
+    <text x="449" y="276">I a  unmittelbare Ursache</text>
+    <text x="449" y="302">I b  infolge von …</text>
+    <text x="449" y="328">I c  Grundleiden</text>
+    <text x="449" y="362">II   weitere Krankheiten,</text>
+    <text x="449" y="388">       nicht in der Kette</text>
+    <rect x="435" y="420" width="315" height="44" rx="6" fill="#ffffff" stroke="#b91c1c"/>
+    <text x="449" y="449">äußere Ursache, z. B. Sturz</text>
+    <rect x="435" y="474" width="315" height="40" rx="6" fill="#ffffff" stroke="#b91c1c"/>
+    <text x="449" y="501">Obduktion ja oder nein</text>
+    <rect x="435" y="522" width="315" height="44" rx="6" fill="#ffffff" stroke="#b91c1c"/>
+    <text x="449" y="551">Unterschrift, Stempel</text>
+  </g>
+
+  <!-- Wege -->
+  <line x1="207" y1="586" x2="207" y2="626" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <line x1="592" y1="586" x2="592" y2="626" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <rect x="30" y="630" width="355" height="86" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="207" y="662" text-anchor="middle" font-size="18" fill="#1f2937">Standesamt darf lesen,</text>
+  <text x="207" y="688" text-anchor="middle" font-size="18" fill="#1f2937">dann Gesundheitsamt</text>
+  <rect x="415" y="630" width="355" height="86" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="592" y="662" text-anchor="middle" font-size="18" fill="#1f2937">geht verschlossen durch,</text>
+  <text x="592" y="688" text-anchor="middle" font-size="18" fill="#1f2937">nur das Gesundheitsamt öffnet</text>
+
+  <rect x="30" y="736" width="740" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="771" text-anchor="middle" font-size="18" fill="#1f2937">Blatt 5 bleibt bei der ausstellenden Ärztin (mindestens 10 Jahre)</text>
+
+  <!-- Beispiel -->
+  <rect x="30" y="812" width="740" height="210" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="50" y="844" font-size="20" font-weight="700" fill="#0f766e">Beispiel aus der Orthopädie</text>
+  <text x="50" y="874" font-size="18" fill="#1f2937">I a  Lungenembolie</text>
+  <text x="50" y="902" font-size="18" fill="#1f2937">I b  tiefe Beinvenenthrombose nach Hüft-TEP</text>
+  <text x="50" y="930" font-size="18" fill="#1f2937">I c  Schenkelhalsfraktur nach Sturz</text>
+  <text x="50" y="964" font-size="18" font-weight="700" fill="#c2410c">Todesart: nicht natürlich, weil die Kette mit einem</text>
+  <text x="50" y="992" font-size="18" font-weight="700" fill="#c2410c">äußeren Ereignis beginnt. Polizei informieren.</text>
+</svg>

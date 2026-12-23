@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Rechte Schulter im Querschnitt nach vorderer Luxation, ohne Beschriftung der Strukturen (Bildquiz)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Rechte Schulter im Querschnitt nach vorderer Luxation</text>
+<text x="400" y="60" font-size="18" fill="#1f2937" text-anchor="middle">wie im CT von unten gesehen, Schema</text>
+<path d="M 399.6 196.4 A 130 130 0 0 1 399.6 363.6 L 430 372 L 640 440 L 655 418 L 460 300 L 450 230 L 420 190 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 240 383.9 A 120 120 0 1 0 196.1 340 Q 232 348 240 383.9 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polygon points="400,362 382,371 403,381" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<polygon points="419,174 401,163 426,153" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<path d="M 398 196 l 6 -8 l -6 -6 l 7 -7" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="300" y="100" font-size="20" fill="#1f2937" text-anchor="middle">vorn</text>
+<text x="300" y="500" font-size="20" fill="#1f2937" text-anchor="middle">hinten</text>
+<text x="40" y="287" font-size="20" fill="#1f2937">lateral</text>
+<text x="770" y="287" font-size="20" fill="#1f2937" text-anchor="end">medial</text>
+</svg>

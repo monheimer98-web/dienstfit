@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Intrakutannaht: Aufsicht und Querschnitt (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Intrakutannaht (Schema)</text>
+<text x="40" y="74" font-size="20" font-weight="700" fill="#1f2937">Aufsicht</text>
+
+<!-- Aufsicht -->
+<rect x="40" y="90" width="720" height="200" rx="8" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="140" y1="190" x2="660" y2="190" stroke="#7c2d12" stroke-width="3"/>
+<!-- Stiche im Wechsel, parallel zur Wunde; gestrichelt = unter der Oberfläche -->
+<g fill="none" stroke="#0f766e" stroke-width="4">
+  <path d="M60 190 L130 190"/>
+  <path d="M670 190 L740 190"/>
+</g>
+<g fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="9 6">
+  <path d="M130 190 L160 170 L210 170 L220 210 L270 210 L280 170 L330 170 L340 210 L390 210 L400 170 L450 170 L460 210 L510 210 L520 170 L570 170 L580 210 L630 210 L670 190"/>
+</g>
+<text x="400" y="128" font-size="18" fill="#1f2937" text-anchor="middle">Stiche parallel zur Wunde, im Wechsel auf beiden Seiten,</text>
+<text x="400" y="150" font-size="18" fill="#1f2937" text-anchor="middle">jeder neue Stich auf Höhe des letzten Ausstichs der Gegenseite</text>
+<text x="400" y="270" font-size="18" fill="#1f2937" text-anchor="middle">Der Faden bleibt in der Lederhaut, die Oberfläche wird nicht durchstochen</text>
+
+<!-- Querschnitt -->
+<text x="40" y="330" font-size="20" font-weight="700" fill="#1f2937">Querschnitt</text>
+<path d="M120 360 L396 360 L398 480 L120 480 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M680 360 L404 360 L402 480 L680 480 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M120 360 L396 360 L396 410 L120 410 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M680 360 L404 360 L404 410 L680 410 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="120" y1="368" x2="396" y2="368" stroke="#b79f6e" stroke-width="1"/>
+<line x1="404" y1="368" x2="680" y2="368" stroke="#b79f6e" stroke-width="1"/>
+<ellipse cx="370" cy="386" rx="22" ry="8" fill="none" stroke="#0f766e" stroke-width="4"/>
+<ellipse cx="430" cy="386" rx="22" ry="8" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="560" y="322" font-size="18" fill="#1f2937">Stiche in der Lederhaut,</text>
+<text x="560" y="345" font-size="18" fill="#1f2937">beide Seiten gleich tief</text>
+<line x1="556" y1="340" x2="454" y2="384" stroke="#334155" stroke-width="1.5"/>
+<text x="130" y="506" font-size="18" fill="#1f2937">Oberhaut</text>
+<line x1="170" y1="490" x2="170" y2="368" stroke="#334155" stroke-width="1.5"/>
+</svg>

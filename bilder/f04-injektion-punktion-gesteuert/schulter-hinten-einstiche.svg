@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Rechte Schulter von hinten, Schema: Schulterblatt mit Spina scapulae und Akromion, Humeruskopf darunter; zwei Einstichkreuze unterhalb der hinteren äußeren Akromionecke</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="30" y="38" font-size="22" font-weight="bold" fill="#1f2937">Rechte Schulter von hinten (Schema)</text>
+<text x="30" y="72" font-size="18" fill="#1f2937">medial</text>
+<text x="700" y="72" font-size="18" fill="#1f2937">lateral</text>
+<!-- Hautkontur -->
+<path d="M60 150 Q330 96 600 120 Q735 140 752 260 L760 700 L60 700 Z" fill="#f6d7c3" opacity="0.45" stroke="#d6a98c" stroke-width="2"/>
+<!-- Humerusschaft -->
+<path d="M590 380 L670 380 L664 700 L604 700 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Humeruskopf -->
+<circle cx="628" cy="330" r="72" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Schulterblatt -->
+<path d="M190 175 L470 205 L548 262 L540 330 L470 380 L340 640 L250 600 L200 400 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Spina scapulae und Akromion -->
+<path d="M196 262 L540 196 L632 178 Q676 180 680 214 Q676 240 640 246 L548 250 L206 300 Z" fill="#ead9b4" stroke="#b79f6e" stroke-width="3"/>
+<!-- hintere äußere Akromionecke als Tastpunkt -->
+<circle cx="672" cy="232" r="7" fill="#334155"/>
+<!-- Einstich 1: direkt unter der Akromionecke -->
+<path d="M656 262 L680 286 M680 262 L656 286" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+<!-- Einstich 2: 2 bis 3 cm tiefer, etwas medial -->
+<path d="M628 306 L652 330 M652 306 L628 330" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+<!-- Maßstab -->
+<line x1="80" y1="660" x2="180" y2="660" stroke="#334155" stroke-width="4"/>
+<text x="80" y="690" font-size="18" fill="#1f2937">etwa 3 cm</text>
+</svg>

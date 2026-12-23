@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Wadenkrampf lösen durch Dehnen, und Zeichen, die gegen einen einfachen Krampf sprechen</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wadenkrampf: dehnen, und an mehr denken</text>
+
+<!-- Unterschenkel liegend, Fuß wird zum Schienbein gezogen -->
+<path d="M40,250 L330,236 C360,236 372,250 372,270 L372,300 C372,316 360,322 340,322 L40,316 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M120,300 C170,330 260,330 320,306" fill="#e7a6a0" stroke="#b79f6e" stroke-width="2"/>
+<path d="M372,266 L392,176 C396,160 412,156 420,168 L424,190 C428,226 410,276 380,306 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M150,316 C200,334 270,334 316,316" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="6 5"/>
+<!-- Hand zieht die Fußspitze -->
+<rect x="396" y="150" width="56" height="34" rx="14" fill="#f3c9ae" stroke="#334155" stroke-width="2"/>
+<path d="M440,120 C410,110 380,120 366,150" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pf)"/>
+<text x="470" y="120" font-size="19" font-weight="700" fill="#0f766e">Fußspitze ruhig</text>
+<text x="470" y="146" font-size="19" font-weight="700" fill="#0f766e">zum Schienbein ziehen</text>
+<text x="40" y="364" font-size="19" fill="#1f2937">Krampf: Sekunden bis Minuten, harter Muskel, löst sich beim Dehnen.</text>
+
+<rect x="30" y="390" width="740" height="230" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="54" y="426" font-size="21" font-weight="700" fill="#c2410c">Kein einfacher Krampf, wenn …</text>
+<text x="54" y="464" font-size="19" fill="#1f2937">• neu nach der OP, nur ein Bein: immer selbst untersuchen</text>
+<text x="54" y="498" font-size="19" fill="#1f2937">• Wade dick, warm, druckschmerzhaft: an Thrombose denken</text>
+<text x="54" y="532" font-size="19" fill="#1f2937">• Bein kalt, blass, pulslos: Durchblutung (Ischämie)</text>
+<text x="54" y="566" font-size="19" fill="#1f2937">• Schmerz bei passiver Dehnung, gespannte Loge: Kompartment</text>
+<text x="54" y="600" font-size="19" fill="#1f2937">• Taubheit oder Schwäche dazu: Nerv, Rücken</text>
+</svg>

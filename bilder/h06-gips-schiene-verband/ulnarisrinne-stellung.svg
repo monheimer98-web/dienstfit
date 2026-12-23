@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Schiene an der Kleinfingerseite von Unterarm und Hand, Blick von der Kleinfingerseite, mit Gelenkwinkeln (Schema)</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Welche Schiene, welche Stellung?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Blick von der Kleinfingerseite, Handrücken oben</text>
+
+<!-- Schiene (U-förmig um Kleinfingerseite): breiter grauer Zug unter der Haut -->
+<path d="M720,262 L480,262 L328,222 L294,290 L284,340" fill="none" stroke="#e5e7eb" stroke-width="74" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M720,262 L480,262 L328,222 L294,290 L284,340" fill="none" stroke="#94a3b8" stroke-width="78" stroke-linejoin="round" stroke-linecap="butt" opacity="0.35"/>
+<!-- Haut: Unterarm, Hand, Finger -->
+<path d="M790,262 L480,262 L328,222 L294,290 L284,338 L282,398" fill="none" stroke="#b79f6e" stroke-width="50" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M790,262 L480,262 L328,222 L294,290 L284,338 L282,398" fill="none" stroke="#f6d7c3" stroke-width="46" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- Gelenkpunkte -->
+<g fill="#334155">
+  <circle cx="480" cy="262" r="5"/>
+  <circle cx="328" cy="222" r="5"/>
+  <circle cx="294" cy="290" r="5"/>
+  <circle cx="284" cy="338" r="5"/>
+</g>
+<!-- Hilfslinien für Winkel -->
+<line x1="480" y1="262" x2="380" y2="262" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M420,262 A60,60 0 0,1 422,246" fill="none" stroke="#0f766e" stroke-width="3"/>
+<line x1="328" y1="222" x2="232" y2="197" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M280,209 A50,50 0 0,0 306,267" fill="none" stroke="#0f766e" stroke-width="3"/>
+
+<!-- Beschriftungen -->
+<text x="500" y="320" font-size="18" fill="#0f766e" font-weight="700">Handgelenk 10–20° gestreckt</text>
+<line x1="498" y1="314" x2="440" y2="258" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="150" font-size="18" fill="#0f766e" font-weight="700">Grundgelenke 4 und 5:</text>
+<text x="40" y="174" font-size="18" fill="#0f766e" font-weight="700">70–90° gebeugt</text>
+<line x1="180" y1="180" x2="282" y2="226" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="440" font-size="18" fill="#0f766e" font-weight="700">Mittel- und Endgelenk</text>
+<text x="40" y="464" font-size="18" fill="#0f766e" font-weight="700">leicht gebeugt</text>
+<line x1="200" y1="430" x2="270" y2="350" stroke="#0f766e" stroke-width="2"/>
+<text x="560" y="210" font-size="18" fill="#334155">Schiene bis zur Mitte</text>
+<text x="560" y="234" font-size="18" fill="#334155">des Unterarms</text>
+<text x="330" y="420" font-size="18" fill="#334155">Fingerkuppe frei</text>
+<text x="40" y="504" font-size="18" fill="#334155">Schema; grau: Schiene. Daumen, Zeige- und Mittelfinger bleiben frei.</text>
+</svg>

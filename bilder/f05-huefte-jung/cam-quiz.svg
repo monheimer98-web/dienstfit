@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Rechte Hüfte von vorn, Schema ohne Beschriftung, für die Bildfrage</title>
+  <rect width="800" height="640" fill="#ffffff"/>
+  <g transform="translate(205,-60) scale(1.5)">
+    <path d="M111,139.8 A58,58 0 0 1 190.2,219 L250,235 L250,60 L80,60 Q92,110 111,139.8 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+    <path d="M96.7,165 A50,50 0 1 1 122.9,237 Q100,262 96,286 Q106,300 92,312 L95,400 L55,400 L40,272 Q24,240 38,205 L56,210 Q66,178 96.7,165 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  </g>
+  <text x="400" y="620" font-size="18" fill="#1f2937" text-anchor="middle">Rechte Hüfte von vorn, Schema: außen links, innen rechts.</text>
+</svg>

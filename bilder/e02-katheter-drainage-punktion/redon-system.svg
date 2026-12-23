@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Redon-Drainage als geschlossenes Saugsystem: perforierter Schlauch in der Wunde, eigene Austrittsstelle mit Haltenaht, Klemme und Vakuumflasche unter Wundniveau (Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<!-- Gewebe -->
+<rect x="30" y="90" width="470" height="26" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<rect x="30" y="116" width="470" height="84" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<rect x="30" y="200" width="470" height="14" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="30" y="214" width="470" height="70" fill="#e7a6a0" stroke="#b79f6e" stroke-width="1.5"/>
+<!-- Hautnaht (OP-Wunde) -->
+<path d="M110 90 L110 150" stroke="#334155" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="60" y="78" font-size="18" fill="#1f2937">OP-Wunde</text>
+<!-- Schlauch in der Wunde, perforiert -->
+<path d="M140 160 L380 160 Q420 160 430 120 L440 90" fill="none" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+<g fill="#ffffff"><circle cx="160" cy="160" r="3"/><circle cx="190" cy="160" r="3"/><circle cx="220" cy="160" r="3"/><circle cx="250" cy="160" r="3"/><circle cx="280" cy="160" r="3"/></g>
+<text x="140" y="190" font-size="18" fill="#1f2937">perforierter Teil</text>
+<!-- Austritt + Haltenaht -->
+<path d="M424 82 Q440 66 456 82" fill="none" stroke="#0f766e" stroke-width="4"/>
+<text x="415" y="40" font-size="18" fill="#1f2937" text-anchor="end">eigene Austrittsstelle</text>
+<text x="415" y="62" font-size="18" fill="#1f2937" text-anchor="end">mit Haltenaht</text>
+<!-- Schlauch außen -->
+<path d="M440 90 L450 40 Q460 20 520 24 Q640 30 650 120 L650 270" fill="none" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+<!-- Klemme -->
+<rect x="632" y="196" width="36" height="22" rx="4" fill="#0f766e"/>
+<text x="680" y="214" font-size="18" fill="#1f2937">Klemme</text>
+<!-- Flasche -->
+<rect x="590" y="300" width="120" height="200" rx="16" fill="#f8fafc" stroke="#334155" stroke-width="4"/>
+<rect x="636" y="270" width="28" height="32" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+<rect x="594" y="430" width="112" height="66" rx="12" fill="#fecaca"/>
+<g stroke="#334155" stroke-width="2"><line x1="590" y1="340" x2="606" y2="340"/><line x1="590" y1="380" x2="606" y2="380"/><line x1="590" y1="420" x2="606" y2="420"/><line x1="590" y1="460" x2="606" y2="460"/></g>
+<!-- Faltenbalg / Vakuumanzeige -->
+<path d="M626 320 L674 320 L664 330 L674 340 L664 350 L674 360 L626 360 L636 350 L626 340 L636 330 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="360" y="340" font-size="18" fill="#1f2937">Vakuumanzeige</text>
+<text x="360" y="362" font-size="18" fill="#1f2937">(je nach Hersteller)</text>
+<path d="M540 345 L620 340" stroke="#0f766e" stroke-width="3"/>
+<text x="380" y="460" font-size="18" fill="#1f2937">Menge an der Skala</text>
+<text x="380" y="482" font-size="18" fill="#1f2937">ablesen, Aussehen</text>
+<!-- Niveau -->
+<line x1="30" y1="530" x2="770" y2="530" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="30" y="520" font-size="18" fill="#c2410c">Flasche unter Wundniveau, nie auf den Boden</text>
+<text x="30" y="306" font-size="18" fill="#1f2937">Haut, Subkutis, Faszie, Muskel</text>
+</svg>

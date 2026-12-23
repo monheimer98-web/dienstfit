@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Mirels-Score als Tabelle: vier Merkmale mit je 1 bis 3 Punkten, Summe 4 bis 12, darunter die Einordnung des Frakturrisikos</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Mirels-Score: droht eine pathologische Fraktur?</text>
+<text x="400" y="64" text-anchor="middle" font-size="18" fill="#1f2937">Metastase in einem Röhrenknochen, Summe 4 bis 12 Punkte</text>
+
+<!-- Kopf -->
+<rect x="10" y="80" width="780" height="48" fill="#0f766e"/>
+<text x="100" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Merkmal</text>
+<text x="285" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">1 Punkt</text>
+<text x="475" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">2 Punkte</text>
+<text x="680" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">3 Punkte</text>
+
+<!-- Zeilen -->
+<rect x="10" y="128" width="780" height="56" fill="#f8fafc"/>
+<rect x="10" y="184" width="780" height="56" fill="#ffffff"/>
+<rect x="10" y="240" width="780" height="56" fill="#f8fafc"/>
+<rect x="10" y="296" width="780" height="72" fill="#ffffff"/>
+<g stroke="#334155" stroke-width="1">
+  <line x1="190" y1="80" x2="190" y2="368"/>
+  <line x1="380" y1="80" x2="380" y2="368"/>
+  <line x1="570" y1="80" x2="570" y2="368"/>
+  <rect x="10" y="80" width="780" height="288" fill="none"/>
+  <line x1="10" y1="184" x2="790" y2="184"/>
+  <line x1="10" y1="240" x2="790" y2="240"/>
+  <line x1="10" y1="296" x2="790" y2="296"/>
+</g>
+
+<text x="100" y="162" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Ort</text>
+<text x="285" y="162" text-anchor="middle" font-size="18" fill="#1f2937">Arm</text>
+<text x="475" y="162" text-anchor="middle" font-size="18" fill="#1f2937">Bein</text>
+<text x="680" y="162" text-anchor="middle" font-size="18" fill="#1f2937">pertrochantär</text>
+
+<text x="100" y="218" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Schmerz</text>
+<text x="285" y="218" text-anchor="middle" font-size="18" fill="#1f2937">leicht</text>
+<text x="475" y="218" text-anchor="middle" font-size="18" fill="#1f2937">mäßig</text>
+<text x="680" y="218" text-anchor="middle" font-size="18" fill="#1f2937">stark (funktionell)</text>
+
+<text x="100" y="274" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Läsion</text>
+<text x="285" y="274" text-anchor="middle" font-size="18" fill="#1f2937">osteoblastisch</text>
+<text x="475" y="274" text-anchor="middle" font-size="18" fill="#1f2937">gemischt</text>
+<text x="680" y="274" text-anchor="middle" font-size="18" fill="#1f2937">osteolytisch</text>
+
+<text x="100" y="326" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Größe</text>
+<text x="100" y="352" text-anchor="middle" font-size="18" fill="#1f2937">Anteil am Ø</text>
+<text x="285" y="340" text-anchor="middle" font-size="18" fill="#1f2937">unter 1/3</text>
+<text x="475" y="340" text-anchor="middle" font-size="18" fill="#1f2937">1/3 bis 2/3</text>
+<text x="680" y="340" text-anchor="middle" font-size="18" fill="#1f2937">über 2/3</text>
+
+<!-- Einordnung -->
+<rect x="10" y="392" width="250" height="120" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="135" y="426" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">bis 7</text>
+<text x="135" y="456" text-anchor="middle" font-size="18" fill="#1f2937">Risiko gering</text>
+<text x="135" y="482" text-anchor="middle" font-size="18" fill="#1f2937">meist Bestrahlung</text>
+
+<rect x="275" y="392" width="250" height="120" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="2"/>
+<text x="400" y="426" text-anchor="middle" font-size="22" font-weight="700" fill="#a16207">8</text>
+<text x="400" y="456" text-anchor="middle" font-size="18" fill="#1f2937">Grenzbereich</text>
+<text x="400" y="482" text-anchor="middle" font-size="18" fill="#1f2937">Einzelfall entscheiden</text>
+
+<rect x="540" y="392" width="250" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="665" y="426" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">ab 9</text>
+<text x="665" y="456" text-anchor="middle" font-size="18" fill="#1f2937">Risiko hoch</text>
+<text x="665" y="482" text-anchor="middle" font-size="18" fill="#1f2937">Stabilisierung prüfen</text>
+
+<text x="400" y="548" text-anchor="middle" font-size="18" fill="#1f2937">Mirels 1989 empfahl die Fixation schon ab 8 Punkten.</text>
+<text x="400" y="576" text-anchor="middle" font-size="18" fill="#1f2937">Entscheidung immer durch Oberarzt und Tumorboard.</text>
+</svg>

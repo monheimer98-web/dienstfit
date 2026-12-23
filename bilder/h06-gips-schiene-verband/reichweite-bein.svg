@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="system-ui, sans-serif">
+<title>Schienen, Gips und Orthese am Bein: welche Abschnitte sie einschließen (Schema)</title>
+<rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Bein: was Schiene, Gips und Orthese einschließen</text>
+
+<g fill="#f8fafc" stroke="#cbd5e1" stroke-width="1">
+  <rect x="40" y="56" width="123" height="390"/>
+  <rect x="163" y="56" width="123" height="390"/>
+  <rect x="286" y="56" width="123" height="390"/>
+  <rect x="409" y="56" width="123" height="390"/>
+  <rect x="532" y="56" width="123" height="390"/>
+  <rect x="655" y="56" width="123" height="390"/>
+</g>
+<g font-size="18" fill="#1f2937" text-anchor="middle" font-weight="600">
+  <text x="101" y="80">Zehen</text>
+  <text x="224" y="100">Mittelfuß</text>
+  <text x="347" y="80">Sprunggelenk</text>
+  <text x="470" y="100">Unterschenkel</text>
+  <text x="593" y="80">Knie</text>
+  <text x="716" y="100">Oberschenkel</text>
+</g>
+
+<!-- Fibulaköpfchen-Linie -->
+<line x1="522" y1="144" x2="522" y2="180" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="522" y1="218" x2="522" y2="254" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="522" y1="292" x2="522" y2="328" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="522" y1="366" x2="522" y2="402" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="522" y1="412" x2="522" y2="440" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+
+<!-- Zeile 1: hintere Unterschenkelschiene -->
+<text x="48" y="138" font-size="18" fill="#1f2937"><tspan font-weight="700">Hintere Unterschenkelschiene:</tspan> Sprunggelenk 90°</text>
+<rect x="150" y="148" width="345" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="166" font-size="18" fill="#334155">Zehen frei</text>
+
+<!-- Zeile 2: Steigbügel -->
+<text x="48" y="212" font-size="18" fill="#1f2937"><tspan font-weight="700">Steigbügel (U-Schiene):</tspan> außen und innen, unter der Ferse</text>
+<rect x="290" y="222" width="205" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="240" font-size="18" fill="#334155">Vorfuß frei</text>
+
+<!-- Zeile 3: Unterschenkelgips -->
+<text x="48" y="286" font-size="18" fill="#1f2937"><tspan font-weight="700">Unterschenkelgips (zirkulär):</tspan> erst nach dem Abschwellen</text>
+<rect x="150" y="296" width="345" height="24" rx="6" fill="#0f766e"/>
+<text x="48" y="314" font-size="18" fill="#334155">Zehen frei</text>
+
+<!-- Zeile 4: Knieorthese -->
+<text x="48" y="360" font-size="18" fill="#1f2937"><tspan font-weight="700">Knieorthese:</tspan> Wadenmitte bis Oberschenkelmitte</text>
+<rect x="455" y="370" width="270" height="24" rx="6" fill="#0f766e"/>
+
+<!-- Hinweis Fibulaköpfchen -->
+<text x="512" y="428" font-size="18" fill="#c2410c" text-anchor="end">Fibulaköpfchen frei lassen</text>
+
+<rect x="40" y="460" width="34" height="18" rx="4" fill="#0f766e"/>
+<text x="84" y="475" font-size="18" fill="#1f2937">eingeschlossener Bereich</text>
+<line x1="330" y1="469" x2="370" y2="469" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="380" y="475" font-size="18" fill="#1f2937">Höhe Fibulaköpfchen (N. peroneus)</text>
+<text x="40" y="516" font-size="18" fill="#334155">Schema; Belastung, Stellung und Dauer nach Anordnung.</text>
+</svg>

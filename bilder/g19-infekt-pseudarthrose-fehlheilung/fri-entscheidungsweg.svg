@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+  <title>Infekt nach Osteosynthese (FRI): Entscheidungsweg nach der S2k-Leitlinie 2026, vereinfachtes Schema</title>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="bold" fill="#1f2937">Infekt nach Osteosynthese: Entscheidungsweg (Schema)</text>
+
+  <!-- Start -->
+  <rect x="20" y="56" width="760" height="78" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="88" font-size="19" text-anchor="middle" fill="#1f2937">Verdacht: Rötung, Sekret, Fieber, Heilung bleibt aus</text>
+  <text x="400" y="116" font-size="19" text-anchor="middle" fill="#1f2937">Röntgen, CRP, Leukozyten, Gefäßstatus, Oberarzt</text>
+  <line x1="180" y1="134" x2="180" y2="164" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+
+  <!-- 1 Sepsis -->
+  <rect x="20" y="166" width="320" height="92" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="180" y="220" font-size="21" font-weight="bold" text-anchor="middle" fill="#1f2937">Sepsis?</text>
+  <line x1="340" y1="212" x2="396" y2="212" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="368" y="202" font-size="18" text-anchor="middle" fill="#1f2937">ja</text>
+  <rect x="400" y="166" width="380" height="92" rx="8" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+  <text x="414" y="194" font-size="18" fill="#1f2937">Notfall, Hintergrund sofort:</text>
+  <text x="414" y="220" font-size="18" fill="#1f2937">begrenztes Débridement und</text>
+  <text x="414" y="246" font-size="18" fill="#1f2937">früh kalkulierte Antibiotika</text>
+  <line x1="180" y1="258" x2="180" y2="280" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="192" y="276" font-size="18" fill="#1f2937">nein</text>
+
+  <!-- 2 verheilt -->
+  <rect x="20" y="282" width="320" height="92" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="180" y="336" font-size="21" font-weight="bold" text-anchor="middle" fill="#1f2937">Fraktur verheilt?</text>
+  <line x1="340" y1="328" x2="396" y2="328" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="368" y="318" font-size="18" text-anchor="middle" fill="#1f2937">ja</text>
+  <rect x="400" y="282" width="380" height="92" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="414" y="310" font-size="18" fill="#1f2937">Implantat entfernen,</text>
+  <text x="414" y="336" font-size="18" fill="#1f2937">Lager débridieren,</text>
+  <text x="414" y="362" font-size="18" fill="#1f2937">Antibiotika 6 Wochen</text>
+  <line x1="180" y1="374" x2="180" y2="396" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="192" y="392" font-size="18" fill="#1f2937">nein</text>
+
+  <!-- 3 Erhalt möglich -->
+  <rect x="20" y="398" width="320" height="104" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="180" y="432" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Implantat fest,</text>
+  <text x="180" y="458" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Weichteile gut,</text>
+  <text x="180" y="484" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">früh nach der OP?</text>
+  <line x1="340" y1="450" x2="396" y2="450" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="368" y="440" font-size="18" text-anchor="middle" fill="#1f2937">ja</text>
+  <rect x="400" y="398" width="380" height="104" rx="8" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="414" y="426" font-size="18" fill="#1f2937">DAIR: Débridement, Implantat</text>
+  <text x="414" y="452" font-size="18" fill="#1f2937">bleibt; am besten bis 3 Wo. nach OP</text>
+  <text x="414" y="478" font-size="18" fill="#1f2937">Marknagel: eher Nagelwechsel</text>
+  <line x1="180" y1="502" x2="180" y2="524" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="192" y="520" font-size="18" fill="#1f2937">nein</text>
+
+  <!-- 4 locker / spät -->
+  <rect x="20" y="526" width="320" height="92" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="180" y="560" font-size="19" text-anchor="middle" fill="#1f2937">Implantat locker oder</text>
+  <text x="180" y="588" font-size="19" text-anchor="middle" fill="#1f2937">über 10 Wochen nach OP</text>
+  <line x1="340" y1="572" x2="396" y2="572" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="400" y="526" width="380" height="92" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="414" y="554" font-size="18" fill="#1f2937">Implantat wechseln oder</text>
+  <text x="414" y="580" font-size="18" fill="#1f2937">entfernen, ein- oder zweizeitig,</text>
+  <text x="414" y="606" font-size="18" fill="#1f2937">keine geplanten Etappenlavagen</text>
+
+  <!-- Immer -->
+  <rect x="20" y="644" width="760" height="164" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="36" y="674" font-size="19" font-weight="bold" fill="#0f766e">Für alle Wege</text>
+  <text x="36" y="702" font-size="18" fill="#1f2937">Proben im OP: 3 bis 5 tiefe Gewebeproben, Histologie; keine Abstriche</text>
+  <text x="36" y="730" font-size="18" fill="#1f2937">Antibiotika 12 Wochen, solange Material bleibt oder neu eingebaut wird</text>
+  <text x="36" y="758" font-size="18" fill="#1f2937">Knochendefekt: Masquelet-Technik oder Kallusdistraktion</text>
+  <text x="36" y="786" font-size="18" fill="#1f2937">Weichteildefekt: früh decken, Unfall- und Plastische Chirurgie zusammen</text>
+
+  <text x="20" y="840" font-size="18" fill="#334155">nach AWMF 187-047 (2026), Empf. 12, 15, 30 bis 34, 36, 44</text>
+</svg>
