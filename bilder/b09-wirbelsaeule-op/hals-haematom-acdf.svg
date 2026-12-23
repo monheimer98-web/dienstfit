@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680">
+  <title>Hals im Querschnitt nach ventraler Diskektomie mit Fusion: Hämatom vor der Wirbelsäule drückt Speiseröhre und Luftröhre nach vorn</title>
+  <rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+  <g font-family="system-ui, sans-serif" font-size="20" fill="#1f2937">
+    <text x="20" y="34" font-weight="700">Hals im Querschnitt nach ACDF (Schema)</text>
+    <text x="780" y="66" text-anchor="end">oben: vorn</text>
+  </g>
+  <!-- Hals -->
+  <ellipse cx="400" cy="330" rx="250" ry="235" fill="#f6d7c3" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="400" cy="340" rx="225" ry="210" fill="#e7a6a0" fill-opacity="0.45" stroke="none"/>
+  <!-- Wirbelkörper und Wirbelkanal -->
+  <ellipse cx="400" cy="420" rx="80" ry="55" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="360" y="400" width="80" height="34" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <rect x="345" y="358" width="110" height="10" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M330,470 Q400,560 470,470 L455,462 Q400,535 345,462 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <ellipse cx="400" cy="495" rx="34" ry="24" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+  <!-- Hämatom -->
+  <path d="M318,352 C300,300 340,268 400,272 C470,268 505,300 486,352 C470,345 440,342 400,344 C360,342 334,345 318,352 Z" fill="#b91c1c" fill-opacity="0.45" stroke="#c2410c" stroke-width="3"/>
+  <!-- Speiseröhre -->
+  <ellipse cx="400" cy="262" rx="44" ry="20" fill="#fbcfe8" stroke="#9d174d" stroke-width="2"/>
+  <!-- Luftröhre -->
+  <circle cx="400" cy="190" r="46" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <path d="M362,214 A46,46 0 1 1 438,214" fill="none" stroke="#94a3b8" stroke-width="8"/>
+  <!-- Gefäße -->
+  <circle cx="265" cy="290" r="20" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <ellipse cx="232" cy="268" rx="20" ry="15" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+  <circle cx="535" cy="290" r="20" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <ellipse cx="568" cy="268" rx="20" ry="15" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Druckpfeile -->
+  <g stroke="#c2410c" stroke-width="4" fill="#c2410c">
+    <line x1="400" y1="300" x2="400" y2="246"/>
+    <polygon points="390,250 410,250 400,234"/>
+  </g>
+  <!-- Hautschnitt -->
+  <path d="M262,140 L300,160" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">
+    <text x="20" y="108" fill="#0f766e" font-weight="700">Hautschnitt vorn seitlich</text>
+    <line x1="150" y1="116" x2="262" y2="140" stroke="#0f766e" stroke-width="2"/>
+    <text x="560" y="140">Luftröhre</text>
+    <line x1="556" y1="146" x2="446" y2="182" stroke="#334155" stroke-width="2"/>
+    <text x="560" y="200">Speiseröhre</text>
+    <line x1="556" y1="206" x2="444" y2="258" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="230">Halsvene</text>
+    <line x1="104" y1="236" x2="214" y2="262" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="330">Halsschlagader</text>
+    <line x1="160" y1="322" x2="245" y2="296" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="400" fill="#c2410c" font-weight="700">Hämatom</text>
+    <line x1="112" y1="394" x2="318" y2="330" stroke="#c2410c" stroke-width="2"/>
+    <text x="560" y="340">Platte</text>
+    <line x1="556" y1="346" x2="457" y2="363" stroke="#334155" stroke-width="2"/>
+    <text x="560" y="410">Cage im Band-</text>
+    <text x="560" y="434">scheibenfach</text>
+    <line x1="556" y1="418" x2="442" y2="417" stroke="#334155" stroke-width="2"/>
+    <text x="560" y="510">Rückenmark</text>
+    <line x1="556" y1="505" x2="434" y2="495" stroke="#334155" stroke-width="2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">
+    <text x="20" y="612">Das Blut sammelt sich vor der Wirbelsäule und drückt von hinten</text>
+    <text x="20" y="638">auf Speise- und Luftröhre. Zusätzlich schwellen Rachen und Kehlkopf,</text>
+    <text x="20" y="664">weil das Venenblut schlechter abfließt.</text>
+  </g>
+</svg>

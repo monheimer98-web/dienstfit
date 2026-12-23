@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>Glasgow Coma Scale: Augenöffnen, verbale und motorische Antwort mit Punktwerten</title>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">Glasgow Coma Scale (GCS)</text>
+<text x="400" y="66" font-size="18" fill="#334155" text-anchor="middle">Jeweils die beste Antwort werten. Summe 3 bis 15.</text>
+
+<!-- Augen -->
+<rect x="20" y="88" width="370" height="186" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="38" y="118" font-size="20" font-weight="700" fill="#0f766e">E: Augen öffnen</text>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="152"><tspan font-weight="700">4</tspan>  spontan</text>
+  <text x="38" y="182"><tspan font-weight="700">3</tspan>  auf Ansprache</text>
+  <text x="38" y="212"><tspan font-weight="700">2</tspan>  auf Druck</text>
+  <text x="38" y="242"><tspan font-weight="700">1</tspan>  nicht vorhanden</text>
+</g>
+
+<!-- Verbal -->
+<rect x="20" y="290" width="370" height="216" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="38" y="320" font-size="20" font-weight="700" fill="#0f766e">V: beste Sprachantwort</text>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="354"><tspan font-weight="700">5</tspan>  orientiert (Name, Ort, Datum)</text>
+  <text x="38" y="384"><tspan font-weight="700">4</tspan>  verwirrt</text>
+  <text x="38" y="414"><tspan font-weight="700">3</tspan>  einzelne Wörter</text>
+  <text x="38" y="444"><tspan font-weight="700">2</tspan>  nur Laute, Stöhnen</text>
+  <text x="38" y="474"><tspan font-weight="700">1</tspan>  keine</text>
+</g>
+
+<!-- Motorik -->
+<rect x="410" y="88" width="370" height="246" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="428" y="118" font-size="20" font-weight="700" fill="#0f766e">M: beste motorische Antwort</text>
+<g font-size="18" fill="#1f2937">
+  <text x="428" y="152"><tspan font-weight="700">6</tspan>  befolgt Aufforderungen</text>
+  <text x="428" y="182"><tspan font-weight="700">5</tspan>  lokalisiert den Reiz</text>
+  <text x="428" y="212"><tspan font-weight="700">4</tspan>  beugt normal</text>
+  <text x="428" y="242"><tspan font-weight="700">3</tspan>  beugt abnormal</text>
+  <text x="428" y="272"><tspan font-weight="700">2</tspan>  streckt</text>
+  <text x="428" y="302"><tspan font-weight="700">1</tspan>  keine</text>
+</g>
+
+<!-- Hinweise -->
+<rect x="410" y="350" width="370" height="156" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="428" y="380" font-size="20" font-weight="700" fill="#0f766e">Reiz, wenn nichts spontan</text>
+<g font-size="18" fill="#1f2937">
+  <text x="428" y="412">Druck auf Fingerspitze,</text>
+  <text x="428" y="438">Trapezius oder</text>
+  <text x="428" y="464">Foramen supraorbitale</text>
+  <text x="428" y="490">Motorik rechts und links</text>
+</g>
+
+<!-- Fußzeile -->
+<rect x="20" y="524" width="760" height="116" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="556">Einzeln übergeben: zum Beispiel <tspan font-weight="700">E3 V4 M6 = 13</tspan>.</text>
+  <text x="38" y="586">NT = nicht testbar (Tubus, Schwellung, Lähmung): nicht als 1 werten.</text>
+  <text x="38" y="616">Immer dazu: Pupillen (Weite, Lichtreaktion) und Seitenzeichen.</text>
+</g>
+</svg>

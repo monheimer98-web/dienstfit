@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" font-family="system-ui, sans-serif">
+  <title>ICRS-Einteilung von Knorpelschäden Grad 0 bis 4, Querschnitt, Schema</title>
+  <rect x="0" y="0" width="800" height="1040" fill="#ffffff"/>
+  <text x="40.0" y="44.0" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Knorpelschaden einteilen: ICRS-Grade (Schema)</text>
+  <text x="40.0" y="76.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Querschnitt durch Gelenkknorpel und Knochen, Grad nach Tiefe</text>
+  <rect x="40" y="180" width="260" height="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="52.0" cy="220" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="99.2" cy="220" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="146.4" cy="220" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="193.6" cy="220" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="240.8" cy="220" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="288.0" cy="220" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <rect x="40" y="170" width="260" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+  <rect x="40" y="110" width="260" height="60" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <text x="330.0" y="150.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">Grad 0: normal</text>
+  <text x="330.0" y="178.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Knorpel glatt und intakt</text>
+  <rect x="40" y="360" width="260" height="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="52.0" cy="400" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="99.2" cy="400" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="146.4" cy="400" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="193.6" cy="400" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="240.8" cy="400" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="288.0" cy="400" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <rect x="40" y="350" width="260" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+  <rect x="40" y="290" width="260" height="60" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <path d="M130.0 291 Q170.0 314 210.0 291" fill="#eff6ff" stroke="#c2410c" stroke-width="3"/>
+  <line x1="230.0" y1="291.0" x2="226.0" y2="304.0" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="246.0" y1="291.0" x2="244.0" y2="301.0" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="330.0" y="330.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">Grad 1: fast normal</text>
+  <text x="330.0" y="358.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">oberflächlich: Delle, feine Risse</text>
+  <rect x="40" y="540" width="260" height="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="52.0" cy="580" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="99.2" cy="580" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="146.4" cy="580" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="193.6" cy="580" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="240.8" cy="580" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="288.0" cy="580" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <rect x="40" y="530" width="260" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+  <rect x="40" y="470" width="260" height="60" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <path d="M140.0 470 L148.0 494 L192.0 494 L200.0 470 Z" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+  <text x="330.0" y="510.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">Grad 2: abnormal</text>
+  <text x="330.0" y="538.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">weniger als halbe Knorpeldicke</text>
+  <rect x="40" y="720" width="260" height="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="52.0" cy="760" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="99.2" cy="760" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="146.4" cy="760" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="193.6" cy="760" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="240.8" cy="760" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="288.0" cy="760" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <rect x="40" y="710" width="260" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+  <rect x="40" y="650" width="260" height="60" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <path d="M136.0 650 L142.0 720 L198.0 720 L204.0 650 Z" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+  <text x="330.0" y="690.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">Grad 3: schwer abnormal</text>
+  <text x="330.0" y="718.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">mehr als halbe Knorpeldicke</text>
+  <rect x="40" y="900" width="260" height="70" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <circle cx="52.0" cy="940" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="99.2" cy="940" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="146.4" cy="940" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="193.6" cy="940" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="240.8" cy="940" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <circle cx="288.0" cy="940" r="6" fill="none" stroke="#b79f6e" stroke-width="1.5"/>
+  <rect x="40" y="890" width="260" height="10" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+  <rect x="40" y="830" width="260" height="60" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <path d="M136.0 830 L142.0 900 L148.0 938 L192.0 938 L198.0 900 L204.0 830 Z" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+  <text x="330.0" y="870.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">Grad 4: schwer abnormal</text>
+  <text x="330.0" y="898.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">durch den subchondralen Knochen hindurch</text>
+  <text x="330.0" y="744.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">bis an den Knochen, nicht hindurch;</text>
+  <text x="330.0" y="768.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">auch Blasen zählen zu Grad 3</text>
+  <rect x="40" y="1004" width="22" height="18" fill="#dbeafe" stroke="#334155"/>
+  <text x="70.0" y="1020.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Knorpel</text>
+  <rect x="170" y="1004" width="22" height="18" fill="#cbd5e1" stroke="#334155"/>
+  <text x="200.0" y="1020.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">kalkhaltige Schicht</text>
+  <rect x="400" y="1004" width="22" height="18" fill="#f3e9d2" stroke="#b79f6e"/>
+  <text x="430.0" y="1020.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Knochen; nach ICRS 2000</text>
+</svg>

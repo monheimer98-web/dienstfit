@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 595" font-family="system-ui, sans-serif">
+<title>Nadelkrümmungen und Nadelquerschnitte (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="595" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Nadeln: Krümmung und Querschnitt</text>
+<text x="20" y="74" font-size="21" fill="#0f766e" font-weight="700">Krümmung: Anteil am Vollkreis</text>
+<circle cx="110" cy="170" r="52" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M146.8 206.8 A52 52 0 0 1 73.2 206.8" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="177" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">1/4</text>
+<text x="110" y="250" font-size="18" fill="#1f2937" text-anchor="middle">flach, viel Platz</text>
+<circle cx="303" cy="170" r="52" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M351.0 189.9 A52 52 0 0 1 255.0 189.9" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="303" y="177" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">3/8</text>
+<text x="303" y="250" font-size="18" fill="#1f2937" text-anchor="middle">häufig für Haut</text>
+<circle cx="496" cy="170" r="52" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M548.0 170.0 A52 52 0 0 1 444.0 170.0" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="496" y="177" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">1/2</text>
+<text x="496" y="250" font-size="18" fill="#1f2937" text-anchor="middle">auch in der Tiefe</text>
+<circle cx="689" cy="170" r="52" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M737.0 150.1 A52 52 0 1 1 641.0 150.1" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="689" y="177" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">5/8</text>
+<text x="689" y="250" font-size="18" fill="#1f2937" text-anchor="middle">sehr enges Feld</text>
+<text x="20" y="300" font-size="21" fill="#0f766e" font-weight="700">Körper und Spitze</text>
+<text x="110" y="336" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">Rundkörper</text>
+<path d="M40 366 H140 L182 380 L140 394 H40 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="440" r="20" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="110" y="494" font-size="18" fill="#1f2937" text-anchor="middle">spitz, Körper rund:</text>
+<text x="110" y="518" font-size="18" fill="#1f2937" text-anchor="middle">verdrängt Gewebe</text>
+<text x="303" y="336" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">Rund mit Trokar</text>
+<path d="M233 366 H333 L375 380 L333 394 H233 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M333 366 V394 M333 380 H375" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M271 422 l18 18 l-18 18 l-18 -18 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="333" cy="440" r="20" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="303" y="494" font-size="18" fill="#1f2937" text-anchor="middle">Spitze schneidet,</text>
+<text x="303" y="518" font-size="18" fill="#1f2937" text-anchor="middle">Körper rund</text>
+<text x="496" y="336" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">Schneidend</text>
+<path d="M426 366 H526 L568 380 L526 394 H426 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426 384 H526 L568 380" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M474 424 H518 L496 462 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="496" y="494" font-size="18" fill="#1f2937" text-anchor="middle">dreikantig, Kante</text>
+<text x="496" y="518" font-size="18" fill="#1f2937" text-anchor="middle">nach außen: Haut</text>
+<text x="689" y="336" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">Stumpf</text>
+<path d="M619 366 H733 A14 14 0 0 1 733 394 H619 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="689" cy="440" r="20" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="689" y="494" font-size="18" fill="#1f2937" text-anchor="middle">stumpfe Spitze:</text>
+<text x="689" y="518" font-size="18" fill="#1f2937" text-anchor="middle">weniger Stiche</text>
+<text x="400" y="550" font-size="18" fill="#1f2937" text-anchor="middle">Oben: Spitze von der Seite. Unten: Querschnitt, beim Trokar erst Spitze, dann Körper.</text>
+<text x="400" y="574" font-size="18" fill="#1f2937" text-anchor="middle">Schneidend: Die untere Kante liegt an der Außenseite des Bogens.</text>
+</svg>

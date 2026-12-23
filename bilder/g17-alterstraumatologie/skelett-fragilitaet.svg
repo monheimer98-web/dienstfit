@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+<title>Schematisches Skelett von vorn ohne Beschriftung, für das Bildquiz zu typischen Fragilitätsfrakturen</title>
+<rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+<ellipse cx="400" cy="92" rx="54" ry="64" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M362,130 Q400,182 438,130" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="160" width="24" height="10" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="172" width="24" height="10" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="184" width="24" height="10" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="196" width="24" height="10" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M400,214 C330,214 312,260 318,320 C322,360 340,388 372,396 L428,396 C460,388 478,360 482,320 C488,260 470,214 400,214 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M392,250 C360,242 336,252 326,268" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M408,250 C440,242 464,252 474,268" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M392,280 C360,272 336,282 326,298" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M408,280 C440,272 464,282 474,298" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M392,310 C360,302 336,312 326,328" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M408,310 C440,302 464,312 474,328" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M392,340 C360,332 336,342 326,358" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M408,340 C440,332 464,342 474,358" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M392,368 C360,360 336,370 326,386" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M408,368 C440,360 464,370 474,386" fill="none" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="214" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="232" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="250" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="268" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="286" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="304" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="322" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="340" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="358" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="388" y="376" width="24" height="15" rx="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="382" y="398" width="36" height="17" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="382" y="418" width="36" height="17" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="382" y="438" width="36" height="17" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="382" y="458" width="36" height="17" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="382" y="478" width="36" height="17" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M392,214 C360,204 330,210 304,206" fill="none" stroke="#b79f6e" stroke-width="7" stroke-linecap="round"/>
+<path d="M408,214 C440,204 470,210 496,206" fill="none" stroke="#b79f6e" stroke-width="7" stroke-linecap="round"/>
+<path d="M386,502 C372,474 334,470 318,492 C310,512 322,548 344,566 C356,556 372,548 388,548 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M414,502 C428,474 466,470 482,492 C490,512 478,548 456,566 C444,556 428,548 412,548 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M386,496 L414,496 L412,550 L400,574 L388,550 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M344,566 L360,562 C372,572 386,582 397,586 L397,612 C380,614 362,614 352,606 C340,596 338,580 344,566 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M456,566 L440,562 C428,572 414,582 403,586 L403,612 C420,614 438,614 448,606 C460,596 462,580 456,566 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="370" cy="594" rx="10" ry="7" fill="#ffffff" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="430" cy="594" rx="10" ry="7" fill="#ffffff" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="350,566 338,574 326,572 320,584 332,598 340,640 352,780 372,780 360,640 352,596 358,580" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="450,566 462,574 474,572 480,584 468,598 460,640 448,780 428,780 440,640 448,596 442,580" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<circle cx="352" cy="568" r="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<circle cx="448" cy="568" r="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="362" cy="792" rx="11" ry="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="350,808 376,808 370,950 356,950" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="336,814 344,814 342,946 335,946" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M334,952 L372,952 L366,972 L318,976 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="438" cy="792" rx="11" ry="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="450,808 424,808 430,950 444,950" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="464,814 456,814 458,946 465,946" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M466,952 L428,952 L434,972 L482,976 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="296,222 284,236 266,396 280,400 300,250 310,232" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="504,222 516,236 534,396 520,400 500,250 490,232" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<circle cx="300" cy="226" r="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<circle cx="500" cy="226" r="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="262,404 270,404 250,560 238,560" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="538,404 530,404 550,560 562,560" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="276,402 284,402 272,560 262,560" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="524,402 516,402 528,560 538,560" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="236,564 274,564 276,610 244,616" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="564,564 526,564 524,610 556,616" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="238,568 226,586 222,604 230,606 240,588" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<polygon points="562,568 574,586 578,604 570,606 560,588" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="40" y="60" font-size="22" font-weight="700" fill="#334155">R</text>
+<text x="400" y="994" font-size="18" fill="#1f2937" text-anchor="middle">Ansicht von vorn: rechte Körperseite links im Bild, Daumen außen</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="system-ui, sans-serif">
+<title>Schema: drei typische Ultraschallartefakte in drei Bildfeldern, ohne Beschriftung der Strukturen</title>
+<rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Drei Bilder, drei Artefakte (Schema)</text>
+
+<!-- Feld 1 -->
+<rect x="20" y="60" width="240" height="320" fill="#4b5563"/>
+<rect x="20" y="60" width="240" height="18" fill="#6b7280"/>
+<path d="M90 170 Q140 140 190 170" fill="none" stroke="#f9fafb" stroke-width="12" stroke-linecap="round"/>
+<path d="M90 176 Q140 148 190 176 L190 380 L90 380 Z" fill="#0b0f14"/>
+
+<!-- Feld 2 -->
+<rect x="280" y="60" width="240" height="320" fill="#4b5563"/>
+<rect x="280" y="60" width="240" height="18" fill="#6b7280"/>
+<ellipse cx="400" cy="170" rx="70" ry="50" fill="#0b0f14" stroke="#9ca3af" stroke-width="3"/>
+<path d="M332 182 L468 182 L468 380 L332 380 Z" fill="#9ca3af" opacity="0.55"/>
+<ellipse cx="400" cy="170" rx="70" ry="50" fill="#0b0f14" stroke="#9ca3af" stroke-width="3"/>
+
+<!-- Feld 3 -->
+<rect x="540" y="60" width="240" height="320" fill="#4b5563"/>
+<rect x="540" y="60" width="240" height="18" fill="#6b7280"/>
+<rect x="540" y="120" width="240" height="260" fill="#1f2937"/>
+<line x1="540" y1="120" x2="780" y2="120" stroke="#f9fafb" stroke-width="8"/>
+<line x1="540" y1="180" x2="780" y2="180" stroke="#d1d5db" stroke-width="6"/>
+<line x1="540" y1="240" x2="780" y2="240" stroke="#9ca3af" stroke-width="5"/>
+<line x1="540" y1="300" x2="780" y2="300" stroke="#6b7280" stroke-width="4"/>
+<line x1="540" y1="360" x2="780" y2="360" stroke="#4b5563" stroke-width="3"/>
+
+<text x="140" y="414" font-size="20" fill="#1f2937" text-anchor="middle">Bild 1</text>
+<text x="400" y="414" font-size="20" fill="#1f2937" text-anchor="middle">Bild 2</text>
+<text x="660" y="414" font-size="20" fill="#1f2937" text-anchor="middle">Bild 3</text>
+</svg>

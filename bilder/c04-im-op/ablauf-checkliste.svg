@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1120" font-family="system-ui, sans-serif">
+  <title>Ablauf einer TEP-Operation mit den drei Prüfpunkten der WHO-Sicherheits-Checkliste (Schema)</title>
+  <rect x="0" y="0" width="800" height="1120" fill="#ffffff"/>
+  <text x="40" y="46" font-size="27" font-weight="700" fill="#1f2937">Vom Einschleusen bis zum OP-Bericht</text>
+  <text x="40" y="80" font-size="19" fill="#1f2937">Die drei Prüfpunkte der WHO-Checkliste (Schema)</text>
+
+  <!-- Zeitachse -->
+  <line x1="120" y1="120" x2="120" y2="1080" stroke="#334155" stroke-width="4"/>
+  <polygon points="108,1070 132,1070 120,1096" fill="#334155"/>
+
+  <!-- Stationen links -->
+  <g font-size="19" fill="#1f2937">
+    <circle cx="120" cy="140" r="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+    <text x="146" y="147">Einschleusen, Patient identifizieren</text>
+
+    <circle cx="120" cy="210" r="16" fill="#0f766e"/>
+    <text x="146" y="217" font-weight="700" fill="#0f766e">1  Sign-in: vor der Narkose</text>
+
+    <circle cx="120" cy="470" r="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+    <text x="146" y="477">Lagerung, Blutsperre, Hautantiseptik, Abdecken</text>
+
+    <circle cx="120" cy="530" r="16" fill="#0f766e"/>
+    <text x="146" y="537" font-weight="700" fill="#0f766e">2  Team-Time-out: vor dem Schnitt</text>
+
+    <circle cx="120" cy="830" r="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+    <text x="146" y="837">Operation, Zählkontrollen, Wundverschluss</text>
+
+    <circle cx="120" cy="890" r="16" fill="#0f766e"/>
+    <text x="146" y="897" font-weight="700" fill="#0f766e">3  Sign-out: bevor der Patient den Saal verlässt</text>
+
+    <circle cx="120" cy="1060" r="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+    <text x="146" y="1067">OP-Bericht, Anordnungen, Übergabe</text>
+  </g>
+
+  <!-- Kästen -->
+  <g font-size="19" fill="#1f2937">
+    <rect x="160" y="232" width="610" height="214" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="180" y="262" font-style="italic">mindestens Pflege und Anästhesie</text>
+    <text x="180" y="292">• Patient bestätigt Name, Eingriff, Seite</text>
+    <text x="180" y="320">• Einwilligung liegt vor, Eingriffsort markiert</text>
+    <text x="180" y="348">• Narkosegerät und Medikamente geprüft</text>
+    <text x="180" y="376">• Pulsoxymeter angelegt und funktioniert</text>
+    <text x="180" y="404">• Allergie? Schwieriger Atemweg?</text>
+    <text x="180" y="432">• Blutverlust über 500 ml zu erwarten?</text>
+
+    <rect x="160" y="552" width="610" height="242" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="180" y="582" font-style="italic">ganzes Team, alle halten kurz inne</text>
+    <text x="180" y="612">• Alle mit Name und Rolle vorgestellt</text>
+    <text x="180" y="640">• Patient, Eingriff, Schnittort laut bestätigt</text>
+    <text x="180" y="668">• Antibiotikum in den letzten 60 Minuten?</text>
+    <text x="180" y="696">• Operateur: kritische Schritte, Dauer, Blutverlust</text>
+    <text x="180" y="724">• Anästhesie: Besonderheiten des Patienten</text>
+    <text x="180" y="752">• Pflege: Sterilität bestätigt, Geräte, Sorgen</text>
+    <text x="180" y="780">• Nötige Bilder im Saal sichtbar</text>
+
+    <rect x="160" y="912" width="610" height="130" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="180" y="942">• Name des durchgeführten Eingriffs</text>
+    <text x="180" y="970">• Zählung Instrumente, Tupfer, Nadeln vollständig</text>
+    <text x="180" y="998">• Präparate beschriftet und laut vorgelesen</text>
+    <text x="180" y="1026">• Geräteprobleme, Wichtiges für die Nachsorge</text>
+  </g>
+</svg>

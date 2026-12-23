@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg Kopplungsgrad der Knieprothese: von kreuzbanderhaltend über posterior stabilisiert und teilgekoppelt bis zum Rotationsscharnier (Schema)</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <linearGradient id="verlauf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#fed7aa"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="20" y="36" font-size="24" font-weight="bold" fill="#1f2937">Wie viel Kopplung braucht das Knie? (Schema)</text>
+
+  <!-- Start -->
+  <rect x="150" y="60" width="500" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+  <text x="400" y="95" font-size="20" fill="#1f2937" text-anchor="middle">Bänder und Spalte prüfen</text>
+
+  <!-- Frage 1 -->
+  <path d="M 400 116 L 400 150" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <rect x="180" y="152" width="440" height="60" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <text x="400" y="190" font-size="20" font-weight="bold" fill="#0f766e" text-anchor="middle">Seitenbänder ausgleichbar?</text>
+
+  <path d="M 300 212 L 210 290" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <path d="M 500 212 L 590 290" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="222" y="250" font-size="20" font-weight="bold" fill="#334155">ja</text>
+  <text x="556" y="250" font-size="20" font-weight="bold" fill="#334155">nein</text>
+
+  <!-- Frage 2 links -->
+  <rect x="40" y="292" width="340" height="80" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <text x="210" y="326" font-size="20" font-weight="bold" fill="#0f766e" text-anchor="middle">Hinteres Kreuzband</text>
+  <text x="210" y="354" font-size="20" font-weight="bold" fill="#0f766e" text-anchor="middle">brauchbar?</text>
+
+  <!-- Frage 3 rechts -->
+  <rect x="420" y="292" width="340" height="80" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <text x="590" y="326" font-size="20" font-weight="bold" fill="#0f766e" text-anchor="middle">Seitenband da, Spalte</text>
+  <text x="590" y="354" font-size="20" font-weight="bold" fill="#0f766e" text-anchor="middle">nur nicht ausgleichbar?</text>
+
+  <path d="M 150 372 L 120 440" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <path d="M 270 372 L 300 440" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="96" y="412" font-size="18" fill="#334155">ja</text>
+  <text x="296" y="412" font-size="18" fill="#334155">nein</text>
+  <path d="M 530 372 L 500 440" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <path d="M 650 372 L 680 440" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="476" y="412" font-size="18" fill="#334155">ja</text>
+  <text x="676" y="412" font-size="18" fill="#334155">nein</text>
+
+  <!-- Ergebnisse -->
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <rect x="40" y="442" width="160" height="128" rx="10" fill="#ccfbf1" stroke="#334155" stroke-width="2.5"/>
+    <text x="120" y="474" font-size="22" font-weight="bold">CR</text>
+    <text x="120" y="502">kreuzband-</text>
+    <text x="120" y="526">erhaltend</text>
+    <text x="120" y="554">ungekoppelt</text>
+
+    <rect x="220" y="442" width="160" height="128" rx="10" fill="#d9f99d" stroke="#334155" stroke-width="2.5"/>
+    <text x="300" y="474" font-size="22" font-weight="bold">PS</text>
+    <text x="300" y="502">Zapfen und</text>
+    <text x="300" y="526">Nocken statt</text>
+    <text x="300" y="554">Kreuzband</text>
+
+    <rect x="420" y="442" width="160" height="128" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2.5"/>
+    <text x="500" y="474" font-size="22" font-weight="bold">VVC</text>
+    <text x="500" y="502">teilgekoppelt,</text>
+    <text x="500" y="526">hoher Zapfen,</text>
+    <text x="500" y="554">oft mit Schaft</text>
+
+    <rect x="600" y="442" width="160" height="128" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2.5"/>
+    <text x="680" y="474" font-size="22" font-weight="bold">Scharnier</text>
+    <text x="680" y="502">gekoppelt,</text>
+    <text x="680" y="526">Achse,</text>
+    <text x="680" y="554">lange Schäfte</text>
+  </g>
+
+  <!-- Wann Scharnier -->
+  <rect x="420" y="596" width="340" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="436" y="624" font-weight="bold" fill="#c2410c">Scharnier vor allem bei</text>
+    <text x="436" y="650">Seitenband fehlt, großer</text>
+    <text x="436" y="674">Knochenverlust, schwere</text>
+    <text x="436" y="698">Fehlstellung, oft Wechsel</text>
+  </g>
+  <rect x="40" y="596" width="340" height="112" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="56" y="624" font-weight="bold" fill="#0f766e">Standard in der Primär-OP</text>
+    <text x="56" y="650">Seitenbänder intakt,</text>
+    <text x="56" y="674">Spalte nach Release</text>
+    <text x="56" y="698">gleich weit</text>
+  </g>
+
+  <!-- Verlauf Kopplung -->
+  <rect x="40" y="744" width="720" height="40" rx="8" fill="url(#verlauf)" stroke="#334155" stroke-width="2"/>
+  <path d="M 60 764 L 740 764" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+  <text x="400" y="818" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Mehr Kopplung: mehr Kraft auf die Verankerung</text>
+  <text x="400" y="848" font-size="20" fill="#1f2937" text-anchor="middle">So wenig Kopplung wie möglich, so viel wie nötig.</text>
+  <text x="20" y="886" font-size="18" fill="#1f2937">Schema nach Übersichtsarbeiten. Entscheidung: Operateur.</text>
+</svg>

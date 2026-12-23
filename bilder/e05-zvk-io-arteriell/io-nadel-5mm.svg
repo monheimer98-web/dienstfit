@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Intraossäre Nadel beim ersten Knochenkontakt: links ist die Markierung 5 mm über der Haut sichtbar und die Nadel lang genug, rechts verschwindet die Markierung bei dicker Unterhaut in der Haut, eine längere Nadel ist nötig (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+<marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Nadel auf dem Knochen: ist sie lang genug? (Schema)</text>
+<text x="200" y="66" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Lang genug</text>
+<text x="600" y="66" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Zu kurz</text>
+<line x1="400" y1="50" x2="400" y2="540" stroke="#cbd5e1" stroke-width="2"/>
+<!-- links -->
+<rect x="20" y="220" width="360" height="14" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<rect x="20" y="234" width="360" height="66" fill="#fdf3d8"/>
+<rect x="20" y="300" width="360" height="34" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="20" y="334" width="360" height="150" fill="#fbeee6"/>
+<g font-size="18" fill="#334155">
+<text x="30" y="214">Haut</text>
+<text x="30" y="276">Unterhaut</text>
+<text x="30" y="324">Kortikalis</text>
+<text x="30" y="420">Markraum</text>
+</g>
+<rect x="186" y="112" width="48" height="44" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="206" y="156" width="8" height="144" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+<rect x="203" y="196" width="14" height="6" fill="#1f2937"/>
+<line x1="320" y1="150" x2="224" y2="196" stroke="#0f766e" stroke-width="3" marker-end="url(#pf)"/>
+<text x="250" y="132" font-size="18" fill="#0f766e">Marke sichtbar</text>
+<text x="200" y="520" font-size="18" fill="#1f2937" text-anchor="middle">5-mm-Marke über der Haut: bohren</text>
+<!-- rechts -->
+<rect x="420" y="220" width="360" height="14" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<rect x="420" y="234" width="360" height="130" fill="#fdf3d8"/>
+<rect x="420" y="364" width="360" height="34" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="420" y="398" width="360" height="86" fill="#fbeee6"/>
+<rect x="586" y="176" width="48" height="44" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="606" y="220" width="8" height="144" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+<rect x="603" y="260" width="14" height="6" fill="#1f2937"/>
+<line x1="720" y1="310" x2="624" y2="266" stroke="#c2410c" stroke-width="3" marker-end="url(#pw)"/>
+<text x="650" y="336" font-size="18" fill="#c2410c">Marke unter</text>
+<text x="650" y="358" font-size="18" fill="#c2410c">der Haut</text>
+<text x="600" y="520" font-size="18" fill="#1f2937" text-anchor="middle">Längere Nadel nehmen</text>
+</svg>

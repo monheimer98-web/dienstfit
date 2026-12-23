@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Stuhlgang nach der OP: Stufen der Behandlung und Stoppschild Ileusverdacht</title>
+<desc>Treppe mit drei Stufen: Basismaßnahmen, klassische Laxanzien, bei Opioid-Obstipation periphere Opioidantagonisten. Davor ein Stoppschild: bei Ileusverdacht keine Laxanzien und kein Metoclopramid.</desc>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2937">Stuhlgang nach der OP: Schritt für Schritt</text>
+<rect x="40" y="62" width="720" height="128" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="96" font-size="21" font-weight="bold" text-anchor="middle" fill="#c2410c">Zuerst: Bauch ansehen, abhören, tasten</text>
+<text x="400" y="126" font-size="18" text-anchor="middle" fill="#1f2937">Verdacht auf Ileus oder mechanische Obstruktion?</text>
+<text x="400" y="154" font-size="18" font-weight="bold" text-anchor="middle" fill="#c2410c">Dann keine Laxanzien, kein Metoclopramid: Hintergrund rufen</text>
+<text x="400" y="178" font-size="18" text-anchor="middle" fill="#1f2937">Macrogol, Picosulfat, Bisacodyl: Ileus ist Gegenanzeige</text>
+<rect x="40" y="560" width="240" height="160" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="160" y="596" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Basis</text>
+<text x="160" y="626" font-size="18" text-anchor="middle" fill="#1f2937">mobilisieren</text>
+<text x="160" y="652" font-size="18" text-anchor="middle" fill="#1f2937">genug trinken</text>
+<text x="160" y="678" font-size="18" text-anchor="middle" fill="#1f2937">Ballaststoffe</text>
+<text x="160" y="704" font-size="18" text-anchor="middle" fill="#1f2937">Drang nachgeben</text>
+<rect x="290" y="420" width="230" height="300" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="405" y="456" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Stufe 1</text>
+<text x="405" y="484" font-size="18" text-anchor="middle" fill="#1f2937">Laxanzien</text>
+<text x="405" y="520" font-size="18" text-anchor="middle" fill="#1f2937">Macrogol</text>
+<text x="405" y="546" font-size="18" text-anchor="middle" fill="#1f2937">Natriumpicosulfat</text>
+<text x="405" y="572" font-size="18" text-anchor="middle" fill="#1f2937">Bisacodyl</text>
+<text x="405" y="612" font-size="18" text-anchor="middle" fill="#1f2937">wirkt nicht:</text>
+<text x="405" y="638" font-size="18" text-anchor="middle" fill="#1f2937">Klasse wechseln</text>
+<text x="405" y="664" font-size="18" text-anchor="middle" fill="#1f2937">oder kombinieren</text>
+<rect x="530" y="250" width="230" height="470" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="645" y="286" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Stufe 2</text>
+<text x="645" y="314" font-size="18" text-anchor="middle" fill="#1f2937">nur bei Opioid-</text>
+<text x="645" y="340" font-size="18" text-anchor="middle" fill="#1f2937">Obstipation, wenn</text>
+<text x="645" y="366" font-size="18" text-anchor="middle" fill="#1f2937">Stufe 1 reicht nicht:</text>
+<text x="645" y="402" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">peripherer</text>
+<text x="645" y="428" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">Opioidantagonist</text>
+<text x="645" y="454" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">(PAMORA)</text>
+<text x="645" y="490" font-size="18" text-anchor="middle" fill="#1f2937">mit Oberarzt</text>
+<text x="645" y="516" font-size="18" text-anchor="middle" fill="#1f2937">besprechen</text>
+<text x="400" y="750" font-size="18" text-anchor="middle" fill="#334155">Opioid angesetzt: Abführprophylaxe gleich mit anordnen</text>
+</svg>

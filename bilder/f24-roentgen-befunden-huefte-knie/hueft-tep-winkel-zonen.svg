@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" font-family="system-ui, sans-serif">
+<title>Schema Hüft-TEP rechts von vorn mit Inklinationswinkel, Pfannenzonen I bis III und Schaftzonen 1 bis 7</title>
+<rect x="0" y="0" width="800" height="940" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c2410c"/></marker></defs>
+<g transform="translate(110 -20) scale(1.18)"><path d="M352 96 C300 58 185 46 112 76 C92 140 120 214 150 246 C160 258 166 268 170 282 C200 330 220 340 238 340 C236 380 240 430 258 472 L336 476 C370 470 396 452 396 440 L396 388 C364 360 330 340 312 300 C300 260 316 180 352 96 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/><ellipse cx="318" cy="408" rx="36" ry="30" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/><path d="M288 306 C286 334 292 352 299 352 C306 352 311 334 308 310" fill="none" stroke="#8a6d3b" stroke-width="4"/>
+<path d="M122 312 C126 298 150 284 182 272 L232 334 C222 356 214 384 206 408 L214 420 L198 434 C192 480 190 560 192 660 L130 660 C130 560 128 470 118 400 C112 360 114 330 122 312 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M180.8 269.2 A46 46 0 0 1 249.2 330.8 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/><path d="M186.8 274.6 A38 38 0 0 1 243.2 325.4 Z" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<path d="M146 332 L200 312 L216 332 C204 362 193 420 189 470 L184 628 L150 630 C148 560 146 470 146 420 Z" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/><path d="M160 336 L198 320 C192 360 182 420 178 470 L174 600 L162 602 C160 540 158 470 160 420 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/><path d="M190 326 L206 304 L218 312 L202 334 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/><circle cx="215.0" cy="300.0" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<line x1="96.0" y1="425.0" x2="232.0" y2="425.0" stroke="#334155" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="96.0" y1="515.0" x2="232.0" y2="515.0" stroke="#334155" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="120.0" y1="612.0" x2="202.0" y2="612.0" stroke="#334155" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="215.0" y1="300.0" x2="215.0" y2="232.0" stroke="#334155" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="215.0" y1="300.0" x2="283.0" y2="300.0" stroke="#334155" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="40.0" y1="352.0" x2="500.0" y2="352.0" stroke="#0f766e" stroke-width="3" stroke-dasharray="3 7"/>
+<line x1="158.5" y1="249.1" x2="272.8" y2="352.0" stroke="#0f766e" stroke-width="4"/>
+<line x1="272.8" y1="352.0" x2="350.0" y2="421.5" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M356.8 352.0 A84 84 0 0 1 335.2 408.2" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="362" y="392" font-size="26" text-anchor="start" fill="#0f766e" font-weight="700">α</text>
+<text x="84" y="395" font-size="24" text-anchor="middle" fill="#c2410c" font-weight="700">1</text>
+<text x="84" y="478" font-size="24" text-anchor="middle" fill="#c2410c" font-weight="700">2</text>
+<text x="84" y="575" font-size="24" text-anchor="middle" fill="#c2410c" font-weight="700">3</text>
+<text x="214" y="575" font-size="24" text-anchor="middle" fill="#c2410c" font-weight="700">5</text>
+<text x="218" y="478" font-size="24" text-anchor="middle" fill="#c2410c" font-weight="700">6</text>
+<text x="240" y="402" font-size="24" text-anchor="middle" fill="#c2410c" font-weight="700">7</text>
+<text x="167" y="652" font-size="22" text-anchor="middle" fill="#c2410c" font-weight="700">4</text>
+<text x="190" y="240" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="700">I</text>
+<text x="262" y="254" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="700">II</text>
+<text x="270" y="326" font-size="20" text-anchor="middle" fill="#1d4ed8" font-weight="700">III</text></g>
+<text x="400" y="36" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Hüft-TEP rechts, a.p.: Winkel und Zonen</text>
+<text x="70" y="120" font-size="18" text-anchor="start" fill="#334155">außen</text>
+<text x="610" y="120" font-size="18" text-anchor="start" fill="#334155">innen</text>
+<text x="30" y="802" font-size="19" text-anchor="start" fill="#0f766e" font-weight="700">α = Inklination: Winkel zwischen Pfannenöffnung und Tränenfigurlinie</text>
+<text x="30" y="832" font-size="19" text-anchor="start" fill="#1d4ed8" font-weight="700">I bis III = Zonen der Pfanne nach DeLee und Charnley</text>
+<text x="30" y="862" font-size="19" text-anchor="start" fill="#c2410c" font-weight="700">1 bis 7 = Zonen am Schaft nach Gruen: außen 1 bis 3, Spitze 4,</text>
+<text x="30" y="888" font-size="19" text-anchor="start" fill="#c2410c" font-weight="700">innen von unten nach oben 5 bis 7</text>
+<text x="30" y="918" font-size="19" text-anchor="start" fill="#1f2937">Zement hellgrau, gleichmäßig um den Schaft</text>
+</svg>

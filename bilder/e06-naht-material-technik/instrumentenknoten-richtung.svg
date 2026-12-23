@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 745" font-family="system-ui, sans-serif">
+<title>Zugrichtungen beim Instrumentenknoten sowie gegenläufiger und gleichläufiger Knoten (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="745" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Instrumentenknoten: Zugrichtung und Knotenform</text>
+<rect x="20" y="60" width="370" height="170" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M40 152 H370" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="84" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="42" y="90" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">1</text>
+<text x="64" y="90" font-size="18" fill="#1f2937" font-weight="700">Langes Ende zweimal umlegen</text>
+<circle cx="140" cy="120" r="5" fill="#0f766e"/>
+<circle cx="140" cy="184" r="5" fill="#0f766e"/>
+<path d="M140 120 L178 126" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 184 C190 210 226 200 232 160" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 135 L220 140 L196 144 L220 148 L370 153 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="238" cy="144" rx="7" ry="18" fill="none" stroke="#0f766e" stroke-width="4"/><ellipse cx="256" cy="144" rx="7" ry="18" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M262 156 C282 200 320 206 360 206" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="60" width="370" height="170" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M430 152 H760" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="432" cy="84" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="432" y="90" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+<text x="454" y="90" font-size="18" fill="#1f2937" font-weight="700">Kurzes Ende zu dir, langes weg</text>
+<circle cx="595" cy="152" r="9" fill="#0f766e"/>
+<path d="M595 152 V108" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M595 152 V210" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="122" font-size="18" fill="#1f2937">langes Ende</text>
+<text x="610" y="206" font-size="18" fill="#1f2937">kurzes Ende</text>
+<rect x="20" y="250" width="370" height="170" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M40 342 H370" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="274" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="42" y="280" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">3</text>
+<text x="64" y="280" font-size="18" fill="#1f2937" font-weight="700">Jetzt nur einmal umlegen</text>
+<circle cx="140" cy="374" r="5" fill="#0f766e"/>
+<circle cx="140" cy="310" r="5" fill="#0f766e"/>
+<path d="M140 374 L178 356" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 310 C190 294 236 298 240 326" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 337 L220 342 L196 346 L220 350 L370 355 Z" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="246" cy="346" rx="7" ry="18" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M252 334 C270 306 320 304 360 304" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="250" width="370" height="170" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M430 342 H760" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="432" cy="274" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="432" y="280" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">4</text>
+<text x="454" y="280" font-size="18" fill="#1f2937" font-weight="700">Kurzes Ende weg, langes zu dir</text>
+<circle cx="595" cy="342" r="9" fill="#0f766e"/>
+<path d="M595 342 V298" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M595 342 V400" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="312" font-size="18" fill="#1f2937">kurzes Ende</text>
+<text x="610" y="396" font-size="18" fill="#1f2937">langes Ende</text>
+<text x="400" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Du stehst unten am Bildrand. Danach wieder wie 2, dann wieder wie 4.</text>
+<text x="195" y="484" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">Richtig: gegenläufig</text>
+<text x="605" y="484" font-size="18" fill="#c2410c" font-weight="700" text-anchor="middle">Falsch: gleichläufig</text>
+<path d="M40 560 L212.5 560 C257.5 560 257.5 635 212.5 635 L40 635" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M40 560 L212.5 560 C257.5 560 257.5 635 212.5 635 L40 635" fill="none" stroke="#2563eb" stroke-width="9"/>
+<path d="M355 584 L227.5 584 C190 584 190 530 152.5 530 C115 530 115 665 152.5 665 C190 665 190 611 227.5 611 L355 611" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M355 584 L227.5 584 C190 584 190 530 152.5 530 C115 530 115 665 152.5 665 C190 665 190 611 227.5 611 L355 611" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M166 560 L205 560" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M166 560 L205 560" fill="none" stroke="#2563eb" stroke-width="9.4"/>
+<path d="M166 635 L205 635" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M166 635 L205 635" fill="none" stroke="#2563eb" stroke-width="9.4"/>
+<path d="M450 560 L622.5 560 C667.5 560 667.5 635 622.5 635 L450 635" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M450 560 L622.5 560 C667.5 560 667.5 635 622.5 635 L450 635" fill="none" stroke="#2563eb" stroke-width="9"/>
+<path d="M765 584 L637.5 584 C600 584 600 530 562.5 530 C525 530 525 665 562.5 665 C600 665 600 611 637.5 611 L765 611" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M765 584 L637.5 584 C600 584 600 530 562.5 530 C525 530 525 665 562.5 665 C600 665 600 611 637.5 611 L765 611" fill="none" stroke="#0f766e" stroke-width="9"/>
+<path d="M576 560 L615 560" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M576 560 L615 560" fill="none" stroke="#2563eb" stroke-width="9.4"/>
+<path d="M522 635 L558 635" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M522 635 L558 635" fill="none" stroke="#2563eb" stroke-width="9.4"/>
+<path d="M656.034 601.9904 L654.9 608.6 L652.794 614.8856000000001 L649.716 620.6528 L645.6659999999999 625.7072000000001" fill="none" stroke="#ffffff" stroke-width="16"/><path d="M656.034 601.9904 L654.9 608.6 L652.794 614.8856000000001 L649.716 620.6528 L645.6659999999999 625.7072000000001" fill="none" stroke="#2563eb" stroke-width="9.4"/>
+<text x="195" y="702" font-size="18" fill="#1f2937" text-anchor="middle">Beide Enden verlassen die Schlinge</text>
+<text x="195" y="726" font-size="18" fill="#1f2937" text-anchor="middle">auf derselben Seite. Liegt flach.</text>
+<text x="605" y="702" font-size="18" fill="#1f2937" text-anchor="middle">Ein Ende oben, eines unten.</text>
+<text x="605" y="726" font-size="18" fill="#1f2937" text-anchor="middle">Liegt schief und kann rutschen.</text>
+</svg>

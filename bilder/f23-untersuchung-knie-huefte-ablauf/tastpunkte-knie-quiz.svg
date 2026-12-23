@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Rechtes Knie von vorn, Knochen als Schema mit nummerierten Tastpunkten</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400.0" y="34.0" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Rechtes Knie von vorn</text>
+<text x="120.0" y="70.0" font-size="20" text-anchor="middle" fill="#334155" font-weight="700">außen</text>
+<text x="680.0" y="70.0" font-size="20" text-anchor="middle" fill="#334155" font-weight="700">innen</text>
+<path d="M330,60 L330,210 Q250,240 252,305 Q258,350 320,352 Q372,350 388,325 L412,325 Q428,350 480,352 Q542,350 548,305 Q550,240 470,210 L470,60 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250,376 L550,376 Q556,440 478,478 L456,690 L344,690 L322,478 Q244,440 250,376 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,440 Q250,418 276,436 Q286,460 272,480 L268,690 L240,690 L238,480 Q224,462 232,440 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262,358 Q320,372 372,362 L372,372 L262,374 Z" fill="#dbeafe" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M538,358 Q480,372 428,362 L428,372 L538,374 Z" fill="#dbeafe" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380,320 L420,320 L412,500 L388,500 Z" fill="#e7a6a0" stroke="#b45d55" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400,215 Q452,220 454,265 Q446,312 400,330 Q354,312 346,265 Q348,220 400,215 Z" fill="#fbf4e2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400.0" cy="508.0" rx="26" ry="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" transform="rotate(0 400.0 508.0)"/>
+<path d="M245,60 Q236,200 246,290 Q256,350 296,410 L312,404 Q272,340 262,285 Q254,200 263,60 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

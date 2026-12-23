@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Einteilung der Kniegelenkluxation nach Schenck: welche Bänder gerissen sind (Schema)</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Kniegelenkluxation: Einteilung nach Schenck</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">orange mit Kreuz = gerissen, grau = intakt</text>
+<text x="287.5" y="108" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">VKB</text>
+<text x="432.5" y="108" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">HKB</text>
+<text x="577.5" y="108" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Innenband</text>
+<text x="722.5" y="108" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Außenband</text>
+<text x="30" y="162" font-size="22" font-weight="700" fill="#1f2937">KD I</text>
+<rect x="220" y="128" width="280" height="52" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="360" y="162" font-size="20" fill="#1f2937" text-anchor="middle">ein Kreuzband</text>
+<rect x="510" y="128" width="280" height="52" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="650" y="162" font-size="20" fill="#1f2937" text-anchor="middle">ein Seitenband</text>
+<text x="30" y="228" font-size="22" font-weight="700" fill="#1f2937">KD II</text>
+<rect x="220" y="194" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M273.5,206 L301.5,234 M301.5,206 L273.5,234" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="365" y="194" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M418.5,206 L446.5,234 M446.5,206 L418.5,234" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="510" y="194" width="135" height="52" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="655" y="194" width="135" height="52" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="30" y="294" font-size="22" font-weight="700" fill="#1f2937">KD III M</text>
+<rect x="220" y="260" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M273.5,272 L301.5,300 M301.5,272 L273.5,300" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="365" y="260" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M418.5,272 L446.5,300 M446.5,272 L418.5,300" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="510" y="260" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M563.5,272 L591.5,300 M591.5,272 L563.5,300" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="655" y="260" width="135" height="52" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="30" y="360" font-size="22" font-weight="700" fill="#1f2937">KD III L</text>
+<rect x="220" y="326" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M273.5,338 L301.5,366 M301.5,338 L273.5,366" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="365" y="326" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M418.5,338 L446.5,366 M446.5,338 L418.5,366" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="510" y="326" width="135" height="52" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="655" y="326" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M708.5,338 L736.5,366 M736.5,338 L708.5,366" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<text x="30" y="426" font-size="22" font-weight="700" fill="#1f2937">KD IV</text>
+<rect x="220" y="392" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M273.5,404 L301.5,432 M301.5,404 L273.5,432" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="365" y="392" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M418.5,404 L446.5,432 M446.5,404 L418.5,432" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="510" y="392" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M563.5,404 L591.5,432 M591.5,404 L563.5,432" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<rect x="655" y="392" width="135" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<path d="M708.5,404 L736.5,432 M736.5,404 L708.5,432" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<text x="30" y="492" font-size="22" font-weight="700" fill="#1f2937">KD V</text>
+<rect x="220" y="458" width="570" height="52" rx="8" fill="#fde2d3" stroke="#c2410c" stroke-width="2.5"/>
+<text x="505" y="492" font-size="20" fill="#1f2937" text-anchor="middle">Luxation mit Gelenkfraktur</text>
+<text x="400" y="548" font-size="20" fill="#1f2937" text-anchor="middle">Zusatz C: Gefäß mitverletzt · Zusatz N: Nerv mitverletzt</text>
+<text x="400" y="578" font-size="18" fill="#334155" text-anchor="middle">Gemeint ist jeweils der ganze Bandkomplex der Innen- oder Außenseite.</text>
+</svg>

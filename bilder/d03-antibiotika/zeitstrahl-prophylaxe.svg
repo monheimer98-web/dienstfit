@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+  <title>Zeitstrahl der Antibiotikaprophylaxe bei Hüft- und Knie-TEP</title>
+  <rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+  <text x="400" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Prophylaxe bei Hüft- und Knie-TEP</text>
+
+  <!-- Teil A: vor dem Schnitt -->
+  <text x="40" y="76" font-size="20" font-weight="700" fill="#0f766e">A  Vor dem Schnitt</text>
+
+  <!-- Vancomycin -->
+  <text x="80" y="108" font-size="18" fill="#1f2937">Vancomycin: Beginn höchstens 120 min vor Schnitt</text>
+  <rect x="80" y="118" width="300" height="30" rx="4" fill="#ccebe7" stroke="#0f766e" stroke-width="2"/>
+  <text x="90" y="139" font-size="18" fill="#1f2937">≥ 60 min, ≤ 10 mg/min</text>
+
+  <!-- Cefazolin -->
+  <text x="80" y="186" font-size="18" fill="#1f2937">Cefazolin 2 g: 30 bis 60 min vor Schnitt</text>
+  <rect x="380" y="196" width="300" height="30" rx="4" fill="#ccebe7" stroke="#0f766e" stroke-width="2"/>
+  <rect x="530" y="196" width="150" height="30" rx="4" fill="#0f766e"/>
+  <text x="520" y="252" font-size="18" fill="#1f2937">Bolus ≤ 30 min</text>
+
+  <!-- Achse A -->
+  <line x1="60" y1="270" x2="740" y2="270" stroke="#334155" stroke-width="3"/>
+  <polygon points="752,270 738,263 738,277" fill="#334155"/>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <line x1="80" y1="262" x2="80" y2="278" stroke="#334155" stroke-width="2"/>
+    <text x="80" y="298">−120</text>
+    <line x1="230" y1="262" x2="230" y2="278" stroke="#334155" stroke-width="2"/>
+    <text x="230" y="298">−90</text>
+    <line x1="380" y1="262" x2="380" y2="278" stroke="#334155" stroke-width="2"/>
+    <text x="380" y="298">−60</text>
+    <line x1="530" y1="262" x2="530" y2="278" stroke="#334155" stroke-width="2"/>
+    <text x="530" y="298">−30</text>
+    <text x="680" y="298" font-weight="700">0 min</text>
+  </g>
+
+  <!-- Schnitt -->
+  <line x1="680" y1="96" x2="680" y2="270" stroke="#1f2937" stroke-width="4"/>
+  <text x="680" y="88" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Schnitt</text>
+
+  <!-- Blutsperre -->
+  <polygon points="625,272 617,286 633,286" fill="#c2410c"/>
+  <text x="740" y="326" text-anchor="end" font-size="18" fill="#c2410c">Blutsperre: Antibiotikum 10 min vor dem Anlegen</text>
+
+  <!-- Teil B: waehrend der OP -->
+  <line x1="40" y1="346" x2="760" y2="346" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="40" y="376" font-size="20" font-weight="700" fill="#0f766e">B  Während der OP</text>
+
+  <line x1="60" y1="476" x2="740" y2="476" stroke="#334155" stroke-width="3"/>
+  <polygon points="752,476 738,469 738,483" fill="#334155"/>
+  <line x1="100" y1="400" x2="100" y2="476" stroke="#1f2937" stroke-width="4"/>
+  <text x="100" y="502" text-anchor="middle" font-size="18" fill="#1f2937">Schnitt</text>
+
+  <circle cx="380" cy="476" r="10" fill="#0f766e"/>
+  <text x="380" y="414" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Cefazolin erneut nach 3–4 h</text>
+  <text x="380" y="440" text-anchor="middle" font-size="18" fill="#1f2937">(ab 1. Gabe gerechnet)</text>
+
+  <line x1="640" y1="452" x2="640" y2="476" stroke="#c2410c" stroke-width="4"/>
+  <text x="640" y="502" text-anchor="middle" font-size="18" fill="#1f2937">OP-Ende</text>
+  <text x="640" y="414" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">Prophylaxe endet</text>
+  <text x="640" y="440" text-anchor="middle" font-size="18" fill="#c2410c">mit der OP</text>
+
+  <text x="380" y="534" text-anchor="middle" font-size="18" fill="#1f2937">Blutverlust über 1,5 l: ebenfalls zweite Dosis</text>
+
+  <!-- Merksatz -->
+  <rect x="40" y="560" width="720" height="80" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+  <text x="400" y="592" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">TEP: eine Gabe reicht. Nie über 24 Stunden.</text>
+  <text x="400" y="622" text-anchor="middle" font-size="18" fill="#1f2937">Nach dem Wundverschluss nützt keine weitere Dosis.</text>
+</svg>

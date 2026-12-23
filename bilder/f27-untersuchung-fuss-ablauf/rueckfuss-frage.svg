@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" font-family="system-ui, sans-serif">
+<title>Rechter Fuß von hinten in drei Stellungen A, B und C</title>
+<rect width="800" height="392" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<text x="400" y="34" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="700">Rechter Fuß von hinten: A, B und C</text>
+<path d="M82 340 Q78 300 100 280 L164 280 Q190 305 184 340Z" fill="#f6d7c3" stroke="#334155" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90 90 Q96 120 100 162 L160 162 Q164 120 170 90Z" fill="#f6d7c3" stroke="#f6d7c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90 90 Q96 120 100 150" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M170 90 Q164 120 160 150" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(9 130 170)"><path d="M100 156 Q84 200 86 250 Q90 282 130 282 Q170 282 174 250 Q176 200 160 156" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><ellipse cx="97" cy="148" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="163" cy="160" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><line x1="130.0" y1="95.0" x2="130.0" y2="170.0" stroke="#334155" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="130.0" y1="170.0" x2="113.6" y2="273.7" stroke="#334155" stroke-width="5" />
+<line x1="35.0" y1="343.0" x2="240.0" y2="343.0" stroke="#334155" stroke-width="3" />
+<ellipse cx="433" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="450" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="467" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="484" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><path d="M355 90 Q361 165 365 207 L425 207 Q429 165 435 90Z" fill="#f6d7c3" stroke="#f6d7c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M355 90 Q361 165 365 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M435 90 Q429 165 425 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(-17 395 215)"><path d="M365 201 Q349 245 351 295 Q355 327 395 327 Q435 327 439 295 Q441 245 425 201" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><ellipse cx="362" cy="193" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="428" cy="205" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><line x1="395.0" y1="95.0" x2="395.0" y2="215.0" stroke="#334155" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="395.0" y1="215.0" x2="425.7" y2="315.4" stroke="#334155" stroke-width="5" />
+<line x1="300.0" y1="343.0" x2="505.0" y2="343.0" stroke="#334155" stroke-width="3" />
+<ellipse cx="703" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="720" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><path d="M625 90 Q631 165 635 207 L695 207 Q699 165 705 90Z" fill="#f6d7c3" stroke="#f6d7c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625 90 Q631 165 635 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M705 90 Q699 165 695 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(-5 665 215)"><path d="M635 201 Q619 245 621 295 Q625 327 665 327 Q705 327 709 295 Q711 245 695 201" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><ellipse cx="632" cy="193" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="698" cy="205" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><line x1="665.0" y1="95.0" x2="665.0" y2="215.0" stroke="#334155" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="665.0" y1="215.0" x2="674.2" y2="319.6" stroke="#334155" stroke-width="5" />
+<line x1="570.0" y1="343.0" x2="775.0" y2="343.0" stroke="#334155" stroke-width="3" />
+<text x="130" y="74" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">A</text>
+<text x="38" y="372" font-size="18" fill="#475569" text-anchor="start">innen</text>
+<text x="234" y="372" font-size="18" fill="#475569" text-anchor="end">außen</text>
+<text x="395" y="74" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">B</text>
+<text x="303" y="372" font-size="18" fill="#475569" text-anchor="start">innen</text>
+<text x="499" y="372" font-size="18" fill="#475569" text-anchor="end">außen</text>
+<text x="665" y="74" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="700">C</text>
+<text x="573" y="372" font-size="18" fill="#475569" text-anchor="start">innen</text>
+<text x="769" y="372" font-size="18" fill="#475569" text-anchor="end">außen</text>
+
+</svg>

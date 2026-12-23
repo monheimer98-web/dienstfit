@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 830" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg bei Leistenschmerz im jungen Erwachsenenalter, Schema</title>
+  <rect width="800" height="830" fill="#ffffff"/>
+    <rect x="150" y="20" width="500" height="46" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="400.0" y="52" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Junger Erwachsener mit Leistenschmerz</text>
+  <line x1="400" y1="66" x2="400" y2="86" stroke="#334155" stroke-width="2.5"/><path d="M393,84 L400,94 L407,84 Z" fill="#334155"/>
+  <rect x="60" y="94" width="680" height="118" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="400.0" y="126" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Zuerst Warnzeichen?</text>
+  <text x="400.0" y="150" font-size="18" fill="#1f2937" text-anchor="middle">Fieber, heißes Gelenk: Infekt (A25), sofort</text>
+  <text x="400.0" y="174" font-size="18" fill="#1f2937" text-anchor="middle">Läufer mit Belastungsschmerz: Stressfraktur? Nicht belasten</text>
+  <text x="400.0" y="198" font-size="18" fill="#1f2937" text-anchor="middle">Nachtschmerz, Gewichtsverlust: Tumor (B12)</text>
+  <line x1="400" y1="212" x2="400" y2="232" stroke="#334155" stroke-width="2.5"/><path d="M393,230 L400,240 L407,230 Z" fill="#334155"/>
+  <rect x="110" y="240" width="580" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="400.0" y="272" font-size="18" fill="#1f2937" text-anchor="middle">Röntgen: Becken tief a.p. und</text>
+  <text x="400.0" y="296" font-size="18" fill="#1f2937" text-anchor="middle">axiale Aufnahme der Hüfte</text>
+  <line x1="140" y1="328" x2="660" y2="328" stroke="#334155" stroke-width="2.5"/>
+  <line x1="400" y1="310" x2="400" y2="328" stroke="#334155" stroke-width="2.5"/>
+  <line x1="140" y1="328" x2="140" y2="342" stroke="#334155" stroke-width="2.5"/><path d="M133,340 L140,350 L147,340 Z" fill="#334155"/>
+  <line x1="400" y1="328" x2="400" y2="342" stroke="#334155" stroke-width="2.5"/><path d="M393,340 L400,350 L407,340 Z" fill="#334155"/>
+  <line x1="660" y1="328" x2="660" y2="342" stroke="#334155" stroke-width="2.5"/><path d="M653,340 L660,350 L667,340 Z" fill="#334155"/>
+  <rect x="20" y="350" width="240" height="46" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="140.0" y="382" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Cam oder Pincer</text>
+  <line x1="140.0" y1="396" x2="140.0" y2="412" stroke="#334155" stroke-width="2.5"/><path d="M133.0,410 L140.0,420 L147.0,410 Z" fill="#334155"/>
+  <rect x="20" y="420" width="240" height="118" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="140.0" y="452" font-size="18" fill="#1f2937" text-anchor="middle">FAI-Syndrom nur,</text>
+  <text x="140.0" y="476" font-size="18" fill="#1f2937" text-anchor="middle">wenn Beschwerden,</text>
+  <text x="140.0" y="500" font-size="18" fill="#1f2937" text-anchor="middle">Tests und Bild</text>
+  <text x="140.0" y="524" font-size="18" fill="#1f2937" text-anchor="middle">zusammenpassen</text>
+  <line x1="140.0" y1="538" x2="140.0" y2="554" stroke="#334155" stroke-width="2.5"/><path d="M133.0,552 L140.0,562 L147.0,552 Z" fill="#334155"/>
+  <rect x="20" y="562" width="240" height="94" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="140.0" y="594" font-size="18" fill="#1f2937" text-anchor="middle">Erst konservativ,</text>
+  <text x="140.0" y="618" font-size="18" fill="#1f2937" text-anchor="middle">OP-Frage beim</text>
+  <text x="140.0" y="642" font-size="18" fill="#1f2937" text-anchor="middle">Oberarzt</text>
+  <rect x="280" y="350" width="240" height="46" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="400.0" y="382" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">LCE unter 20°</text>
+  <line x1="400.0" y1="396" x2="400.0" y2="412" stroke="#334155" stroke-width="2.5"/><path d="M393.0,410 L400.0,420 L407.0,410 Z" fill="#334155"/>
+  <rect x="280" y="420" width="240" height="94" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="400.0" y="452" font-size="18" fill="#1f2937" text-anchor="middle">Dysplasie</text>
+  <text x="400.0" y="476" font-size="18" fill="#1f2937" text-anchor="middle">(20 bis 25°:</text>
+  <text x="400.0" y="500" font-size="18" fill="#1f2937" text-anchor="middle">Grenzbereich)</text>
+  <line x1="400.0" y1="514" x2="400.0" y2="530" stroke="#334155" stroke-width="2.5"/><path d="M393.0,528 L400.0,538 L407.0,528 Z" fill="#334155"/>
+  <rect x="280" y="538" width="240" height="118" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="400.0" y="570" font-size="18" fill="#1f2937" text-anchor="middle">Beckenosteotomie</text>
+  <text x="400.0" y="594" font-size="18" fill="#1f2937" text-anchor="middle">(PAO) prüfen,</text>
+  <text x="400.0" y="618" font-size="18" fill="#1f2937" text-anchor="middle">nicht nur</text>
+  <text x="400.0" y="642" font-size="18" fill="#1f2937" text-anchor="middle">arthroskopieren</text>
+  <rect x="540" y="350" width="240" height="118" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="660.0" y="382" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Röntgen normal,</text>
+  <text x="660.0" y="406" font-size="18" fill="#1f2937" text-anchor="middle">Risikofaktor,</text>
+  <text x="660.0" y="430" font-size="18" fill="#1f2937" text-anchor="middle">Schmerz über</text>
+  <text x="660.0" y="454" font-size="18" fill="#1f2937" text-anchor="middle">6 Wochen</text>
+  <line x1="660.0" y1="468" x2="660.0" y2="484" stroke="#334155" stroke-width="2.5"/><path d="M653.0,482 L660.0,492 L667.0,482 Z" fill="#334155"/>
+  <rect x="540" y="492" width="240" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <text x="660.0" y="524" font-size="18" fill="#1f2937" text-anchor="middle">MRT beider</text>
+  <text x="660.0" y="548" font-size="18" fill="#1f2937" text-anchor="middle">Hüften</text>
+  <line x1="660.0" y1="562" x2="660.0" y2="578" stroke="#334155" stroke-width="2.5"/><path d="M653.0,576 L660.0,586 L667.0,576 Z" fill="#334155"/>
+  <rect x="540" y="586" width="240" height="94" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="660.0" y="618" font-size="18" fill="#1f2937" text-anchor="middle">Nekrose: ARCO-</text>
+  <text x="660.0" y="642" font-size="18" fill="#1f2937" text-anchor="middle">Stadium, Oberarzt</text>
+  <text x="660.0" y="666" font-size="18" fill="#1f2937" text-anchor="middle">zeitnah</text>
+  <rect x="60" y="710" width="680" height="70" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+  <text x="400.0" y="742" font-size="18" fill="#1f2937" text-anchor="middle">Gelenkspalt unter 2 mm oder deutliche Arthrose:</text>
+  <text x="400.0" y="766" font-size="18" fill="#1f2937" text-anchor="middle">keine Arthroskopie, Endoprothese prüfen (C02)</text>
+  <text x="400" y="814" font-size="18" fill="#1f2937" text-anchor="middle">Lernhilfe, kein Hausstandard. Grenzwerte und Quellen im Text.</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, sans-serif">
+<title>Ein Herzschlag, vergrößert (Schema)</title><desc>Schematisch vergrößerter Herzschlag mit ST-Hebung.</desc>
+<defs><pattern id="qk" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22,0 L0,0 0,22" fill="none" stroke="#f5b5b5" stroke-width="0.4"/></pattern>
+<pattern id="qg" width="110" height="110" patternUnits="userSpaceOnUse"><rect width="110" height="110" fill="url(#qk)"/><path d="M110,0 L0,0 0,110" fill="none" stroke="#f5b5b5" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="600" fill="#1f2937">Ein Herzschlag, vergrößert (Schema)</text>
+<rect x="0" y="56" width="800" height="390" fill="#fde8e8"/>
+<rect x="0" y="56" width="800" height="390" fill="url(#qg)"/>
+<path d="M110,330 L154,330 Q181.5,277.2 209,330 L242,330 L268.4,154 L286,363 L301.4,264 C338.8,187 382.8,187 431.2,330 L550,330" fill="none" stroke="#111827" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="20" y="480" font-size="18" fill="#1f2937">Schema: ein kleines Kästchen entspricht 1 mm</text>
+</svg>

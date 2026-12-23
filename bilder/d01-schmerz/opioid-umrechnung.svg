@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Opioidwechsel in sechs Schritten mit Rechenbeispiel Oxycodon zu Hydromorphon</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="400" y="42" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Opioid wechseln: sechs Schritte</text>
+
+  <g font-family="system-ui, sans-serif">
+    <!-- Schritt 1 -->
+    <rect x="30" y="68" width="740" height="92" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="114" r="22" fill="#334155"/><text x="70" y="121" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="108" y="104" font-size="20" font-weight="700" fill="#1f2937">Gesamtdosis der letzten 24 h, mit Bedarf</text>
+    <text x="108" y="138" font-size="18" fill="#0f766e">Oxycodon retard 2 × 20 mg + Bedarf 4 × 5 mg = 60 mg</text>
+
+    <!-- Schritt 2 -->
+    <rect x="30" y="172" width="740" height="92" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="218" r="22" fill="#334155"/><text x="70" y="225" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="108" y="208" font-size="20" font-weight="700" fill="#1f2937">In Morphin oral umrechnen</text>
+    <text x="108" y="242" font-size="18" fill="#0f766e">Oxycodon : Morphin = 1 : 2, also 120 mg Morphin oral</text>
+
+    <!-- Schritt 3 -->
+    <rect x="30" y="276" width="740" height="92" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="322" r="22" fill="#334155"/><text x="70" y="329" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="108" y="312" font-size="20" font-weight="700" fill="#1f2937">In das neue Opioid umrechnen</text>
+    <text x="108" y="346" font-size="18" fill="#0f766e">Hydromorphon : Morphin = 1 : 7,5, also 16 mg Hydromorphon</text>
+
+    <!-- Schritt 4 -->
+    <rect x="30" y="380" width="740" height="92" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+    <circle cx="70" cy="426" r="22" fill="#c2410c"/><text x="70" y="433" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="108" y="416" font-size="20" font-weight="700" fill="#1f2937">Sicherheitsabschlag 25 bis 50 %</text>
+    <text x="108" y="450" font-size="18" fill="#c2410c">alt und multimorbide: 50 %, also 8 mg Hydromorphon pro Tag</text>
+
+    <!-- Schritt 5 -->
+    <rect x="30" y="484" width="740" height="92" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="530" r="22" fill="#334155"/><text x="70" y="537" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="108" y="520" font-size="20" font-weight="700" fill="#1f2937">Auf feste Gaben verteilen, Bedarf dazu</text>
+    <text x="108" y="554" font-size="18" fill="#0f766e">Hydromorphon retard 4 mg alle 12 h, Bedarf 1,3 mg</text>
+
+    <!-- Schritt 6 -->
+    <rect x="30" y="588" width="740" height="92" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="634" r="22" fill="#334155"/><text x="70" y="641" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+    <text x="108" y="624" font-size="20" font-weight="700" fill="#1f2937">Zweite Person rechnet nach</text>
+    <text x="108" y="658" font-size="18" fill="#0f766e">danach täglich ansehen und anpassen</text>
+  </g>
+
+  <text x="400" y="716" font-size="18" fill="#1f2937" text-anchor="middle">Faktoren aus der LONTS-Tabelle, nur zur Orientierung</text>
+  <text x="400" y="746" font-size="18" fill="#64748b" text-anchor="middle">Schema, eigene Zeichnung</text>
+</svg>

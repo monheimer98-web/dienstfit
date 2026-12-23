@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 686" font-family="system-ui, sans-serif">
+<title>Verdacht auf Wirbelsäulenverletzung: erste Schritte und Bildgebung (Schema)</title>
+<rect x="0" y="0" width="800" height="686" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="34" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Verdacht auf Wirbelsäulenverletzung</text>
+<rect x="120" y="52" width="560" height="65" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="79" font-size="18" text-anchor="middle" fill="#1f2937">Bewegung einschränken, xABCDE, Neurologie mit</text>
+<text x="400" y="102" font-size="18" text-anchor="middle" fill="#1f2937">Uhrzeit dokumentieren (vor Analgosedierung)</text>
+<line x1="400" y1="117.0" x2="400" y2="151.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="20" y="153.0" width="240" height="88" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="140" y="180" font-size="18" text-anchor="middle" fill="#1f2937">Polytrauma,</text>
+<text x="140" y="203" font-size="18" text-anchor="middle" fill="#1f2937">bewusstlos oder</text>
+<text x="140" y="225" font-size="18" text-anchor="middle" fill="#1f2937">Hochrasanz</text>
+<rect x="280" y="153.0" width="240" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="188" font-size="18" text-anchor="middle" fill="#1f2937">wach und stabil,</text>
+<text x="400" y="210" font-size="18" text-anchor="middle" fill="#1f2937">Frage HWS</text>
+<rect x="540" y="153.0" width="240" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="660" y="188" font-size="18" text-anchor="middle" fill="#1f2937">wach, Schmerz an BWS</text>
+<text x="660" y="210" font-size="18" text-anchor="middle" fill="#1f2937">oder LWS</text>
+<line x1="140" y1="139.0" x2="660" y2="139.0" stroke="#334155" stroke-width="2.5"/>
+<line x1="140" y1="139.0" x2="140" y2="153.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="660" y1="139.0" x2="660" y2="153.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="140" y1="240.5" x2="140" y2="276.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="400" y1="240.5" x2="400" y2="276.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="660" y1="240.5" x2="660" y2="276.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="20" y="276.5" width="240" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="140" y="326" font-size="18" text-anchor="middle" fill="#1f2937">CT Kopf bis Becken</text>
+<text x="140" y="349" font-size="18" text-anchor="middle" fill="#1f2937">nach Traumaprotokoll</text>
+<rect x="280" y="276.5" width="240" height="132" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="304" font-size="18" text-anchor="middle" fill="#1f2937">Canadian C-Spine</text>
+<text x="400" y="326" font-size="18" text-anchor="middle" fill="#1f2937">Rule oder NEXUS</text>
+<text x="400" y="349" font-size="18" text-anchor="middle" fill="#1f2937">(Kapitel b07); Bild</text>
+<text x="400" y="371" font-size="18" text-anchor="middle" fill="#1f2937">nötig: CT nach</text>
+<text x="400" y="394" font-size="18" text-anchor="middle" fill="#1f2937">Hausstandard</text>
+<rect x="540" y="276.5" width="240" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="660" y="304" font-size="18" text-anchor="middle" fill="#1f2937">Röntgen in 2 Ebenen;</text>
+<text x="660" y="326" font-size="18" text-anchor="middle" fill="#1f2937">Fraktur oder</text>
+<text x="660" y="349" font-size="18" text-anchor="middle" fill="#1f2937">Verdacht: CT oder</text>
+<text x="660" y="371" font-size="18" text-anchor="middle" fill="#1f2937">MRT</text>
+<rect x="40" y="439.0" width="720" height="65" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="466" font-size="18" text-anchor="middle" fill="#c2410c">Neurologisches Defizit, das CT nicht sicher erklärt: MRT</text>
+<text x="400" y="489" font-size="18" text-anchor="middle" fill="#c2410c">notfallmäßig</text>
+<rect x="40" y="520.0" width="720" height="65" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="547" font-size="18" text-anchor="middle" fill="#c2410c">Steife Wirbelsäule (Morbus Bechterew, DISH): auch nach</text>
+<text x="400" y="570" font-size="18" text-anchor="middle" fill="#c2410c">Bagatelltrauma CT der ganzen Wirbelsäule, bei Bedarf MRT</text>
+<rect x="40" y="601.0" width="720" height="65" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="628" font-size="18" text-anchor="middle" fill="#1f2937">Fraktur gefunden: an mehreren Stellen denken, großzügig die ganze</text>
+<text x="400" y="651" font-size="18" text-anchor="middle" fill="#1f2937">Wirbelsäule darstellen</text>
+</svg>

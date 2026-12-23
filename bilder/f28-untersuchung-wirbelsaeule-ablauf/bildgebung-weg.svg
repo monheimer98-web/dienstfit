@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 644" font-family="system-ui, sans-serif">
+<title>Entscheidungshilfe zur Bildgebung bei Rückenschmerz in vier Stufen</title>
+<rect x="0" y="0" width="800" height="644" fill="#ffffff"/>
+<text x="20" y="34" font-size="24" fill="#1f2937" font-weight="700">Welches Bild, und wie schnell?</text>
+<rect x="20" y="54" width="760" height="146" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="40" y="84" font-size="21" fill="#c2410c" font-weight="700">SOFORT</text>
+<text x="40" y="110" font-size="18" fill="#1f2937">• Blase, Darm oder Schritt gestört</text>
+<text x="40" y="134" font-size="18" fill="#1f2937">• Kraftgrad 3 oder schlechter, Lähmung nimmt zu</text>
+<text x="40" y="158" font-size="18" fill="#1f2937">• Fieber oder Tumor plus Nervenausfall</text>
+<text x="40" y="184" font-size="19" fill="#c2410c" font-weight="700">→ MRT als Notfall, Hintergrund sofort</text>
+<rect x="20" y="212" width="760" height="146" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="3"/>
+<text x="40" y="242" font-size="21" fill="#a16207" font-weight="700">AM SELBEN TAG KLÄREN</text>
+<text x="40" y="268" font-size="18" fill="#1f2937">• Sturz, Osteoporose, Klopfschmerz</text>
+<text x="40" y="292" font-size="18" fill="#1f2937">• Verdacht auf Infektion ohne Ausfall</text>
+<text x="40" y="316" font-size="18" fill="#1f2937">• Bekannter Tumor, neuer Rückenschmerz</text>
+<text x="40" y="342" font-size="19" fill="#a16207" font-weight="700">→ Oberarzt; Bruch: Röntgen, dann CT oder MRT</text>
+<rect x="20" y="370" width="760" height="146" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="40" y="400" font-size="21" fill="#0f766e" font-weight="700">GEPLANT</text>
+<text x="40" y="426" font-size="18" fill="#1f2937">• Schmerz trotz Therapie nach 4 bis 6 Wochen</text>
+<text x="40" y="450" font-size="18" fill="#1f2937">• Gehstrecke kurz, Verdacht auf enge Stelle</text>
+<text x="40" y="474" font-size="18" fill="#1f2937">• Verdacht auf Wirbelgleiten</text>
+<text x="40" y="500" font-size="19" fill="#0f766e" font-weight="700">→ Indikation prüfen; MRT oder Röntgen im Stehen</text>
+<rect x="20" y="528" width="760" height="98" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="40" y="558" font-size="21" fill="#475569" font-weight="700">KEIN BILD</text>
+<text x="40" y="584" font-size="18" fill="#1f2937">• Akuter Kreuzschmerz ohne Warnzeichen</text>
+<text x="40" y="610" font-size="19" fill="#475569" font-weight="700">→ Erklären, bewegen, Wiedervorstellung vereinbaren</text>
+</svg>

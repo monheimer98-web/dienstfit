@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Halswirbelsäule von der Seite: obere HWS mit Regionen I bis III und untere (subaxiale) HWS C3 bis C7 (Schema)</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">Halswirbelsäule von der Seite (vorn links)</text>
+<path d="M150,140 Q170,60 300,58 Q420,60 450,150 L430,160 Q400,110 300,108 Q200,110 175,160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="300" cy="158" rx="30" ry="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="225" cy="196" rx="26" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="326" y="186" width="44" height="16" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="392" cy="196" rx="30" ry="15" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M232,330 L232,240 L250,226 L254,170 Q262,152 272,170 L276,226 L300,240 L300,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M300,262 L360,256 L420,262 L430,292 L360,300 L300,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="230" y="352" width="74" height="54" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M304,364 L360,360 L420,372 L428,396 L360,398 L304,394 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="267" y="386" font-size="18" text-anchor="middle" fill="#1f2937">C3</text>
+<rect x="230" y="424" width="74" height="54" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M304,436 L360,432 L428,444 L436,468 L360,470 L304,466 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="267" y="458" font-size="18" text-anchor="middle" fill="#1f2937">C4</text>
+<rect x="230" y="496" width="74" height="54" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M304,508 L360,504 L436,516 L444,540 L360,542 L304,538 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="267" y="530" font-size="18" text-anchor="middle" fill="#1f2937">C5</text>
+<rect x="230" y="568" width="74" height="54" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M304,580 L360,576 L444,588 L452,612 L360,614 L304,610 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="267" y="602" font-size="18" text-anchor="middle" fill="#1f2937">C6</text>
+<rect x="230" y="640" width="74" height="54" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M304,652 L360,648 L452,660 L460,684 L360,686 L304,682 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<text x="267" y="674" font-size="18" text-anchor="middle" fill="#1f2937">C7</text>
+<text x="266" y="292" font-size="18" text-anchor="middle" fill="#1f2937">C2</text>
+<text x="222" y="202" font-size="18" text-anchor="end" fill="#1f2937">C1</text>
+<path d="M308,170 L308,330 L318,350 L318,702" fill="none" stroke="#eab308" stroke-width="8" stroke-linecap="round" opacity="0.85"/>
+<path d="M470,138 L486,138 L486,176 L470,176" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+<text x="500" y="164" font-size="18" text-anchor="start" fill="#0f766e" font-weight="700">Region I: Kondylen, C0/C1</text>
+<path d="M470,184 L486,184 L486,214 L470,214" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+<text x="500" y="206" font-size="18" text-anchor="start" fill="#0f766e" font-weight="700">Region II: Atlas, C1/C2</text>
+<path d="M470,222 L486,222 L486,340 L470,340" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+<text x="500" y="279.0" font-size="20" text-anchor="start" fill="#0f766e" font-weight="700">Region III</text>
+<text x="500" y="303.0" font-size="18" text-anchor="start" fill="#1f2937">C2 mit Dens, Gelenk C2/C3</text>
+<path d="M470,352 L486,352 L486,694 L470,694" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+<text x="500" y="521.0" font-size="20" text-anchor="start" fill="#0f766e" font-weight="700">Untere HWS C3 bis C7</text>
+<text x="500" y="545.0" font-size="18" text-anchor="start" fill="#1f2937"></text>
+<text x="500" y="547.0" font-size="18" text-anchor="start" fill="#1f2937">Typ A, B, C wie an BWS/LWS,</text>
+<text x="500" y="571.0" font-size="18" text-anchor="start" fill="#1f2937">dazu Facetten F1 bis F4</text>
+<text x="150" y="770" font-size="18" text-anchor="middle" fill="#334155">vorn</text>
+<text x="450" y="770" font-size="18" text-anchor="middle" fill="#334155">hinten</text>
+<text x="400" y="800" font-size="18" text-anchor="middle" fill="#334155">Gelb: Rückenmark im Wirbelkanal (schematisch)</text>
+</svg>

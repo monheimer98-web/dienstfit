@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="system-ui, sans-serif">
+  <title>CRP nach Hüft- oder Knie-TEP, Schema mit zwei Verläufen A und B</title>
+  <rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+  <text x="400" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">CRP nach der OP: zwei Verläufe (Schema)</text>
+
+  <!-- Hilfslinien -->
+  <g stroke="#e5e7eb" stroke-width="1.5">
+    <line x1="130" y1="120" x2="130" y2="410"/>
+    <line x1="215" y1="120" x2="215" y2="410"/>
+    <line x1="300" y1="120" x2="300" y2="410"/>
+    <line x1="385" y1="120" x2="385" y2="410"/>
+    <line x1="470" y1="120" x2="470" y2="410"/>
+    <line x1="555" y1="120" x2="555" y2="410"/>
+    <line x1="640" y1="120" x2="640" y2="410"/>
+    <line x1="725" y1="120" x2="725" y2="410"/>
+  </g>
+  <!-- Achsen -->
+  <line x1="100" y1="410" x2="750" y2="410" stroke="#334155" stroke-width="3"/>
+  <line x1="100" y1="410" x2="100" y2="100" stroke="#334155" stroke-width="3"/>
+  <path d="M100,92 L92,108 L108,108 Z" fill="#334155"/>
+  <path d="M760,410 L744,402 L744,418 Z" fill="#334155"/>
+  <text x="60" y="270" text-anchor="middle" font-size="19" fill="#1f2937" transform="rotate(-90 60 270)">CRP (ohne Zahlen)</text>
+
+  <g font-size="19" fill="#1f2937" text-anchor="middle">
+    <text x="130" y="440">OP</text>
+    <text x="215" y="440">1</text>
+    <text x="300" y="440">2</text>
+    <text x="385" y="440">3</text>
+    <text x="470" y="440">4</text>
+    <text x="555" y="440">5</text>
+    <text x="640" y="440">6</text>
+    <text x="725" y="440">7</text>
+  </g>
+  <text x="430" y="472" text-anchor="middle" font-size="19" fill="#1f2937">Tag nach der OP</text>
+
+  <!-- Kurve A -->
+  <path d="M130,395 C190,330 250,160 300,152 C340,148 360,168 385,180 C450,215 500,265 555,290 C610,315 670,335 725,345" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <!-- Kurve B -->
+  <path d="M385,180 C420,200 440,225 470,228 C510,230 530,200 555,188 C600,165 650,140 725,122" fill="none" stroke="#0f766e" stroke-width="5" stroke-dasharray="14 9" stroke-linecap="round"/>
+
+  <circle cx="725" cy="345" r="17" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <text x="725" y="352" text-anchor="middle" font-size="20" font-weight="700" fill="#334155">A</text>
+  <circle cx="725" cy="122" r="17" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <text x="725" y="129" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">B</text>
+
+  <text x="400" y="515" text-anchor="middle" font-size="18" fill="#1f2937">Schema, keine Messwerte. Bis Tag 3 verlaufen A und B gleich.</text>
+</svg>

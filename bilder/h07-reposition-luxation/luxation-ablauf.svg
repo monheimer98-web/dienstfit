@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" font-family="system-ui, sans-serif">
+  <title>Ablauf bei jeder Luxation in der Notaufnahme: vom Befund bis zur Ruhigstellung (Schema)</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="1040" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Jede Luxation: derselbe Weg</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema, Erwachsene; Hausstandard geht vor</text>
+
+  <!-- 1 -->
+  <rect x="150" y="84" width="500" height="70" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="114" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">1  Ganzer Patient zuerst</text>
+  <text x="400" y="140" text-anchor="middle" font-size="18" fill="#1f2937">Hoher Aufprall: ABCDE, Begleitverletzungen</text>
+  <line x1="400" y1="154" x2="400" y2="184" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- 2 -->
+  <rect x="150" y="188" width="500" height="96" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">2  pDMS und Haut, mit Uhrzeit</text>
+  <text x="400" y="244" text-anchor="middle" font-size="18" fill="#1f2937">Durchblutung, Motorik, Sensibilität distal;</text>
+  <text x="400" y="268" text-anchor="middle" font-size="18" fill="#1f2937">Wunde am Gelenk? Haut weiß und gespannt?</text>
+  <line x1="400" y1="284" x2="400" y2="314" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- Raute -->
+  <polygon points="400,318 610,388 400,458 190,388" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="400" y="380" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Puls weg, neue Lähmung</text>
+  <text x="400" y="406" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">oder Haut droht zu platzen?</text>
+
+  <!-- ja-Ast -->
+  <line x1="610" y1="388" x2="660" y2="388" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="660" y1="388" x2="660" y2="476" stroke="#c2410c" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="636" y="376" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">ja</text>
+  <rect x="520" y="480" width="270" height="150" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="655" y="510" text-anchor="middle" font-size="19" font-weight="700" fill="#c2410c">Sofort</text>
+  <text x="655" y="536" text-anchor="middle" font-size="18" fill="#1f2937">Hintergrund rufen</text>
+  <text x="655" y="560" text-anchor="middle" font-size="18" fill="#1f2937">grob reponieren und</text>
+  <text x="655" y="584" text-anchor="middle" font-size="18" fill="#1f2937">schienen, oft vor</text>
+  <text x="655" y="608" text-anchor="middle" font-size="18" fill="#1f2937">dem Röntgen</text>
+
+  <!-- nein-Ast -->
+  <line x1="400" y1="458" x2="400" y2="488" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="380" y="482" text-anchor="end" font-size="18" font-weight="700" fill="#334155">nein</text>
+  <rect x="20" y="492" width="470" height="70" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="255" y="522" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">3  Schmerz behandeln, Röntgen</text>
+  <text x="255" y="548" text-anchor="middle" font-size="18" fill="#1f2937">zwei Ebenen: Richtung und Bruch?</text>
+  <line x1="255" y1="562" x2="255" y2="592" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <rect x="20" y="596" width="470" height="96" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="255" y="626" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">4  Wer reponiert, womit?</text>
+  <text x="255" y="652" text-anchor="middle" font-size="18" fill="#1f2937">Bruch, Hüfte, Knie, Sedierung nötig:</text>
+  <text x="255" y="676" text-anchor="middle" font-size="18" fill="#1f2937">Hintergrund und Anästhesie</text>
+  <line x1="255" y1="692" x2="255" y2="722" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <rect x="20" y="726" width="470" height="70" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="255" y="756" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">5  Reponieren: sanft, zügig</text>
+  <text x="255" y="782" text-anchor="middle" font-size="18" fill="#1f2937">Gewalt hilft nicht, Entspannung schon</text>
+
+  <!-- Zusammenführung -->
+  <line x1="655" y1="630" x2="655" y2="836" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="655" y1="836" x2="404" y2="836" stroke="#c2410c" stroke-width="2.5" marker-end="url(#pf)"/>
+  <line x1="255" y1="796" x2="255" y2="836" stroke="#334155" stroke-width="2.5"/>
+  <line x1="255" y1="836" x2="396" y2="836" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <line x1="400" y1="836" x2="400" y2="862" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <rect x="110" y="866" width="580" height="150" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+  <text x="400" y="898" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">6  Danach, jedes Mal</text>
+  <text x="400" y="926" text-anchor="middle" font-size="18" fill="#1f2937">pDMS erneut, mit Uhrzeit</text>
+  <text x="400" y="952" text-anchor="middle" font-size="18" fill="#1f2937">Röntgen: steht es, ist ein Bruch dazugekommen?</text>
+  <text x="400" y="978" text-anchor="middle" font-size="18" fill="#1f2937">ruhigstellen, hochlagern, dokumentieren,</text>
+  <text x="400" y="1002" text-anchor="middle" font-size="18" fill="#1f2937">Wiedervorstellung und Warnzeichen erklären</text>
+</svg>

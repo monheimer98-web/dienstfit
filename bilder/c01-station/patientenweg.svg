@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Patientenweg nach Hüft- oder Knie-TEP: was an welchem Tag ärztlich erledigt sein muss</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Der Patientenweg: was wann erledigt sein muss</text>
+
+  <!-- Zeitachse -->
+  <line x1="70" y1="100" x2="70" y2="860" stroke="#334155" stroke-width="4"/>
+
+  <!-- Stufe 1 -->
+  <circle cx="70" cy="120" r="16" fill="#0f766e"/>
+  <text x="70" y="127" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+  <text x="105" y="114" font-size="22" font-weight="700" fill="#0f766e">Aufnahme und Tag vor der OP</text>
+  <text x="105" y="146" font-size="19" fill="#1f2937">Anamnese, Haut und Infekte, Labor nach Indikation</text>
+  <text x="105" y="173" font-size="19" fill="#1f2937">Aufklärung gültig, Seite markiert, Allergien</text>
+  <text x="105" y="200" font-size="19" fill="#1f2937">Dauermedikation: weiter oder pausieren, schriftlich</text>
+
+  <!-- Stufe 2 -->
+  <circle cx="70" cy="265" r="16" fill="#0f766e"/>
+  <text x="70" y="272" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+  <text x="105" y="259" font-size="22" font-weight="700" fill="#0f766e">OP-Tag</text>
+  <text x="105" y="291" font-size="19" fill="#1f2937">Übergabe aus dem Aufwachraum lesen</text>
+  <text x="105" y="318" font-size="19" fill="#1f2937">Anordnungen vollständig: Checkliste abarbeiten</text>
+  <text x="105" y="345" font-size="19" fill="#1f2937">DMS beider Beine, Kreislauf, Schmerz, Blase</text>
+  <text x="105" y="372" font-size="19" fill="#1f2937">Röntgenkontrolle für die Entlassung angefordert</text>
+
+  <!-- Stufe 3 -->
+  <circle cx="70" cy="437" r="16" fill="#0f766e"/>
+  <text x="70" y="444" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+  <text x="105" y="431" font-size="22" font-weight="700" fill="#0f766e">Jeden Tag danach: Visite</text>
+  <text x="105" y="463" font-size="19" fill="#1f2937">Wunde, Wade, DMS, Ausscheidung, Delirzeichen</text>
+  <text x="105" y="490" font-size="19" fill="#1f2937">Labor im Verlauf: Hb, CRP, Kreatinin, Natrium</text>
+  <text x="105" y="517" font-size="19" fill="#1f2937">Zugang, Katheter, Drainage: brauchen wir das noch?</text>
+  <text x="105" y="544" font-size="19" fill="#1f2937">Stationsliste nachziehen, Entlassung planen</text>
+
+  <!-- Stufe 4 -->
+  <circle cx="70" cy="609" r="16" fill="#0f766e"/>
+  <text x="70" y="616" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+  <text x="105" y="603" font-size="22" font-weight="700" fill="#0f766e">Vortag der Entlassung („morgen E“)</text>
+  <text x="105" y="635" font-size="19" fill="#1f2937">Röntgenkontrolle in mediCAD gemessen</text>
+  <text x="105" y="662" font-size="19" fill="#1f2937">Arztbrief nachmittags fertig: Labor, Entlassmedikation</text>
+  <text x="105" y="689" font-size="19" fill="#1f2937">EPZ-Bogen vorbereitet, aber noch nicht freigegeben</text>
+
+  <!-- Stufe 5 -->
+  <circle cx="70" cy="754" r="16" fill="#c2410c"/>
+  <text x="70" y="761" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">5</text>
+  <text x="105" y="748" font-size="22" font-weight="700" fill="#c2410c">Entlasstag</text>
+  <text x="105" y="780" font-size="19" fill="#1f2937">Entlassgespräch führen und dokumentieren</text>
+  <text x="105" y="807" font-size="19" fill="#1f2937">EPZ-Bogen mit Entlassdatum erst jetzt freigeben</text>
+  <text x="105" y="834" font-size="19" fill="#1f2937">Antikoagulation mit Mittel, Dosis und Enddatum im Brief</text>
+</svg>

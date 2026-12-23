@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 990" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei Verdacht auf Achillessehnenruptur in der Notaufnahme: erkennen, sichern, ruhigstellen, Thromboserisiko bewerten, dann entscheidet der Oberarzt mit dem Patienten über funktionell konservativ oder operativ</title>
+<rect x="0" y="0" width="800" height="990" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Achillessehnenruptur: der Weg in der Notaufnahme</text>
+<rect x="110" y="56" width="580" height="97" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="88" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">1  Verdacht</text>
+<text x="400" y="113" font-size="18" fill="#1f2937" text-anchor="middle">plötzlicher Schmerz hinten am Unterschenkel,</text>
+<text x="400" y="138" font-size="18" fill="#1f2937" text-anchor="middle">Gefühl wie ein Tritt, Gehen unsicher</text>
+<line x1="400" y1="153" x2="400" y2="173" stroke="#0f766e" stroke-width="3"/>
+<polygon points="392,171 408,171 400,183" fill="#0f766e"/>
+<rect x="110" y="183" width="580" height="97" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="215" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">2  Untersuchen in Bauchlage, beide Seiten</text>
+<text x="400" y="240" font-size="18" fill="#1f2937" text-anchor="middle">Thompson-Test, Lücke tasten, Kraft beim Fuß senken,</text>
+<text x="400" y="265" font-size="18" fill="#1f2937" text-anchor="middle">mehr passive Dorsalextension: zwei Befunde reichen</text>
+<line x1="400" y1="280" x2="400" y2="300" stroke="#0f766e" stroke-width="3"/>
+<polygon points="392,298 408,298 400,310" fill="#0f766e"/>
+<rect x="110" y="310" width="580" height="97" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="342" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">3  Bild nur, wenn nötig</text>
+<text x="400" y="367" font-size="18" fill="#1f2937" text-anchor="middle">Röntgen seitlich bei Verdacht auf knöchernen Ausriss;</text>
+<text x="400" y="392" font-size="18" fill="#1f2937" text-anchor="middle">Ultraschall bei unklarem Befund oder Teilriss</text>
+<line x1="400" y1="407" x2="400" y2="427" stroke="#0f766e" stroke-width="3"/>
+<polygon points="392,425 408,425 400,437" fill="#0f766e"/>
+<rect x="110" y="437" width="580" height="97" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="469" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">4  Sofort</text>
+<text x="400" y="494" font-size="18" fill="#1f2937" text-anchor="middle">Schiene oder Orthese in Spitzfuß, Gehstützen,</text>
+<text x="400" y="519" font-size="18" fill="#1f2937" text-anchor="middle">Durchblutung, Gefühl, Haut; Thromboserisiko bewerten</text>
+<line x1="400" y1="534" x2="400" y2="554" stroke="#0f766e" stroke-width="3"/>
+<polygon points="392,552 408,552 400,564" fill="#0f766e"/>
+<rect x="110" y="564" width="580" height="47" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="596" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">5  Oberarzt entscheidet mit dem Patienten</text>
+<line x1="400" y1="611" x2="400" y2="631" stroke="#0f766e" stroke-width="3"/>
+<line x1="205" y1="631" x2="595" y2="631" stroke="#0f766e" stroke-width="3"/>
+<line x1="205" y1="631" x2="205" y2="651" stroke="#0f766e" stroke-width="3"/>
+<polygon points="197,649 213,649 205,661" fill="#0f766e"/>
+<line x1="595" y1="631" x2="595" y2="651" stroke="#0f766e" stroke-width="3"/>
+<polygon points="587,649 603,649 595,661" fill="#0f766e"/>
+<rect x="20" y="661" width="370" height="147" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="205" y="693" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">funktionell konservativ</text>
+<text x="205" y="718" font-size="18" fill="#1f2937" text-anchor="middle">Orthese mit Keilen in Spitzfuß,</text>
+<text x="205" y="743" font-size="18" fill="#1f2937" text-anchor="middle">früh belasten, Keile über etwa</text>
+<text x="205" y="768" font-size="18" fill="#1f2937" text-anchor="middle">8 Wochen abbauen</text>
+<text x="205" y="793" font-size="18" fill="#1f2937" text-anchor="middle">mehr Rerupturen, keine Wunde</text>
+<rect x="410" y="661" width="370" height="147" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="595" y="693" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">operativ</text>
+<text x="595" y="718" font-size="18" fill="#1f2937" text-anchor="middle">offen oder minimalinvasiv</text>
+<text x="595" y="743" font-size="18" fill="#1f2937" text-anchor="middle">weniger Rerupturen,</text>
+<text x="595" y="768" font-size="18" fill="#1f2937" text-anchor="middle">mehr Wund- und Nervenschäden</text>
+<text x="595" y="793" font-size="18" fill="#1f2937" text-anchor="middle">(N. suralis)</text>
+<rect x="20" y="838" width="760" height="97" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="870" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Warnzeichen danach: sofort melden</text>
+<text x="400" y="895" font-size="18" fill="#1f2937" text-anchor="middle">dicke, schmerzhafte Wade oder Luftnot (Thrombose, Embolie),</text>
+<text x="400" y="920" font-size="18" fill="#1f2937" text-anchor="middle">Wunde rot oder nässend, erneuter Knall beim Gehen (Reruptur)</text>
+<text x="400" y="965" font-size="18" fill="#1f2937" text-anchor="middle">Schema. Belastung, Keile und Dauer regelt der Hausstandard.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>eFAST: sechs Standardschnitte in fester Reihenfolge, Patient in Rückenlage von vorn</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <!-- Seitenangabe -->
+  <text x="140" y="34" font-size="18" fill="#1f2937" text-anchor="middle">rechts (Patient)</text>
+  <text x="340" y="34" font-size="18" fill="#1f2937" text-anchor="middle">links (Patient)</text>
+  <!-- Hals und Rumpf -->
+  <rect x="210" y="48" width="60" height="40" rx="10" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <path d="M 110 100 Q 240 78 370 100 L 380 190 Q 372 330 350 420 L 345 545 Q 240 568 135 545 L 130 420 Q 108 330 100 190 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <!-- Schlüsselbeine -->
+  <path d="M 140 110 Q 190 102 232 116" fill="none" stroke="#b79f6e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 248 116 Q 290 102 340 110" fill="none" stroke="#b79f6e" stroke-width="5" stroke-linecap="round"/>
+  <!-- Brustbein und Schwertfortsatz -->
+  <rect x="232" y="118" width="16" height="118" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M 234 236 L 246 236 L 240 252 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Rippenbögen -->
+  <path d="M 232 230 Q 180 290 118 318" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M 248 230 Q 300 290 362 318" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Nabel, Beckenkämme, Symphyse -->
+  <circle cx="240" cy="380" r="5" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M 140 470 Q 170 445 200 470" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M 280 470 Q 310 445 340 470" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="226" y="528" width="28" height="10" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <!-- Schallkopfpositionen -->
+  <g fill="#0f766e" stroke="#ffffff" stroke-width="2">
+    <circle cx="118" cy="300" r="17"/>
+    <circle cx="362" cy="270" r="17"/>
+    <circle cx="240" cy="500" r="17"/>
+    <circle cx="240" cy="272" r="17"/>
+    <circle cx="186" cy="150" r="17"/>
+    <circle cx="294" cy="150" r="17"/>
+  </g>
+  <g font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <text x="118" y="307">1</text>
+    <text x="362" y="277">2</text>
+    <text x="240" y="507">3</text>
+    <text x="240" y="279">4</text>
+    <text x="186" y="157">5</text>
+    <text x="294" y="157">6</text>
+  </g>
+  <!-- Liste -->
+  <g font-size="18" fill="#1f2937">
+    <text x="420" y="80" font-weight="bold">Reihenfolge immer gleich</text>
+    <text x="420" y="122" font-weight="bold" fill="#0f766e">1 Rechter Oberbauch</text>
+    <text x="420" y="146">Morison-Raum, Leberunterrand,</text>
+    <text x="420" y="170">über dem Zwerchfell: Pleura</text>
+    <text x="420" y="210" font-weight="bold" fill="#0f766e">2 Linker Oberbauch</text>
+    <text x="420" y="234">Koller-Raum, um die Milz;</text>
+    <text x="420" y="258">höher und weiter hinten</text>
+    <text x="420" y="298" font-weight="bold" fill="#0f766e">3 Über der Symphyse</text>
+    <text x="420" y="322">längs und quer, Blase als Fenster;</text>
+    <text x="420" y="346">Blasenfüllung notieren</text>
+    <text x="420" y="386" font-weight="bold" fill="#0f766e">4 Unter dem Schwertfortsatz</text>
+    <text x="420" y="410">Herzbeutel, Zeichen der Tamponade</text>
+    <text x="420" y="450" font-weight="bold" fill="#0f766e">5 und 6 Thorax vorn</text>
+    <text x="420" y="474">3. bis 4. Rippenzwischenraum,</text>
+    <text x="420" y="498">längs; Seiten vergleichen</text>
+    <text x="420" y="548" font-size="18" fill="#c2410c">Kein Befund heißt nicht gesund.</text>
+  </g>
+  <text x="240" y="590" font-size="18" fill="#1f2937" text-anchor="middle">Schema, nicht maßstabsgerecht</text>
+</svg>

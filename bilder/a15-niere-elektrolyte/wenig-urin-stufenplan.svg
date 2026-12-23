@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 984" font-family="system-ui, sans-serif">
+<title>Wenig Urin in der Nacht</title>
+<desc>Stufenplan bei wenig Urin: ansehen, Blase prüfen, Volumen und Blutung, Medikamente, Labor, rufen.</desc>
+<rect x="0" y="0" width="800" height="984" fill="#ffffff"/>
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="36" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2937">Wenig Urin in der Nacht</text>
+<text x="400" y="74" font-size="18" text-anchor="middle" fill="#1f2937">Unter 0,5 ml/kg/h über 6 Stunden ist bereits eine akute</text>
+<text x="400" y="98" font-size="18" text-anchor="middle" fill="#1f2937">Nierenschädigung (KDIGO)</text>
+<rect x="110" y="118" width="670" height="96.8" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.2"/>
+<text x="124" y="152.0" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Ansehen</text>
+<text x="124" y="178.0" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">ABCDE, Blutdruck, Puls, Bewusstsein, Fieber. Schock oder</text>
+<text x="124" y="201.4" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Sepsis? Dann sofort handeln und rufen.</text>
+<circle cx="55" cy="166.4" r="30" fill="#c2410c"/>
+<text x="55" y="174.4" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="445" y1="216.8" x2="445" y2="240.8" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="244.8" width="670" height="96.8" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2"/>
+<text x="124" y="278.8" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Blase und Katheter</text>
+<text x="124" y="304.8" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Harnverhalt? Blase tasten oder schallen. Liegt ein</text>
+<text x="124" y="328.2" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Katheter: abgeknickt, verstopft? Spülen oder wechseln.</text>
+<circle cx="55" cy="293.2" r="30" fill="#0f766e"/>
+<text x="55" y="301.2" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="445" y1="343.6" x2="445" y2="367.6" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="371.6" width="670" height="96.8" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2"/>
+<text x="124" y="405.6" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Volumen und Blutung</text>
+<text x="124" y="431.6" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Bilanz, Drainagen, Wunde, Hb. Zu trocken: kristalloide</text>
+<text x="124" y="455.0" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Infusion. Überwässert: keine weitere Flüssigkeit.</text>
+<circle cx="55" cy="420.0" r="30" fill="#0f766e"/>
+<text x="55" y="428.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="445" y1="470.4" x2="445" y2="494.4" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="498.40000000000003" width="670" height="120.2" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2"/>
+<text x="124" y="532.4" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Medikamente</text>
+<text x="124" y="558.4" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">NSAR, ACE-Hemmer, Sartane, Diuretika pausieren; renal</text>
+<text x="124" y="581.8" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">ausgeschiedene Mittel in der Dosis prüfen; Kontrastmittel</text>
+<text x="124" y="605.2" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">meiden.</text>
+<circle cx="55" cy="558.5" r="30" fill="#0f766e"/>
+<text x="55" y="566.5" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="445" y1="620.6" x2="445" y2="644.6" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="648.6" width="670" height="120.2" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.2"/>
+<text x="124" y="682.6" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Labor und Bilanz</text>
+<text x="124" y="708.6" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Kreatinin, Harnstoff, Kalium, Natrium, venöse BGA,</text>
+<text x="124" y="732.0" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Blutbild, bei Muskelschaden CK; Urinstix. Stündlich Urin</text>
+<text x="124" y="755.4" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">messen.</text>
+<circle cx="55" cy="708.7" r="30" fill="#334155"/>
+<text x="55" y="716.7" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="445" y1="770.8" x2="445" y2="794.8" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="798.8000000000001" width="670" height="96.8" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.2"/>
+<text x="124" y="832.8" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Rufen</text>
+<text x="124" y="858.8" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Kalium ab 6,5, pH unter 7,2, Lungenödem, Anurie oder keine</text>
+<text x="124" y="882.2" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Besserung: Hintergrund, Nephrologie oder Intensiv.</text>
+<circle cx="55" cy="847.2" r="30" fill="#c2410c"/>
+<text x="55" y="855.2" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<text x="20" y="935.6000000000001" font-size="18" fill="#1f2937">Schema nach KDIGO 2012, KDIGO-Entwurf 2026/27, Weiss et al. 2019 und</text>
+<text x="20" y="959.6000000000001" font-size="18" fill="#1f2937">UKKA 2026.</text>
+</svg>

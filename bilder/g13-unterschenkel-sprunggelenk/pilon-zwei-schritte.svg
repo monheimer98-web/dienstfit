@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Zeitstrahl der zweizeitigen Pilonversorgung als Schema: Tag 0 Reposition und gelenküberbrückender Fixateur, danach CT und Planung, Weichteile beobachten bis die Haut wieder Falten wirft, nach etwa 10 bis 14 Tagen endgültige Osteosynthese</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Pilonfraktur: erst die Weichteile, dann das Gelenk</text>
+<line x1="70" y1="220" x2="740" y2="220" stroke="#334155" stroke-width="4"/><polygon points="752,220 736,212 736,228" fill="#334155"/><circle cx="120" cy="220" r="12" fill="#c2410c"/><text x="120" y="120" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Tag 0</text>
+<text x="120" y="146" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">Notaufnahme</text>
+<text x="120" y="270" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">reponieren, schienen</text>
+<text x="120" y="295" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Pulse, Gefühl, Haut</text>
+<text x="120" y="320" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Kompartment im Blick</text>
+<text x="120" y="345" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Hintergrund rufen</text>
+
+<circle cx="310" cy="220" r="12" fill="#0f766e"/><text x="310" y="120" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">früh</text>
+<text x="310" y="146" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">1. Schritt</text>
+<text x="310" y="270" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Fixateur über das</text>
+<text x="310" y="295" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Gelenk (Länge halten)</text>
+<text x="310" y="320" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">dann CT: planen</text>
+
+<circle cx="500" cy="220" r="12" fill="#334155"/><text x="500" y="120" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">danach</text>
+<text x="500" y="146" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">Weichteile</text>
+<text x="500" y="270" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">hochlagern, Blasen</text>
+<text x="500" y="295" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">versorgen, Wunde</text>
+<text x="500" y="320" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">und Pins pflegen</text>
+
+<circle cx="680" cy="220" r="12" fill="#0f766e"/><text x="680" y="120" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">um Tag 10 bis 14</text>
+<text x="680" y="146" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">2. Schritt</text>
+<text x="680" y="270" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Haut wirft Falten:</text>
+<text x="680" y="295" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Gelenk anatomisch</text>
+<text x="680" y="320" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">aufbauen (ORIF)</text>
+
+<rect x="60" y="400" width="680" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/><text x="400" y="438" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Warum so? Frühe große Schnitte durch geschwollene Haut führten in</text>
+<text x="400" y="464" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">älteren Serien bei bis zu 40 bis 50 % zu Infekten; zweizeitig etwa 9 bis 19 %.</text>
+<text x="400" y="496" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Falten der Haut zeigen, dass die Schwellung so weit zurück ist.</text>
+</svg>

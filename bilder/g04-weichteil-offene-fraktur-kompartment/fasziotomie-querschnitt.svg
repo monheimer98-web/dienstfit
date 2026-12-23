@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Querschnitt durch die Mitte des rechten Unterschenkels, Blick von unten wie im CT: vorn oben, lateral links, medial rechts. Schienbein vorn innen, Wadenbein seitlich hinten, Membran und Scheidewände teilen vier Logen. Zwei Schnitte der Fasziotomie als Markierungen, ohne Beschriftung der Strukturen</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Rechter Unterschenkel, Blick von unten (wie im CT)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">vorn</text>
+<text x="400" y="604" font-size="18" fill="#334155" text-anchor="middle">hinten</text>
+<text x="20" y="330" font-size="18" fill="#334155">lateral</text>
+<text x="722" y="330" font-size="18" fill="#334155">medial</text>
+<!-- Haut und Muskel -->
+<ellipse cx="400" cy="330" rx="300" ry="250" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="400" cy="330" rx="288" ry="238" fill="#e7a6a0" stroke="#334155" stroke-width="2"/>
+<!-- Scheidewände und Membran -->
+<g fill="none" stroke="#334155" stroke-width="4">
+<line x1="420" y1="262" x2="262" y2="322"/>
+<line x1="236" y1="306" x2="144" y2="206"/>
+<line x1="236" y1="354" x2="132" y2="434"/>
+<path d="M262 352 Q450 420 640 202"/>
+</g>
+<!-- Knochen: Schienbein mit der vorderen-inneren Fläche direkt unter der Haut -->
+<path d="M470 92 Q581 120 648 196 L420 262 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="250" cy="330" r="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Gefäße und Nerven (schematisch) -->
+<circle cx="352" cy="270" r="8" fill="#dc2626"/><circle cx="368" cy="262" r="7" fill="#eab308"/>
+<circle cx="448" cy="314" r="8" fill="#dc2626"/><circle cx="466" cy="306" r="7" fill="#eab308"/>
+<circle cx="182" cy="296" r="7" fill="#eab308"/>
+<!-- Schnitte -->
+<g stroke="#0f766e" stroke-width="12" stroke-linecap="round">
+<line x1="126" y1="188" x2="160" y2="224"/>
+<line x1="699" y1="314" x2="696" y2="364"/>
+</g>
+<text x="400" y="632" font-size="18" fill="#1f2937" text-anchor="middle">grün: Schnitte der Fasziotomie; rot Arterie, gelb Nerv</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Vier schematische Bedside-Testkarten mit unterschiedlichem Agglutinationsmuster, nummeriert 1 bis 4</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Vier Karten: Welche Blutgruppe zeigt jede?</text>
+<defs>
+  <g id="klumpen">
+    <circle cx="-22" cy="-18" r="9" fill="#dc2626"/><circle cx="14" cy="-22" r="11" fill="#dc2626"/>
+    <circle cx="-8" cy="12" r="12" fill="#dc2626"/><circle cx="22" cy="14" r="7" fill="#dc2626"/>
+    <circle cx="-30" cy="10" r="5" fill="#dc2626"/><circle cx="4" cy="32" r="5" fill="#dc2626"/>
+    <circle cx="30" cy="-6" r="4" fill="#dc2626"/>
+  </g>
+</defs>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <!-- Karte 1: beide glatt -->
+  <rect x="30" y="64" width="360" height="220" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="60" y="98" font-size="26" font-weight="700" fill="#0f766e">1</text>
+  <text x="140" y="110">Anti-A</text><text x="280" y="110">Anti-B</text>
+  <circle cx="140" cy="190" r="56" fill="#ef4444" fill-opacity="0.55" stroke="#334155" stroke-width="2"/>
+  <circle cx="280" cy="190" r="56" fill="#ef4444" fill-opacity="0.55" stroke="#334155" stroke-width="2"/>
+  <!-- Karte 2: Anti-A verklumpt -->
+  <rect x="410" y="64" width="360" height="220" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="440" y="98" font-size="26" font-weight="700" fill="#0f766e">2</text>
+  <text x="520" y="110">Anti-A</text><text x="660" y="110">Anti-B</text>
+  <circle cx="520" cy="190" r="56" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+  <use href="#klumpen" x="520" y="190"/>
+  <circle cx="660" cy="190" r="56" fill="#ef4444" fill-opacity="0.55" stroke="#334155" stroke-width="2"/>
+  <!-- Karte 3: Anti-B verklumpt -->
+  <rect x="30" y="310" width="360" height="220" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="60" y="344" font-size="26" font-weight="700" fill="#0f766e">3</text>
+  <text x="140" y="356">Anti-A</text><text x="280" y="356">Anti-B</text>
+  <circle cx="140" cy="436" r="56" fill="#ef4444" fill-opacity="0.55" stroke="#334155" stroke-width="2"/>
+  <circle cx="280" cy="436" r="56" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+  <use href="#klumpen" x="280" y="436"/>
+  <!-- Karte 4: beide verklumpt -->
+  <rect x="410" y="310" width="360" height="220" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <text x="440" y="344" font-size="26" font-weight="700" fill="#0f766e">4</text>
+  <text x="520" y="356">Anti-A</text><text x="660" y="356">Anti-B</text>
+  <circle cx="520" cy="436" r="56" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+  <use href="#klumpen" x="520" y="436"/>
+  <circle cx="660" cy="436" r="56" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+  <use href="#klumpen" x="660" y="436"/>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Lagerung der Lauenstein-Aufnahme von der Seite und von oben</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c2410c"/></marker></defs>
+<text x="400" y="36" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Lauenstein-Aufnahme: Lagerung</text>
+<text x="400" y="64" font-size="18" text-anchor="middle" fill="#c2410c" font-weight="700">Rückenlage. Nicht bei Verdacht auf eine frische Fraktur.</text>
+<text x="200" y="108" font-size="20" text-anchor="middle" fill="#0f766e" font-weight="700">Von der Seite</text>
+<text x="605" y="108" font-size="20" text-anchor="middle" fill="#0f766e" font-weight="700">Von oben, rechte Hüfte</text>
+<rect x="20" y="446" width="372" height="14" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<rect x="110" y="466" width="120" height="12" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<line x1="82" y1="412" x2="170" y2="412" stroke="#f6d7c3" stroke-width="62" stroke-linecap="round"/>
+<circle cx="42.0" cy="404.0" r="26" fill="#f6d7c3"/>
+<line x1="170" y1="410" x2="262" y2="318" stroke="#f6d7c3" stroke-width="54" stroke-linecap="round"/>
+<line x1="262" y1="318" x2="350" y2="406" stroke="#f6d7c3" stroke-width="40" stroke-linecap="round"/>
+<path d="M334 400 L366 392 L392 432 L392 444 L330 444 Z" fill="#f6d7c3"/>
+<line x1="170.0" y1="410.0" x2="262.0" y2="318.0" stroke="#0f766e" stroke-width="4"/>
+<line x1="262.0" y1="318.0" x2="354.0" y2="410.0" stroke="#0f766e" stroke-width="4"/>
+<line x1="170.0" y1="410.0" x2="300.0" y2="410.0" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M222.3 357.7 A74 74 0 0 1 244.0 410.0" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="248" y="394" font-size="22" text-anchor="start" fill="#0f766e" font-weight="700">45°</text>
+<path d="M247 333 L262 348 L277 333" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="262" y="280" font-size="20" text-anchor="middle" fill="#0f766e" font-weight="700">90°</text>
+<circle cx="170.0" cy="410.0" r="6" fill="#0f766e"/>
+<line x1="170" y1="150" x2="170" y2="376" stroke="#c2410c" stroke-width="4" marker-end="url(#p)"/>
+<text x="184" y="170" font-size="18" text-anchor="start" fill="#c2410c">Strahl auf die Hüfte</text>
+<text x="170" y="504" font-size="18" text-anchor="middle" fill="#1f2937">Kassette</text>
+<text x="200" y="548" font-size="18" text-anchor="middle" fill="#1f2937">Hüfte 45° gebeugt,</text>
+<text x="200" y="572" font-size="18" text-anchor="middle" fill="#1f2937">Knie 90° gebeugt</text>
+<circle cx="605.0" cy="158.0" r="26" fill="#f6d7c3"/>
+<rect x="547" y="192" width="116" height="118" rx="26" fill="#f6d7c3"/>
+<line x1="638" y1="285" x2="638" y2="490" stroke="#f6d7c3" stroke-width="44" stroke-linecap="round"/>
+<line x1="572" y1="285" x2="480" y2="377" stroke="#f6d7c3" stroke-width="50" stroke-linecap="round"/>
+<line x1="480" y1="377" x2="566" y2="450" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round"/>
+<line x1="572.0" y1="285.0" x2="480.0" y2="377.0" stroke="#0f766e" stroke-width="4"/>
+<line x1="572.0" y1="285.0" x2="572.0" y2="415.0" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M572.0 369.0 A84 84 0 0 1 512.6 344.4" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="520" y="400" font-size="22" text-anchor="start" fill="#0f766e" font-weight="700">45°</text>
+<circle cx="572.0" cy="285.0" r="6" fill="#0f766e"/>
+<text x="430" y="250" font-size="18" text-anchor="start" fill="#1f2937">rechts</text>
+<text x="700" y="250" font-size="18" text-anchor="start" fill="#1f2937">links</text>
+<text x="605" y="548" font-size="18" text-anchor="middle" fill="#1f2937">Bein 45° nach außen</text>
+<text x="605" y="572" font-size="18" text-anchor="middle" fill="#1f2937">gespreizt (Abduktion)</text>
+</svg>

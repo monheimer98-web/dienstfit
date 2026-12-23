@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1080" font-family="system-ui, sans-serif">
+<title>Entscheidungsbaum: Blutdruck über 180/110 mmHg auf Station</title>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="1080" fill="#ffffff"/>
+
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Blutdruck über 180/110 mmHg gemeldet</text>
+
+<!-- Schritt 1 -->
+<rect x="40" y="62" width="720" height="104" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="60" y="94" font-size="21" font-weight="700" fill="#1f2937">1  Selbst hingehen und richtig nachmessen</text>
+<text x="60" y="124" font-size="18" fill="#1f2937">5 min Ruhe, passende Manschette, Arm auf Herzhöhe gestützt,</text>
+<text x="60" y="150" font-size="18" fill="#1f2937">dazu Puls, Atemfrequenz und Sauerstoffsättigung</text>
+<line x1="400" y1="166" x2="400" y2="196" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+
+<!-- Schritt 2 -->
+<rect x="40" y="200" width="720" height="150" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="60" y="232" font-size="21" font-weight="700" fill="#1f2937">2  Zeichen eines akuten Organschadens?</text>
+<text x="60" y="264" font-size="18" fill="#1f2937">Brustschmerz  ·  Luftnot, Rasseln, Lungenödem</text>
+<text x="60" y="292" font-size="18" fill="#1f2937">neues neurologisches Defizit  ·  Sehstörung</text>
+<text x="60" y="320" font-size="18" fill="#1f2937">Verwirrtheit oder Bewusstseinsstörung (Enzephalopathie)</text>
+
+<line x1="220" y1="350" x2="220" y2="392" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="580" y1="350" x2="580" y2="392" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<text x="234" y="380" font-size="20" font-weight="700" fill="#0f766e">nein</text>
+<text x="594" y="380" font-size="20" font-weight="700" fill="#c2410c">ja</text>
+
+<!-- Nein-Zweig -->
+<rect x="40" y="396" width="350" height="400" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+<text x="56" y="428" font-size="20" font-weight="700" fill="#0f766e">Entgleisung ohne</text>
+<text x="56" y="454" font-size="20" font-weight="700" fill="#0f766e">Organschaden</text>
+<text x="56" y="488" font-size="18" fill="#1f2937">Kein Notfall, kein i.v.-Bolus.</text>
+<text x="56" y="522" font-size="18" font-weight="700" fill="#1f2937">Ursache suchen und behandeln:</text>
+<text x="56" y="550" font-size="18" fill="#1f2937">Schmerz, volle Blase, Angst,</text>
+<text x="56" y="576" font-size="18" fill="#1f2937">vergessene Dauermedikation,</text>
+<text x="56" y="602" font-size="18" fill="#1f2937">Entzug</text>
+<text x="56" y="636" font-size="18" fill="#1f2937">Nach etwa 30 min Ruhe</text>
+<text x="56" y="662" font-size="18" fill="#1f2937">erneut messen.</text>
+<text x="56" y="696" font-size="18" fill="#1f2937">Bleibt er hoch: orale Medikation</text>
+<text x="56" y="722" font-size="18" fill="#1f2937">anpassen und moderat senken,</text>
+<text x="56" y="748" font-size="18" fill="#1f2937">nicht in Minuten.</text>
+<text x="56" y="778" font-size="18" font-weight="700" fill="#c2410c">Kein kurz wirksames Nifedipin.</text>
+
+<!-- Ja-Zweig -->
+<rect x="410" y="396" width="350" height="400" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="426" y="428" font-size="20" font-weight="700" fill="#c2410c">Hypertensiver Notfall</text>
+<text x="426" y="462" font-size="18" fill="#1f2937">Monitor, Zugang, 12-Kanal-EKG,</text>
+<text x="426" y="488" font-size="18" fill="#1f2937">Labor mit Kreatinin und Urin</text>
+<text x="426" y="522" font-size="18" font-weight="700" fill="#1f2937">Hintergrund sofort anrufen,</text>
+<text x="426" y="548" font-size="18" font-weight="700" fill="#1f2937">Verlegung mit Überwachung</text>
+<text x="426" y="582" font-size="18" fill="#1f2937">Senken gezielt nach Lage:</text>
+<text x="426" y="610" font-size="18" fill="#1f2937">Lungenödem: Nitrat sublingual</text>
+<text x="426" y="636" font-size="18" fill="#1f2937">plus Diuretikum</text>
+<text x="426" y="664" font-size="18" fill="#1f2937">sonst Urapidil, langsam i.v.,</text>
+<text x="426" y="690" font-size="18" fill="#1f2937">in kleinen Schritten</text>
+<text x="426" y="724" font-size="18" fill="#1f2937">Ziel je nach Lage, oft:</text>
+<text x="426" y="750" font-size="18" fill="#1f2937">Mitteldruck 20 bis 25 % tiefer,</text>
+<text x="426" y="776" font-size="18" fill="#1f2937">nicht auf Normalwerte</text>
+
+<!-- Schlaganfall -->
+<rect x="40" y="826" width="720" height="226" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="60" y="860" font-size="21" font-weight="700" fill="#c2410c">Neues neurologisches Defizit: an Schlaganfall denken</text>
+<text x="60" y="894" font-size="18" fill="#1f2937">FAST prüfen (Gesicht, Arm, Sprache), Zeitpunkt „zuletzt gesund“ notieren,</text>
+<text x="60" y="920" font-size="18" fill="#1f2937">Blutzucker messen, sofort Rettungsdienst 112 zur Stroke Unit.</text>
+<text x="60" y="956" font-size="18" font-weight="700" fill="#1f2937">Nicht blind senken.</text>
+<text x="60" y="984" font-size="18" fill="#1f2937">Ohne Lyse: erst ab 220/120 mmHg vorsichtig senken.</text>
+<text x="60" y="1010" font-size="18" fill="#1f2937">Vor Lyse oder Thrombektomie: auf höchstens 180/105 mmHg.</text>
+<text x="60" y="1036" font-size="18" fill="#1f2937">Das entscheidet die Stroke Unit, du hältst Rücksprache.</text>
+</svg>

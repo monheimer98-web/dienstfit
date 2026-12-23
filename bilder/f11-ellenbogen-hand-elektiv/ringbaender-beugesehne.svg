@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="system-ui, sans-serif">
+<title>Finger von der Seite, Schema: Beugesehne mit fünf Ringbändern A1 bis A5 und drei Kreuzbändern, für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Ringbänder der Beugesehne (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Langfinger von der Seite, Fingerkuppe rechts, Hohlhand unten</text>
+<path d="M 20 140 L 690 150 Q 760 160 760 210 Q 758 262 690 268 L 20 290 Z" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<rect x="30" y="170" width="200" height="52" rx="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<circle cx="226" cy="196" r="28" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="262" y="176" width="170" height="42" rx="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="444" y="180" width="128" height="36" rx="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="584" y="184" width="116" height="30" rx="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="20" y="234" width="660" height="14" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<rect x="210" y="222" width="46" height="36" rx="4" fill="#0f766e" fill-opacity="0.75" stroke="#0f766e" stroke-width="2"/>
+<rect x="276" y="222" width="86" height="36" rx="4" fill="#0f766e" fill-opacity="0.75" stroke="#0f766e" stroke-width="2"/>
+<rect x="424" y="222" width="28" height="36" rx="4" fill="#0f766e" fill-opacity="0.75" stroke="#0f766e" stroke-width="2"/>
+<rect x="478" y="222" width="56" height="36" rx="4" fill="#0f766e" fill-opacity="0.75" stroke="#0f766e" stroke-width="2"/>
+<rect x="568" y="222" width="24" height="36" rx="4" fill="#0f766e" fill-opacity="0.75" stroke="#0f766e" stroke-width="2"/>
+<line x1="378" y1="224" x2="410" y2="256" stroke="#0f766e" stroke-width="3"/>
+<line x1="378" y1="256" x2="410" y2="224" stroke="#0f766e" stroke-width="3"/>
+<line x1="458" y1="224" x2="474" y2="256" stroke="#0f766e" stroke-width="3"/>
+<line x1="458" y1="256" x2="474" y2="224" stroke="#0f766e" stroke-width="3"/>
+<line x1="542" y1="224" x2="560" y2="256" stroke="#0f766e" stroke-width="3"/>
+<line x1="542" y1="256" x2="560" y2="224" stroke="#0f766e" stroke-width="3"/>
+<text x="226" y="130" font-size="18" fill="#334155" text-anchor="middle">Grundgelenk</text>
+<text x="438" y="130" font-size="18" fill="#334155" text-anchor="middle">Mittelgelenk</text>
+<text x="640" y="130" font-size="18" fill="#334155" text-anchor="middle">Endgelenk</text>
+<line x1="226" y1="136" x2="226" y2="168" stroke="#334155" stroke-width="1.5"/>
+<line x1="438" y1="136" x2="438" y2="168" stroke="#334155" stroke-width="1.5"/>
+<line x1="640" y1="136" x2="578" y2="168" stroke="#334155" stroke-width="1.5"/>
+<rect x="60" y="322" width="40" height="22" rx="4" fill="#0f766e" fill-opacity="0.75" stroke="#0f766e" stroke-width="2"/>
+<text x="112" y="340" font-size="18" fill="#1f2937" text-anchor="start">Ringband (A)</text>
+<line x1="300" y1="322" x2="330" y2="344" stroke="#0f766e" stroke-width="3"/><line x1="300" y1="344" x2="330" y2="322" stroke="#0f766e" stroke-width="3"/>
+<text x="342" y="340" font-size="18" fill="#1f2937" text-anchor="start">Kreuzband (C)</text>
+<rect x="530" y="326" width="40" height="14" rx="7" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="582" y="340" font-size="18" fill="#1f2937" text-anchor="start">Beugesehnen</text>
+<text x="400" y="392" font-size="18" fill="#334155" text-anchor="middle">Hohlhandseite (palmar)</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Geschwollener Arm am Zugang: Paravasat, Venenreizung und Schwellung des ganzen Arms im Vergleich</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Dicker Arm am Zugang: drei Bilder</text>
+
+<!-- Panel 1: Paravasat -->
+<rect x="16" y="60" width="768" height="220" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="36" y="94" font-size="21" font-weight="700" fill="#1f2937">1  Paravasat</text>
+<path d="M40,150 L380,140 C400,140 410,160 410,185 C410,210 400,230 380,230 L40,222 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M60,178 L390,170" stroke="#2563eb" stroke-width="5" opacity="0.6"/>
+<ellipse cx="300" cy="182" rx="62" ry="34" fill="#f8fafc" stroke="#b79f6e" stroke-width="2" opacity="0.9"/>
+<ellipse cx="300" cy="182" rx="70" ry="41" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="318" y="168" width="44" height="14" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M318,175 L280,177" stroke="#475569" stroke-width="3"/>
+<text x="440" y="134" font-size="19" fill="#1f2937">Schwellung um die Spitze,</text>
+<text x="440" y="160" font-size="19" fill="#1f2937">blass, kühl, gespannt</text>
+<text x="440" y="196" font-size="19" font-weight="700" fill="#0f766e">Stopp, aspirieren, ziehen,</text>
+<text x="440" y="222" font-size="19" font-weight="700" fill="#0f766e">Rand markieren, hochlagern</text>
+<text x="440" y="258" font-size="19" fill="#1f2937">Was lief? Danach richtet sich alles.</text>
+
+<!-- Panel 2: Venenreizung -->
+<rect x="16" y="296" width="768" height="210" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="36" y="330" font-size="21" font-weight="700" fill="#1f2937">2  Venenreizung</text>
+<path d="M40,386 L380,378 C400,378 410,396 410,418 C410,440 400,458 380,458 L40,450 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M60,412 L390,404" stroke="#2563eb" stroke-width="5" opacity="0.6"/>
+<path d="M80,412 L330,406" stroke="#dc2626" stroke-width="16" stroke-linecap="round" opacity="0.45"/>
+<rect x="318" y="398" width="44" height="14" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M318,405 L292,406" stroke="#475569" stroke-width="3"/>
+<text x="440" y="370" font-size="19" fill="#1f2937">roter, harter, schmerzhafter</text>
+<text x="440" y="396" font-size="19" fill="#1f2937">Strang entlang der Vene</text>
+<text x="440" y="432" font-size="19" font-weight="700" fill="#0f766e">Kanüle ziehen, neue Stelle</text>
+<text x="440" y="468" font-size="19" fill="#1f2937">Eiter oder Fieber: siehe</text>
+<text x="440" y="494" font-size="19" fill="#1f2937">Kapitel Antibiotika</text>
+
+<!-- Panel 3: ganzer Arm -->
+<rect x="16" y="522" width="768" height="222" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="556" font-size="21" font-weight="700" fill="#c2410c">3  Ganzer Arm dick</text>
+<path d="M40,596 L380,588 C412,588 426,616 426,646 C426,676 412,704 380,704 L40,696 Z" fill="#e9c7c6" stroke="#b79f6e" stroke-width="2"/>
+<path d="M80,620 C140,610 200,630 260,616" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M100,668 C160,660 220,678 300,664" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M200,640 C230,636 250,650 280,642" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="452" y="592" font-size="19" fill="#1f2937">Arm bis zur Schulter dick,</text>
+<text x="452" y="618" font-size="19" fill="#1f2937">bläulich, Venen sichtbar</text>
+<text x="452" y="654" font-size="19" font-weight="700" fill="#c2410c">an Armvenenthrombose</text>
+<text x="452" y="680" font-size="19" font-weight="700" fill="#c2410c">denken: Duplex</text>
+<text x="452" y="716" font-size="19" fill="#1f2937">Schmerz, Gefühl, Puls prüfen</text>
+</svg>

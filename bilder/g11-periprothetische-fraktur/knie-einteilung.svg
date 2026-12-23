@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1040" font-family="system-ui, sans-serif">
+  <title>Schema: Knie-TEP von der Seite mit Bruchorten am Femur, an der Tibia und an der Patella (Bildquiz)</title>
+  <defs>
+    <marker id="pv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="1040" fill="#ffffff"/>
+  <text x="400" y="32" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Schema: Knie-TEP von der Seite</text>
+  <g transform="translate(0,40)">
+    <!-- Femur -->
+    <path d="M330,40 L450,40 L455,370 Q478,420 482,470 Q485,530 440,560 L345,562 Q285,555 280,495 Q278,430 330,375 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <!-- Femurkomponente mit vorderem Schild -->
+    <path d="M458,395 Q480,430 484,470 Q487,532 440,566 L345,568 Q281,560 276,495 L292,495 Q296,546 346,552 L438,550 Q470,525 468,470 Q466,432 446,400 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+    <!-- Patella mit Rückflächenersatz -->
+    <ellipse cx="525" cy="455" rx="27" ry="54" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <ellipse cx="499" cy="455" rx="8" ry="30" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+    <!-- Inlay und Tibiaplateau -->
+    <rect x="300" y="568" width="190" height="18" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+    <!-- Tibia -->
+    <path d="M290,598 L500,598 Q506,622 500,640 L520,650 Q530,672 510,692 L472,720 Q456,760 452,800 L450,950 L350,950 L348,800 Q345,740 320,690 Q290,645 290,598 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="295" y="586" width="200" height="12" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+    <path d="M382,598 L418,598 L413,690 Q400,704 387,690 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+    <!-- Bezugslinie Oberrand des Schilds -->
+    <line x1="296" y1="395" x2="478" y2="395" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+    <text x="286" y="401" font-size="18" fill="#0f766e" text-anchor="end">Oberrand des Schilds</text>
+    <!-- Bezeichnungen der Knochen -->
+    <text x="250" y="200" font-size="20" fill="#1f2937" text-anchor="end">Femur</text>
+    <text x="300" y="880" font-size="20" fill="#1f2937" text-anchor="end">Tibia</text>
+    <!-- Richtung -->
+    <line x1="600" y1="150" x2="690" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#pv)"/>
+    <text x="645" y="136" font-size="18" fill="#334155" text-anchor="middle">vorn</text>
+  </g>
+  <text x="400" y="1028" font-size="18" fill="#475569" text-anchor="middle">Schema, eigene Zeichnung, nicht maßstabsgerecht</text>
+</svg>

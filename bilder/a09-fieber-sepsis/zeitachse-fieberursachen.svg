@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Zeitachse nach der Operation: typische Ursachen für Fieber in drei Zeitfenstern, darunter der erwartete CRP-Verlauf</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+
+  <text x="400" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Fieber nach der OP: Woran denken, wann?</text>
+
+  <!-- Zeitpfeil -->
+  <line x1="30" y1="90" x2="760" y2="90" stroke="#334155" stroke-width="4"/>
+  <polygon points="770,90 750,80 750,100" fill="#334155"/>
+  <circle cx="30" cy="90" r="8" fill="#0f766e"/>
+  <text x="30" y="72" font-size="18" fill="#1f2937">OP</text>
+  <line x1="275" y1="78" x2="275" y2="102" stroke="#334155" stroke-width="3"/>
+  <line x1="525" y1="78" x2="525" y2="102" stroke="#334155" stroke-width="3"/>
+
+  <!-- Spalte 1 -->
+  <rect x="20" y="115" width="245" height="300" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="142" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">Tag 0 bis 2</text>
+  <text x="36" y="188" font-size="19" font-weight="700" fill="#1f2937">Reaktion auf die OP</text>
+  <text x="36" y="212" font-size="18" fill="#1f2937">(häufige Ursache,</text>
+  <text x="36" y="234" font-size="18" fill="#1f2937">Patient wirkt gesund)</text>
+  <text x="36" y="274" font-size="19" fill="#1f2937">Transfusion?</text>
+  <text x="36" y="310" font-size="19" fill="#1f2937">Aspiration, Lunge</text>
+  <text x="36" y="346" font-size="19" fill="#1f2937">Medikament</text>
+  <text x="36" y="390" font-size="18" fill="#c2410c" font-weight="700">Wirkt krank? Sepsis!</text>
+
+  <!-- Spalte 2 -->
+  <rect x="277" y="115" width="245" height="300" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Tag 3 bis 7</text>
+  <text x="293" y="188" font-size="19" font-weight="700" fill="#1f2937">Infekte werden</text>
+  <text x="293" y="212" font-size="19" font-weight="700" fill="#1f2937">wahrscheinlicher:</text>
+  <text x="293" y="250" font-size="19" fill="#1f2937">Harnweg, Katheter</text>
+  <text x="293" y="286" font-size="19" fill="#1f2937">Pneumonie</text>
+  <text x="293" y="322" font-size="19" fill="#1f2937">Venenkanüle</text>
+  <text x="293" y="358" font-size="19" fill="#1f2937">Wunde</text>
+  <text x="293" y="394" font-size="19" fill="#1f2937">Thrombose</text>
+
+  <!-- Spalte 3 -->
+  <rect x="534" y="115" width="245" height="300" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="656" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">ab Tag 7</text>
+  <text x="550" y="188" font-size="19" font-weight="700" fill="#1f2937">Wunde und Prothese</text>
+  <text x="550" y="212" font-size="18" fill="#1f2937">(Frühinfekt bis</text>
+  <text x="550" y="234" font-size="18" fill="#1f2937">etwa 30 Tage)</text>
+  <text x="550" y="274" font-size="19" fill="#1f2937">Thrombose, Embolie</text>
+  <text x="550" y="310" font-size="19" fill="#1f2937">C. difficile</text>
+  <text x="550" y="334" font-size="18" fill="#1f2937">(nach Antibiotika)</text>
+  <text x="550" y="374" font-size="19" fill="#1f2937">Medikamentenfieber</text>
+
+  <!-- Jederzeit -->
+  <rect x="20" y="430" width="759" height="48" rx="10" fill="#fef2f2" stroke="#c2410c" stroke-width="2"/>
+  <text x="400" y="461" text-anchor="middle" font-size="19" fill="#1f2937"><tspan font-weight="700" fill="#c2410c">Jederzeit:</tspan> Sepsis, Venenkanüle, Thrombose, Medikamente</text>
+
+  <!-- CRP-Verlauf -->
+  <text x="30" y="520" font-size="20" font-weight="700" fill="#1f2937">CRP nach Knie-TEP (Schema)</text>
+  <line x1="60" y1="670" x2="430" y2="670" stroke="#334155" stroke-width="3"/>
+  <line x1="60" y1="670" x2="60" y2="540" stroke="#334155" stroke-width="3"/>
+  <text x="60" y="692" text-anchor="middle" font-size="18" fill="#1f2937">0</text>
+  <text x="160" y="692" text-anchor="middle" font-size="18" fill="#1f2937">2</text>
+  <text x="210" y="692" text-anchor="middle" font-size="18" fill="#1f2937">3</text>
+  <text x="400" y="692" text-anchor="middle" font-size="18" fill="#1f2937">Tag</text>
+  <path d="M60,660 C110,640 130,560 160,555 C190,552 200,575 230,600 C270,630 320,650 420,658" fill="none" stroke="#334155" stroke-width="4"/>
+  <path d="M210,588 C240,600 260,590 290,560 C310,545 330,545 350,545" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="10 7"/>
+  <text x="460" y="570" font-size="18" fill="#1f2937">Gipfel um Tag 2, dann fallend:</text>
+  <text x="460" y="594" font-size="18" fill="#1f2937">das ist normal.</text>
+  <text x="460" y="634" font-size="18" fill="#c2410c" font-weight="700">Wiederanstieg nach Tag 3:</text>
+  <text x="460" y="658" font-size="18" fill="#c2410c" font-weight="700">Komplikation suchen.</text>
+</svg>

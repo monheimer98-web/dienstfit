@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Funktionsstellung der Hand (Intrinsic-plus-Stellung) beim Ruhigstellen, Schema von der Seite</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Hand ruhigstellen: Intrinsic-plus-Stellung</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Schema, Blick von der Daumenseite; Handrücken oben</text>
+
+<!-- Unterarm, Mittelhand, Finger als Bänder -->
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <polyline points="70,300 330,300 484,228 580,343" stroke="#b79f6e" stroke-width="50"/>
+  <polyline points="70,300 330,300 484,228 580,343" stroke="#f6d7c3" stroke-width="46"/>
+</g>
+<!-- Schiene unter der Beugeseite (Unterarm bis Fingerspitzen) -->
+<polyline points="80,330 335,330 498,254 600,376" fill="none" stroke="#94a3b8" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+<!-- Gelenke -->
+<circle cx="330" cy="300" r="7" fill="#334155"/>
+<circle cx="484" cy="228" r="7" fill="#334155"/>
+<circle cx="526" cy="278" r="6" fill="#334155"/>
+<circle cx="555" cy="313" r="6" fill="#334155"/>
+
+<!-- Achsen und Winkel Handgelenk -->
+<line x1="330" y1="300" x2="470" y2="300" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<path d="M430,300 A100,100 0 0 0 420,258" fill="none" stroke="#0f766e" stroke-width="3"/>
+<!-- Achse und Winkel Grundgelenk -->
+<line x1="484" y1="228" x2="610" y2="169" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<path d="M550,197 A73,73 0 0 1 531,284" fill="none" stroke="#0f766e" stroke-width="3"/>
+
+<!-- Beschriftungen -->
+<text x="300" y="400" font-size="20" font-weight="700" fill="#0f766e">Handgelenk</text>
+<text x="300" y="426" font-size="18" fill="#1f2937">20–30° gestreckt</text>
+<line x1="410" y1="380" x2="420" y2="290" stroke="#0f766e" stroke-width="1.5"/>
+
+<text x="590" y="120" font-size="20" font-weight="700" fill="#0f766e">Grundgelenke</text>
+<text x="590" y="146" font-size="18" fill="#1f2937">70–80° gebeugt</text>
+<line x1="600" y1="156" x2="560" y2="230" stroke="#0f766e" stroke-width="1.5"/>
+
+<text x="600" y="420" font-size="20" font-weight="700" fill="#0f766e">Mittel- und</text>
+<text x="600" y="446" font-size="20" font-weight="700" fill="#0f766e">Endgelenke</text>
+<text x="600" y="472" font-size="18" fill="#1f2937">gestreckt (0–10°)</text>
+<line x1="620" y1="398" x2="568" y2="330" stroke="#0f766e" stroke-width="1.5"/>
+
+<text x="80" y="250" font-size="18" fill="#1f2937">Unterarm</text>
+<text x="80" y="372" font-size="18" fill="#475569">Schiene oder Gips</text>
+<text x="400" y="508" font-size="18" fill="#334155" text-anchor="middle">Richtwerte; die Anordnung des Operateurs geht vor.</text>
+</svg>

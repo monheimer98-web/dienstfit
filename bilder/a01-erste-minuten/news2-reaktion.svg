@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700">
+<title>NEWS2: Was folgt aus dem Punktwert? Eigenes Schema nach Royal College of Physicians 2017</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="36" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">NEWS2: Was folgt aus dem Punktwert?</text>
+<rect x="20" y="60" width="200" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="120" y="120" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="236" y="60" width="544" height="104" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="256" y="104" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">mindestens alle 12 Stunden messen</text>
+<text x="256" y="136" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">weiter wie bisher</text>
+<rect x="20" y="178" width="200" height="104" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="120" y="238" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">1–4</text>
+<rect x="236" y="178" width="544" height="104" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="256" y="222" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">alle 4 bis 6 Stunden messen</text>
+<text x="256" y="254" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">Pflegefachkraft beurteilt, ob mehr nötig ist</text>
+<rect x="20" y="296" width="200" height="104" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="120" y="356" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">3 in einem Wert</text>
+<rect x="236" y="296" width="544" height="104" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="256" y="340" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">mindestens stündlich messen</text>
+<text x="256" y="372" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">Pflege ruft dich, du siehst den Patienten</text>
+<rect x="20" y="414" width="200" height="104" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="120" y="474" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">5–6</text>
+<rect x="236" y="414" width="544" height="104" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="256" y="458" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">dringend: sofort Ärztin informieren</text>
+<text x="256" y="490" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">mindestens stündlich, Platz mit Monitor</text>
+<rect x="20" y="532" width="200" height="104" rx="10" fill="#c2410c" stroke="#334155" stroke-width="2"/>
+<text x="120" y="592" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">7 und mehr</text>
+<rect x="236" y="532" width="544" height="104" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="256" y="576" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">Notfall: Team mit Intensiv-Kompetenz holen</text>
+<text x="256" y="608" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">durchgehend überwachen, Verlegung erwägen</text>
+<text x="20" y="664" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">Sorge geht vor Punktwert: Wer sich Sorgen macht, ruft,</text>
+<text x="20" y="690" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">auch bei niedrigem Wert.</text>
+</svg>

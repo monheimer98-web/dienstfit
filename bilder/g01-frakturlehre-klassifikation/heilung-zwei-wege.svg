@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Zwei Wege der Knochenheilung als Schema: links direkte Heilung bei fest aufeinandergepressten Fragmenten ohne Kallus, rechts indirekte Heilung über einen spindelförmigen Kallus bei kleiner Restbewegung, unten die Dehnungsbereiche nach Perren</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Zwei Wege, wie ein Bruch heilt</text>
+<!-- links: direkt -->
+<text x="200" y="76" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Direkt (primär)</text>
+<rect x="165" y="100" width="70" height="125" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="165" y="229" width="70" height="125" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="160" y1="227" x2="240" y2="227" stroke="#c2410c" stroke-width="3"/>
+<path d="M270,140 L270,205 M262,196 L270,208 L278,196" stroke="#0f766e" stroke-width="4" fill="none"/>
+<path d="M270,315 L270,250 M262,259 L270,247 L278,259" stroke="#0f766e" stroke-width="4" fill="none"/>
+<text x="290" y="232" font-size="18" fill="#0f766e">Druck</text>
+<text x="200" y="392" font-size="18" fill="#1f2937" text-anchor="middle">genau eingerichtet und</text>
+<text x="200" y="416" font-size="18" fill="#1f2937" text-anchor="middle">fest aufeinandergepresst</text>
+<text x="200" y="440" font-size="18" fill="#1f2937" text-anchor="middle">(absolute Stabilität)</text>
+<text x="200" y="470" font-size="18" fill="#1f2937" text-anchor="middle">Knochen wächst direkt</text>
+<text x="200" y="494" font-size="18" fill="#1f2937" text-anchor="middle">über den Spalt, kein Knorpel</text>
+<!-- rechts: indirekt -->
+<text x="600" y="76" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Indirekt (sekundär)</text>
+<path d="M565,170 Q520,232 565,294 L635,294 Q680,232 635,170 Z" fill="#e5e7eb" stroke="#64748b" stroke-width="3"/>
+<rect x="565" y="100" width="70" height="122" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="565" y="234" width="70" height="120" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M565,222 L635,222 L635,234 L565,234 Z" fill="#e5e7eb" stroke="none"/>
+<line x1="560" y1="222" x2="640" y2="222" stroke="#c2410c" stroke-width="3"/>
+<line x1="560" y1="234" x2="640" y2="234" stroke="#c2410c" stroke-width="3"/>
+<path d="M670,205 L685,228 L670,251" stroke="#0f766e" stroke-width="4" fill="none"/>
+<path d="M530,205 L515,228 L530,251" stroke="#0f766e" stroke-width="4" fill="none"/>
+<text x="694" y="234" font-size="18" fill="#0f766e">etwas</text>
+<text x="694" y="256" font-size="18" fill="#0f766e">Bewegung</text>
+<text x="466" y="186" font-size="18" fill="#475569" text-anchor="end">Kallus</text>
+<line x1="470" y1="182" x2="548" y2="200" stroke="#475569" stroke-width="2"/>
+<text x="600" y="392" font-size="18" fill="#1f2937" text-anchor="middle">kleine Restbewegung im Spalt</text>
+<text x="600" y="416" font-size="18" fill="#1f2937" text-anchor="middle">(relative Stabilität)</text>
+<text x="600" y="446" font-size="18" fill="#1f2937" text-anchor="middle">Hämatom, weicher Kallus</text>
+<text x="600" y="470" font-size="18" fill="#1f2937" text-anchor="middle">(Knorpel), harter Kallus,</text>
+<text x="600" y="494" font-size="18" fill="#1f2937" text-anchor="middle">Umbau über Monate bis Jahre</text>
+<!-- Dehnungsleiste -->
+<text x="400" y="540" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Dehnung im Bruchspalt (Modell nach Perren)</text>
+<rect x="40" y="556" width="200" height="44" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="240" y="556" width="240" height="44" fill="#e0f2fe" stroke="#0f766e" stroke-width="2"/>
+<rect x="480" y="556" width="280" height="44" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="140" y="584" font-size="18" fill="#1f2937" text-anchor="middle">unter 2 %: direkt</text>
+<text x="360" y="584" font-size="18" fill="#1f2937" text-anchor="middle">2 bis 10 %: Kallus</text>
+<text x="620" y="584" font-size="18" fill="#c2410c" text-anchor="middle">über 10 %: Pseudarthrose</text>
+<text x="400" y="626" font-size="18" fill="#475569" text-anchor="middle">Modell mit groben Grenzen, kein Messwert für den Alltag</text>
+</svg>

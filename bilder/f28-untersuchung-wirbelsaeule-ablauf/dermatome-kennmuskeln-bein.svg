@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 666" font-family="system-ui, sans-serif">
+<title>Rechtes Bein von vorn und hinten mit Hautfeldern L3, L4, L5 und S1 und den wichtigsten Krafttests</title>
+<rect x="0" y="0" width="800" height="666" fill="#ffffff"/>
+<text x="20" y="32" font-size="23" fill="#1f2937" font-weight="700">Rechtes Bein: Wo fehlt das Gefühl, was ist schwach?</text>
+<text x="110" y="62" font-size="18" fill="#334155" font-weight="700" text-anchor="middle">von vorn</text>
+<text x="300" y="62" font-size="18" fill="#334155" font-weight="700" text-anchor="middle">von hinten</text>
+<polygon points="54,76 156,76 150,200 60,200" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60,200 153,140 150,200 144,300 138,330 72,330 66,300" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110,330 138,330 146,390 130,510 106,510" fill="#bbf7d0" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="72,330 110,330 106,510 84,510 66,390" fill="#fde68a" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="84,510 130,510 136,540 140,586 92,592 86,552" fill="#fde68a" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="84,510 86,552 92,592 72,582 74,540" fill="#fecaca" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="130" cy="592" rx="12" ry="14" fill="#fde68a" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="112" cy="598" rx="6" ry="9" fill="#fde68a" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="100" cy="597" rx="6" ry="9" fill="#fde68a" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="89" cy="594" rx="6" ry="9" fill="#fde68a" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="78" cy="588" rx="6" ry="9" fill="#fecaca" stroke="#94a3b8" stroke-width="2"/>
+<text x="104" y="270" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">L3</text>
+<text x="124" y="430" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">L4</text>
+<text x="88" y="430" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">L5</text>
+<text x="114" y="560" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">L5</text>
+<text x="148" y="590" font-size="18" fill="#1f2937">große</text>
+<text x="148" y="612" font-size="18" fill="#1f2937">Zehe</text>
+<polygon points="350,76 250,76 258,200 268,330 338,330 346,200" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="268,330 262,390 278,510 288,510 288,330" fill="#bbf7d0" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="288,330 326,330 324,510 288,510" fill="#fecaca" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="326,330 338,330 346,390 330,510 324,510" fill="#fde68a" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="278,510 330,510 334,560 320,584 286,584 274,560" fill="#fecaca" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<text x="300" y="240" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">S2</text>
+<text x="306" y="430" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">S1</text>
+<text x="303" y="556" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">Ferse</text>
+<rect x="400" y="84" width="384" height="106" rx="10" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2"/>
+<text x="416" y="146" font-size="30" fill="#1f2937" font-weight="700">L3</text>
+<text x="476" y="128" font-size="20" fill="#1f2937" font-weight="700">Knie strecken</text>
+<text x="476" y="160" font-size="19" fill="#1f2937">PSR schwächer</text>
+<rect x="400" y="202" width="384" height="106" rx="10" fill="#bbf7d0" stroke="#94a3b8" stroke-width="2"/>
+<text x="416" y="264" font-size="30" fill="#1f2937" font-weight="700">L4</text>
+<text x="476" y="246" font-size="20" fill="#1f2937" font-weight="700">Knie strecken, Hüfte beugen</text>
+<text x="476" y="278" font-size="19" fill="#1f2937">PSR schwächer oder weg</text>
+<rect x="400" y="320" width="384" height="106" rx="10" fill="#fde68a" stroke="#94a3b8" stroke-width="2"/>
+<text x="416" y="382" font-size="30" fill="#1f2937" font-weight="700">L5</text>
+<text x="476" y="364" font-size="20" fill="#1f2937" font-weight="700">Großzehe und Fuß heben</text>
+<text x="476" y="396" font-size="19" fill="#1f2937">Trendelenburg; TPR</text>
+<rect x="400" y="438" width="384" height="106" rx="10" fill="#fecaca" stroke="#94a3b8" stroke-width="2"/>
+<text x="416" y="500" font-size="30" fill="#1f2937" font-weight="700">S1</text>
+<text x="476" y="482" font-size="20" fill="#1f2937" font-weight="700">Zehenstand auf einem Bein</text>
+<text x="476" y="514" font-size="19" fill="#1f2937">ASR schwächer oder weg</text>
+<text x="400" y="570" font-size="18" fill="#1f2937">PSR: Reflex unter der Kniescheibe</text>
+<text x="400" y="594" font-size="18" fill="#1f2937">ASR: Reflex an der Achillessehne</text>
+<text x="400" y="618" font-size="18" fill="#1f2937">TPR: Tibialis-posterior-Reflex</text>
+<text x="20" y="648" font-size="18" fill="#1f2937">Schema mit Kernzonen. Die Grenzen überlappen und sind von Mensch zu Mensch anders.</text>
+</svg>

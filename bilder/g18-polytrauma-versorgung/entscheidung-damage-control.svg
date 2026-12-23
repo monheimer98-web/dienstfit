@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1010" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg: Damage Control oder primär definitive Versorgung beim Schwerverletzten (Schema)</title>
+<rect x="0" y="0" width="800" height="1010" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+</marker>
+</defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Damage Control oder definitiv? (Schema)</text>
+
+<!-- Start -->
+<rect x="150" y="54" width="500" height="70" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="83" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Nach Schockraum und Ganzkörper-CT</text>
+<text x="400" y="110" font-size="18" fill="#1f2937" text-anchor="middle">Gesamtzustand einschätzen, Werte wiederholen</text>
+<line x1="400" y1="124" x2="400" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<!-- Frage -->
+<rect x="130" y="154" width="540" height="196" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="184" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Liegt eines davon vor?</text>
+<text x="160" y="214" font-size="18" fill="#1f2937">• Blutungsschock oder anhaltende Blutung</text>
+<text x="160" y="240" font-size="18" fill="#1f2937">• Gerinnungsstörung</text>
+<text x="160" y="266" font-size="18" fill="#1f2937">• Unterkühlung oder Azidose</text>
+<text x="160" y="292" font-size="18" fill="#1f2937">• schwer zugängliche große Verletzung</text>
+<text x="160" y="318" font-size="18" fill="#1f2937">• langer, aufwendiger Eingriff nötig</text>
+<text x="400" y="342" font-size="18" fill="#334155" text-anchor="middle">(nach europäischer Blutungsleitlinie 2023)</text>
+
+<!-- Äste -->
+<line x1="250" y1="350" x2="210" y2="394" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="196" y="378" font-size="19" font-weight="700" fill="#c2410c" text-anchor="end">Ja</text>
+<line x1="550" y1="350" x2="590" y2="394" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="604" y="378" font-size="19" font-weight="700" fill="#0f766e">Nein, stabil</text>
+
+<!-- Damage Control -->
+<rect x="30" y="398" width="360" height="200" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="210" y="428" font-size="21" font-weight="700" fill="#c2410c" text-anchor="middle">Damage Control</text>
+<text x="50" y="458" font-size="18" fill="#1f2937">kurz operieren:</text>
+<text x="50" y="484" font-size="18" fill="#1f2937">Blutung stillen,</text>
+<text x="50" y="510" font-size="18" fill="#1f2937">Verschmutzung entfernen,</text>
+<text x="50" y="536" font-size="18" fill="#1f2937">Brüche vorläufig stabilisieren</text>
+<text x="50" y="562" font-size="18" fill="#1f2937">(Becken, Fixateur externe,</text>
+<text x="50" y="588" font-size="18" fill="#1f2937">Packing, Fasziotomie)</text>
+
+<!-- Definitiv -->
+<rect x="410" y="398" width="360" height="200" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="590" y="428" font-size="21" font-weight="700" fill="#0f766e" text-anchor="middle">Primär definitiv</text>
+<text x="430" y="458" font-size="18" fill="#1f2937">Brüche der unteren Extremität:</text>
+<text x="430" y="484" font-size="18" fill="#1f2937">definitive Osteosynthese</text>
+<text x="430" y="510" font-size="18" fill="#1f2937">anstreben (S3 3.10.1: sollte)</text>
+<text x="430" y="536" font-size="18" fill="#1f2937">Femurschaft: Verriegelungs-</text>
+<text x="430" y="562" font-size="18" fill="#1f2937">marknagel (S3 3.10.3: sollte)</text>
+<text x="430" y="588" font-size="18" fill="#1f2937">möglichst früh</text>
+
+<!-- Grenzfall -->
+<rect x="30" y="620" width="740" height="132" rx="12" fill="#ffffff" stroke="#c2410c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="400" y="650" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Grenzfall</text>
+<text x="50" y="678" font-size="18" fill="#1f2937">z. B. Schädel-Hirn-Trauma, Laktat normalisiert sich nicht,</text>
+<text x="50" y="704" font-size="18" fill="#1f2937">Beatmung bessert sich nicht: großzügig Fixateur als Damage</text>
+<text x="50" y="730" font-size="18" fill="#1f2937">Control (S3 Kap. 3.10). Die Lage kann sich stündlich ändern.</text>
+
+<!-- Weiter -->
+<line x1="210" y1="752" x2="210" y2="782" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="30" y="786" width="360" height="106" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="210" y="816" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Intensivstation</text>
+<text x="50" y="845" font-size="18" fill="#1f2937">Schock, Gerinnung, Wärme</text>
+<text x="50" y="871" font-size="18" fill="#1f2937">beheben, wiederholt messen</text>
+<line x1="390" y1="839" x2="406" y2="839" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="410" y="786" width="360" height="106" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="590" y="816" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Dann definitiv</text>
+<text x="430" y="845" font-size="18" fill="#1f2937">wenn der Gesamtzustand es</text>
+<text x="430" y="871" font-size="18" fill="#1f2937">erlaubt; im Team entschieden</text>
+
+<!-- Immer -->
+<rect x="30" y="910" width="740" height="86" rx="12" fill="#fef2f2" stroke="#c2410c" stroke-width="3"/>
+<text x="50" y="940" font-size="18" font-weight="700" fill="#c2410c">Immer sofort: offene Fraktur, Gefäß- oder Nervenschaden,</text>
+<text x="50" y="966" font-size="18" font-weight="700" fill="#c2410c">Kompartment; Luxation so früh wie möglich reponieren.</text>
+<text x="50" y="988" font-size="18" fill="#1f2937">Die Strategie legt der Oberarzt fest, nicht du allein.</text>
+</svg>

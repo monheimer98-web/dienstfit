@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Rechter Oberarm von hinten: Verlauf des N. radialis am Humerusschaft und die gefährdete Zone, Schema</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarmschaft und N. radialis</text>
+<text x="400" y="60" font-size="18" fill="#334155" text-anchor="middle">Rechter Oberarm von hinten, Schema</text>
+<text x="30" y="92" font-size="18" fill="#334155">← medial</text>
+<text x="770" y="92" font-size="18" fill="#334155" text-anchor="end">lateral →</text>
+
+<!-- Humerus von hinten -->
+<path d="M 300,600 L 300,262 C 296,232 270,214 236,206 A 60 60 0 0 1 270,92 C 310,92 350,100 364,126 C 376,152 362,205 352,250 L 352,600 C 356,640 392,660 398,688 C 402,710 384,724 362,724 L 300,726 C 270,726 250,712 236,700 C 214,690 216,676 232,668 C 270,650 298,630 300,600 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="326" cy="680" rx="22" ry="26" fill="#eadbb8" stroke="#b79f6e" stroke-width="2"/>
+
+<!-- Drittel des Schafts -->
+<line x1="215" y1="262" x2="215" y2="620" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="262" x2="225" y2="262" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="381" x2="225" y2="381" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="500" x2="225" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="620" x2="225" y2="620" stroke="#334155" stroke-width="2"/>
+<text x="195" y="328" font-size="18" fill="#1f2937" text-anchor="end">oberes Drittel</text>
+<text x="195" y="447" font-size="18" fill="#1f2937" text-anchor="end">mittleres Drittel</text>
+<text x="195" y="566" font-size="18" fill="#1f2937" text-anchor="end">unteres Drittel</text>
+
+<!-- gefährdete Zone -->
+<rect x="288" y="462" width="84" height="96" rx="6" fill="#c2410c" fill-opacity="0.15" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+
+<!-- Septum intermusculare laterale -->
+<line x1="360" y1="390" x2="392" y2="690" stroke="#64748b" stroke-width="2" stroke-dasharray="3 4"/>
+
+<!-- N. radialis: hinten durchgezogen, nach dem Septum vorn gestrichelt -->
+<path d="M 160,240 C 220,260 270,300 300,330 C 320,370 340,420 356,460 C 364,478 370,492 374,505" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+<path d="M 374,505 C 380,560 386,610 392,650 C 396,680 400,700 404,730" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 9"/>
+
+<g id="beschriftung">
+  <line x1="200" y1="150" x2="160" y2="150" stroke="#334155" stroke-width="1.5"/>
+  <text x="30" y="156" font-size="18" fill="#1f2937" textLength="120">Oberarmkopf</text>
+  <line x1="328" y1="395" x2="440" y2="330" stroke="#334155" stroke-width="1.5"/>
+  <text x="446" y="322" font-size="18" font-weight="700" fill="#1f2937">N. radialis hinten am</text>
+  <text x="446" y="344" font-size="18" font-weight="700" fill="#1f2937">Schaft (Spiralrinne)</text>
+  <line x1="376" y1="505" x2="440" y2="436" stroke="#334155" stroke-width="1.5"/>
+  <text x="446" y="430" font-size="18" fill="#1f2937">Durchtritt durch das</text>
+  <text x="446" y="452" font-size="18" fill="#1f2937">Septum nach vorn</text>
+  <line x1="372" y1="540" x2="440" y2="540" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="446" y="534" font-size="18" font-weight="700" fill="#c2410c">Übergang mittleres zu</text>
+  <text x="446" y="556" font-size="18" font-weight="700" fill="#c2410c">unterem Drittel:</text>
+  <text x="446" y="578" font-size="18" font-weight="700" fill="#c2410c">Holstein-Lewis-Fraktur</text>
+  <line x1="386" y1="630" x2="440" y2="640" stroke="#334155" stroke-width="1.5"/>
+  <text x="446" y="638" font-size="18" fill="#1f2937">Septum intermusculare</text>
+  <text x="446" y="660" font-size="18" fill="#1f2937">laterale</text>
+  <line x1="400" y1="700" x2="440" y2="714" stroke="#334155" stroke-width="1.5"/>
+  <text x="446" y="720" font-size="18" fill="#1f2937">Epicondylus lateralis</text>
+  <line x1="326" y1="706" x2="326" y2="752" stroke="#334155" stroke-width="1.5"/>
+  <text x="326" y="772" font-size="18" fill="#1f2937" text-anchor="middle">Olekranongrube</text>
+  <line x1="220" y1="688" x2="150" y2="720" stroke="#334155" stroke-width="1.5"/>
+  <text x="30" y="740" font-size="18" fill="#1f2937">Epicondylus medialis</text>
+</g>
+
+<rect x="30" y="796" width="740" height="88" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="824" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Radialis prüfen, vor und nach jeder Maßnahme:</text>
+<text x="400" y="848" font-size="18" fill="#1f2937" text-anchor="middle">Handgelenk und Finger strecken, Daumen abspreizen,</text>
+<text x="400" y="872" font-size="18" fill="#1f2937" text-anchor="middle">Gefühl am Handrücken zwischen Daumen und Zeigefinger</text>
+</svg>

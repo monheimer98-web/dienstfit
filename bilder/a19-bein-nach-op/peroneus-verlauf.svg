@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" font-family="system-ui, sans-serif">
+<title>Verlauf des N. peroneus am rechten Bein von außen, mit Prüfung von Kraft und Gefühl (Schema)</title>
+<rect x="0" y="0" width="800" height="780" fill="#ffffff"/>
+<!-- Haut: rechtes Bein von außen, vorn ist rechts -->
+<path d="M 222 20 L 380 20 C 384 110 386 200 388 262 C 404 280 406 312 386 334 C 378 420 372 520 372 640 C 400 650 470 668 560 688 C 584 694 588 712 566 722 C 480 730 380 730 318 726 C 296 722 290 700 296 680 C 300 660 300 645 300 638 C 280 560 238 470 236 410 C 234 360 240 320 248 296 C 236 200 226 110 222 20 Z" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+<!-- Oberschenkelknochen -->
+<path d="M 288 20 L 336 20 L 338 250 C 366 258 366 302 330 306 C 300 310 274 300 276 276 C 278 262 284 254 290 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Kniescheibe -->
+<ellipse cx="378" cy="284" rx="11" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Schienbein -->
+<path d="M 284 314 L 372 314 L 362 348 L 360 618 L 368 640 L 330 640 L 336 618 L 332 348 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Wadenbein -->
+<line x1="303" y1="352" x2="317" y2="622" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/>
+<line x1="303" y1="352" x2="317" y2="622" stroke="#f3e9d2" stroke-width="12" stroke-linecap="round"/>
+<circle cx="303" cy="346" r="15" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="318" cy="636" rx="12" ry="18" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Gefühlsgebiete am Fuß -->
+<path d="M 378 646 C 430 660 500 676 556 690 L 548 704 C 490 694 430 680 376 664 Z" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/>
+<circle cx="538" cy="696" r="12" fill="#0f766e" fill-opacity="0.7"/>
+<!-- Nerven -->
+<g fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 262 20 L 265 236"/>
+<path d="M 265 236 C 270 330 282 470 300 640 C 306 690 320 712 340 718" stroke-dasharray="14 8"/>
+<path d="M 265 236 C 274 290 286 322 292 340 C 296 362 310 372 326 372"/>
+<path d="M 326 372 C 345 400 352 470 356 600 C 360 640 380 652 430 668 C 480 682 510 690 534 694"/>
+<path d="M 326 372 C 322 420 322 500 330 560 C 338 610 356 636 380 646"/>
+</g>
+<!-- Einzeichnung: Druckstelle am Fibulaköpfchen -->
+<circle cx="305" cy="360" r="36" fill="none" stroke="#0f766e" stroke-width="4"/>
+<line x1="196" y1="402" x2="274" y2="378" stroke="#0f766e" stroke-width="3"/>
+<!-- Beschriftungen links -->
+<g font-size="18" fill="#1f2937">
+<text x="20" y="126">N. ischiadicus</text>
+<line x1="152" y1="120" x2="258" y2="120" stroke="#334155" stroke-width="1.5"/>
+<text x="10" y="276">N. peroneus</text>
+<text x="10" y="298">communis</text>
+<line x1="118" y1="286" x2="276" y2="292" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="408" font-weight="bold" fill="#0f766e">Fibulaköpfchen</text>
+<text x="20" y="432" fill="#0f766e">Nerv liegt direkt</text>
+<text x="20" y="454" fill="#0f766e">unter der Haut</text>
+<text x="20" y="560">N. tibialis</text>
+<text x="20" y="582">(in der Tiefe)</text>
+<line x1="118" y1="554" x2="290" y2="554" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="652">vorn ist rechts</text>
+</g>
+<!-- Prüftafel rechts -->
+<g font-size="18" fill="#1f2937">
+<text x="440" y="56" font-size="22" font-weight="bold">Was du prüfst</text>
+<rect x="440" y="94" width="16" height="16" fill="#0f766e" fill-opacity="0.7"/>
+<text x="464" y="108" font-weight="bold">N. peroneus profundus</text>
+<text x="440" y="136">Fuß und Großzehe heben</text>
+<text x="440" y="162">Gefühl: 1. Zwischenzehenraum</text>
+<rect x="440" y="196" width="16" height="16" fill="#fde68a" stroke="#a16207" stroke-width="1.5"/>
+<text x="464" y="210" font-weight="bold">N. peroneus superficialis</text>
+<text x="440" y="238">Fußaußenrand heben</text>
+<text x="440" y="264">Gefühl: Fußrücken</text>
+<text x="440" y="312" font-weight="bold">N. tibialis</text>
+<text x="440" y="340">Fuß und Zehen senken</text>
+<text x="440" y="366">Gefühl: Fußsohle</text>
+<text x="440" y="420" font-weight="bold" fill="#c2410c">Auch Senkung schwach</text>
+<text x="440" y="446" fill="#c2410c">oder Sohle taub:</text>
+<text x="440" y="472" fill="#c2410c">Schaden liegt eher höher</text>
+<text x="440" y="498" fill="#c2410c">(N. ischiadicus)</text>
+<text x="440" y="552" font-weight="bold">Druck am Köpfchen durch</text>
+<text x="440" y="578">Verband, Schiene, Rolle,</text>
+<text x="440" y="604">Lagerung</text>
+</g>
+<text x="440" y="766" font-size="18" fill="#1f2937">Schema, rechtes Bein von außen</text>
+</svg>

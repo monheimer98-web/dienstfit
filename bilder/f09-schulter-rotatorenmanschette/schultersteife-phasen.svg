@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="system-ui, sans-serif">
+<title>Primäre Schultersteife: typische Dauer der drei Phasen</title>
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<text x="30" y="34" font-size="22" font-weight="bold" fill="#1f2937">Primäre Schultersteife: wie lange jede Phase dauern kann</text>
+<text x="60" y="80" font-size="18" fill="#1f2937">1 Einfrieren: Schmerz nimmt zu, auch nachts</text>
+<rect x="60" y="92" width="58" height="26" fill="#f1f5f9"/>
+<rect x="118" y="92" width="233" height="26" rx="6" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="235" y="112" font-size="18" text-anchor="middle" fill="#1f2937">2 bis 10 Monate</text>
+<text x="60" y="170" font-size="18" fill="#1f2937">2 Steife: Bewegung fest, Schmerz lässt nach</text>
+<rect x="60" y="182" width="88" height="26" fill="#f1f5f9"/>
+<rect x="148" y="182" width="262" height="26" rx="6" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="279" y="202" font-size="18" text-anchor="middle" fill="#1f2937">3 bis 12 Monate</text>
+<text x="60" y="260" font-size="18" fill="#1f2937">3 Auftauen: Beweglichkeit kommt zurück</text>
+<rect x="60" y="272" width="146" height="26" fill="#f1f5f9"/>
+<rect x="206" y="272" width="554" height="26" rx="6" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="483" y="292" font-size="18" text-anchor="middle" fill="#1f2937">5 bis 24 Monate</text>
+<line x1="60" y1="345" x2="760" y2="345" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="339" x2="60" y2="351" stroke="#334155" stroke-width="2"/><text x="60" y="373" font-size="18" text-anchor="middle" fill="#1f2937">0</text>
+<line x1="148" y1="339" x2="148" y2="351" stroke="#334155" stroke-width="2"/><text x="148" y="373" font-size="18" text-anchor="middle" fill="#1f2937">3</text>
+<line x1="235" y1="339" x2="235" y2="351" stroke="#334155" stroke-width="2"/><text x="235" y="373" font-size="18" text-anchor="middle" fill="#1f2937">6</text>
+<line x1="322" y1="339" x2="322" y2="351" stroke="#334155" stroke-width="2"/><text x="322" y="373" font-size="18" text-anchor="middle" fill="#1f2937">9</text>
+<line x1="410" y1="339" x2="410" y2="351" stroke="#334155" stroke-width="2"/><text x="410" y="373" font-size="18" text-anchor="middle" fill="#1f2937">12</text>
+<line x1="498" y1="339" x2="498" y2="351" stroke="#334155" stroke-width="2"/><text x="498" y="373" font-size="18" text-anchor="middle" fill="#1f2937">15</text>
+<line x1="585" y1="339" x2="585" y2="351" stroke="#334155" stroke-width="2"/><text x="585" y="373" font-size="18" text-anchor="middle" fill="#1f2937">18</text>
+<line x1="672" y1="339" x2="672" y2="351" stroke="#334155" stroke-width="2"/><text x="672" y="373" font-size="18" text-anchor="middle" fill="#1f2937">21</text>
+<line x1="760" y1="339" x2="760" y2="351" stroke="#334155" stroke-width="2"/><text x="760" y="373" font-size="18" text-anchor="middle" fill="#1f2937">24</text>
+<text x="760" y="397" font-size="18" text-anchor="end" fill="#1f2937">Monate (Dauer der Phase)</text>
+<text x="60" y="397" font-size="18" fill="#c2410c">Die Phasen gehen fließend ineinander über.</text>
+</svg>

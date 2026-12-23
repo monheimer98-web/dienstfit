@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="system-ui, sans-serif">
+<title>Schema der proximalen Elle in der Seitansicht, Streckseite oben, Olekranon links: Querbruch durch das Olekranon, zwei parallele Bohrdrähte vom Olekranon nach distal bis in die vordere Kortikalis, eine Achterschlinge über der Streckseite durch ein Bohrloch distal des Bruchs; Trizepszug nach links, Druck an der Gelenkfläche bei Beugung</title>
+<rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+<text x="400" y="34" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Olekranon-Querbruch: Drähte und Achterschlinge</text>
+<text x="400" y="60" font-size="18" fill="#64748b" text-anchor="middle">Schema, Seitansicht, Streckseite oben</text>
+<!-- Trochlea -->
+<circle cx="232" cy="270" r="42" fill="#fbf6ea" stroke="#b79f6e" stroke-width="2" stroke-dasharray="6 4"/>
+<!-- Elle -->
+<path d="M80 150 L720 190 L720 240 L380 250 L335 300 Q230 170 130 265 Q90 230 80 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Bruch -->
+<path d="M196 152 L200 175 L194 196 L204 230" fill="none" stroke="#334155" stroke-width="3"/>
+<!-- Bohrdrähte -->
+<line x1="66" y1="176" x2="520" y2="245" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+<line x1="66" y1="194" x2="500" y2="247" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<path d="M66 176 Q54 170 58 160" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+<path d="M66 194 Q52 190 56 180" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+<!-- Achterschlinge -->
+<circle cx="360" cy="190" r="6" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<path d="M360 190 Q330 132 220 140 L62 166" fill="none" stroke="#0f766e" stroke-width="3"/>
+<path d="M360 190 Q320 160 220 150 L62 188" fill="none" stroke="#0f766e" stroke-width="3"/>
+<!-- Trizeps -->
+<g fill="#334155"><rect x="62" y="112" width="60" height="5"/><polygon points="62,104 62,125 40,114.5"/></g>
+<text x="130" y="120" font-size="18" fill="#1f2937">Trizepszug</text>
+<!-- Druck am Gelenk -->
+<g fill="#c2410c"><rect x="170" y="216" width="14" height="4"/><polygon points="184,211 184,225 197,218"/><rect x="214" y="216" width="14" height="4"/><polygon points="214,211 214,225 201,218"/></g>
+<text x="232" y="348" font-size="18" fill="#1f2937" text-anchor="middle">Trochlea des Oberarms</text>
+<text x="40" y="300" font-size="18" fill="#1f2937">Olekranon</text>
+<text x="600" y="170" font-size="18" fill="#1f2937" text-anchor="middle">Streckseite</text>
+<text x="560" y="284" font-size="18" fill="#1f2937" text-anchor="middle">Beugeseite mit Kortikalis,</text>
+<text x="560" y="308" font-size="18" fill="#1f2937" text-anchor="middle">in der die Drähte greifen</text>
+<text x="360" y="120" font-size="18" fill="#0f766e" text-anchor="middle">Achterschlinge</text>
+<text x="260" y="398" font-size="18" fill="#c2410c">Druck an der Gelenkfläche bei Beugung</text>
+<g fill="#c2410c"><rect x="226" y="390" width="26" height="4"/></g>
+<rect x="40" y="430" width="720" height="92" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="462" font-size="18" fill="#1f2937" text-anchor="middle">Die AO nennt das heute Cerclage-Kompressionsverdrahtung:</text>
+<text x="400" y="490" font-size="18" fill="#1f2937" text-anchor="middle">Die Drähte wandeln Zug nicht in jedem Fall in Druck um.</text>
+</svg>

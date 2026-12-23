@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Liegender Patient im Schema, oben in Rückenlage, unten in Seitenlage, mit den Auflagestellen auf der Matratze</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="20" y="40" font-size="22" font-weight="700" fill="#1f2937">Rückenlage</text>
+<!-- Matratze oben -->
+<rect x="20" y="210" width="760" height="34" rx="6" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<!-- Kopf -->
+<circle cx="92" cy="176" r="34" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Hals -->
+<rect x="120" y="160" width="22" height="34" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Rumpf -->
+<path d="M138 200 Q150 132 220 128 L340 138 Q390 140 420 150 Q450 160 455 182 L452 200 Q420 212 400 210 Q370 209 340 206 L200 208 Q160 210 138 200 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Oberschenkel -->
+<path d="M440 160 L605 170 Q615 185 605 202 L452 206 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Unterschenkel -->
+<path d="M598 172 L718 182 Q730 192 724 208 L600 204 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Fuß -->
+<path d="M714 182 L742 140 Q752 136 756 146 L748 196 Q744 210 728 210 L716 206 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Arm -->
+<path d="M190 150 L300 196 L380 186 L382 198 L300 210 L184 166 Z" fill="#efc8b0" stroke="#334155" stroke-width="2"/>
+<text x="20" y="310" font-size="22" font-weight="700" fill="#1f2937">Seitenlage (90°)</text>
+<!-- Matratze unten -->
+<rect x="20" y="468" width="760" height="34" rx="6" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<!-- Kopf seitlich -->
+<circle cx="92" cy="434" r="34" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<ellipse cx="92" cy="440" rx="9" ry="12" fill="#efc8b0" stroke="#334155" stroke-width="1.5"/>
+<rect x="120" y="420" width="26" height="26" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Rumpf seitlich -->
+<path d="M140 400 Q150 372 200 370 L340 378 Q392 384 420 400 Q440 420 430 450 Q420 468 400 468 Q380 468 360 460 L220 460 Q190 468 172 466 Q146 460 140 440 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- oberes Bein, leicht gebeugt -->
+<path d="M410 400 L560 412 Q575 420 568 438 L420 440 Z" fill="#efc8b0" stroke="#334155" stroke-width="2"/>
+<path d="M556 414 L700 436 L704 450 L560 438 Z" fill="#efc8b0" stroke="#334155" stroke-width="2"/>
+<!-- unteres Bein -->
+<path d="M420 440 L558 444 Q572 452 566 468 L420 466 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<path d="M558 446 L712 452 Q726 458 722 468 L560 468 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<path d="M712 452 L748 446 Q758 450 754 462 L740 468 L720 468 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Kissen zwischen den Knien -->
+<ellipse cx="560" cy="438" rx="22" ry="7" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="540" font-size="18" fill="#1f2937">Schema. Grau: Matratze. Blau: Kissen zwischen den Knien.</text>
+</svg>

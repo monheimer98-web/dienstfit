@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema: Patient in Rückenlage auf dem Extensionstisch von oben, Kopf oben. Rechtes Bein verletzt, gestreckt am Zugholm im Zugschuh; gepolsterter Perinealstab zwischen den Beinen; linkes gesundes Bein gebeugt und abgespreizt in einem Beinhalter mit Wadenschale; rechter Arm über der Brust hochgelagert; Bildwandler kommt von der linken, gesunden Seite an die Hüfte; Monitor am Fußende; Operateur auf der rechten, verletzten Seite</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Extensionstisch von oben (Schema)</text>
+<text x="30" y="70" font-size="18" fill="#1f2937">Patient rechts (verletzt)</text>
+<text x="770" y="70" font-size="18" fill="#1f2937" text-anchor="end">Patient links (gesund)</text>
+<!-- Tisch Oberkörperteil -->
+<rect x="290" y="88" width="220" height="300" rx="10" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<!-- Zugholm rechts (Bildseite links) -->
+<polygon points="378,392 392,396 318,600 302,594" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<!-- Kopf -->
+<circle cx="400" cy="126" r="32" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<!-- Rumpf -->
+<rect x="335" y="160" width="130" height="215" rx="40" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<!-- linker Arm (gesund) auf Armbrett -->
+<rect x="470" y="196" width="190" height="34" rx="6" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<rect x="462" y="200" width="185" height="24" rx="12" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<!-- rechter Arm (verletzte Seite) über der Brust hochgelagert -->
+<path d="M347 186 Q372 214 432 226" fill="none" stroke="#b07a5c" stroke-width="26" stroke-linecap="round"/>
+<path d="M347 186 Q372 214 432 226" fill="none" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+<line x1="362" y1="204" x2="330" y2="150" stroke="#334155" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="296" y1="150" x2="350" y2="150" stroke="#475569" stroke-width="6"/>
+<!-- verletztes rechtes Bein gestreckt -->
+<line x1="374" y1="360" x2="322" y2="552" stroke="#b07a5c" stroke-width="44" stroke-linecap="round"/>
+<line x1="374" y1="360" x2="322" y2="552" stroke="#f6d7c3" stroke-width="40" stroke-linecap="round"/>
+<!-- Zugschuh -->
+<rect x="282" y="548" width="56" height="62" rx="12" fill="#475569" stroke="#1f2937" stroke-width="2" transform="rotate(16 310 579)"/>
+<!-- Perinealstab gepolstert -->
+<circle cx="400" cy="398" r="20" fill="#dbeafe" stroke="#475569" stroke-width="3"/>
+<circle cx="400" cy="398" r="9" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<!-- gesundes linkes Bein: Oberschenkel abgespreizt, Unterschenkel im Beinhalter -->
+<line x1="430" y1="360" x2="580" y2="462" stroke="#b07a5c" stroke-width="44" stroke-linecap="round"/>
+<line x1="430" y1="360" x2="580" y2="462" stroke="#f6d7c3" stroke-width="40" stroke-linecap="round"/>
+<!-- Beinhalter Wadenschale -->
+<rect x="570" y="452" width="120" height="44" rx="18" fill="#94a3b8" stroke="#475569" stroke-width="2" transform="rotate(20 630 474)"/>
+<line x1="580" y1="462" x2="696" y2="500" stroke="#b07a5c" stroke-width="36" stroke-linecap="round"/>
+<line x1="580" y1="462" x2="696" y2="500" stroke="#f6d7c3" stroke-width="32" stroke-linecap="round"/>
+<ellipse cx="712" cy="504" rx="18" ry="13" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<line x1="640" y1="500" x2="640" y2="560" stroke="#475569" stroke-width="6"/>
+<!-- Bildwandler von der gesunden Seite -->
+<rect x="640" y="300" width="130" height="80" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<rect x="430" y="326" width="212" height="26" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<circle cx="418" cy="338" r="34" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 5"/>
+<!-- Monitor am Fußende -->
+<rect x="90" y="560" width="110" height="60" rx="6" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="568" width="90" height="44" fill="#64748b"/>
+<!-- Operateur auf der verletzten Seite -->
+<circle cx="200" cy="350" r="28" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<text x="200" y="404" font-size="18" fill="#1f2937" text-anchor="middle">Operateur</text>
+<text x="200" y="426" font-size="18" fill="#1f2937" text-anchor="middle">und Assistenz</text>
+<text x="400" y="632" font-size="18" fill="#334155" text-anchor="middle">Fußende</text>
+</svg>

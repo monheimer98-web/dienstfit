@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="system-ui, sans-serif">
+<title>Einteilung der Olekranonfraktur nach Mayo als drei Schemata von der Seite: Typ I unverschoben und stabil, Typ II verschoben bei stabilem Gelenk, Typ III verschoben und instabil mit verschobenem Unterarm</title>
+<rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+<defs>
+<marker id="pfeilL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker>
+<marker id="pfeilA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker>
+<marker id="pfeilW" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/></marker>
+</defs>
+<path d="M103,20 L147,20 L149,150 L101,150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="125" cy="170" r="40" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M14,200 L73,200 Q79,190 87.4,183.7 A 40 40 0 0 0 138.7,207.6 L145,232 L14,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M138.7,207.6 A 40 40 0 0 0 163.6,159.6 L173,154 Q189,162 188,184 Q186,222 165,232 L145,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="138.7" y1="207.6" x2="145" y2="232" stroke="#c2410c" stroke-width="3"/>
+<path d="M370,20 L414,20 L416,150 L368,150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="392" cy="170" r="40" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M281,200 L340,200 Q346,190 354.4,183.7 A 40 40 0 0 0 405.7,207.6 L412,232 L281,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M405.7,207.6 A 40 40 0 0 0 430.6,159.6 L440,154 Q456,162 455,184 Q453,222 432,232 L412,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" transform="translate(8,-20)"/>
+<line x1="452" y1="140" x2="462" y2="100" stroke="#c2410c" stroke-width="3" marker-end="url(#pfeilW)"/>
+<text x="462" y="90" font-size="18" fill="#c2410c" text-anchor="middle">Trizeps</text>
+<path d="M637,20 L681,20 L683,150 L635,150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="659" cy="170" r="40" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M548,200 L607,200 Q613,190 621.4,183.7 A 40 40 0 0 0 672.7,207.6 L679,232 L548,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" transform="translate(-16,26)"/>
+<path d="M672.7,207.6 A 40 40 0 0 0 697.6,159.6 L707,154 Q723,162 722,184 Q720,222 699,232 L679,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" transform="translate(8,-20)"/>
+<line x1="719" y1="140" x2="729" y2="100" stroke="#c2410c" stroke-width="3" marker-end="url(#pfeilW)"/>
+<text x="729" y="90" font-size="18" fill="#c2410c" text-anchor="middle">Trizeps</text>
+<text x="130" y="320" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ I</text>
+<text x="130" y="345" font-size="18" fill="#1f2937" text-anchor="middle">unverschoben,</text>
+<text x="130" y="368" font-size="18" fill="#1f2937" text-anchor="middle">stabil</text>
+<text x="397" y="320" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ II</text>
+<text x="397" y="345" font-size="18" fill="#1f2937" text-anchor="middle">verschoben,</text>
+<text x="397" y="368" font-size="18" fill="#1f2937" text-anchor="middle">Gelenk stabil</text>
+<text x="664" y="320" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Typ III</text>
+<text x="664" y="345" font-size="18" fill="#1f2937" text-anchor="middle">verschoben, instabil:</text>
+<text x="664" y="368" font-size="18" fill="#1f2937" text-anchor="middle">Unterarm luxiert</text>
+<text x="400" y="405" font-size="18" fill="#1f2937" text-anchor="middle">jeweils A ohne Trümmerzone, B mit Trümmerzone</text>
+<text x="20" y="432" font-size="18" fill="#1f2937">← vorn</text>
+<text x="780" y="432" font-size="18" fill="#1f2937" text-anchor="end">hinten →</text>
+</svg>

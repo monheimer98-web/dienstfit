@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Komplettriss des Supraspinatus: Größe nach Bayne und Bateman, Retraktion nach Patte</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="30" y="34" font-size="22" font-weight="bold" fill="#1f2937">A  Größe des Risses (Bayne und Bateman)</text>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+<rect x="60" y="80" width="113" height="40" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="173" y="80" width="227" height="40" fill="#99f6e4" stroke="#0f766e" stroke-width="2"/>
+<rect x="400" y="80" width="227" height="40" fill="#5eead4" stroke="#0f766e" stroke-width="2"/>
+<rect x="627" y="80" width="113" height="40" fill="#2dd4bf" stroke="#0f766e" stroke-width="2"/>
+<text x="116" y="106">Grad I</text>
+<text x="286" y="106">Grad II</text>
+<text x="513" y="106">Grad III</text>
+<text x="683" y="106">Grad IV</text>
+<g stroke="#334155" stroke-width="2"><line x1="60" y1="130" x2="740" y2="130"/>
+<line x1="60" y1="124" x2="60" y2="140"/><line x1="173" y1="124" x2="173" y2="140"/><line x1="287" y1="124" x2="287" y2="136"/><line x1="400" y1="124" x2="400" y2="140"/><line x1="513" y1="124" x2="513" y2="136"/><line x1="627" y1="124" x2="627" y2="140"/><line x1="740" y1="124" x2="740" y2="136"/></g>
+<text x="60" y="162">0</text><text x="173" y="162">1</text><text x="287" y="162">2</text><text x="400" y="162">3</text><text x="513" y="162">4</text><text x="627" y="162">5</text><text x="740" y="162">6 cm</text>
+<text x="116" y="196">unter 1 cm</text><text x="286" y="196">1 bis 3 cm</text><text x="513" y="196">3 bis 5 cm</text><text x="683" y="196">über 5 cm</text>
+</g>
+<text x="30" y="262" font-size="22" font-weight="bold" fill="#1f2937">B  Rückzug des Sehnenstumpfs (Patte), Schnitt von vorn</text>
+<g font-size="18" text-anchor="middle" font-weight="bold" fill="#1f2937">
+<rect x="180" y="288" width="180" height="30" fill="#5eead4" stroke="#0f766e" stroke-width="2"/>
+<rect x="360" y="288" width="120" height="30" fill="#99f6e4" stroke="#0f766e" stroke-width="2"/>
+<rect x="480" y="288" width="90" height="30" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="270" y="310">III</text><text x="420" y="310">II</text><text x="525" y="310">I</text>
+</g>
+<path d="M362,418 C350,460 350,530 362,572 L345,582 L180,642 L170,624 L320,560 C312,520 312,470 320,430 L150,372 L160,354 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M420,332 C500,322 600,322 680,334 L677,354 C600,344 500,344 423,352 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="480" cy="495" r="105" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="572" cy="440" rx="20" ry="13" transform="rotate(-50 572 440)" fill="#e9dcbc" stroke="#b79f6e" stroke-width="3"/>
+<path d="M150,374 C240,372 340,376 425,384" fill="none" stroke="#e7a6a0" stroke-width="22" stroke-linecap="round"/>
+<g stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6">
+<line x1="570" y1="318" x2="570" y2="428"/>
+<line x1="480" y1="318" x2="480" y2="388"/>
+<line x1="360" y1="318" x2="360" y2="418"/>
+</g>
+<g font-size="18" fill="#1f2937">
+<text x="688" y="350">Akromion</text>
+<text x="600" y="478">Tuberculum majus</text>
+<text x="480" y="512" text-anchor="middle">Oberarmkopf</text>
+<text x="40" y="506">Pfanne</text>
+<line x1="102" y1="500" x2="340" y2="500" stroke="#334155" stroke-width="2"/>
+<text x="40" y="350">Muskel, Stumpf in Stadium II</text>
+</g>
+<g font-size="18" fill="#1f2937">
+<text x="30" y="672"><tspan font-weight="bold">I</tspan> Stumpf zwischen Tuberculum majus und Kopfscheitel</text>
+<text x="30" y="698"><tspan font-weight="bold">II</tspan> zwischen Kopfscheitel und Pfannenrand, <tspan font-weight="bold">III</tspan> auf Höhe der Pfanne oder weiter innen</text>
+</g>
+</svg>

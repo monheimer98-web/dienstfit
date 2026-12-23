@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Linke Hand und Unterarm von der Handfläche her mit Arterien, tastendem Zeigefinger und Spritze im 45-Grad-Winkel, Strukturen ohne Beschriftung (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="30" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Punktion der A. radialis (Schema)</text>
+<ellipse cx="650" cy="152" rx="62" ry="26" transform="rotate(-18 650 152)" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<path d="M20,180 L520,175 Q600,150 700,165 Q780,190 780,260 Q780,330 700,350 Q600,365 520,345 L20,340 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<line x1="520" y1="182" x2="520" y2="340" stroke="#b79f6e" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="20" y1="231" x2="515" y2="229" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+<g fill="none" stroke="#dc2626" stroke-linecap="round">
+<path d="M20,205 L520,205" stroke-width="7"/>
+<path d="M20,314 L520,312" stroke-width="7"/>
+<path d="M525,206 Q640,215 660,258 Q640,300 525,311" stroke-width="5" stroke-dasharray="10 7"/>
+</g>
+<rect x="410" y="92" width="40" height="124" rx="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<g transform="rotate(-45 545 140)">
+<rect x="545" y="129" width="150" height="22" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<rect x="547" y="131" width="40" height="18" fill="#dc2626" opacity="0.6"/>
+<rect x="695" y="135" width="40" height="10" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+</g>
+<line x1="480" y1="205" x2="545" y2="140" stroke="#475569" stroke-width="3"/>
+<path d="M530,205 A50,50 0 0,0 515.4,169.6" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="540" y="200" font-size="20" fill="#0f766e">45°</text>
+<line x1="432" y1="262" x2="478" y2="262" stroke="#0f766e" stroke-width="3" marker-start="url(#pf)" marker-end="url(#pf)"/>
+<text x="455" y="290" font-size="18" fill="#0f766e" text-anchor="middle">ca. 1 cm</text>
+<text x="690" y="112" font-size="18" fill="#1f2937" text-anchor="middle">Daumen</text>
+<text x="90" y="166" font-size="18" fill="#1f2937" text-anchor="middle">Unterarm</text>
+<text x="400" y="404" font-size="18" fill="#1f2937" text-anchor="middle">Zeigefinger tastet den Puls. Einstich ca. 1 cm distal davon,</text>
+<text x="400" y="432" font-size="18" fill="#1f2937" text-anchor="middle">Winkel etwa 45° zur Hautoberfläche (hier in die Bildebene geklappt).</text>
+<text x="400" y="460" font-size="18" fill="#1f2937" text-anchor="middle">Kolben nicht ziehen: Der Arteriendruck füllt.</text>
+<text x="400" y="500" font-size="18" fill="#c2410c" text-anchor="middle">Danach fest drücken, unter Antikoagulation mindestens 5 Minuten.</text>
+</svg>

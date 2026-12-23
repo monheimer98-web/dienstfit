@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 295" font-family="system-ui, sans-serif">
+<title>Querschnitt einer Naht zum Erkennen, ohne Namen (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="295" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Welche Naht ist das?</text>
+<rect x="220" y="90" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="220" y="90" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="220" y="90" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="405" y="90" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="405" y="90" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="405" y="90" width="175" height="9" rx="0" fill="#d9a48c"/>
+<path d="M520 86 C530 180 470 218 400 218 C340 218 284 190 290 138 C294 116 330 122 400 124 C430 124 448 120 450 86" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 86 C460 74 510 74 520 86" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="506" cy="78" r="8" fill="#0f766e"/>
+<text x="400" y="272" font-size="18" fill="#1f2937" text-anchor="middle">Querschnitt durch Haut und Subkutis</text>
+</svg>

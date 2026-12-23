@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 753" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei thorakolumbaler Fraktur nach CT: Typ C, B oder A, konservativ oder operativ (Schema)</title>
+<rect x="0" y="0" width="800" height="753" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="34" font-size="22" text-anchor="middle" fill="#1f2937" font-weight="700">Thorakolumbale Fraktur im CT: was nun?</text>
+<rect x="200" y="52" width="400" height="65" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="79" font-size="18" text-anchor="middle" fill="#1f2937">Frage 1: Verschiebung</text>
+<text x="400" y="102" font-size="18" text-anchor="middle" fill="#1f2937">(Translation)?</text>
+<line x1="600" y1="84.5" x2="640" y2="84.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="640" y="40" width="150" height="65" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="715" y="67" font-size="18" text-anchor="middle" fill="#c2410c">ja: Typ C</text>
+<text x="715" y="90" font-size="18" text-anchor="middle" fill="#c2410c">operativ</text>
+<line x1="400" y1="117.0" x2="400" y2="147.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="200" y="147.0" width="400" height="65" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="174" font-size="18" text-anchor="middle" fill="#1f2937">Frage 2: Zuggurtung hinten oder</text>
+<text x="400" y="197" font-size="18" text-anchor="middle" fill="#1f2937">vorn verletzt?</text>
+<line x1="600" y1="179.5" x2="640" y2="179.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="640" y="129.0" width="150" height="132" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="715" y="156" font-size="18" text-anchor="middle" fill="#c2410c">B2, B3:</text>
+<text x="715" y="179" font-size="18" text-anchor="middle" fill="#c2410c">operativ;</text>
+<text x="715" y="201" font-size="18" text-anchor="middle" fill="#c2410c">B1: auch</text>
+<text x="715" y="224" font-size="18" text-anchor="middle" fill="#c2410c">konservativ</text>
+<text x="715" y="246" font-size="18" text-anchor="middle" fill="#c2410c">möglich</text>
+<line x1="400" y1="212.0" x2="400" y2="242.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="200" y="242.0" width="400" height="65" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="269" font-size="18" text-anchor="middle" fill="#1f2937">Typ A. Frage 3: Hinterkante</text>
+<text x="400" y="292" font-size="18" text-anchor="middle" fill="#1f2937">beteiligt?</text>
+<line x1="250" y1="307.0" x2="250" y2="337.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="550" y1="307.0" x2="550" y2="337.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="30" y="339.0" width="360" height="150" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="210" y="375" font-size="18" text-anchor="middle" fill="#1f2937">nein: A0, A1, A2. Meist</text>
+<text x="210" y="397" font-size="18" text-anchor="middle" fill="#1f2937">konservativ, frühfunktionell,</text>
+<text x="210" y="420" font-size="18" text-anchor="middle" fill="#1f2937">Röntgenkontrollen. Bei</text>
+<text x="210" y="442" font-size="18" text-anchor="middle" fill="#1f2937">Nachsinterung ab 15° Kyphose:</text>
+<text x="210" y="465" font-size="18" text-anchor="middle" fill="#1f2937">OP erwägen</text>
+<rect x="410" y="339.0" width="360" height="155" rx="10" fill="#fef9c3" stroke="#b79f6e" stroke-width="2"/>
+<text x="590" y="366" font-size="18" text-anchor="middle" fill="#1f2937">ja: A3, A4. Konservativ möglich</text>
+<text x="590" y="389" font-size="18" text-anchor="middle" fill="#1f2937">bei Kyphose unter 15 bis 20°,</text>
+<text x="590" y="411" font-size="18" text-anchor="middle" fill="#1f2937">Kanaleinengung unter 20 bis 30</text>
+<text x="590" y="434" font-size="18" text-anchor="middle" fill="#1f2937">Prozent und ohne relevante</text>
+<text x="590" y="456" font-size="18" text-anchor="middle" fill="#1f2937">Bandscheibenverletzung; sonst</text>
+<text x="590" y="479" font-size="18" text-anchor="middle" fill="#1f2937">OP</text>
+<rect x="30" y="518.0" width="740" height="65" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="545" font-size="18" text-anchor="middle" fill="#c2410c">Neurologisches Defizit durch die Fraktur: OP so früh wie möglich,</text>
+<text x="400" y="568" font-size="18" text-anchor="middle" fill="#c2410c">spätestens innerhalb von 24 Stunden</text>
+<rect x="30" y="595.0" width="740" height="65" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="622" font-size="18" text-anchor="middle" fill="#c2410c">Instabil ohne Rückenmarkverletzung: Stabilisierung am besten</text>
+<text x="400" y="645" font-size="18" text-anchor="middle" fill="#c2410c">innerhalb von 72 Stunden</text>
+<rect x="30" y="672.0" width="740" height="65" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="699" font-size="18" text-anchor="middle" fill="#1f2937">Konservativ heißt: frühe Mobilisation ohne Korsettpflicht,</text>
+<text x="400" y="722" font-size="18" text-anchor="middle" fill="#1f2937">Schmerztherapie, engmaschige Röntgenkontrollen im Stehen</text>
+</svg>

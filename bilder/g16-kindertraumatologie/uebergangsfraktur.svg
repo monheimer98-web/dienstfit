@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Übergangsfrakturen am rechten distalen Schienbein: links die Fuge von oben gesehen mit der Reihenfolge des Fugenschlusses von vorn innen über innen, hinten und außen bis vorn außen; rechts das Sprunggelenk von vorn mit einem Tillaux-Bruch, bei dem das vordere äußere Stück der Epiphyse senkrecht ins Gelenk und waagerecht durch den noch offenen Teil der Fuge abbricht</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker></defs>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Übergangsfrakturen am rechten Sprunggelenk (Schema)</text>
+<!-- Panel A: Fuge von oben -->
+<text x="200" y="70" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Fuge von oben gesehen</text>
+<text x="200" y="108" font-size="18" fill="#1f2937" text-anchor="middle">vorn</text>
+<text x="200" y="420" font-size="18" fill="#1f2937" text-anchor="middle">hinten</text>
+<text x="30" y="262" font-size="18" fill="#1f2937">innen</text>
+<text x="370" y="262" font-size="18" fill="#1f2937" text-anchor="end">außen</text>
+<path d="M90,250 C90,170 150,126 210,126 C270,126 320,160 330,210 L312,236 L312,282 L330,300 C318,350 270,392 206,392 C140,392 90,340 90,250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- offener Rest vorn außen -->
+<path d="M250,132 C290,142 320,170 330,210 L312,236 L250,236 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="2.5"/>
+<!-- Reihenfolge -->
+<circle cx="170" cy="190" r="16" fill="#ffffff" stroke="#0f766e" stroke-width="3"/><text x="170" y="197" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">1</text>
+<circle cx="124" cy="262" r="16" fill="#ffffff" stroke="#0f766e" stroke-width="3"/><text x="124" y="269" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">2</text>
+<circle cx="200" cy="352" r="16" fill="#ffffff" stroke="#0f766e" stroke-width="3"/><text x="200" y="359" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">3</text>
+<circle cx="282" cy="306" r="16" fill="#ffffff" stroke="#0f766e" stroke-width="3"/><text x="282" y="313" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">4</text>
+<circle cx="282" cy="186" r="16" fill="#ffffff" stroke="#2563eb" stroke-width="3"/><text x="282" y="193" font-size="18" font-weight="700" fill="#2563eb" text-anchor="middle">5</text>
+<path d="M156,204 C140,220 130,236 126,244" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M132,278 C150,320 170,340 184,348" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M216,348 C240,340 260,326 270,318" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M282,290 C284,260 284,230 282,206" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+<text x="40" y="462" font-size="18" fill="#1f2937">1 beginnt vorn innen, dann 2 innen,</text>
+<text x="40" y="488" font-size="18" fill="#1f2937">3 hinten, 4 außen; 5 vorn außen</text>
+<text x="40" y="514" font-size="18" fill="#1f2937">schließt zuletzt (blau: noch offen).</text>
+<text x="40" y="540" font-size="18" fill="#1f2937">Dauer im Mittel etwa 18 Monate.</text>
+<line x1="400" y1="60" x2="400" y2="560" stroke="#cbd5e1" stroke-width="2"/>
+<!-- Panel B: a.p. Tillaux -->
+<text x="600" y="70" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">von vorn: Tillaux</text>
+<text x="430" y="108" font-size="18" fill="#1f2937">außen</text>
+<text x="770" y="108" font-size="18" fill="#1f2937" text-anchor="end">innen</text>
+<!-- Fibula links -->
+<path d="M470,120 L500,120 L504,300 C508,340 512,360 506,392 Q498,408 484,404 Q472,398 470,380 L466,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tibia Metaphyse -->
+<path d="M550,120 L680,120 L684,250 C692,272 708,282 712,300 L530,300 C526,284 536,270 546,250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Epiphyse -->
+<path d="M530,312 L712,312 L716,360 Q720,404 704,410 Q690,404 690,372 L534,372 C528,350 528,330 530,312 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Fuge: innen geschlossen (grau), außen offen (blau) -->
+<rect x="530" y="300" width="64" height="12" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<rect x="594" y="300" width="118" height="12" fill="#e5e7eb" stroke="#b79f6e" stroke-width="2"/>
+<!-- Talus -->
+<path d="M528,384 C560,376 660,376 690,384 L694,440 C660,456 560,456 524,440 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Bruchlinien Tillaux -->
+<line x1="594" y1="312" x2="600" y2="372" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+<line x1="530" y1="306" x2="594" y2="306" stroke="#c2410c" stroke-width="6" stroke-linecap="round"/>
+<text x="440" y="490" font-size="18" fill="#1f2937">Das vordere äußere Stück reißt</text>
+<text x="440" y="516" font-size="18" fill="#1f2937">durch die offene Fuge und senkrecht</text>
+<text x="440" y="542" font-size="18" fill="#1f2937">ins Gelenk: Salter-Harris III.</text>
+<text x="400" y="610" font-size="18" fill="#1f2937" text-anchor="middle">Triplane: dazu ein Bruch durch die Metaphyse (drei Ebenen). CT; über 2 mm meist OP.</text>
+</svg>

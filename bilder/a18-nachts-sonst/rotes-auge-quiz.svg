@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="system-ui, sans-serif">
+<title>Drei rote Augen im Schema, mit A, B und C bezeichnet</title>
+<defs>
+<radialGradient id="ziliar" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0.45" stop-color="#dc2626" stop-opacity="0.85"/>
+<stop offset="1" stop-color="#dc2626" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+<text x="400" y="38" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Drei rote Augen (Schema)</text>
+
+<!-- A: scharf begrenzter roter Fleck, Hornhaut klar, Pupille rund und eng -->
+<g>
+<path d="M30,200 C80,120 220,120 270,200 C220,280 80,280 30,200 Z" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<path d="M58,190 C70,160 100,152 118,168 C126,190 112,222 84,226 C66,222 54,208 58,190 Z" fill="#dc2626"/>
+<circle cx="160" cy="200" r="46" fill="#6b8fb8" stroke="#334155" stroke-width="2"/>
+<circle cx="160" cy="200" r="15" fill="#111827"/>
+<circle cx="146" cy="186" r="6" fill="#ffffff"/>
+<text x="150" y="330" font-size="34" font-weight="700" fill="#1f2937" text-anchor="middle">A</text>
+</g>
+
+<!-- B: diffus rote Bindehaut mit Gefäßen, Pupille normal, Sekret -->
+<g>
+<path d="M280,200 C330,120 470,120 520,200 C470,280 330,280 280,200 Z" fill="#fbd5d5" stroke="#334155" stroke-width="3"/>
+<path d="M296,196 C320,186 340,192 356,180" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M300,214 C322,220 340,212 356,222" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M310,176 C326,170 334,160 350,162" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M504,196 C480,186 460,192 444,180" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M500,214 C478,220 460,212 444,222" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M490,234 C474,236 462,230 448,236" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="400" cy="200" r="46" fill="#6b8fb8" stroke="#334155" stroke-width="2"/>
+<circle cx="400" cy="200" r="15" fill="#111827"/>
+<circle cx="386" cy="186" r="6" fill="#ffffff"/>
+<path d="M300,236 C320,250 340,254 360,252" fill="none" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+<text x="400" y="330" font-size="34" font-weight="700" fill="#1f2937" text-anchor="middle">B</text>
+</g>
+
+<!-- C: Rötung um die Hornhaut, Hornhaut trüb, Pupille mittelweit und entrundet -->
+<g>
+<path d="M530,200 C580,120 720,120 770,200 C720,280 580,280 530,200 Z" fill="#fde8e8" stroke="#334155" stroke-width="3"/>
+<circle cx="650" cy="200" r="70" fill="url(#ziliar)"/>
+<circle cx="650" cy="200" r="46" fill="#6b8fb8" stroke="#334155" stroke-width="2"/>
+<ellipse cx="650" cy="200" rx="26" ry="21" fill="#111827"/>
+<circle cx="650" cy="200" r="46" fill="#e5e7eb" opacity="0.65"/>
+<text x="650" y="330" font-size="34" font-weight="700" fill="#1f2937" text-anchor="middle">C</text>
+</g>
+
+<text x="400" y="380" font-size="18" fill="#1f2937" text-anchor="middle">Achte auf Pupille, Hornhaut und wo die Rötung sitzt.</text>
+</svg>

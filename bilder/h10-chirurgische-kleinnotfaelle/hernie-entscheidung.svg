@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei schmerzhafter Vorwölbung an einer Bruchpforte: stranguliert, inkarzeriert oder reponibel</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<defs>
+  <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker>
+</defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schmerzhafter Bruch: wie eilig ist es?</text>
+
+<rect x="170" y="56" width="460" height="64" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="84" font-size="19" fill="#1f2937" text-anchor="middle">Schmerzhafte Vorwölbung an Leiste,</text>
+<text x="400" y="108" font-size="19" fill="#1f2937" text-anchor="middle">Schenkel, Nabel oder Narbe</text>
+<line x1="400" y1="120" x2="400" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+
+<rect x="90" y="152" width="620" height="128" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="180" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Zeichen der Strangulation?</text>
+<text x="400" y="208" font-size="18" fill="#1f2937" text-anchor="middle">zunehmender Dauerschmerz, Haut gerötet und warm,</text>
+<text x="400" y="232" font-size="18" fill="#1f2937" text-anchor="middle">Erbrechen, Ileus, Peritonitis, SIRS-Zeichen,</text>
+<text x="400" y="256" font-size="18" fill="#1f2937" text-anchor="middle">Laktat oder CK erhöht, CT mit schlecht durchbluteter Wand</text>
+
+<line x1="250" y1="280" x2="170" y2="330" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="176" y="304" font-size="18" font-weight="700" fill="#c2410c">ja</text>
+<line x1="560" y1="280" x2="610" y2="330" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="600" y="304" font-size="18" font-weight="700" fill="#0f766e">nein</text>
+
+<rect x="20" y="332" width="360" height="230" rx="10" fill="#fee2e2" stroke="#c2410c" stroke-width="2.5"/>
+<text x="200" y="362" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Stranguliert: Notfall</text>
+<text x="36" y="392" font-size="18" fill="#1f2937">Allgemeinchirurgie sofort,</text>
+<text x="36" y="416" font-size="18" fill="#1f2937">Hintergrund informieren.</text>
+<text x="36" y="444" font-size="18" fill="#1f2937">Nüchtern, Zugang, Labor mit</text>
+<text x="36" y="468" font-size="18" fill="#1f2937">Laktat, Schmerzmittel.</text>
+<text x="36" y="496" font-size="18" font-weight="700" fill="#c2410c">Kein Repositionsversuch:</text>
+<text x="36" y="520" font-size="18" fill="#1f2937">Operation ohne Aufschub.</text>
+
+<rect x="420" y="332" width="360" height="100" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="600" y="362" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Geht er zurück?</text>
+<text x="600" y="390" font-size="18" fill="#1f2937" text-anchor="middle">im Liegen von selbst oder</text>
+<text x="600" y="414" font-size="18" fill="#1f2937" text-anchor="middle">bei sanftem Druck</text>
+
+<line x1="520" y1="432" x2="500" y2="472" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="468" y="458" font-size="18" font-weight="700" fill="#c2410c">nein</text>
+<line x1="690" y1="432" x2="700" y2="472" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="706" y="458" font-size="18" font-weight="700" fill="#0f766e">ja</text>
+
+<rect x="400" y="474" width="210" height="228" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="505" y="502" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">Inkarzeriert</text>
+<text x="412" y="530" font-size="18" fill="#1f2937">Chirurgie heute,</text>
+<text x="412" y="554" font-size="18" fill="#1f2937">ohne Warten.</text>
+<text x="412" y="582" font-size="18" fill="#1f2937">Ob reponiert</text>
+<text x="412" y="606" font-size="18" fill="#1f2937">wird, entscheidet</text>
+<text x="412" y="630" font-size="18" fill="#1f2937">die Chirurgie.</text>
+<text x="412" y="658" font-size="18" fill="#1f2937">Danach</text>
+<text x="412" y="682" font-size="18" fill="#1f2937">beobachten.</text>
+
+<rect x="620" y="474" width="160" height="228" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="700" y="502" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle">Reponibel</text>
+<text x="632" y="530" font-size="18" fill="#1f2937">kein Notfall;</text>
+<text x="632" y="554" font-size="18" fill="#1f2937">Vorstellung</text>
+<text x="632" y="578" font-size="18" fill="#1f2937">zur geplanten</text>
+<text x="632" y="602" font-size="18" fill="#1f2937">OP, Warn-</text>
+<text x="632" y="626" font-size="18" fill="#1f2937">zeichen</text>
+<text x="632" y="650" font-size="18" fill="#1f2937">erklären</text>
+
+<rect x="20" y="582" width="360" height="120" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="36" y="610" font-size="18" font-weight="700" fill="#c2410c">Schenkelhernie (Frau, unter</text>
+<text x="36" y="634" font-size="18" font-weight="700" fill="#c2410c">dem Leistenband):</text>
+<text x="36" y="660" font-size="18" fill="#1f2937">enge Pforte, klemmt oft ein;</text>
+<text x="36" y="684" font-size="18" fill="#1f2937">eingeklemmt: Chirurgie sofort.</text>
+
+<rect x="20" y="722" width="760" height="80" rx="10" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="754" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">Nie eine Schwellung in der Leiste einschneiden,</text>
+<text x="400" y="782" font-size="19" fill="#1f2937" text-anchor="middle">bevor Bruch und Gefäß (Aneurysma) im Ultraschall ausgeschlossen sind.</text>
+</svg>

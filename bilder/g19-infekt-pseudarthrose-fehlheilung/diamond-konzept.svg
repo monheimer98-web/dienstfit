@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+  <title>Diamond-Konzept der Knochenheilung (nach Giannoudis), erweitert um Gefäßversorgung und Wirt, vereinfachtes Schema</title>
+  <rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="bold" fill="#1f2937">Diamond-Konzept: was ein Knochen zum Heilen braucht</text>
+
+  <!-- Raute -->
+  <polygon points="400,140 610,360 400,580 190,360" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <!-- Zentrum: Gefäße -->
+  <circle cx="400" cy="360" r="78" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="400" y="352" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Gefäß-</text>
+  <text x="400" y="378" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">versorgung</text>
+
+  <!-- Ecken -->
+  <circle cx="400" cy="140" r="12" fill="#0f766e"/>
+  <circle cx="610" cy="360" r="12" fill="#0f766e"/>
+  <circle cx="400" cy="580" r="12" fill="#0f766e"/>
+  <circle cx="190" cy="360" r="12" fill="#0f766e"/>
+
+  <!-- oben -->
+  <text x="400" y="80" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Signale (Wachstumsfaktoren)</text>
+  <text x="400" y="108" font-size="18" text-anchor="middle" fill="#334155">z. B. BMP, Entscheidung Operateur</text>
+  <!-- rechts -->
+  <text x="628" y="318" font-size="20" font-weight="bold" fill="#1f2937">Mechanische</text>
+  <text x="628" y="344" font-size="20" font-weight="bold" fill="#1f2937">Stabilität</text>
+  <text x="628" y="390" font-size="18" fill="#334155">Nagel, Platte,</text>
+  <text x="628" y="414" font-size="18" fill="#334155">Fixateur</text>
+  <!-- unten -->
+  <text x="400" y="624" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Gerüst (osteokonduktive Matrix)</text>
+  <text x="400" y="652" font-size="18" text-anchor="middle" fill="#334155">z. B. Spongiosa, Knochenersatz</text>
+  <!-- links -->
+  <text x="20" y="318" font-size="20" font-weight="bold" fill="#1f2937">Zellen</text>
+  <text x="20" y="344" font-size="20" font-weight="bold" fill="#1f2937">(osteogen)</text>
+  <text x="20" y="390" font-size="18" fill="#334155">Spongiosa,</text>
+  <text x="20" y="414" font-size="18" fill="#334155">Knochenmark</text>
+
+  <!-- Wirt -->
+  <rect x="20" y="680" width="760" height="100" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="36" y="710" font-size="19" font-weight="bold" fill="#1f2937">Wirt: Rauchen, Diabetes, Ernährung, Vitamin D, Medikamente</text>
+  <text x="36" y="738" font-size="18" fill="#1f2937">hypertroph: vor allem fehlt Stabilität</text>
+  <text x="36" y="764" font-size="18" fill="#1f2937">atroph: vor allem fehlt Biologie (Durchblutung, Zellen, Signale)</text>
+</svg>

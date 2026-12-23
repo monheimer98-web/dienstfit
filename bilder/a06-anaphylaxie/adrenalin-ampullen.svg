@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" font-family="system-ui, sans-serif">
+  <title>Zwei Adrenalin-Zubereitungen nicht verwechseln: 1 mg pro 1 ml für die Anaphylaxie intramuskulär, 1 mg pro 10 ml für die Reanimation intravenös</title>
+  <rect x="0" y="0" width="800" height="490" fill="#ffffff"/>
+
+  <rect x="15" y="20" width="375" height="385" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <rect x="410" y="20" width="375" height="385" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+
+  <text x="202" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">Für die Anaphylaxie</text>
+  <text x="597" y="58" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">Für die Reanimation</text>
+
+  <!-- Ampulle 1 mg/ml -->
+  <path d="M70,110 L70,95 C70,88 76,84 82,84 L88,84 C94,84 100,88 100,95 L100,110 C112,118 116,128 116,140 L116,215 C116,222 110,226 104,226 L66,226 C60,226 54,222 54,215 L54,140 C54,128 58,118 70,110 Z" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <rect x="58" y="150" width="54" height="60" fill="#dbeafe" stroke="none"/>
+  <line x1="66" y1="112" x2="104" y2="112" stroke="#334155" stroke-width="2"/>
+  <text x="135" y="130" font-size="20" font-weight="700" fill="#1f2937">Adrenalin</text>
+  <text x="135" y="160" font-size="20" fill="#1f2937">1 mg / 1 ml</text>
+  <text x="135" y="190" font-size="18" fill="#1f2937">(1 : 1.000)</text>
+
+  <!-- 1-ml-Spritze mit 0,5 ml -->
+  <rect x="35" y="258" width="20" height="24" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="55" y="252" width="245" height="36" rx="4" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <rect x="178" y="255" width="120" height="30" fill="#dbeafe"/>
+  <line x1="178" y1="250" x2="178" y2="290" stroke="#0f766e" stroke-width="3"/>
+  <line x1="300" y1="270" x2="365" y2="270" stroke="#475569" stroke-width="3"/>
+  <g stroke="#475569" stroke-width="1.5">
+    <line x1="80" y1="252" x2="80" y2="262"/><line x1="105" y1="252" x2="105" y2="262"/>
+    <line x1="129" y1="252" x2="129" y2="262"/><line x1="154" y1="252" x2="154" y2="262"/>
+    <line x1="203" y1="252" x2="203" y2="262"/><line x1="227" y1="252" x2="227" y2="262"/>
+    <line x1="252" y1="252" x2="252" y2="262"/><line x1="276" y1="252" x2="276" y2="262"/>
+  </g>
+  <text x="202" y="330" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">0,5 ml = 0,5 mg</text>
+  <text x="202" y="360" text-anchor="middle" font-size="18" fill="#1f2937">unverdünnt intramuskulär</text>
+  <text x="202" y="385" text-anchor="middle" font-size="18" fill="#1f2937">in den Oberschenkel</text>
+
+  <!-- Fertigspritze 1 mg/10 ml -->
+  <rect x="430" y="120" width="22" height="34" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <rect x="452" y="108" width="270" height="58" rx="5" fill="#dbeafe" stroke="#475569" stroke-width="2.5"/>
+  <rect x="722" y="128" width="30" height="18" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <text x="587" y="145" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">10 ml</text>
+  <text x="597" y="210" text-anchor="middle" font-size="20" fill="#1f2937">Fertigspritze</text>
+  <text x="597" y="238" text-anchor="middle" font-size="20" fill="#1f2937">1 mg / 10 ml (1 : 10.000)</text>
+  <text x="597" y="290" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">i.v. beim Kreislaufstillstand:</text>
+  <text x="597" y="318" text-anchor="middle" font-size="18" fill="#1f2937">1 mg alle 3 bis 5 Minuten</text>
+  <text x="597" y="360" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">Mit tastbarem Puls nie</text>
+  <text x="597" y="385" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">als ganzen Bolus spritzen</text>
+
+  <rect x="15" y="420" width="770" height="56" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="400" y="455" text-anchor="middle" font-size="18" fill="#1f2937">Getrennt lagern. Laut ansagen: „0,5 mg Adrenalin intramuskulär“.</text>
+</svg>

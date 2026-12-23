@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Zeitplan der offenen Fraktur ab dem Unfall: Antibiotikum möglichst in der ersten Stunde, Débridement sofort, bis 12 oder bis 24 Stunden je nach Verletzung, Weichteildeckung möglichst bis 72 Stunden, eigenes Schema, Achse nicht maßstäblich</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Offene Fraktur: die Uhr läuft ab dem Unfall</text>
+<text x="400" y="62" font-size="18" fill="#1f2937" text-anchor="middle">Schema, Zeitachse nicht maßstäblich</text>
+<!-- Achse -->
+<line x1="60" y1="120" x2="760" y2="120" stroke="#334155" stroke-width="4"/>
+<polygon points="770,120 756,112 756,128" fill="#334155"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+<line x1="60" y1="110" x2="60" y2="130" stroke="#334155" stroke-width="3"/><text x="60" y="100">Unfall</text>
+<line x1="150" y1="110" x2="150" y2="130" stroke="#334155" stroke-width="3"/><text x="150" y="100">1 h</text>
+<line x1="250" y1="110" x2="250" y2="130" stroke="#334155" stroke-width="3"/><text x="250" y="100">6 h</text>
+<line x1="350" y1="110" x2="350" y2="130" stroke="#334155" stroke-width="3"/><text x="350" y="100">12 h</text>
+<line x1="460" y1="110" x2="460" y2="130" stroke="#334155" stroke-width="3"/><text x="460" y="100">24 h</text>
+<line x1="610" y1="110" x2="610" y2="130" stroke="#334155" stroke-width="3"/><text x="610" y="100">72 h</text>
+<line x1="730" y1="110" x2="730" y2="130" stroke="#334155" stroke-width="3"/><text x="725" y="100">7–10 d</text>
+</g>
+<!-- Antibiotikum -->
+<text x="24" y="172" font-size="20" font-weight="700" fill="#1f2937">Antibiotikum i.v.</text>
+<rect x="60" y="184" width="90" height="34" fill="#0f766e"/>
+<rect x="150" y="184" width="100" height="34" fill="#99f6e4" stroke="#0f766e" stroke-width="2"/>
+<text x="270" y="207" font-size="18" fill="#1f2937">möglichst in 1 h, spätestens bis 6 h</text>
+<text x="60" y="244" font-size="18" fill="#1f2937">Dauer: Typ I und II höchstens 24 h, Typ III 72 h</text>
+<!-- Débridement -->
+<text x="24" y="296" font-size="20" font-weight="700" fill="#1f2937">Débridement im OP</text>
+<rect x="60" y="310" width="20" height="34" fill="#c2410c"/>
+<text x="92" y="334" font-size="18" fill="#1f2937">sofort: stark verschmutzt oder Durchblutung gestört</text>
+<rect x="60" y="356" width="290" height="34" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="362" y="380" font-size="18" fill="#1f2937">bis 12 h: Hochrasanz, Typ III</text>
+<rect x="60" y="402" width="400" height="34" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="472" y="426" font-size="18" fill="#1f2937">bis 24 h: übrige</text>
+<!-- Deckung -->
+<text x="24" y="488" font-size="20" font-weight="700" fill="#1f2937">Weichteildeckung</text>
+<rect x="60" y="502" width="550" height="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="76" y="526" font-size="18" fill="#1f2937">möglichst bis 72 h endgültig gedeckt</text>
+<rect x="610" y="502" width="120" height="34" fill="#eff6ff" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="60" y="566" font-size="18" fill="#1f2937">mit temporärer Deckung bis 7–10 Tage vertretbar, nicht länger</text>
+<rect x="24" y="600" width="752" height="100" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="632" font-size="18" fill="#1f2937">Du sorgst für die ersten Minuten: Antibiotikum, Wunde, Schiene.</text>
+<text x="40" y="660" font-size="18" fill="#1f2937">OP-Zeitpunkt, Débridement und Deckung entscheiden Oberarzt</text>
+<text x="40" y="686" font-size="18" fill="#1f2937">und Operateur, in schweren Fällen mit der Plastischen Chirurgie.</text>
+</svg>

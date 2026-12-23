@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" font-family="system-ui, sans-serif">
+<title>Weg eines Patienten durch die Notaufnahme von der Ankunft bis zur Entlassung, mit Abzweig in den Schockraum (Schema)</title>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="920" fill="#ffffff"/>
+<text x="400" y="42" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Von der Ankunft bis zur Entlassung</text>
+
+<g fill="#f8fafc" stroke="#334155" stroke-width="2">
+  <rect x="60" y="90" width="500" height="80" rx="10"/>
+  <rect x="60" y="210" width="500" height="80" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <rect x="60" y="330" width="500" height="80" rx="10"/>
+  <rect x="60" y="450" width="500" height="80" rx="10"/>
+  <rect x="60" y="570" width="500" height="80" rx="10"/>
+  <rect x="60" y="690" width="500" height="80" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <rect x="60" y="810" width="500" height="80" rx="10"/>
+  <rect x="590" y="210" width="180" height="80" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+</g>
+
+<g stroke="#334155" stroke-width="3" marker-end="url(#pfeil)">
+  <line x1="310" y1="170" x2="310" y2="206"/>
+  <line x1="310" y1="290" x2="310" y2="326"/>
+  <line x1="310" y1="410" x2="310" y2="446"/>
+  <line x1="310" y1="530" x2="310" y2="566"/>
+  <line x1="310" y1="650" x2="310" y2="686"/>
+  <line x1="310" y1="770" x2="310" y2="806"/>
+  <path d="M560,130 L680,130 L680,206" fill="none"/>
+</g>
+
+<g text-anchor="middle" fill="#1f2937">
+  <text x="310" y="122" font-size="20" font-weight="700">Ankunft</text>
+  <text x="310" y="150" font-size="18">zu Fuß, Rettungsdienst, Voranmeldung</text>
+  <text x="310" y="242" font-size="20" font-weight="700">Ersteinschätzung</text>
+  <text x="310" y="270" font-size="18">Pflege, validiertes System, bis 10 min</text>
+  <text x="310" y="362" font-size="20" font-weight="700">Warten mit Blick</text>
+  <text x="310" y="390" font-size="18">bei Änderung oder Zeitende neu</text>
+  <text x="310" y="482" font-size="20" font-weight="700">Erster Arztkontakt</text>
+  <text x="310" y="510" font-size="18">in der Zielzeit, Uhrzeit notieren</text>
+  <text x="310" y="602" font-size="20" font-weight="700">Diagnostik und Behandlung</text>
+  <text x="310" y="630" font-size="18">Arbeitsdiagnose, Konsile, Hintergrund</text>
+  <text x="310" y="722" font-size="20" font-weight="700">Entscheidung</text>
+  <text x="310" y="750" font-size="18">aufnehmen, verlegen oder entlassen</text>
+  <text x="310" y="842" font-size="20" font-weight="700">Abschluss</text>
+  <text x="310" y="870" font-size="18">Doku spätestens bei Entlassung</text>
+  <text x="680" y="242" font-size="20" font-weight="700" fill="#c2410c">Schockraum</text>
+  <text x="680" y="270" font-size="18">bei Lebensgefahr</text>
+</g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 850" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Einwilligung in der Notaufnahme: einwilligungsfähig, Patientenverfügung, Vertreter, unaufschiebbar und mutmaßlicher Wille (Schema)</title>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="850" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wer willigt ein? Der Weg im Notfall</text>
+
+<!-- Hauptspalte -->
+<g fill="#f8fafc" stroke="#334155" stroke-width="2">
+  <rect x="40" y="70" width="400" height="70" rx="10"/>
+  <rect x="40" y="190" width="400" height="80" rx="10"/>
+  <rect x="40" y="320" width="400" height="80" rx="10"/>
+  <rect x="40" y="450" width="400" height="80" rx="10"/>
+  <rect x="40" y="580" width="400" height="80" rx="10"/>
+  <rect x="40" y="710" width="400" height="80" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+</g>
+<!-- Seitenspalte -->
+<g fill="#f0fdfa" stroke="#0f766e" stroke-width="3">
+  <rect x="490" y="190" width="280" height="80" rx="10"/>
+  <rect x="490" y="320" width="280" height="80" rx="10"/>
+  <rect x="490" y="450" width="280" height="80" rx="10"/>
+  <rect x="490" y="580" width="280" height="80" rx="10"/>
+</g>
+
+<g stroke="#334155" stroke-width="3" marker-end="url(#pfeil)">
+  <line x1="240" y1="140" x2="240" y2="186"/>
+  <line x1="240" y1="270" x2="240" y2="316"/>
+  <line x1="240" y1="400" x2="240" y2="446"/>
+  <line x1="240" y1="530" x2="240" y2="576"/>
+  <line x1="240" y1="660" x2="240" y2="706"/>
+  <line x1="440" y1="236" x2="486" y2="236"/>
+  <line x1="440" y1="366" x2="486" y2="366"/>
+  <line x1="440" y1="496" x2="486" y2="496"/>
+  <line x1="440" y1="626" x2="486" y2="626"/>
+</g>
+
+<g font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">
+  <text x="463" y="214">ja</text>
+  <text x="463" y="344">ja</text>
+  <text x="463" y="474">ja</text>
+  <text x="463" y="604">ja</text>
+</g>
+<g font-size="18" font-weight="700" fill="#c2410c">
+  <text x="252" y="300">nein</text>
+  <text x="252" y="430">nein</text>
+  <text x="252" y="560">nein</text>
+  <text x="252" y="690">nein</text>
+</g>
+
+<g text-anchor="middle" fill="#1f2937">
+  <text x="240" y="112" font-size="20" font-weight="700">Eine Maßnahme ist nötig</text>
+  <text x="240" y="222" font-size="20" font-weight="700">Einwilligungsfähig?</text>
+  <text x="240" y="250" font-size="18">gilt als Regel, prüfen bei Zweifel</text>
+  <text x="240" y="352" font-size="20" font-weight="700">Passende Patientenverfügung?</text>
+  <text x="240" y="380" font-size="18">trifft genau diese Lage</text>
+  <text x="240" y="482" font-size="20" font-weight="700">Vertreter erreichbar?</text>
+  <text x="240" y="510" font-size="18">Vollmacht, Betreuer, Ehegatte</text>
+  <text x="240" y="612" font-size="20" font-weight="700">Unaufschiebbar?</text>
+  <text x="240" y="640" font-size="18">Warten würde schaden</text>
+  <text x="240" y="742" font-size="20" font-weight="700" fill="#c2410c">Warten und klären</text>
+  <text x="240" y="770" font-size="18">Vertreter suchen, Betreuungsgericht</text>
+
+  <text x="630" y="222" font-size="18">Aufklären. Sein Ja</text>
+  <text x="630" y="248" font-size="18">oder Nein gilt.</text>
+  <text x="630" y="352" font-size="18">Die Verfügung gilt</text>
+  <text x="630" y="378" font-size="18">unmittelbar.</text>
+  <text x="630" y="482" font-size="18">Vertreter aufklären,</text>
+  <text x="630" y="508" font-size="18">er entscheidet.</text>
+  <text x="630" y="612" font-size="18">Handeln nach dem</text>
+  <text x="630" y="638" font-size="18">mutmaßlichen Willen</text>
+</g>
+<text x="400" y="830" font-size="18" fill="#334155" text-anchor="middle">Schema nach § 630d, § 1358 BGB und BÄK 2019. Alles dokumentieren.</text>
+</svg>

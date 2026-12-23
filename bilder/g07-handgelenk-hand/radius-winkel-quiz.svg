@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="system-ui, sans-serif">
+<title>Distaler Radius a.p. und seitlich ohne Beschriftung der Messpunkte (Bildquiz)</title>
+<rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Was misst du wo?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema eines gesunden Handgelenks, Hand oben</text>
+
+<!-- Trennlinie -->
+<line x1="400" y1="85" x2="400" y2="560" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- ===== a.p. ===== -->
+<text x="200" y="100" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">a.p. (von vorn)</text>
+<!-- Handwurzel angedeutet -->
+<ellipse cx="160" cy="150" rx="38" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="236" cy="158" rx="30" ry="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Radius -->
+<path d="M150,560 L150,330 C150,280 120,240 110,183 L250,240 C240,270 230,300 230,330 L230,560 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Ulna -->
+<path d="M268,560 L268,300 C266,270 262,252 266,244 C276,236 302,236 312,246 C316,262 312,290 312,300 L312,560 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Schaftachse -->
+<line x1="190" y1="560" x2="190" y2="430" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="190" y1="375" x2="190" y2="210" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<!-- Senkrechte zur Achse durch ulnare Ecke -->
+<line x1="90" y1="240" x2="300" y2="240" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<!-- Gelenkflächenlinie: Griffelfortsatz zur ulnaren Ecke -->
+<line x1="96" y1="177" x2="264" y2="246" stroke="#0f766e" stroke-width="3.5"/>
+<!-- Winkelbogen -->
+<path d="M160,240 A90,90 0 0 1 166.7,206.1" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="200" y="400" font-size="20" fill="#1f2937" text-anchor="middle">Radius</text>
+<text x="290" y="400" font-size="20" fill="#1f2937" text-anchor="middle">Ulna</text>
+<text x="50" y="320" font-size="18" fill="#334155">radial</text>
+<text x="330" y="320" font-size="18" fill="#334155">ulnar</text>
+
+<!-- ===== seitlich ===== -->
+<text x="600" y="100" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">seitlich</text>
+<!-- Lunatum und Kapitatum in Linie -->
+<ellipse cx="600" cy="204" rx="46" ry="18" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="600" cy="152" rx="30" ry="32" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Radius seitlich -->
+<path d="M560,560 L560,330 C560,290 540,260 530,242 L670,215 C664,250 640,290 640,330 L640,560 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Schaftachse -->
+<line x1="600" y1="560" x2="600" y2="430" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="600" y1="375" x2="600" y2="250" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<!-- Senkrechte zur Achse durch palmare Kante -->
+<line x1="510" y1="242" x2="700" y2="242" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<!-- Linie palmare zu dorsale Kante -->
+<line x1="516" y1="244.7" x2="690" y2="211.1" stroke="#0f766e" stroke-width="3.5"/>
+<path d="M620,242 A90,90 0 0 0 618.4,225" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="600" y="400" font-size="20" fill="#1f2937" text-anchor="middle">Radius</text>
+<text x="470" y="320" font-size="18" fill="#334155">palmar</text>
+<text x="672" y="320" font-size="18" fill="#334155">dorsal</text>
+
+</svg>

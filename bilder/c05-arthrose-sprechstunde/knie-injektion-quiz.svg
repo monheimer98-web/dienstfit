@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Rechtes Knie von vorn ohne Beschriftung der Strukturen, mit Einstichkreuz und Stichrichtung, Schema für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="30" y="36" font-size="20" font-weight="bold" fill="#1f2937">Rechtes Knie von vorn, gestreckt</text>
+<text x="30" y="66" font-size="18" fill="#1f2937">lateral</text>
+<text x="700" y="66" font-size="18" fill="#1f2937">medial</text>
+<!-- Femur -->
+<path d="M345 80 L455 80 L465 300 Q560 318 556 360 Q552 384 520 386 L280 386 Q248 384 244 360 Q240 318 335 300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Recessus suprapatellaris -->
+<path d="M302 190 Q302 158 342 156 L458 156 Q498 158 498 190 L502 300 Q400 318 298 300 Z" fill="#93c5fd" opacity="0.5" stroke="#2563eb" stroke-width="2" stroke-dasharray="8 6"/>
+<!-- Tibia -->
+<path d="M262 398 L538 398 Q550 426 522 444 L472 462 L464 600 L336 600 L328 462 L278 444 Q250 426 262 398 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Fibulakopf lateral -->
+<ellipse cx="228" cy="452" rx="24" ry="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Patella -->
+<ellipse cx="400" cy="312" rx="58" ry="66" fill="#efe2c4" stroke="#b79f6e" stroke-width="4"/>
+<!-- Einstich und Richtung -->
+<path d="M300 200 L326 226 M326 200 L300 226" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+<path d="M214 120 L302 194" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+<path d="M330 230 L382 286" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M390 296 L370 288 L384 274 Z" fill="#0f766e"/>
+<text x="30" y="740" font-size="18" fill="#1f2937">Schema, nicht maßstäblich</text>
+</svg>

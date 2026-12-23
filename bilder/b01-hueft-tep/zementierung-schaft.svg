@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" font-family="system-ui, sans-serif">
+  <title>Zementierter Schaft in drei Schritten: Markraum vorbereiten mit Stopper, Zement von unten nach oben mit Pistole und Absaugkatheter, Schaft einsetzen und halten (Schema)</title>
+  <defs>
+    <marker id="sp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="920" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Schaft zementieren (Schema)</text>
+  <text x="20" y="66" font-size="18" fill="#1f2937">Längsschnitt durch das obere Femur</text>
+  <g font-size="20" font-weight="bold" fill="#0f766e" text-anchor="middle">
+    <text x="140" y="112">1 Vorbereiten</text>
+    <text x="400" y="112">2 Zement</text>
+    <text x="660" y="112">3 Schaft</text>
+  </g>
+
+  <!-- Feld 1 -->
+  <path d="M 65 170 C 70 250 100 300 103 380 L 103 740 L 177 740 L 177 380 C 177 300 195 250 197 170 Z" fill="#fff7ed" stroke="none"/>
+  <path d="M 45 170 C 50 260 80 300 85 380 L 85 740 L 103 740 L 103 380 C 100 300 70 250 65 170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 215 170 C 215 250 195 300 195 380 L 195 740 L 177 740 L 177 380 C 177 300 195 250 197 170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="103" y="640" width="74" height="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+
+  <path d="M 140 200 L 140 600" stroke="#0f766e" stroke-width="4" marker-end="url(#sp)" stroke-dasharray="10 8" fill="none"/>
+  <text x="205" y="656" font-size="18" fill="#1f2937">Stopper</text>
+  <path d="M 202 650 L 178 650" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Feld 2 -->
+  <path d="M 325 170 C 330 250 360 300 363 380 L 363 740 L 437 740 L 437 380 C 437 300 455 250 457 170 Z" fill="#fff7ed" stroke="none"/>
+  <path d="M 305 170 C 310 260 340 300 345 380 L 345 740 L 363 740 L 363 380 C 360 300 330 250 325 170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 475 170 C 475 250 455 300 455 380 L 455 740 L 437 740 L 437 380 C 437 300 455 250 457 170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="363" y="640" width="74" height="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M 363 400 L 363 640 L 437 640 L 437 400 Z" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+
+  <rect x="394" y="125" width="22" height="300" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <path d="M 375 125 L 375 630" stroke="#475569" stroke-width="5" fill="none"/>
+  <text x="465" y="566" font-size="18" fill="#1f2937">Zement</text>
+  <path d="M 462 560 L 425 560" stroke="#334155" stroke-width="1.5"/>
+  <text x="425" y="150" font-size="18" fill="#1f2937">Pistole</text>
+  <text x="365" y="150" font-size="18" fill="#1f2937" text-anchor="end">Absaugkatheter</text>
+  <path d="M 450 470 L 450 410" stroke="#0f766e" stroke-width="4" marker-end="url(#sp)" fill="none"/>
+
+  <!-- Feld 3 -->
+  <path d="M 585 170 C 590 250 620 300 623 380 L 623 740 L 697 740 L 697 380 C 697 300 715 250 717 170 Z" fill="#fff7ed" stroke="none"/>
+  <path d="M 565 170 C 570 260 600 300 605 380 L 605 740 L 623 740 L 623 380 C 620 300 590 250 585 170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 735 170 C 735 250 715 300 715 380 L 715 740 L 697 740 L 697 380 C 697 300 715 250 717 170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="623" y="640" width="74" height="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M 585 170 C 590 250 620 300 623 380 L 623 640 L 697 640 L 697 380 C 697 300 715 250 717 170 Z" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+  <path d="M 600 150 L 700 150 L 700 170 C 696 260 684 320 682 380 L 668 570 Q 660 588 652 570 L 638 380 C 634 320 604 250 600 170 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+
+  <path d="M 680 592 L 680 637" stroke="#0f766e" stroke-width="3" marker-start="url(#sp)" marker-end="url(#sp)" fill="none"/>
+  <text x="600" y="622" font-size="18" fill="#1f2937" text-anchor="end">1,5–2 cm</text>
+  <path d="M 604 616 L 676 616" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Unterschriften -->
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="140" y="780">Stopper setzen,</text>
+    <text x="140" y="804">spülen, trocknen</text>
+    <text x="400" y="780">von unten nach oben,</text>
+    <text x="400" y="804">Absaugkatheter</text>
+    <text x="660" y="780">Mantel rundum,</text>
+    <text x="660" y="804">halten bis hart</text>
+  </g>
+
+  <rect x="20" y="840" width="760" height="56" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="400" y="875" font-size="20" font-weight="bold" fill="#c2410c" text-anchor="middle">Vor dem Zement: laut ansagen, Anästhesie bestätigt</text>
+</svg>

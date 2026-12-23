@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 630" font-family="system-ui, sans-serif">
+<title>Bildfrage: orange markierte Fläche mit weniger Gefühl am rechten Bein</title>
+<rect x="0" y="0" width="800" height="630" fill="#ffffff"/>
+<text x="20" y="34" font-size="23" fill="#1f2937" font-weight="700">Rechtes Bein: Hier spürt er weniger (orange)</text>
+<text x="220" y="70" font-size="20" fill="#334155" font-weight="700" text-anchor="middle">von vorn</text>
+<text x="540" y="70" font-size="20" fill="#334155" font-weight="700" text-anchor="middle">von hinten</text>
+<polygon points="164,86 266,86 254,300 248,330 182,330 176,300" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="220,330 248,330 256,390 240,510 216,510" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="182,330 220,330 216,510 194,510 176,390" fill="#fb923c" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="194,510 240,510 246,540 250,586 202,592 196,552" fill="#fb923c" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="194,510 196,552 202,592 182,582 184,540" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="240" cy="592" rx="12" ry="14" fill="#fb923c" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="222" cy="598" rx="6" ry="9" fill="#fb923c" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="210" cy="597" rx="6" ry="9" fill="#fb923c" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="199" cy="594" rx="6" ry="9" fill="#fb923c" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="188" cy="588" rx="6" ry="9" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="260" y="598" font-size="18" fill="#1f2937">große Zehe</text>
+<polygon points="590,86 490,86 508,330 578,330" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="508,330 502,390 518,510 564,510 566,330" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="566,330 578,330 586,390 570,510 564,510" fill="#fb923c" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="518,510 570,510 574,560 560,584 526,584 514,560" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+</svg>

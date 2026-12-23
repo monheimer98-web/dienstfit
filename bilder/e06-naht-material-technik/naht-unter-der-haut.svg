@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="system-ui, sans-serif">
+<title>Versenkte Subkutannaht im Querschnitt und Intrakutannaht in der Aufsicht (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Naht unter der Oberfläche</text>
+<text x="20" y="72" font-size="21" fill="#0f766e" font-weight="700">Subkutannaht mit versenktem Knoten (Querschnitt)</text>
+<rect x="20" y="140" width="167" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="140" width="167" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="140" width="167" height="9" rx="0" fill="#d9a48c"/><rect x="213" y="140" width="167" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="213" y="140" width="167" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="213" y="140" width="167" height="9" rx="0" fill="#d9a48c"/>
+<rect x="420" y="140" width="167" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="140" width="167" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="140" width="167" height="9" rx="0" fill="#d9a48c"/><rect x="613" y="140" width="167" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="613" y="140" width="167" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="613" y="140" width="167" height="9" rx="0" fill="#d9a48c"/>
+<circle cx="38" cy="112" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="38" y="118" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">1</text>
+<text x="60" y="118" font-size="18" fill="#1f2937">Unten beginnen, oben queren</text>
+<path d="M190 268 C110 260 110 184 186 180" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 180 C290 184 290 260 212 268" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="232" font-size="18" fill="#c2410c" font-weight="700">a</text>
+<text x="308" y="232" font-size="18" fill="#c2410c" font-weight="700">b</text>
+<text x="20" y="316" font-size="18" fill="#1f2937">a: tief hinein, hoch heraus.</text>
+<text x="20" y="340" font-size="18" fill="#1f2937">b: hoch hinein, tief heraus.</text>
+<circle cx="438" cy="112" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="438" y="118" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+<text x="460" y="118" font-size="18" fill="#1f2937">Knoten sinkt in die Tiefe</text>
+<path d="M600 268 C510 264 510 180 600 180 C690 180 690 264 600 268" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="600" cy="268" r="8" fill="#0f766e"/>
+<text x="420" y="316" font-size="18" fill="#1f2937">Beide Enden liegen unten, also auch der</text>
+<text x="420" y="340" font-size="18" fill="#1f2937">Knoten. Enden kurz abschneiden.</text>
+<text x="20" y="398" font-size="21" fill="#0f766e" font-weight="700">Fortlaufende Intrakutannaht (Aufsicht, Wunde zur Ansicht geöffnet)</text>
+<rect x="20" y="420" width="760" height="180" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M90 510 C220 440 580 440 710 510 C580 580 220 580 90 510 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 510 H90" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50" cy="510" r="6" fill="#0f766e"/>
+<path d="M90 510 L130 496.4" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 496.4 Q152 472.7 174 484.6" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 484.6 L172 534.9" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172 534.9 Q194 557.6 216 544.7" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M216 544.7 L214 475.7" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 475.7 Q236 454.0 258 467.9" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M258 467.9 L256 551.8" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 551.8 Q278 572.5 300 557.6" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300 557.6 L298 462.6" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M298 462.6 Q320 442.9 342 458.8" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342 458.8 L340 561.1" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340 561.1 Q362 579.8 384 562.9" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M384 562.9 L382 457.2" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382 457.2 Q404 439.4 426 457.4" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M426 457.4 L424 562.7" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 562.7 Q446 579.5 468 560.5" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M468 560.5 L466 459.4" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M466 459.4 Q488 443.6 510 463.5" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510 463.5 L508 556.7" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M508 556.7 Q530 571.5 552 550.5" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M552 550.5 L550 469.2" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M550 469.2 Q572 455.4 594 477.4" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M594 477.4 L592 543.1" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M592 543.1 Q614 555.8 636 532.9" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636 532.9 L634 486.6" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M634 486.6 Q656 474.9 678 498.8" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M678 498.8 L710 510 H750" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="750" cy="510" r="6" fill="#0f766e"/>
+<text x="20" y="632" font-size="18" fill="#1f2937">Durchgezogen: Faden quert die Wunde. Gestrichelt: Faden läuft in der Dermis.</text>
+<text x="20" y="658" font-size="18" fill="#1f2937">Alle Bisse liegen gleich tief. Die Oberhaut bleibt entlang der Wunde unverletzt.</text>
+</svg>

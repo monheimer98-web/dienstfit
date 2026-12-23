@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Proximaler Humerus, rechte Schulter von vorn, ohne Beschriftung (Bildquiz), Schema</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarmkopf: Wo ist was?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Rechte Schulter von vorn, Schema</text>
+<text x="40" y="100" font-size="18" fill="#334155">← lateral</text>
+<text x="760" y="100" font-size="18" fill="#334155" text-anchor="end">medial (Rumpf) →</text>
+
+<path d="M 540,175 Q 512,255 540,335 L 600,350 L 640,330 L 640,180 L 600,160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+
+<path d="M 310,575 L 310,420 C 308,370 290,330 288,290 C 286,250 292,222 310,205 C 328,192 352,188 375,193 A 83 83 0 1 1 465,330 C 430,345 398,360 385,385 C 375,405 372,420 372,440 L 372,575 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="328" y1="460" x2="328" y2="575" stroke="#b79f6e" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="354" y1="460" x2="354" y2="575" stroke="#b79f6e" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+<ellipse cx="402" cy="300" rx="17" ry="27" fill="#eadbb8" stroke="#b79f6e" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="378" y1="272" x2="374" y2="345" stroke="#b79f6e" stroke-width="2"/>
+
+<line x1="375" y1="193" x2="465" y2="330" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="300" y1="372" x2="392" y2="372" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+
+
+<rect x="30" y="590" width="740" height="94" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="620" font-size="18" fill="#1f2937" text-anchor="middle">Neer: Ein Teil gilt als verschoben bei mehr als 1 cm oder mehr als 45°.</text>
+<text x="400" y="646" font-size="18" fill="#1f2937" text-anchor="middle">Gezählt werden die verschobenen Teile: 1-, 2-, 3- oder 4-Teile-Fraktur.</text>
+<text x="400" y="672" font-size="18" fill="#1f2937" text-anchor="middle">Gestrichelt: die typischen Bruchlinien am anatomischen und am chirurgischen Hals.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Proximaler Humerus, rechte Schulter von vorn: die vier Teile nach Neer und die beiden Hälse, Schema</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarmkopf: vier Teile, zwei Hälse</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Rechte Schulter von vorn, Schema</text>
+<text x="40" y="100" font-size="18" fill="#334155">← lateral</text>
+<text x="760" y="100" font-size="18" fill="#334155" text-anchor="end">medial (Rumpf) →</text>
+
+<!-- Pfanne und Schulterblatthals -->
+<path d="M 540,175 Q 512,255 540,335 L 600,350 L 640,330 L 640,180 L 600,160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+
+<!-- Humerus: Schaft, Metaphyse, Tuberculum majus, Kopf -->
+<path d="M 310,575 L 310,420 C 308,370 290,330 288,290 C 286,250 292,222 310,205 C 328,192 352,188 375,193 A 83 83 0 1 1 465,330 C 430,345 398,360 385,385 C 375,405 372,420 372,440 L 372,575 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Markraum angedeutet -->
+<line x1="328" y1="460" x2="328" y2="575" stroke="#b79f6e" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="354" y1="460" x2="354" y2="575" stroke="#b79f6e" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+<!-- Tuberculum minus (vorn) und Sulcus -->
+<ellipse cx="402" cy="300" rx="17" ry="27" fill="#eadbb8" stroke="#b79f6e" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="378" y1="272" x2="374" y2="345" stroke="#b79f6e" stroke-width="2"/>
+
+<!-- Anatomischer Hals (Akzent, gestrichelt) -->
+<line x1="375" y1="193" x2="465" y2="330" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<!-- Chirurgischer Hals (Akzent, gestrichelt) -->
+<line x1="300" y1="372" x2="392" y2="372" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+
+<g id="beschriftung">
+  <!-- Kalotte -->
+  <line x1="465" y1="225" x2="480" y2="146" stroke="#334155" stroke-width="1.5"/>
+  <text x="420" y="138" font-size="18" fill="#1f2937"><tspan font-weight="700">1 Kalotte</tspan> (Kopf mit Gelenkfläche)</text>
+  <!-- Tuberculum majus -->
+  <line x1="305" y1="240" x2="230" y2="200" stroke="#334155" stroke-width="1.5"/>
+  <text x="30" y="186" font-size="18" font-weight="700" fill="#1f2937">2 Tuberculum</text>
+  <text x="30" y="208" font-size="18" font-weight="700" fill="#1f2937">majus</text>
+  <!-- Tuberculum minus -->
+  <line x1="416" y1="312" x2="600" y2="410" stroke="#334155" stroke-width="1.5"/>
+  <text x="604" y="404" font-size="18" font-weight="700" fill="#1f2937">3 Tuberculum</text>
+  <text x="604" y="426" font-size="18" font-weight="700" fill="#1f2937">minus (vorn)</text>
+  <!-- Schaft -->
+  <line x1="312" y1="520" x2="230" y2="520" stroke="#334155" stroke-width="1.5"/>
+  <text x="30" y="526" font-size="18" font-weight="700" fill="#1f2937">4 Schaft</text>
+  <!-- Anatomischer Hals -->
+  <line x1="430" y1="280" x2="600" y2="300" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="604" y="296" font-size="18" fill="#0f766e" font-weight="700">Anatomischer</text>
+  <text x="604" y="318" font-size="18" fill="#0f766e" font-weight="700">Hals</text>
+  <!-- Chirurgischer Hals -->
+  <line x1="300" y1="372" x2="230" y2="372" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="30" y="366" font-size="18" fill="#0f766e" font-weight="700">Chirurgischer</text>
+  <text x="30" y="388" font-size="18" fill="#0f766e" font-weight="700">Hals</text>
+  <!-- Sulcus -->
+  <line x1="375" y1="300" x2="230" y2="290" stroke="#334155" stroke-width="1.5"/>
+  <text x="30" y="282" font-size="18" fill="#1f2937">Sulcus mit langer</text>
+  <text x="30" y="304" font-size="18" fill="#1f2937">Bizepssehne</text>
+  <!-- Kalkar -->
+  <line x1="455" y1="336" x2="520" y2="470" stroke="#334155" stroke-width="1.5"/>
+  <text x="470" y="494" font-size="18" fill="#1f2937">Kalkar, mediales Scharnier</text>
+  <!-- Pfanne -->
+  <line x1="560" y1="250" x2="660" y2="230" stroke="#334155" stroke-width="1.5"/>
+  <text x="664" y="236" font-size="18" fill="#1f2937">Pfanne</text>
+</g>
+
+<rect x="30" y="590" width="740" height="94" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="620" font-size="18" fill="#1f2937" text-anchor="middle">Neer: Ein Teil gilt als verschoben bei mehr als 1 cm oder mehr als 45°.</text>
+<text x="400" y="646" font-size="18" fill="#1f2937" text-anchor="middle">Gezählt werden die verschobenen Teile: 1-, 2-, 3- oder 4-Teile-Fraktur.</text>
+<text x="400" y="672" font-size="18" fill="#1f2937" text-anchor="middle">Gestrichelt: die typischen Bruchlinien am anatomischen und am chirurgischen Hals.</text>
+</svg>

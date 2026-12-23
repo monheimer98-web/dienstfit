@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1010" font-family="system-ui, sans-serif">
+<title>Stufenschema Status epilepticus</title>
+<desc>Ablauf vom Anfallsbeginn über Stufe 1 Benzodiazepin, Stufe 2 Levetiracetam oder Valproat bis Stufe 3 Intensivstation; Dosierungen stehen in der Tabelle des Kapitels.</desc>
+<rect x="0" y="0" width="800" height="1010" fill="#ffffff"/>
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="40" font-size="24" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Status epilepticus: Stufen nach der Uhr</tspan></text>
+<rect x="20" y="70" width="150" height="170" rx="10" fill="#334155"/>
+<text x="95" y="163.0" font-size="22" text-anchor="middle" fill="#ffffff"><tspan x="95" dy="0" font-weight="bold">0 min</tspan></text>
+<rect x="180" y="70" width="600" height="170" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="200" y="108" font-size="22" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="bold">Anfall beginnt</tspan></text>
+<text x="200" y="146" font-size="18" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Uhrzeit merken. Schützen, nicht festhalten,</tspan><tspan x="200" dy="23.4" font-weight="normal">nichts in den Mund. Hilfe rufen. O2, SpO2,</tspan><tspan x="200" dy="23.4" font-weight="normal">BZ, Zugang (nicht in die Ellenbeuge).</tspan></text>
+<line x1="480" y1="240" x2="480" y2="268" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="20" y="270" width="150" height="170" rx="10" fill="#0f766e"/>
+<text x="95" y="363.0" font-size="22" text-anchor="middle" fill="#ffffff"><tspan x="95" dy="0" font-weight="bold">5 min</tspan></text>
+<rect x="180" y="270" width="600" height="170" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="200" y="308" font-size="22" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="bold">Status: Stufe 1</tspan></text>
+<text x="200" y="346" font-size="18" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Benzodiazepin in voller Dosis:</tspan><tspan x="200" dy="23.4" font-weight="normal">Lorazepam i.v. oder Midazolam i.m.</tspan><tspan x="200" dy="23.4" font-weight="normal">Krampft es weiter: Lorazepam einmal wiederholen.</tspan></text>
+<line x1="480" y1="440" x2="480" y2="468" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="20" y="470" width="150" height="170" rx="10" fill="#0f766e"/>
+<text x="95" y="549.0" font-size="20" text-anchor="middle" fill="#ffffff"><tspan x="95" dy="0" font-weight="bold">krampft</tspan></text>
+<text x="95" y="575.0" font-size="20" text-anchor="middle" fill="#ffffff"><tspan x="95" dy="0" font-weight="bold">weiter</tspan></text>
+<rect x="180" y="470" width="600" height="170" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="200" y="508" font-size="22" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="bold">Stufe 2</tspan></text>
+<text x="200" y="546" font-size="18" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Benzodiazepin hat nicht gereicht:</tspan><tspan x="200" dy="23.4" font-weight="normal">Levetiracetam oder Valproat i.v. als Kurzinfusion.</tspan><tspan x="200" dy="23.4" font-weight="normal">Jetzt Anästhesie oder Intensivstation anfordern.</tspan></text>
+<line x1="480" y1="640" x2="480" y2="668" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="20" y="670" width="150" height="170" rx="10" fill="#c2410c"/>
+<text x="95" y="763.0" font-size="22" text-anchor="middle" fill="#ffffff"><tspan x="95" dy="0" font-weight="bold">bis 60 min</tspan></text>
+<rect x="180" y="670" width="600" height="170" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="200" y="708" font-size="22" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="bold">Stufe 3: refraktär</tspan></text>
+<text x="200" y="746" font-size="18" text-anchor="start" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Zwei Mittel ohne Erfolg: Narkose und</tspan><tspan x="200" dy="23.4" font-weight="normal">Intubation auf der Intensivstation.</tspan><tspan x="200" dy="23.4" font-weight="normal">Das ist nichts für die Normalstation.</tspan></text>
+<rect x="20" y="870" width="760" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="904" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Daneben, ab der ersten Minute</tspan><tspan x="400" dy="23.4" font-weight="normal">BZ tief: Glukose. Alkohol? Thiamin vor der Glukose.</tspan><tspan x="400" dy="23.4" font-weight="normal">Benzodiazepine dämpfen die Atmung: Beutel und Maske bereit.</tspan></text>
+</svg>

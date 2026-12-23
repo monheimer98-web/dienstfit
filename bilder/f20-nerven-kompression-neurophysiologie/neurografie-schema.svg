@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema einer motorischen Neurografie des N. medianus: normale distale Latenz, verlängerte Latenz beim Karpaltunnelsyndrom und Leitungsblock mit kleiner Antwort bei Reiz oberhalb der Engstelle. Beispielwerte, keine Normwerte</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Motorische Neurografie lesen (Schema)</text>
+<line x1="230" y1="70" x2="230" y2="170" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="20" y="110" font-size="18" fill="#1f2937" font-weight="700">normal</text>
+<text x="20" y="134" font-size="18" fill="#1f2937">Latenz 3,6 ms</text>
+<line x1="230" y1="220" x2="230" y2="320" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="20" y="260" font-size="18" fill="#1f2937" font-weight="700">Karpaltunnel:</text>
+<text x="20" y="284" font-size="18" fill="#1f2937">Latenz länger,</text>
+<text x="20" y="308" font-size="18" fill="#1f2937">hier 5,4 ms</text>
+<line x1="230" y1="380" x2="230" y2="480" stroke="#0f766e" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="20" y="420" font-size="18" fill="#1f2937" font-weight="700">Leitungsblock:</text>
+<text x="20" y="444" font-size="18" fill="#1f2937">Reiz oberhalb</text>
+<text x="20" y="468" font-size="18" fill="#1f2937">gibt kleine</text>
+<text x="20" y="492" font-size="18" fill="#1f2937">Antwort</text>
+<path d="M230 150 L410.0 150 C418.0 150 422.0 80 432.0 80 C442.0 80 446.0 178.0 468.0 178.0 C486.0 178.0 496.0 150 520.0 150 L730 150" fill="none" stroke="#1f2937" stroke-width="3"/>
+<path d="M230 300 L500.0 300 C508.0 300 512.0 245 522.0 245 C532.0 245 536.0 322.0 558.0 322.0 C576.0 322.0 586.0 300 610.0 300 L730 300" fill="none" stroke="#1f2937" stroke-width="3"/>
+<path d="M230 460 L410.0 460 C418.0 460 422.0 390 432.0 390 C442.0 390 446.0 488.0 468.0 488.0 C486.0 488.0 496.0 460 520.0 460 L730 460" fill="none" stroke="#1f2937" stroke-width="3"/>
+<path d="M230 460 L630.0 460 C638.0 460 642.0 434 652.0 434 C662.0 434 666.0 470.4 688.0 470.4 C706.0 470.4 716.0 460 740.0 460 L730 460" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="230" y1="172" x2="410.0" y2="172" stroke="#0f766e" stroke-width="2.5"/>
+<line x1="230" y1="164" x2="230" y2="180" stroke="#0f766e" stroke-width="2.5"/><line x1="410.0" y1="164" x2="410.0" y2="180" stroke="#0f766e" stroke-width="2.5"/>
+<text x="360.0" y="200" font-size="18" fill="#0f766e" text-anchor="middle">distale motorische Latenz</text>
+<line x1="230" y1="322" x2="500.0" y2="322" stroke="#0f766e" stroke-width="2.5"/>
+<line x1="230" y1="314" x2="230" y2="330" stroke="#0f766e" stroke-width="2.5"/><line x1="500.0" y1="314" x2="500.0" y2="330" stroke="#0f766e" stroke-width="2.5"/>
+<text x="405.0" y="350" font-size="18" fill="#0f766e" text-anchor="middle">verlängert</text>
+<line x1="560" y1="368" x2="600" y2="368" stroke="#1f2937" stroke-width="3"/><text x="608" y="374" font-size="18" fill="#1f2937">Reiz am Handgelenk</text>
+<line x1="560" y1="394" x2="600" y2="394" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 5"/><text x="608" y="400" font-size="18" fill="#1f2937">Reiz am Ellenbogen</text>
+<line x1="230" y1="540" x2="730" y2="540" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="534" x2="230" y2="546" stroke="#334155" stroke-width="2"/><text x="230" y="568" font-size="18" fill="#1f2937" text-anchor="middle">0</text>
+<line x1="330" y1="534" x2="330" y2="546" stroke="#334155" stroke-width="2"/><text x="330" y="568" font-size="18" fill="#1f2937" text-anchor="middle">2</text>
+<line x1="430" y1="534" x2="430" y2="546" stroke="#334155" stroke-width="2"/><text x="430" y="568" font-size="18" fill="#1f2937" text-anchor="middle">4</text>
+<line x1="530" y1="534" x2="530" y2="546" stroke="#334155" stroke-width="2"/><text x="530" y="568" font-size="18" fill="#1f2937" text-anchor="middle">6</text>
+<line x1="630" y1="534" x2="630" y2="546" stroke="#334155" stroke-width="2"/><text x="630" y="568" font-size="18" fill="#1f2937" text-anchor="middle">8</text>
+<line x1="730" y1="534" x2="730" y2="546" stroke="#334155" stroke-width="2"/><text x="730" y="568" font-size="18" fill="#1f2937" text-anchor="middle">10</text>
+<text x="730" y="594" font-size="18" fill="#1f2937" text-anchor="end">Millisekunden nach dem Reiz</text>
+<text x="20" y="568" font-size="18" fill="#0f766e">senkrecht: Reiz</text>
+<text x="400" y="626" font-size="18" fill="#1f2937" text-anchor="middle">Beispielwerte. Gelesen wird mit den Normwerten des Labors.</text>
+</svg>

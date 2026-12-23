@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Pertrochantäre Frakturen nach AO/OTA 31A1, 31A2 und 31A3 als Schema: einfacher Bruch, mehrfragmentär mit abgelöstem Trochanter minor, intertrochantär umgekehrt schräg durch die laterale Kortikalis</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Trochanterregion: AO/OTA 31A (Schema, rechte Hüfte von vorn)</text>
+<g transform="translate(-95.5 0.0) scale(0.5)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="6" stroke-linejoin="round"/>
+<line x1="300" y1="236" x2="446" y2="318" stroke="#c2410c" stroke-width="10" stroke-linecap="round"/>
+</g>
+<text x="132" y="440" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">31A1</text>
+<text x="132" y="468" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">einfach pertrochantär</text>
+<text x="132" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">mediale Abstützung erhalten</text>
+<text x="132" y="524" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">eher stabil</text>
+<g transform="translate(169.5 0.0) scale(0.5)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="6" stroke-linejoin="round"/>
+<line x1="300" y1="236" x2="446" y2="318" stroke="#c2410c" stroke-width="10" stroke-linecap="round"/>
+<line x1="432" y1="312" x2="420" y2="396" stroke="#c2410c" stroke-width="10" stroke-linecap="round"/>
+</g>
+<text x="397" y="440" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">31A2</text>
+<text x="397" y="468" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">mehrfragmentär</text>
+<text x="397" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Trochanter minor abgelöst</text>
+<text x="397" y="524" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">instabil</text>
+<g transform="translate(434.5 0.0) scale(0.5)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="6" stroke-linejoin="round"/>
+<line x1="320" y1="420" x2="452" y2="322" stroke="#c2410c" stroke-width="10" stroke-linecap="round"/>
+</g>
+<text x="662" y="440" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">31A3</text>
+<text x="662" y="468" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">intertrochantär</text>
+<text x="662" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">auch laterale Kortikalis</text>
+<text x="662" y="524" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">instabil</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Schema eines Betäubungsmittelrezepts mit acht nummerierten Feldern, ohne Beschriftung, zum Abfragen</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="400" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Betäubungsmittelrezept (Schema, kein Originalvordruck)</text>
+
+  <!-- Formular -->
+  <rect x="30" y="62" width="740" height="510" rx="8" fill="#fefce8" stroke="#334155" stroke-width="2"/>
+
+  <!-- Personalienfeld -->
+  <rect x="50" y="82" width="430" height="160" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="70" y="102" width="200" height="14" rx="4" fill="#e5e7eb"/>
+  <rect x="70" y="134" width="320" height="14" rx="4" fill="#e5e7eb"/>
+  <rect x="70" y="166" width="280" height="14" rx="4" fill="#e5e7eb"/>
+  <rect x="70" y="198" width="240" height="14" rx="4" fill="#e5e7eb"/>
+
+  <!-- Datum -->
+  <rect x="500" y="82" width="250" height="64" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="520" y="108" width="140" height="14" rx="4" fill="#e5e7eb"/>
+
+  <!-- Rezeptnummer, vorgedruckt -->
+  <rect x="500" y="160" width="250" height="82" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="595" y="210" text-anchor="middle" font-size="22" font-family="ui-monospace, monospace" fill="#475569">0000000000</text>
+
+  <!-- Verordnungsfeld -->
+  <rect x="50" y="260" width="700" height="170" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="70" y="296" font-size="26" font-weight="700" fill="#1f2937">Rp.</text>
+  <rect x="130" y="282" width="380" height="16" rx="4" fill="#e5e7eb"/>
+  <rect x="130" y="332" width="200" height="16" rx="4" fill="#e5e7eb"/>
+  <rect x="130" y="382" width="460" height="16" rx="4" fill="#e5e7eb"/>
+
+  <!-- Arztangaben -->
+  <rect x="50" y="448" width="430" height="104" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="70" y="468" width="260" height="12" rx="4" fill="#e5e7eb"/>
+  <rect x="70" y="492" width="300" height="12" rx="4" fill="#e5e7eb"/>
+  <rect x="70" y="516" width="220" height="12" rx="4" fill="#e5e7eb"/>
+
+  <!-- Unterschrift -->
+  <rect x="500" y="448" width="250" height="104" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <path d="M 525 520 C 550 490, 575 540, 600 505 S 650 520, 690 500" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <line x1="520" y1="532" x2="730" y2="532" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Nummern (Akzent) -->
+  <g font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="440" cy="160" r="20" fill="#0f766e"/><text x="440" y="167">1</text>
+    <circle cx="710" cy="114" r="20" fill="#0f766e"/><text x="710" y="121">2</text>
+    <circle cx="710" cy="201" r="20" fill="#0f766e"/><text x="710" y="208">3</text>
+    <circle cx="550" cy="290" r="20" fill="#0f766e"/><text x="550" y="297">4</text>
+    <circle cx="370" cy="340" r="20" fill="#0f766e"/><text x="370" y="347">5</text>
+    <circle cx="630" cy="390" r="20" fill="#0f766e"/><text x="630" y="397">6</text>
+    <circle cx="420" cy="500" r="20" fill="#0f766e"/><text x="420" y="507">7</text>
+    <circle cx="715" cy="480" r="20" fill="#0f766e"/><text x="715" y="487">8</text>
+  </g>
+  <text x="400" y="592" text-anchor="middle" font-size="18" fill="#475569">Drei Teile: I und II gehen in die Apotheke, Teil III bleibt bei dir</text>
+</svg>

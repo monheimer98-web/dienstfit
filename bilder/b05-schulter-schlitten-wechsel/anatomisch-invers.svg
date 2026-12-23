@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+  <title>Anatomische und inverse Schulterprothese im Vergleich (Schema, rechte Schulter von vorn)</title>
+  <rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+  <text x="30" y="40" font-size="24" font-weight="700" fill="#1f2937">Anatomisch gegen invers (Schema)</text>
+  <text x="30" y="68" font-size="18" fill="#1f2937">rechte Schulter von vorn; Metall grau, Polyethylen hellblau</text>
+  <line x1="400" y1="90" x2="400" y2="590" stroke="#cbd5e1" stroke-width="2"/>
+
+  <text x="30" y="112" font-size="21" font-weight="700" fill="#1f2937">1 Anatomische Prothese</text>
+  <path d="M262 150 L372 140 L372 420 L320 400 L262 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M262 210 Q250 270 262 330 L250 330 Q238 270 250 210 Z" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <path d="M140 300 L150 440 L220 440 L226 318 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M176 300 L180 430 L196 430 L204 300 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M168 226 A58 58 0 1 1 176 326 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M320 152 Q250 128 178 206" fill="none" stroke="#e7a6a0" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="198" cy="274" r="8" fill="#0f766e"/>
+  <text x="40" y="190" font-size="18" fill="#1f2937">Manschette</text>
+  <text x="30" y="485" font-size="18" fill="#1f2937">Kopf rund, Pfanne flach,</text>
+  <text x="30" y="509" font-size="18" fill="#1f2937">wie das gesunde Gelenk.</text>
+  <text x="30" y="539" font-size="18" fill="#1f2937">Braucht eine intakte</text>
+  <text x="30" y="563" font-size="18" fill="#c2410c" font-weight="700">Rotatorenmanschette.</text>
+
+  <text x="420" y="112" font-size="21" font-weight="700" fill="#1f2937">2 Inverse Prothese</text>
+  <path d="M660 150 L770 140 L770 420 L718 400 L660 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="648" y="244" width="12" height="72" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M648 230 A50 50 0 0 0 648 330 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M520 330 L530 440 L600 440 L606 340 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M556 320 L560 430 L576 430 L584 320 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M626.8 354.8 A76 76 0 0 1 577.7 236.4 L587.6 243.3 A64 64 0 0 0 628.9 343.0 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M628.9 343.0 A64 64 0 0 1 587.6 243.3 L597.4 250.2 A52 52 0 0 0 631.0 331.2 Z" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+  <circle cx="648" cy="280" r="8" fill="#0f766e"/>
+  <path d="M700 165 Q510 160 470 270 Q462 360 530 430" fill="none" stroke="#e7a6a0" stroke-width="16" stroke-linecap="round"/>
+  <line x1="640" y1="280" x2="476" y2="280" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 6"/>
+  <text x="420" y="145" font-size="18" fill="#1f2937">Deltamuskel</text>
+  <text x="420" y="485" font-size="18" fill="#1f2937">Kugel am Schulterblatt,</text>
+  <text x="420" y="509" font-size="18" fill="#1f2937">Pfanne am Oberarm.</text>
+  <text x="420" y="539" font-size="18" fill="#1f2937">Drehzentrum nach innen:</text>
+  <text x="420" y="563" font-size="18" fill="#c2410c" font-weight="700">Deltamuskel hebt den Arm.</text>
+
+  <circle cx="40" cy="598" r="8" fill="#0f766e"/>
+  <text x="56" y="604" font-size="18" fill="#1f2937">Drehzentrum</text>
+  <line x1="200" y1="598" x2="240" y2="598" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 6"/>
+  <text x="250" y="604" font-size="18" fill="#1f2937">Hebelarm des Deltamuskels</text>
+</svg>

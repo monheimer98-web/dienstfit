@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="system-ui, sans-serif">
+<title>Schema für ein Bildquiz: Querschnitt über der Symphyse mit einer kleinen echofreien Struktur und einem hellen Ring darin</title>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Querschnitt knapp über der Symphyse (Schema)</text>
+<path d="M260 60 Q400 85 540 60 L680 400 Q400 440 120 400 Z" fill="#4b5563"/>
+<ellipse cx="400" cy="210" rx="120" ry="58" fill="#0b0f14" stroke="#d1d5db" stroke-width="3"/>
+<circle cx="400" cy="205" r="34" fill="#0b0f14" stroke="#f9fafb" stroke-width="7"/>
+<path d="M300 268 L500 268 L520 400 L280 400 Z" fill="#9ca3af" opacity="0.35"/>
+<ellipse cx="400" cy="210" rx="120" ry="58" fill="none" stroke="#d1d5db" stroke-width="3"/>
+<text x="120" y="440" font-size="18" fill="#1f2937">rechte Patientenseite links im Bild</text>
+</svg>

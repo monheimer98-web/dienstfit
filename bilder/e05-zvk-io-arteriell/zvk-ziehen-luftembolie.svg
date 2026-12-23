@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="system-ui, sans-serif">
+<title>Oben: ZVK ziehen in flacher oder leicht kopftiefer Lage mit Pressen, fünf Minuten Druck und luftdichtem Verband. Unten: bei Verdacht auf Luftembolie Stichstelle abdecken, Linksseitenlage mit Kopf tief, Sauerstoff, Hilfe rufen (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="620" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="700" fill="#0f766e">ZVK ziehen</text>
+<!-- Bett oben, Kopf links tiefer -->
+<g transform="rotate(-8 230 218)">
+<rect x="40" y="210" width="380" height="16" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<circle cx="75" cy="188" r="22" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<rect x="100" y="176" width="190" height="34" rx="14" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<rect x="290" y="184" width="120" height="24" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<circle cx="104" cy="184" r="9" fill="#0f766e"/>
+</g>
+<text x="40" y="290" font-size="18" fill="#1f2937">Kopf etwas tiefer</text>
+<g font-size="19" fill="#1f2937">
+<text x="450" y="84">1  Flach oder leicht kopftief</text>
+<text x="450" y="118">2  Ausatmen und pressen</text>
+<text x="450" y="152">3  In einem Zug ziehen</text>
+<text x="450" y="186">4  Sofort etwa 5 min drücken</text>
+<text x="450" y="220">5  Luftdichter Verband</text>
+</g>
+<line x1="20" y1="318" x2="780" y2="318" stroke="#cbd5e1" stroke-width="2"/>
+<text x="20" y="356" font-size="22" font-weight="700" fill="#c2410c">Verdacht auf Luftembolie</text>
+<!-- Bett unten, Linksseitenlage -->
+<g transform="rotate(-8 230 528)">
+<rect x="40" y="520" width="380" height="16" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<circle cx="78" cy="488" r="22" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="190" cy="490" rx="88" ry="30" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<path d="M270,500 L330,470 L400,505" fill="none" stroke="#334155" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270,500 L330,470 L400,505" fill="none" stroke="#dbeafe" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="40" y="600" font-size="18" fill="#1f2937">auf der linken Seite, Kopf tief</text>
+<g font-size="19" fill="#1f2937">
+<text x="450" y="404">1  Stichstelle sofort abdecken</text>
+<text x="450" y="438">2  Linksseitenlage, Kopf tief</text>
+<text x="450" y="472">3  Sauerstoff hoch</text>
+<text x="450" y="506">4  Hintergrund, Notfallteam</text>
+<text x="450" y="540">5  Reanimation, wenn nötig</text>
+</g>
+</svg>

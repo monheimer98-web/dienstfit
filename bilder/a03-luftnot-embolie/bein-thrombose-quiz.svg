@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 840" font-family="system-ui, sans-serif">
+<title>Beinschema zum Üben, unbeschriftet</title>
+<desc>Beide Beine von vorn, operiertes Bein dicker, ohne Beschriftung der Zeichen.</desc>
+<rect x="0" y="0" width="800" height="840" fill="#ffffff"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#1f2937" text-anchor="start">Tiefe Venenthrombose: Zeichen am Bein (Schema)</text>
+<g transform="translate(-70,0)">
+<text x="150" y="90" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">anderes Bein</text>
+<text x="410" y="90" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">operiertes Bein</text>
+<path d="M 72,120 L 80,260 L 94,400 L 104,450 L 96,520 L 100,620 L 116,730 L 120,780 L 118,805 Q 114,835 140,838 L 220,838 Q 234,826 210,812 L 180,790 L 184,730 L 200,620 L 204,520 L 196,450 L 206,400 L 220,260 L 228,120 Z" fill="#f6d7c3" stroke="#c9967a" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="150" cy="445" rx="22" ry="26" fill="none" stroke="#c9967a" stroke-width="2"/>
+<circle cx="150" cy="492" r="5" fill="#c9967a"/>
+<path d="M 315,120 L 325,260 L 342,400 L 354,450 L 344,520 L 349,620 L 369,730 L 373,780 L 371,805 Q 366,835 398,838 L 495,838 Q 512,826 483,812 L 447,790 L 451,730 L 471,620 L 476,520 L 466,450 L 478,400 L 495,260 L 505,120 Z" fill="#ecc3c0" stroke="#c9967a" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="410" cy="445" rx="27" ry="26" fill="none" stroke="#c9967a" stroke-width="2"/>
+<circle cx="410" cy="492" r="5" fill="#c9967a"/>
+<line x1="505" y1="128" x2="496" y2="232" stroke="#7f1d1d" stroke-width="3"/>
+<line x1="497" y1="140" x2="511" y2="140" stroke="#7f1d1d" stroke-width="2"/>
+<line x1="495" y1="158" x2="509" y2="158" stroke="#7f1d1d" stroke-width="2"/>
+<line x1="494" y1="176" x2="508" y2="176" stroke="#7f1d1d" stroke-width="2"/>
+<line x1="492" y1="194" x2="506" y2="194" stroke="#7f1d1d" stroke-width="2"/>
+<line x1="491" y1="212" x2="505" y2="212" stroke="#7f1d1d" stroke-width="2"/>
+<line x1="489" y1="230" x2="503" y2="230" stroke="#7f1d1d" stroke-width="2"/>
+<line x1="90" y1="565" x2="210" y2="565" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="338" y1="565" x2="482" y2="565" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M 395,520 q 12,25 -4,50 q -14,24 6,52 q 14,22 -2,46" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M 440,540 q -10,22 6,44 q 12,20 -4,40" fill="none" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="420" cy="735" rx="13" ry="8" fill="#d9a7a3" stroke="#c9967a" stroke-width="1.5"/>
+<path d="M 395,150 L 392,300 L 400,420 L 405,470 L 398,600 L 404,720" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/>
+</g>
+</svg>

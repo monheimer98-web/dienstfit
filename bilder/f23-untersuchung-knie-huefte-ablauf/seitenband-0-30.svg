@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Valgusstress am rechten Knie von vorn: normal, Innenband allein und Innenband mit Kapsel oder Kreuzband, jeweils in Streckung und in 30 Grad Beugung</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400.0" y="34.0" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Valgusstress, rechtes Knie von vorn</text>
+<text x="400.0" y="62.0" font-size="18" text-anchor="middle" fill="#334155">Fibula = Außenseite, links im Bild</text>
+<text x="330.0" y="96.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">in Streckung (0°)</text>
+<text x="640.0" y="96.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">in 30° Beugung</text>
+<text x="20.0" y="165.0" font-size="19" text-anchor="start" fill="#1f2937" font-weight="700">Normal</text>
+<text x="20.0" y="193.0" font-size="18" text-anchor="start" fill="#1f2937">fest in 0°, in 30°</text>
+<text x="20.0" y="219.0" font-size="18" text-anchor="start" fill="#1f2937">wenige Grad,</text>
+<text x="20.0" y="245.0" font-size="18" text-anchor="start" fill="#1f2937">seitengleich</text>
+<path d="M306,110 L306,155 Q276,167 280,191 Q302,209 324,191 L336,191 Q358,209 380,191 Q384,167 354,155 L354,110 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(1 284 209)">
+<path d="M278,213 L382,213 Q384,237 356,251 L352,303 L308,303 L304,251 Q276,237 278,213 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270,235 L290,235 L288,303 L276,303 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M380,171 Q396,207 375.4,246.6" fill="none" stroke="#0f766e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="202.0" y1="191.0" x2="262.0" y2="191.0" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="262.0,191.0 248.5,184.5 248.5,197.5" fill="#0f766e"/>
+<line x1="435.5" y1="294.9" x2="372.5" y2="294.9" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="372.5,294.9 386.0,301.4 386.0,288.3" fill="#0f766e"/>
+<path d="M616,110 L616,155 Q586,167 590,191 Q612,209 634,191 L646,191 Q668,209 690,191 Q694,167 664,155 L664,110 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(3 594 209)">
+<path d="M588,213 L692,213 Q694,237 666,251 L662,303 L618,303 L614,251 Q586,237 588,213 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580,235 L600,235 L598,303 L586,303 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M690,171 Q706,207 684.0,249.8" fill="none" stroke="#0f766e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="512.0" y1="191.0" x2="572.0" y2="191.0" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="572.0,191.0 558.5,184.5 558.5,197.5" fill="#0f766e"/>
+<line x1="742.5" y1="298.5" x2="679.5" y2="298.5" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="679.5,298.5 693.0,305.1 693.0,292.0" fill="#0f766e"/>
+<line x1="20.0" y1="337.0" x2="780.0" y2="337.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<text x="20.0" y="415.0" font-size="19" text-anchor="start" fill="#1f2937" font-weight="700">Innenband allein</text>
+<text x="20.0" y="443.0" font-size="18" text-anchor="start" fill="#1f2937">fest in 0°,</text>
+<text x="20.0" y="469.0" font-size="18" text-anchor="start" fill="#1f2937">klafft in 30°</text>
+<text x="20.0" y="495.0" font-size="18" text-anchor="start" fill="#1f2937"></text>
+<path d="M306,360 L306,405 Q276,417 280,441 Q302,459 324,441 L336,441 Q358,459 380,441 Q384,417 354,405 L354,360 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(1 284 459)">
+<path d="M278,463 L382,463 Q384,487 356,501 L352,553 L308,553 L304,501 Q276,487 278,463 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270,485 L290,485 L288,553 L276,553 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M380,421 Q392,431 390,439" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375.4,496.6 L387.7,476.8" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="202.0" y1="441.0" x2="262.0" y2="441.0" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="262.0,441.0 248.5,434.5 248.5,447.5" fill="#0f766e"/>
+<line x1="435.5" y1="544.9" x2="372.5" y2="544.9" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="372.5,544.9 386.0,551.4 386.0,538.3" fill="#0f766e"/>
+<path d="M616,360 L616,405 Q586,417 590,441 Q612,459 634,441 L646,441 Q668,459 690,441 Q694,417 664,405 L664,360 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(11 594 459)">
+<path d="M588,463 L692,463 Q694,487 666,501 L662,553 L618,553 L614,501 Q586,487 588,463 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580,485 L600,485 L598,553 L586,553 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M690,421 Q702,431 700,439" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M677.4,511.9 L693.0,494.6" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="512.0" y1="441.0" x2="572.0" y2="441.0" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="572.0,441.0 558.5,434.5 558.5,447.5" fill="#0f766e"/>
+<line x1="729.0" y1="562.1" x2="666.0" y2="562.1" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="666.0,562.1 679.5,568.6 679.5,555.5" fill="#0f766e"/>
+<line x1="670.0" y1="452.0" x2="671.8" y2="477.2" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="671.8,477.2 677.3,463.3 664.3,464.2" fill="#c2410c"/>
+<line x1="20.0" y1="587.0" x2="780.0" y2="587.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<text x="20.0" y="665.0" font-size="19" text-anchor="start" fill="#1f2937" font-weight="700">Innenband plus</text>
+<text x="20.0" y="693.0" font-size="18" text-anchor="start" fill="#1f2937">Kapsel oder</text>
+<text x="20.0" y="719.0" font-size="18" text-anchor="start" fill="#1f2937">Kreuzband: klafft</text>
+<text x="20.0" y="745.0" font-size="18" text-anchor="start" fill="#1f2937">in 0° und 30°</text>
+<path d="M306,610 L306,655 Q276,667 280,691 Q302,709 324,691 L336,691 Q358,709 380,691 Q384,667 354,655 L354,610 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(12 284 709)">
+<path d="M278,713 L382,713 Q384,737 356,751 L352,803 L308,803 L304,751 Q276,737 278,713 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270,735 L290,735 L288,803 L276,803 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M380,671 Q392,681 390,689" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366.5,763.3 L382.4,746.3" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="202.0" y1="691.0" x2="262.0" y2="691.0" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="262.0,691.0 248.5,684.5 248.5,697.5" fill="#0f766e"/>
+<line x1="417.2" y1="813.6" x2="354.2" y2="813.6" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="354.2,813.6 367.7,820.1 367.7,807.1" fill="#0f766e"/>
+<line x1="360.0" y1="702.0" x2="361.4" y2="728.5" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="361.4,728.5 367.2,714.7 354.2,715.4" fill="#c2410c"/>
+<path d="M616,610 L616,655 Q586,667 590,691 Q612,709 634,691 L646,691 Q668,709 690,691 Q694,667 664,655 L664,610 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(16 594 709)">
+<path d="M588,713 L692,713 Q694,737 666,751 L662,803 L618,803 L614,751 Q586,737 588,713 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580,735 L600,735 L598,803 L586,803 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M690,671 Q702,681 700,689" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M672.5,769.0 L689.6,753.0" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="512.0" y1="691.0" x2="572.0" y2="691.0" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="572.0,691.0 558.5,684.5 558.5,697.5" fill="#0f766e"/>
+<line x1="719.7" y1="819.5" x2="656.7" y2="819.5" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="656.7,819.5 670.2,826.0 670.2,813.0" fill="#0f766e"/>
+<line x1="670.0" y1="702.0" x2="669.8" y2="733.9" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="669.8,733.9 676.4,720.4 663.4,720.3" fill="#c2410c"/>
+<text x="400.0" y="848.0" font-size="18" text-anchor="middle" fill="#1f2937">Obere Hand stützt außen am Knie, untere Hand drückt den Unterschenkel nach außen.</text>
+<text x="400.0" y="876.0" font-size="18" text-anchor="middle" fill="#334155">Schema, Aufklappung übertrieben gezeichnet.</text>
+</svg>

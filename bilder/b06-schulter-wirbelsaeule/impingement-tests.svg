@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <title>Impingementzeichen nach Neer und nach Hawkins-Kennedy, rechte Schulter von der Seite, Schema</title>
+  <defs>
+    <marker id="pi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+  <line x1="400" y1="20" x2="400" y2="390" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Neer -->
+  <g stroke-linecap="round" fill="none">
+    <circle cx="160" cy="100" r="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="138" y="124" width="46" height="120" rx="14" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+    <line x1="162" y1="140" x2="170" y2="236" stroke="#94a3b8" stroke-width="14" stroke-dasharray="5 5"/>
+    <line x1="162" y1="140" x2="232" y2="50" stroke="#b79f6e" stroke-width="18"/>
+    <line x1="162" y1="140" x2="232" y2="50" stroke="#f6d7c3" stroke-width="12"/>
+    <path d="M196 226 Q262 168 246 86" stroke="#0f766e" stroke-width="4" marker-end="url(#pi)"/>
+    <line x1="88" y1="140" x2="128" y2="140" stroke="#0f766e" stroke-width="4" marker-end="url(#pi)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937">
+    <text x="14" y="172" font-size="18">Schulter-</text>
+    <text x="14" y="194" font-size="18">blatt</text>
+    <text x="14" y="216" font-size="18">halten</text>
+    <text x="200" y="290" font-size="22" font-weight="700" text-anchor="middle">Neer</text>
+    <text x="200" y="318" font-size="18" text-anchor="middle">Arm innengedreht, gestreckt,</text>
+    <text x="200" y="340" font-size="18" text-anchor="middle">passiv nach vorn hochführen</text>
+    <text x="200" y="368" font-size="18" text-anchor="middle">positiv: Schmerz bei 90 bis 120°</text>
+  </g>
+
+  <!-- Hawkins-Kennedy -->
+  <g stroke-linecap="round" fill="none">
+    <circle cx="520" cy="100" r="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+    <rect x="498" y="124" width="46" height="120" rx="14" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+    <line x1="522" y1="140" x2="620" y2="140" stroke="#b79f6e" stroke-width="18"/>
+    <line x1="522" y1="140" x2="620" y2="140" stroke="#f6d7c3" stroke-width="12"/>
+    <line x1="620" y1="140" x2="620" y2="66" stroke="#94a3b8" stroke-width="14" stroke-dasharray="5 5"/>
+    <line x1="620" y1="140" x2="652" y2="200" stroke="#b79f6e" stroke-width="18"/>
+    <line x1="620" y1="140" x2="652" y2="200" stroke="#f6d7c3" stroke-width="12"/>
+    <path d="M640 70 Q694 110 668 188" stroke="#0f766e" stroke-width="4" marker-end="url(#pi)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2937" text-anchor="middle">
+    <text x="600" y="290" font-size="22" font-weight="700">Hawkins-Kennedy</text>
+    <text x="600" y="318" font-size="18">Arm 90° nach vorn, Ellenbogen 90°,</text>
+    <text x="600" y="340" font-size="18">Unterarm nach unten drehen</text>
+    <text x="600" y="368" font-size="18">positiv: Schmerz beim Innendrehen</text>
+  </g>
+  <text x="400" y="420" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Beide Tests sind oft positiv, aber wenig spezifisch. Schema.</text>
+</svg>

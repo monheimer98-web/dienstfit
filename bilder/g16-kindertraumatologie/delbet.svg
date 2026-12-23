@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Delbet-Einteilung der kindlichen Schenkelhalsfraktur am Schema einer rechten Hüfte von vorn: Typ I durch die Kopffuge, Typ II durch den Schenkelhals, Typ III an der Basis des Halses, Typ IV zwischen den Rollhügeln; darunter eine Tabelle mit Anteil und Rate der Hüftkopfnekrose je Typ</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Schenkelhalsfraktur beim Kind: Delbet I bis IV</text>
+<text x="400" y="62" font-size="18" fill="#1f2937" text-anchor="middle">rechte Hüfte von vorn (a.p.), Schema</text>
+<text x="40" y="100" font-size="18" fill="#1f2937">außen</text>
+<text x="760" y="100" font-size="18" fill="#1f2937" text-anchor="end">innen (zur Mitte)</text>
+<!-- Pfanne -->
+<path d="M520,110 C600,120 640,200 610,280" fill="none" stroke="#b79f6e" stroke-width="5"/>
+<!-- Femur -->
+<path d="M220,150 C250,130 300,140 320,170 L350,190 C380,175 420,170 450,180 L470,230 C440,250 410,262 392,280 C380,300 370,320 372,340 C380,350 392,356 392,372 C380,384 360,380 352,372 C338,380 330,400 330,430 L332,460 L238,460 L240,420 C240,360 210,320 200,280 C192,240 196,180 220,150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Kopf -->
+<circle cx="520" cy="200" r="62" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<!-- Kopffuge -->
+<path d="M466,166 C474,196 476,224 470,248" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+<!-- Bruchlinien -->
+<path d="M470,160 C480,192 482,226 474,254" fill="none" stroke="#c2410c" stroke-width="5" stroke-dasharray="2 0"/>
+<line x1="412" y1="170" x2="424" y2="262" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<line x1="352" y1="190" x2="384" y2="290" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<line x1="262" y1="230" x2="376" y2="354" stroke="#c2410c" stroke-width="5" stroke-linecap="round"/>
+<!-- Nummern -->
+<circle cx="500" cy="128" r="17" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><text x="500" y="135" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">I</text>
+<circle cx="410" cy="140" r="17" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><text x="410" y="147" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">II</text>
+<circle cx="340" cy="152" r="17" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><text x="340" y="159" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">III</text>
+<circle cx="244" cy="210" r="17" fill="#ffffff" stroke="#c2410c" stroke-width="3"/><text x="244" y="217" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">IV</text>
+<text x="160" y="300" font-size="18" fill="#1f2937" text-anchor="end">großer</text>
+<text x="160" y="324" font-size="18" fill="#1f2937" text-anchor="end">Rollhügel</text>
+<line x1="166" y1="306" x2="210" y2="250" stroke="#334155" stroke-width="2"/>
+<text x="420" y="410" font-size="18" fill="#1f2937">kleiner Rollhügel</text>
+<line x1="418" y1="404" x2="392" y2="372" stroke="#334155" stroke-width="2"/>
+<text x="600" y="330" font-size="18" fill="#2563eb">blau: Kopffuge</text>
+<!-- Tabelle -->
+<rect x="30" y="486" width="740" height="40" fill="#e5e7eb"/>
+<text x="50" y="513" font-size="18" font-weight="700" fill="#1f2937">Typ</text>
+<text x="120" y="513" font-size="18" font-weight="700" fill="#1f2937">Lage</text>
+<text x="440" y="513" font-size="18" font-weight="700" fill="#1f2937">Anteil</text>
+<text x="590" y="513" font-size="18" font-weight="700" fill="#1f2937">Kopfnekrose</text>
+<text x="50" y="556" font-size="18" fill="#1f2937">I</text><text x="120" y="556" font-size="18" fill="#1f2937">durch die Kopffuge</text><text x="440" y="556" font-size="18" fill="#1f2937">etwa 5 %</text><text x="590" y="556" font-size="18" fill="#1f2937">38 %</text>
+<text x="50" y="590" font-size="18" fill="#1f2937">II</text><text x="120" y="590" font-size="18" fill="#1f2937">durch den Hals</text><text x="440" y="590" font-size="18" fill="#1f2937">etwa 50 %</text><text x="590" y="590" font-size="18" fill="#1f2937">28 %</text>
+<text x="50" y="624" font-size="18" fill="#1f2937">III</text><text x="120" y="624" font-size="18" fill="#1f2937">an der Halsbasis</text><text x="440" y="624" font-size="18" fill="#1f2937">25 bis 30 %</text><text x="590" y="624" font-size="18" fill="#1f2937">18 %</text>
+<text x="50" y="658" font-size="18" fill="#1f2937">IV</text><text x="120" y="658" font-size="18" fill="#1f2937">zwischen den Rollhügeln</text><text x="440" y="658" font-size="18" fill="#1f2937">etwa 15 %</text><text x="590" y="658" font-size="18" fill="#1f2937">5 %</text>
+<text x="400" y="702" font-size="18" fill="#1f2937" text-anchor="middle">Anteil: Leitlinie eines Kinderkrankenhauses. Nekrose: Metaanalyse, 360 Kinder.</text>
+</svg>

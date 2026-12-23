@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 830" font-family="system-ui, sans-serif">
+<title>Schock einordnen: vier Gruppen im Vergleich, mit Zeichen und erster Maßnahme</title>
+<rect x="0" y="0" width="800" height="830" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schock einordnen: vier Gruppen</text>
+<text x="400" y="68" font-size="18" fill="#334155" text-anchor="middle">Gemeinsam: Die Organe bekommen zu wenig Sauerstoff.</text>
+<text x="400" y="94" font-size="18" fill="#334155" text-anchor="middle">Zeichen: Bewusstsein, Puls, Druck, Haut, Urin, Laktat</text>
+<text x="30" y="136" font-size="18" font-weight="700" fill="#0f766e">Gruppe</text>
+<text x="245" y="136" font-size="18" font-weight="700" fill="#0f766e">Woran du es erkennst</text>
+<text x="535" y="136" font-size="18" font-weight="700" fill="#0f766e">Erste Maßnahme</text>
+<line x1="20" y1="146" x2="780" y2="146" stroke="#334155" stroke-width="2"/>
+<!-- Zeile 1 -->
+<rect x="20" y="150" width="210" height="146" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<rect x="235" y="150" width="545" height="146" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="30" y="185" font-size="20" font-weight="700" fill="#1f2937">Hypovolämisch</text>
+<text x="30" y="212" font-size="18" fill="#1f2937">Blutung,</text>
+<text x="30" y="236" font-size="18" fill="#1f2937">Volumenverlust</text>
+<text x="245" y="185" font-size="18" fill="#1f2937">kalt, blass, feucht</text>
+<text x="245" y="209" font-size="18" fill="#1f2937">Puls schnell, Rekap &gt; 2 s</text>
+<text x="245" y="233" font-size="18" fill="#1f2937">Wunde, Drainage, Hb ↓</text>
+<text x="245" y="257" font-size="18" font-weight="700" fill="#c2410c">nach TEP zuerst daran</text>
+<text x="535" y="185" font-size="18" fill="#1f2937">Blutung stoppen</text>
+<text x="535" y="209" font-size="18" fill="#1f2937">Volumen, Blut</text>
+<text x="535" y="233" font-size="18" fill="#1f2937">Operateur, Hintergrund</text>
+<text x="535" y="257" font-size="18" fill="#0f766e">Kapitel a10</text>
+<!-- Zeile 2 -->
+<rect x="20" y="300" width="210" height="146" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<rect x="235" y="300" width="545" height="146" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="30" y="335" font-size="20" font-weight="700" fill="#1f2937">Distributiv</text>
+<text x="30" y="362" font-size="18" fill="#1f2937">septisch,</text>
+<text x="30" y="386" font-size="18" fill="#1f2937">anaphylaktisch</text>
+<text x="245" y="335" font-size="18" fill="#1f2937">Haut oft warm, gerötet</text>
+<text x="245" y="359" font-size="18" fill="#1f2937">Fieber, Infektzeichen</text>
+<text x="245" y="383" font-size="18" fill="#1f2937">oder Quaddeln, Giemen</text>
+<text x="245" y="407" font-size="18" fill="#1f2937">nach neuem Medikament</text>
+<text x="535" y="335" font-size="18" fill="#1f2937">Sepsis: Volumen,</text>
+<text x="535" y="359" font-size="18" fill="#1f2937">Antibiotikum (a09)</text>
+<text x="535" y="383" font-size="18" fill="#1f2937">Anaphylaxie:</text>
+<text x="535" y="407" font-size="18" fill="#1f2937">Adrenalin i.m. (a06)</text>
+<!-- Zeile 3 -->
+<rect x="20" y="450" width="210" height="146" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="235" y="450" width="545" height="146" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="30" y="485" font-size="20" font-weight="700" fill="#1f2937">Kardiogen</text>
+<text x="30" y="512" font-size="18" fill="#1f2937">die Pumpe</text>
+<text x="30" y="536" font-size="18" fill="#1f2937">versagt</text>
+<text x="245" y="485" font-size="18" fill="#1f2937">kalt, blass, feucht</text>
+<text x="245" y="509" font-size="18" fill="#1f2937">Brustschmerz, Luftnot</text>
+<text x="245" y="533" font-size="18" fill="#1f2937">Rasseln über der Lunge</text>
+<text x="245" y="557" font-size="18" fill="#1f2937">EKG verändert, Rhythmus</text>
+<text x="535" y="485" font-size="18" fill="#1f2937">12-Kanal-EKG</text>
+<text x="535" y="509" font-size="18" fill="#1f2937">Volumen nur vorsichtig</text>
+<text x="535" y="533" font-size="18" fill="#1f2937">früh Hintergrund</text>
+<text x="535" y="557" font-size="18" fill="#0f766e">Kapitel a02, a14</text>
+<!-- Zeile 4 -->
+<rect x="20" y="600" width="210" height="146" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<rect x="235" y="600" width="545" height="146" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="30" y="635" font-size="20" font-weight="700" fill="#1f2937">Obstruktiv</text>
+<text x="30" y="662" font-size="18" fill="#1f2937">der Kreislauf</text>
+<text x="30" y="686" font-size="18" fill="#1f2937">ist blockiert</text>
+<text x="245" y="635" font-size="18" fill="#1f2937">kalt, Luftnot</text>
+<text x="245" y="659" font-size="18" fill="#1f2937">einseitig leise Lunge,</text>
+<text x="245" y="683" font-size="18" fill="#1f2937">hypersonorer Klopfschall</text>
+<text x="245" y="707" font-size="18" fill="#1f2937">oder Lungenembolie</text>
+<text x="535" y="635" font-size="18" font-weight="700" fill="#c2410c">sofort Hilfe</text>
+<text x="535" y="659" font-size="18" fill="#1f2937">Ursache beseitigen</text>
+<text x="535" y="683" font-size="18" fill="#1f2937">(Entlastung, Lyse)</text>
+<text x="535" y="707" font-size="18" fill="#0f766e">Kapitel a03, a23</text>
+<text x="400" y="786" font-size="18" fill="#1f2937" text-anchor="middle">Mischformen sind häufig. Im Zweifel: Hilfe holen,</text>
+<text x="400" y="812" font-size="18" fill="#1f2937" text-anchor="middle">Volumen in Portionen, nach jeder Portion neu beurteilen.</text>
+</svg>

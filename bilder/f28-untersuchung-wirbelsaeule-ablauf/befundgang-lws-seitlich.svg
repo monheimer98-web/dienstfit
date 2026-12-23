@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 790" font-family="system-ui, sans-serif">
+<title>Befundgang der Lendenwirbelsäule im seitlichen Röntgenbild, Schema</title>
+<rect x="0" y="0" width="800" height="790" fill="#ffffff"/>
+<text x="20" y="32" font-size="22" fill="#1f2937" font-weight="700">Befundgang LWS seitlich (Schema, vorn ist links)</text>
+<polygon points="468.5,121.9 488.8,132.4 540.3,149.5 538.8,175.7 484.5,162.1 464.6,149.7" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="458.2,64.5 473.4,69.8 467.9,105.4 477.0,129.9 466.7,168.6 452.6,167.6 454.3,131.2 446.7,109.1" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="426.8,82.4 456.7,90.8 451.9,113.3 420.8,105.7" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="455.4,201.4 476.5,210.0 529.3,222.6 530.1,248.8 474.8,240.0 453.9,229.4" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="440.1,145.1 455.7,149.0 453.3,185.0 464.6,208.6 457.7,248.0 443.6,248.3 442.0,211.8 432.5,190.5" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="410.4,165.6 440.9,171.4 438.1,194.2 406.5,189.3" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.8,280.4 472.8,286.4 526.8,292.4 530.8,318.4 474.8,316.4 452.8,308.4" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="428.8,226.4 444.8,228.4 446.8,264.4 460.8,286.4 458.8,326.4 444.8,328.4 438.8,292.4 426.8,272.4" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="401.8,250.4 432.8,252.4 432.8,275.4 400.8,274.4" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="457.2,357.7 479.9,360.2 534.1,357.7 542.1,382.8 486.5,389.5 463.5,385.1" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="427.0,307.8 443.1,307.3 450.7,342.6 468.0,362.1 472.3,401.9 458.8,406.1 447.2,371.5 432.2,353.6" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="404.1,335.8 435.0,332.9 438.6,355.6 406.9,359.6" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="477.4,434.3 500.1,432.4 552.9,419.6 565.5,442.6 512.2,459.9 488.8,459.9" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="438.2,391.1 453.9,387.5 468.1,420.6 488.8,436.5 500.6,474.8 488.2,481.4 470.2,449.7 452.1,435.0" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="421.1,422.8 450.9,414.1 458.7,435.7 428.3,445.7" fill="#efe3c4" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M332.0,52.0 L433.8,73.6 Q418.0,109.1 418.0,148.0 L316.2,126.4 Q332.0,90.9 332.0,52.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M313.3,143.6 L416.6,156.3 Q404.0,193.1 407.3,231.7 L304.1,219.1 Q316.7,182.3 313.3,143.6 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M302.8,240.4 L406.8,240.4 Q398.8,278.4 406.8,316.4 L302.8,316.4 Q310.8,278.4 302.8,240.4 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M304.7,341.4 L407.5,325.1 Q405.5,363.9 419.4,400.2 L316.6,416.5 Q318.6,377.7 304.7,341.4 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324.6,447.3 L422.3,411.7 Q427.8,450.2 448.3,483.1 L350.6,518.7 Q345.1,480.3 324.6,447.3 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="369.7,558.9 457.1,495.4 478.6,504.6 526.2,556.5 575.9,631.6 599.2,701.2 584.6,711.8 524.7,656.5 450.1,611.7" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="481.8,502.2 497.0,478.8 529.6,516.9 580.9,590.9 564.7,602.7 510.2,531.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="334.0,52.4 318.2,126.8 315.3,143.9 306.1,219.3 304.8,240.4 304.8,316.4 306.7,341.1 318.6,416.1 326.5,446.6 352.5,518.0 369.7,558.9" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="431.8,73.2 416.0,147.6 414.6,156.1 405.3,231.5 404.8,240.4 404.8,316.4 405.5,325.4 417.4,400.5 420.5,412.4 446.5,483.8 457.1,495.4" fill="none" stroke="#c2410c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="373" y="108" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">L1</text>
+<text x="359" y="196" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">L2</text>
+<text x="355" y="286" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">L3</text>
+<text x="363" y="379" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">L4</text>
+<text x="389" y="473" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">L5</text>
+<text x="453" y="558" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">S1</text>
+<circle cx="34.0" cy="110.0" r="16" fill="#2563eb" stroke="none" stroke-width="0"/><text x="34" y="117" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="60" y="117" font-size="18" fill="#1f2937">Vordere Linie</text>
+<text x="60" y="139" font-size="18" fill="#1f2937">ohne Stufe</text>
+<polyline points="184.8,110.0 326.2,79.4" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="326.2" cy="79.4" r="5" fill="#2563eb" stroke="none" stroke-width="0"/>
+<circle cx="34.0" cy="240.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="34" y="247" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="60" y="247" font-size="18" fill="#1f2937">Wirbelkörper</text>
+<text x="60" y="269" font-size="18" fill="#1f2937">vorn und hinten</text>
+<text x="60" y="291" font-size="18" fill="#1f2937">gleich hoch</text>
+<polyline points="175.2,240.0 324.8,258.4" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="324.8" cy="258.4" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<circle cx="34.0" cy="400.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="34" y="407" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="60" y="407" font-size="18" fill="#1f2937">Bandscheiben-</text>
+<text x="60" y="429" font-size="18" fill="#1f2937">fächer: L4/5</text>
+<text x="60" y="451" font-size="18" fill="#1f2937">meist am höchsten</text>
+<polyline points="194.0,402.0 349.8,421.3" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="349.8" cy="421.3" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<circle cx="34.0" cy="530.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="34" y="537" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="60" y="537" font-size="18" fill="#1f2937">Deckplatte S1:</text>
+<text x="60" y="559" font-size="18" fill="#1f2937">Maß für das</text>
+<text x="60" y="581" font-size="18" fill="#1f2937">Gleiten von L5</text>
+<polyline points="194.4,530.0 389.2,544.8" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="389.2" cy="544.8" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<circle cx="590.0" cy="80.0" r="16" fill="#c2410c" stroke="none" stroke-width="0"/><text x="590" y="87" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<polyline points="572.0,80.0 428.1,90.8" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="428.1" cy="90.8" r="5" fill="#c2410c" stroke="none" stroke-width="0"/>
+<text x="614" y="87" font-size="18" fill="#1f2937">Hintere Linie:</text>
+<text x="614" y="109" font-size="18" fill="#1f2937">Stufe = Gleiten</text>
+<circle cx="590.0" cy="180.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="590" y="187" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<polyline points="572.0,180.0 423.8,179.4" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="423.8" cy="179.4" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="614" y="187" font-size="18" fill="#1f2937">Bogenwurzel</text>
+<circle cx="590.0" cy="300.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="590" y="307" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<polyline points="572.0,300.0 441.5,318.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="441.5" cy="318.0" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="614" y="307" font-size="18" fill="#1f2937">Gelenkfortsätze</text>
+<text x="614" y="329" font-size="18" fill="#1f2937">(Facetten)</text>
+<circle cx="590.0" cy="420.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="590" y="427" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<polyline points="572.0,420.0 524.2,371.4" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="524.2" cy="371.4" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="614" y="427" font-size="18" fill="#1f2937">Dornfortsatz</text>
+<text x="20" y="740" font-size="18" fill="#1f2937">1 Richtig? und 2 Zählen und Form stehen davor. 7 Kreuz-Darmbein-Gelenk und</text>
+<text x="20" y="764" font-size="18" fill="#1f2937">Bildrand siehst du von vorn. 8 ist die Beurteilung.</text>
+</svg>

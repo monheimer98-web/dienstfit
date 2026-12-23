@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+  <title>Neunerregel beim Erwachsenen und Handflächenregel</title>
+  <rect width="800" height="720" fill="#ffffff"/>
+  <!-- Kopf und Hals -->
+  <circle cx="300" cy="88" r="44" fill="#fde2c4" stroke="#334155" stroke-width="3"/>
+  <rect x="284" y="128" width="32" height="26" fill="#fde2c4" stroke="#334155" stroke-width="3"/>
+  <!-- Rumpf -->
+  <rect x="230" y="150" width="140" height="228" rx="18" fill="#dbeafe" stroke="#334155" stroke-width="3"/>
+  <!-- Arme -->
+  <rect x="180" y="156" width="44" height="232" rx="20" fill="#e9d5ff" stroke="#334155" stroke-width="3"/>
+  <rect x="376" y="156" width="44" height="232" rx="20" fill="#e9d5ff" stroke="#334155" stroke-width="3"/>
+  <ellipse cx="202" cy="404" rx="20" ry="24" fill="#e9d5ff" stroke="#334155" stroke-width="3"/>
+  <ellipse cx="398" cy="404" rx="20" ry="24" fill="#e9d5ff" stroke="#334155" stroke-width="3"/>
+  <!-- Beine -->
+  <rect x="236" y="382" width="60" height="268" rx="22" fill="#dcfce7" stroke="#334155" stroke-width="3"/>
+  <rect x="304" y="382" width="60" height="268" rx="22" fill="#dcfce7" stroke="#334155" stroke-width="3"/>
+  <!-- Genitale -->
+  <path d="M286 370 L314 370 L300 398 Z" fill="#fecaca" stroke="#334155" stroke-width="3"/>
+  <!-- Hand mit Fingern, Handfläche -->
+  <rect x="52" y="560" width="82" height="84" rx="14" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="54" y="516" width="18" height="52" rx="9" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="74" y="498" width="18" height="70" rx="9" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="94" y="494" width="18" height="74" rx="9" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="114" y="506" width="18" height="62" rx="9" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="128" y="572" width="20" height="58" rx="10" transform="rotate(35 138 601)" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="66" y="642" width="54" height="28" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="48" y="490" width="104" height="186" rx="10" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- Beschriftung -->
+  <g font-size="20" fill="#1f2937">
+    <line x1="344" y1="80" x2="470" y2="80" stroke="#0f766e" stroke-width="2"/>
+    <text x="478" y="87">Kopf mit Hals 9 %</text>
+    <line x1="420" y1="250" x2="470" y2="250" stroke="#0f766e" stroke-width="2"/>
+    <text x="478" y="257">Arm je 9 %</text>
+    <line x1="330" y1="200" x2="470" y2="170" stroke="#0f766e" stroke-width="2"/>
+    <text x="478" y="168">Rumpf vorn und hinten</text>
+    <text x="478" y="194">zusammen 36 %</text>
+    <line x1="312" y1="384" x2="470" y2="384" stroke="#0f766e" stroke-width="2"/>
+    <text x="478" y="391">Genitale 1 %</text>
+    <line x1="364" y1="520" x2="470" y2="520" stroke="#0f766e" stroke-width="2"/>
+    <text x="478" y="527">Bein je 18 %</text>
+    <text x="40" y="470" font-weight="bold">Handfläche</text>
+    <text x="40" y="700">mit Fingern ≈ 1 %</text>
+  </g>
+  <g font-size="18" fill="#1f2937">
+    <text x="478" y="610">Erwachsene, Ansicht von vorn.</text>
+    <text x="478" y="636">Rötung (Grad 1) zählt nicht mit.</text>
+    <text x="478" y="662">Kinder: Kopf größer, Beine</text>
+    <text x="478" y="688">kleiner (Lund-Browder-Tabelle).</text>
+  </g>
+</svg>

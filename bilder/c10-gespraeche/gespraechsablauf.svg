@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+<title>Ablauf eines schwierigen Gesprächs in acht Schritten</title>
+<rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#1f2937">Ein schwieriges Gespräch in acht Schritten</text>
+<rect x="60" y="90" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="134" r="26" fill="#0f766e"/>
+<text x="108" y="143" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">1</text>
+<text x="150" y="127" font-size="22" font-weight="700" fill="#1f2937">Vorbereiten</text>
+<text x="150" y="158" font-size="18" fill="#334155">Fakten, Akte, wer darf was wissen, Oberarzt?</text>
+<path d="M400 180 L400 198" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 192 L400 200 L408 192" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="200" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="244" r="26" fill="#0f766e"/>
+<text x="108" y="253" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">2</text>
+<text x="150" y="237" font-size="22" font-weight="700" fill="#1f2937">Rahmen</text>
+<text x="150" y="268" font-size="18" fill="#334155">Ruhiger Raum, Zeit nennen, Pflege dazu</text>
+<path d="M400 290 L400 308" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 302 L400 310 L408 302" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="310" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="354" r="26" fill="#0f766e"/>
+<text x="108" y="363" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">3</text>
+<text x="150" y="347" font-size="22" font-weight="700" fill="#1f2937">Einstieg</text>
+<text x="150" y="378" font-size="18" fill="#334155">Vorstellen, Anlass nennen, Vorwissen erfragen</text>
+<path d="M400 400 L400 418" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 412 L400 420 L408 412" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="420" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="464" r="26" fill="#0f766e"/>
+<text x="108" y="473" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">4</text>
+<text x="150" y="457" font-size="22" font-weight="700" fill="#1f2937">Zuhören</text>
+<text x="150" y="488" font-size="18" fill="#334155">Ausreden lassen, warten, spiegeln</text>
+<path d="M400 510 L400 528" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 522 L400 530 L408 522" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="530" width="680" height="88" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="574" r="26" fill="#0f766e"/>
+<text x="108" y="583" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">5</text>
+<text x="150" y="567" font-size="22" font-weight="700" fill="#1f2937">Gefühle aufnehmen (NURSE)</text>
+<text x="150" y="598" font-size="18" fill="#334155">benennen, verstehen, respektieren, stützen, erkunden</text>
+<path d="M400 620 L400 638" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 632 L400 640 L408 632" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="640" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="684" r="26" fill="#0f766e"/>
+<text x="108" y="693" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">6</text>
+<text x="150" y="677" font-size="22" font-weight="700" fill="#1f2937">Informieren</text>
+<text x="150" y="708" font-size="18" fill="#334155">Kurz, klar, ohne Fachsprache, nur Gesichertes</text>
+<path d="M400 730 L400 748" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 742 L400 750 L408 742" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="750" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="794" r="26" fill="#0f766e"/>
+<text x="108" y="803" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">7</text>
+<text x="150" y="787" font-size="22" font-weight="700" fill="#1f2937">Zusammenfassen und Plan</text>
+<text x="150" y="818" font-size="18" fill="#334155">Was ist passiert, was geschieht, wann wieder?</text>
+<path d="M400 840 L400 858" stroke="#0f766e" stroke-width="3"/>
+<path d="M392 852 L400 860 L408 852" fill="none" stroke="#0f766e" stroke-width="3"/>
+<rect x="60" y="860" width="680" height="88" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="108" cy="904" r="26" fill="#0f766e"/>
+<text x="108" y="913" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">8</text>
+<text x="150" y="897" font-size="22" font-weight="700" fill="#1f2937">Dokumentieren</text>
+<text x="150" y="928" font-size="18" fill="#334155">Uhrzeit, wer dabei war, was gesagt und vereinbart</text>
+</svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 648" font-family="system-ui, sans-serif">
+<title>Einteilung des Wirbelgleitens nach Meyerding in sechs Schemata</title>
+<rect x="0" y="0" width="800" height="648" fill="#ffffff"/>
+<text x="20" y="32" font-size="22" fill="#1f2937" font-weight="700">Gleiten messen: Versatz der Hinterkanten (vorn ist links)</text>
+<rect x="20" y="54" width="240" height="246" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="144.0,194.0 236.0,194.0 222.0,242.0 158.0,242.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="167.0,191.0 167.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.0,191.0 190.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="213.0,191.0 213.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="144" y="124" width="92" height="60" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polyline points="236.0,80.0 236.0,194.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="236.0,80.0 236.0,184.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="140" y="268" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">kein Gleiten</text>
+<text x="140" y="291" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">0 %</text>
+<rect x="280" y="54" width="240" height="246" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="404.0,194.0 496.0,194.0 482.0,242.0 418.0,242.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="427.0,191.0 427.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.0,191.0 450.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="473.0,191.0 473.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="390.2" y="124" width="92" height="60" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polyline points="496.0,80.0 496.0,194.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="482.2,80.0 482.2,184.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="400" y="268" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Grad I</text>
+<text x="400" y="291" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">unter 25 %</text>
+<rect x="540" y="54" width="240" height="246" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="664.0,194.0 756.0,194.0 742.0,242.0 678.0,242.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="687.0,191.0 687.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="710.0,191.0 710.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="733.0,191.0 733.0,204.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="627.2" y="124" width="92" height="60" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polyline points="756.0,80.0 756.0,194.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="719.2,80.0 719.2,184.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="754.0,90.0 722.2,90.0" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polyline points="733.6,83.8 722.2,90.0 733.6,96.2" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660" y="268" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Grad II</text>
+<text x="660" y="291" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">25 bis 50 %</text>
+<rect x="20" y="316" width="240" height="246" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="144.0,456.0 236.0,456.0 222.0,504.0 158.0,504.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="167.0,453.0 167.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.0,453.0 190.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="213.0,453.0 213.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="86.0" y="386" width="92" height="60" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polyline points="236.0,342.0 236.0,456.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="178.0,342.0 178.0,446.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="234.0,352.0 181.0,352.0" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polyline points="192.4,345.8 181.0,352.0 192.4,358.2" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="530" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Grad III</text>
+<text x="140" y="553" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">51 bis 75 %</text>
+<rect x="280" y="316" width="240" height="246" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="404.0,456.0 496.0,456.0 482.0,504.0 418.0,504.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="427.0,453.0 427.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.0,453.0 450.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="473.0,453.0 473.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="323.0" y="386" width="92" height="60" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polyline points="496.0,342.0 496.0,456.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="415.0,342.0 415.0,446.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="494.0,352.0 418.0,352.0" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polyline points="429.4,345.8 418.0,352.0 429.4,358.2" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400" y="530" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Grad IV</text>
+<text x="400" y="553" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">über 75 bis 100 %</text>
+<rect x="540" y="316" width="240" height="246" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="664.0,456.0 756.0,456.0 742.0,504.0 678.0,504.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="687.0,453.0 687.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="710.0,453.0 710.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="733.0,453.0 733.0,466.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="558.2" y="404" width="92" height="60" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polyline points="756.0,342.0 756.0,456.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="650.2,342.0 650.2,464.0" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="754.0,352.0 653.2,352.0" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><polyline points="664.6,345.8 653.2,352.0 664.6,358.2" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660" y="530" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Spondyloptose</text>
+<text x="660" y="553" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">über 100 %</text>
+<text x="20" y="602" font-size="18" fill="#1f2937">Grün: Hinterkante des unteren Wirbels. Orange: Hinterkante des oberen Wirbels.</text>
+<text x="20" y="628" font-size="18" fill="#1f2937">Versatz geteilt durch die Tiefe der unteren Deckplatte, in Prozent.</text>
+</svg>

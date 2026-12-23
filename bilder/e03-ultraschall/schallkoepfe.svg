@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Schema: drei Schallkopftypen (linear, konvex, Sektor) mit der Form ihres Bildes, Frequenz und typischem Einsatz</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Schallköpfe und ihr Bild (Schema)</text>
+
+<!-- Linear -->
+<rect x="85" y="62" width="110" height="70" rx="12" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<rect x="75" y="128" width="130" height="14" rx="4" fill="#475569"/>
+<circle cx="88" cy="84" r="7" fill="#0f766e"/>
+<rect x="60" y="150" width="160" height="150" fill="#374151"/>
+<line x1="60" y1="200" x2="220" y2="200" stroke="#9ca3af" stroke-width="2"/>
+<line x1="60" y1="250" x2="220" y2="250" stroke="#6b7280" stroke-width="2"/>
+<circle cx="70" cy="160" r="6" fill="#0f766e"/>
+
+<!-- Konvex -->
+<path d="M345 62 L455 62 L465 120 Q400 142 335 120 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<circle cx="352" cy="80" r="7" fill="#0f766e"/>
+<path d="M338 150 Q400 170 462 150 L520 300 Q400 330 280 300 Z" fill="#374151"/>
+<path d="M310 225 Q400 250 490 225" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="345" cy="160" r="6" fill="#0f766e"/>
+
+<!-- Sektor -->
+<rect x="625" y="62" width="70" height="70" rx="12" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<rect x="630" y="128" width="60" height="14" rx="4" fill="#475569"/>
+<circle cx="636" cy="84" r="7" fill="#0f766e"/>
+<path d="M650 150 L670 150 L750 300 Q660 325 570 300 Z" fill="#374151"/>
+<path d="M600 250 Q660 265 720 250" fill="none" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="648" cy="160" r="6" fill="#0f766e"/>
+
+<!-- Beschriftung -->
+<text x="140" y="340" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">linear</text>
+<text x="140" y="368" font-size="18" fill="#1f2937" text-anchor="middle">hohe Frequenz</text>
+<text x="140" y="392" font-size="18" fill="#1f2937" text-anchor="middle">etwa 5 bis 10 MHz</text>
+<text x="140" y="416" font-size="18" fill="#1f2937" text-anchor="middle">scharf, wenig tief</text>
+<text x="140" y="446" font-size="18" fill="#0f766e" text-anchor="middle">Venen, Zugang,</text>
+<text x="140" y="470" font-size="18" fill="#0f766e" text-anchor="middle">Knie, Pleura</text>
+
+<text x="400" y="340" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">konvex</text>
+<text x="400" y="368" font-size="18" fill="#1f2937" text-anchor="middle">niedrige Frequenz</text>
+<text x="400" y="392" font-size="18" fill="#1f2937" text-anchor="middle">etwa 1 bis 5 MHz</text>
+<text x="400" y="416" font-size="18" fill="#1f2937" text-anchor="middle">tief, breiter Fächer</text>
+<text x="400" y="446" font-size="18" fill="#0f766e" text-anchor="middle">Blase, eFAST,</text>
+<text x="400" y="470" font-size="18" fill="#0f766e" text-anchor="middle">Erguss, V. cava</text>
+
+<text x="660" y="340" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Sektor</text>
+<text x="660" y="368" font-size="18" fill="#1f2937" text-anchor="middle">niedrige Frequenz</text>
+<text x="660" y="392" font-size="18" fill="#1f2937" text-anchor="middle">kleine Auflagefläche</text>
+<text x="660" y="416" font-size="18" fill="#1f2937" text-anchor="middle">passt zwischen Rippen</text>
+<text x="660" y="446" font-size="18" fill="#0f766e" text-anchor="middle">Herz, V. cava,</text>
+<text x="660" y="470" font-size="18" fill="#0f766e" text-anchor="middle">Lunge</text>
+
+<line x1="40" y1="500" x2="760" y2="500" stroke="#334155" stroke-width="1"/>
+<circle cx="60" cy="534" r="8" fill="#0f766e"/>
+<text x="80" y="540" font-size="18" fill="#1f2937">Markierung am Schallkopf = Punkt am Bildrand</text>
+<text x="80" y="570" font-size="18" fill="#1f2937">Querschnitt: zur rechten Patientenseite. Längsschnitt: nach kopfwärts.</text>
+</svg>

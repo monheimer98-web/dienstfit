@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Pauwels-Einteilung der Schenkelhalsfraktur als Schema: Winkel zwischen Bruchlinie und Waagerechter, Typ I bis 30 Grad, Typ II 30 bis 50 Grad, Typ III über 50 Grad</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Pauwels: Winkel der Bruchlinie zur Waagerechten (Schema)</text>
+<g transform="translate(-159.4 1.8) scale(0.62)">
+<clipPath id="c0"><rect x="250" y="80" width="420" height="520"/></clipPath>
+<g clip-path="url(#c0)"><path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<line x1="320" y1="236" x2="560" y2="236" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 8"/>
+<clipPath id="b0"><path d="M 400 196 L 503 140 L 528 244 L 446 316 Z"/></clipPath>
+<line clip-path="url(#b0)" x1="295.0" y1="168.4" x2="585.0" y2="303.6" stroke="#c2410c" stroke-width="8"/>
+<path d="M 486 236 A 46 46 0 0 1 481.7 255.4" fill="none" stroke="#0f766e" stroke-width="5"/>
+</g>
+<text x="132" y="440" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Typ I</text>
+<text x="132" y="468" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">unter 30°</text>
+<text x="132" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">eher Druck</text>
+<g transform="translate(105.6 1.8) scale(0.62)">
+<clipPath id="c1"><rect x="250" y="80" width="420" height="520"/></clipPath>
+<g clip-path="url(#c1)"><path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<line x1="320" y1="236" x2="560" y2="236" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 8"/>
+<clipPath id="b1"><path d="M 400 196 L 503 140 L 528 244 L 446 316 Z"/></clipPath>
+<line clip-path="url(#b1)" x1="317.4" y1="133.2" x2="562.6" y2="338.8" stroke="#c2410c" stroke-width="8"/>
+<path d="M 486 236 A 46 46 0 0 1 475.2 265.6" fill="none" stroke="#0f766e" stroke-width="5"/>
+</g>
+<text x="397" y="440" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Typ II</text>
+<text x="397" y="468" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">30 bis 50°</text>
+<text x="397" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Scherkraft nimmt zu</text>
+<g transform="translate(370.6 1.8) scale(0.62)">
+<clipPath id="c2"><rect x="250" y="80" width="420" height="520"/></clipPath>
+<g clip-path="url(#c2)"><path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<line x1="320" y1="236" x2="560" y2="236" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 8"/>
+<clipPath id="b2"><path d="M 400 196 L 503 140 L 528 244 L 446 316 Z"/></clipPath>
+<line clip-path="url(#b2)" x1="372.4" y1="91.0" x2="507.6" y2="381.0" stroke="#c2410c" stroke-width="8"/>
+<path d="M 486 236 A 46 46 0 0 1 459.4 277.7" fill="none" stroke="#0f766e" stroke-width="5"/>
+</g>
+<text x="662" y="440" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Typ III</text>
+<text x="662" y="468" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">über 50°</text>
+<text x="662" y="494" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Scherkraft überwiegt</text>
+<text x="400" y="540" font-size="18" font-weight="400" fill="#334155" text-anchor="middle">Je steiler die Bruchlinie, desto mehr Scherkraft, desto schlechter heilt sie.</text>
+</svg>

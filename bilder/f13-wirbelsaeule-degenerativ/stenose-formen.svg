@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Formen der lumbalen Spinalkanalstenose im Querschnitt: normal, zentral, Rezessus, Foramen</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="20" y="30" font-size="20" font-weight="700" fill="#1f2937">Lendenwirbelkanal von oben (Schema, vorn ist oben)</text>
+  <line x1="400" y1="60" x2="400" y2="745" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="20" y1="398" x2="780" y2="398" stroke="#cbd5e1" stroke-width="2"/>
+  <g transform="translate(0,50)">
+    <text x="24" y="26" font-size="20" font-weight="700" fill="#1f2937">1 Normal</text>
+    <ellipse cx="200" cy="95" rx="150" ry="55" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="125" cy="250" rx="34" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <ellipse cx="275" cy="250" rx="34" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M140,270 Q200,300 260,270 L254,260 Q200,286 146,260 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M152,236 Q200,262 248,236" fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="200" cy="195" rx="50" ry="34" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+    <circle cx="140" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="260" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="82" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="318" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <text x="24" y="314" font-size="18" fill="#1f2937">Duralsack und Wurzeln frei</text>
+  </g>
+  <g transform="translate(400,50)">
+    <text x="24" y="26" font-size="20" font-weight="700" fill="#1f2937">2 Zentrale Stenose</text>
+    <ellipse cx="200" cy="95" rx="150" ry="55" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M150,145 C170,170 230,170 250,145 Z" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="128" cy="244" rx="44" ry="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <ellipse cx="272" cy="244" rx="44" ry="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M140,270 Q200,300 260,270 L254,260 Q200,286 146,260 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M152,226 Q200,246 248,226" fill="none" stroke="#f59e0b" stroke-width="16" stroke-linecap="round"/>
+    <ellipse cx="200" cy="196" rx="34" ry="14" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+    <circle cx="140" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="260" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="82" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="318" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="200" cy="200" r="58" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="24" y="314" font-size="18" fill="#1f2937">Duralsack eingeengt (Band,</text>
+    <text x="24" y="337" font-size="18" fill="#1f2937">Gelenke, Bandscheibe)</text>
+  </g>
+  <g transform="translate(0,400)">
+    <text x="24" y="26" font-size="20" font-weight="700" fill="#1f2937">3 Rezessusstenose</text>
+    <ellipse cx="200" cy="95" rx="150" ry="55" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <ellipse cx="138" cy="236" rx="46" ry="34" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <ellipse cx="275" cy="250" rx="34" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M140,270 Q200,300 260,270 L254,260 Q200,286 146,260 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M152,236 Q200,262 248,236" fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="200" cy="195" rx="50" ry="34" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+    <ellipse cx="146" cy="196" rx="5" ry="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="260" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="82" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="318" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="146" cy="200" r="28" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="24" y="314" font-size="18" fill="#1f2937">absteigende Wurzel eingeengt</text>
+    <text x="24" y="337" font-size="18" fill="#1f2937">(bei L4/5 meist L5)</text>
+  </g>
+  <g transform="translate(400,400)">
+    <text x="24" y="26" font-size="20" font-weight="700" fill="#1f2937">4 Foraminale Stenose</text>
+    <ellipse cx="200" cy="95" rx="150" ry="55" fill="#e5e7eb" stroke="#94a3b8" stroke-width="3"/>
+    <polygon points="70,128 108,140 96,166 72,160" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <ellipse cx="125" cy="250" rx="34" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <ellipse cx="275" cy="250" rx="34" ry="26" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M140,270 Q200,300 260,270 L254,260 Q200,286 146,260 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <path d="M152,236 Q200,262 248,236" fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="200" cy="195" rx="50" ry="34" fill="#fef3c7" stroke="#eab308" stroke-width="3"/>
+    <circle cx="140" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="260" cy="195" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <ellipse cx="86" cy="178" rx="5" ry="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="318" cy="172" r="10" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+    <circle cx="86" cy="170" r="28" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="24" y="314" font-size="18" fill="#1f2937">austretende Wurzel eingeengt</text>
+    <text x="24" y="337" font-size="18" fill="#1f2937">(bei L4/5 meist L4)</text>
+  </g>
+</svg>

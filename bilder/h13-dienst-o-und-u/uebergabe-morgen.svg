@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Übergabe am Morgen nach einem Dienst in der Notaufnahme</title>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+<text x="400" y="40" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Übergabe am Morgen: in dieser Reihenfolge</text>
+<text x="400" y="72" font-size="18" fill="#334155" text-anchor="middle">Die eigene Liste aus der Nacht ist dein Gerüst</text>
+
+<g font-size="19" fill="#1f2937">
+<rect x="20" y="96" width="760" height="114" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<circle cx="56" cy="153" r="20" fill="#c2410c"/>
+<text x="56" y="160" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="92" y="132" font-weight="700" fill="#c2410c">Wer krank ist oder krank werden kann</text>
+<text x="92" y="164">Schockraum der Nacht, wer instabil war, wer auf OP</text>
+<text x="92" y="192">wartet, wer unter Beobachtung steht</text>
+
+<rect x="20" y="222" width="760" height="114" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="56" cy="279" r="20" fill="#334155"/>
+<text x="56" y="286" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="92" y="258" font-weight="700">Noch in der Notaufnahme</text>
+<text x="92" y="290">Was fehlt noch (Befund, CT, Konsil, Hintergrund),</text>
+<text x="92" y="318">wer entscheidet, bis wann</text>
+
+<rect x="20" y="348" width="760" height="114" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="56" cy="405" r="20" fill="#334155"/>
+<text x="56" y="412" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="92" y="384" font-weight="700">In der Nacht aufgenommen</text>
+<text x="92" y="416">OP geplant? Nüchtern seit, Gerinnung, Einwilligung,</text>
+<text x="92" y="444">was ist noch nicht abgeklärt</text>
+
+<rect x="20" y="474" width="760" height="114" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="56" cy="531" r="20" fill="#334155"/>
+<text x="56" y="538" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="92" y="510" font-weight="700">Entlassen, aber etwas ist offen</text>
+<text x="92" y="542">Befund steht aus, Wiedervorstellung, Bericht an</text>
+<text x="92" y="570">den D-Arzt, Rückruf versprochen</text>
+
+<rect x="20" y="600" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="56" cy="643" r="20" fill="#334155"/>
+<text x="56" y="650" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="92" y="636" font-weight="700">Verlegt</text>
+<text x="92" y="666">Wohin, mit wem gesprochen, was ist nachzureichen</text>
+
+<rect x="20" y="698" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="56" cy="741" r="20" fill="#334155"/>
+<text x="56" y="748" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="92" y="734" font-weight="700">Was du nicht geschafft hast</text>
+<text x="92" y="764">Offen sagen, mit Uhrzeit, wer es jetzt übernimmt</text>
+
+<rect x="20" y="800" width="760" height="64" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="40" y="840" fill="#0f766e" font-weight="700">Je Patient I-PASS (Kapitel a21); wer übernimmt, sagt den Plan zurück</text>
+</g>
+</svg>

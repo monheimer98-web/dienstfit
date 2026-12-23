@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="system-ui, sans-serif">
+  <title>Penicillinallergie in drei Risikostufen und was das für die Prophylaxe heißt</title>
+  <rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">„Penicillinallergie“: was steckt dahinter?</text>
+  <text x="40" y="72" font-size="18" font-weight="700" fill="#334155">Was berichtet wurde</text>
+  <text x="500" y="72" font-size="18" font-weight="700" fill="#334155">Prophylaxe vor der TEP</text>
+
+  <!-- niedrig -->
+  <rect x="20" y="84" width="760" height="130" rx="10" fill="#ccebe7" stroke="#0f766e" stroke-width="3"/>
+  <text x="40" y="114" font-size="20" font-weight="700" fill="#0f766e">Niedriges Risiko</text>
+  <text x="40" y="142" font-size="18" fill="#1f2937">Übelkeit, Durchfall, Kopfschmerz,</text>
+  <text x="40" y="168" font-size="18" fill="#1f2937">nur in der Familie, unklare Haut-</text>
+  <text x="40" y="194" font-size="18" fill="#1f2937">reaktion vor über 10 Jahren</text>
+  <line x1="480" y1="100" x2="480" y2="200" stroke="#0f766e" stroke-width="2"/>
+  <text x="500" y="142" font-size="18" font-weight="700" fill="#1f2937">Cefazolin geben</text>
+  <text x="500" y="168" font-size="18" fill="#1f2937">Eintrag in der Akte</text>
+  <text x="500" y="194" font-size="18" fill="#1f2937">korrigieren lassen</text>
+
+  <!-- mittel -->
+  <rect x="20" y="228" width="760" height="130" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="3"/>
+  <text x="40" y="258" font-size="20" font-weight="700" fill="#a16207">Mittleres Risiko</text>
+  <text x="40" y="286" font-size="18" fill="#1f2937">Nesselsucht, Quaddeln, Giemen,</text>
+  <text x="40" y="312" font-size="18" fill="#1f2937">Schwellung, aber keine Anaphylaxie,</text>
+  <text x="40" y="338" font-size="18" fill="#1f2937">oder nicht sicher einzuordnen</text>
+  <line x1="480" y1="244" x2="480" y2="344" stroke="#a16207" stroke-width="2"/>
+  <text x="500" y="286" font-size="18" font-weight="700" fill="#1f2937">Vor geplanter OP testen</text>
+  <text x="500" y="312" font-size="18" fill="#1f2937">Notfall-OP: Alternative</text>
+  <text x="500" y="338" font-size="18" fill="#1f2937">(Vancomycin, Clindamycin)</text>
+
+  <!-- hoch -->
+  <rect x="20" y="372" width="760" height="130" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <text x="40" y="402" font-size="20" font-weight="700" fill="#c2410c">Hohes Risiko</text>
+  <text x="40" y="430" font-size="18" fill="#1f2937">Anaphylaxie, Blutdruckabfall,</text>
+  <text x="40" y="456" font-size="18" fill="#1f2937">schwere Hautreaktion (SJS, TEN,</text>
+  <text x="40" y="482" font-size="18" fill="#1f2937">DRESS), Organbeteiligung</text>
+  <line x1="480" y1="388" x2="480" y2="488" stroke="#c2410c" stroke-width="2"/>
+  <text x="500" y="430" font-size="18" font-weight="700" fill="#1f2937">Kein Betalaktam</text>
+  <text x="500" y="456" font-size="18" fill="#1f2937">Vancomycin oder</text>
+  <text x="500" y="482" font-size="18" fill="#1f2937">Clindamycin</text>
+
+  <text x="400" y="540" text-anchor="middle" font-size="18" fill="#1f2937">Nur 2 bis 10 % der berichteten Penicillinallergien bestätigen sich.</text>
+  <text x="400" y="566" text-anchor="middle" font-size="18" fill="#334155">Schema nach S3-Leitlinie PAP 2024 (Tabelle 23)</text>
+</svg>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 975" font-family="system-ui, sans-serif">
+<title>Pausieren und Wiederansetzen der Dauermedikation rund um eine geplante TEP (Schema)</title>
+<desc>Zeitleiste von 7 Tagen vor bis 3 Tage nach der OP. Farbige Felder zeigen, wann ein Medikament weiterläuft, pausiert, reduziert oder unter Bedingungen wieder angesetzt wird.</desc>
+<rect x="0" y="0" width="800" height="975" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2937">Pausieren und wieder ansetzen (Schema)</text>
+<text x="400" y="64" font-size="18" text-anchor="middle" fill="#1f2937">Geplante Hüft- oder Knie-TEP. Hausstandard und Anästhesie gehen vor.</text>
+<text x="20" y="118" font-size="18" font-weight="bold" fill="#1f2937">Tag</text>
+<text x="282.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">−7</text>
+<text x="346.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">−3</text>
+<text x="410.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">−2</text>
+<text x="474.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">−1</text>
+<text x="538.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">OP</text>
+<text x="602.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">+1</text>
+<text x="666.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">+2</text>
+<text x="730.0" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">+3</text>
+<text x="314" y="98" font-size="18" text-anchor="middle" fill="#334155">…</text>
+<rect x="506" y="128" width="64" height="624" fill="#f1f5f9" stroke="none"/>
+<text x="20" y="164" font-size="18" fill="#1f2937">GLP-1 wöchentlich</text>
+<rect x="253" y="136" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="282.0" cy="156" r="9" fill="#0f766e"/>
+<rect x="317" y="136" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="381" y="136" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="445" y="136" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="509" y="136" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="136" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="136" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="136" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="220" font-size="18" fill="#1f2937">GLP-1 täglich</text>
+<rect x="253" y="192" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="192" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="381" y="192" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="445" y="192" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="509" y="192" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="192" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="192" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="192" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="276" font-size="18" fill="#1f2937">SGLT2-Hemmer</text>
+<rect x="253" y="248" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="248" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="381" y="248" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="445" y="248" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="509" y="248" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="248" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="248" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="248" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="332" font-size="18" fill="#1f2937">Metformin</text>
+<rect x="253" y="304" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="304" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="381" y="304" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="445" y="304" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="509" y="304" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="304" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="637" y="304" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="304" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="388" font-size="18" fill="#1f2937">Sulfonylharnstoff</text>
+<rect x="253" y="360" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="360" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="381" y="360" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="445" y="360" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="509" y="360" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="360" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="360" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="360" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="444" font-size="18" fill="#1f2937">Basalinsulin</text>
+<rect x="253" y="416" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="416" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="381" y="416" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="445" y="416" width="58" height="40" rx="5" fill="#fef3c7" stroke="#c2410c" stroke-width="2"/>
+<text x="474.0" y="443" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">−25 %</text>
+<rect x="509" y="416" width="58" height="40" rx="5" fill="#fef3c7" stroke="#c2410c" stroke-width="2"/>
+<text x="538.0" y="443" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">−25 %</text>
+<rect x="573" y="416" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="637" y="416" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="701" y="416" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="20" y="500" font-size="18" fill="#1f2937">ACE-Hemmer, Sartan</text>
+<rect x="253" y="472" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="472" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="381" y="472" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="445" y="472" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="509" y="472" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="472" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="472" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="472" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="556" font-size="18" fill="#1f2937">Diuretikum</text>
+<rect x="253" y="528" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="528" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="381" y="528" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="445" y="528" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="509" y="528" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="528" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="528" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="528" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="612" font-size="18" fill="#1f2937">Lithium</text>
+<rect x="253" y="584" width="58" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<rect x="317" y="584" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="381" y="584" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="445" y="584" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="509" y="584" width="58" height="40" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="573" y="584" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="637" y="584" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="701" y="584" width="58" height="40" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="668" font-size="18" font-weight="bold" fill="#0f766e">Immer weiter</text>
+<rect x="253" y="640" width="506" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="506" y="667" font-size="18" text-anchor="middle" fill="#1f2937">Betablocker, Statin, Kalziumantagonist</text>
+<text x="20" y="724" font-size="18" font-weight="bold" fill="#0f766e">Immer weiter</text>
+<rect x="253" y="696" width="506" height="40" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="506" y="723" font-size="18" text-anchor="middle" fill="#1f2937">Parkinson, Antiepileptika, Kortison, Thyroxin</text>
+<rect x="20" y="762" width="44" height="28" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="80" y="783" font-size="18" fill="#1f2937">weitergeben</text>
+<rect x="20" y="800" width="44" height="28" rx="5" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="80" y="821" font-size="18" fill="#1f2937">pausieren</text>
+<rect x="20" y="838" width="44" height="28" rx="5" fill="#fef3c7" stroke="#c2410c" stroke-width="2"/>
+<text x="80" y="859" font-size="18" fill="#1f2937">Dosis um 25 % senken</text>
+<rect x="20" y="876" width="44" height="28" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="80" y="897" font-size="18" fill="#1f2937">wieder ansetzen, wenn die Bedingung erfüllt ist (Text)</text>
+<rect x="20" y="914" width="44" height="28" rx="5" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="42" cy="928" r="8" fill="#0f766e"/>
+<text x="80" y="935" font-size="18" fill="#1f2937">letzte Spritze spätestens 7 Tage vorher</text>
+</svg>

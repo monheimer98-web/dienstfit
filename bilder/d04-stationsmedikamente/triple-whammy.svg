@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Triple Whammy: NSAR plus ACE-Hemmer oder Sartan plus Diuretikum</title>
+<desc>Dreieck mit den drei Medikamentengruppen an den Ecken und dem akuten Nierenversagen in der Mitte. Darunter die Risikozahlen aus Lapi 2013 und die Zusatzrisiken nach einer TEP.</desc>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2937">„Triple Whammy“: drei Mittel, eine Niere</text>
+<polygon points="400,120 140,500 660,500" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<rect x="250" y="70" width="300" height="76" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="102" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2937">NSAR</text>
+<text x="400" y="130" font-size="18" text-anchor="middle" fill="#1f2937">Ibuprofen, Diclofenac, Coxibe</text>
+<rect x="20" y="480" width="300" height="76" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="170" y="512" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2937">ACE-Hemmer</text>
+<text x="170" y="540" font-size="18" text-anchor="middle" fill="#1f2937">oder Sartan</text>
+<rect x="480" y="480" width="300" height="76" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="630" y="512" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2937">Diuretikum</text>
+<text x="630" y="540" font-size="18" text-anchor="middle" fill="#1f2937">z. B. Torasemid, HCT</text>
+<rect x="250" y="300" width="300" height="110" rx="12" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="336" font-size="20" font-weight="bold" text-anchor="middle" fill="#c2410c">Akutes Nierenversagen</text>
+<text x="400" y="366" font-size="18" text-anchor="middle" fill="#1f2937">alle drei: Risiko × 1,31</text>
+<text x="400" y="392" font-size="18" text-anchor="middle" fill="#1f2937">erste 30 Tage: × 1,82</text>
+<text x="400" y="600" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f2937">Nach der TEP kommt oft noch dazu:</text>
+<text x="400" y="630" font-size="18" text-anchor="middle" fill="#1f2937">Volumenmangel (Blutverlust, Erbrechen, wenig Trinken), hohes Alter</text>
+<text x="400" y="672" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f766e">Kreatinin steigt: NSAR weg, ACE-Hemmer/Sartan und</text>
+<text x="400" y="700" font-size="20" font-weight="bold" text-anchor="middle" fill="#0f766e">Diuretikum pausieren, Volumen prüfen, Metformin weg</text>
+<text x="400" y="740" font-size="18" text-anchor="middle" fill="#334155">Zahlen: Lapi et al., BMJ 2013 (Fall-Kontroll-Analyse)</text>
+</svg>

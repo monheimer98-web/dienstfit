@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Schema der Brüche an der Basis des fünften Mittelfußknochens, rechter Fuß von oben: Zone 1 Tuberositas, Zone 2 Übergang von Basis zu Schaft auf Höhe des Gelenks zum vierten Mittelfußknochen (Jones), Zone 3 proximaler Schaft</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<defs><clipPath id="m5clip"><path d="M362,466 L470,470 C500,480 520,505 530,530 C536,545 556,548 560,530 C566,500 535,440 505,400 L480,80 C480,56 420,56 418,80 L380,400 Z"/></clipPath></defs>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Basis des 5. Mittelfußknochens: drei Zonen</text>
+<path d="M230,470 L470,470 C500,520 495,580 460,640 L230,640 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M236,466 L350,466 L344,400 L330,60 C330,36 270,36 268,60 L250,400 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M362,466 L470,470 C500,480 520,505 530,530 C536,545 556,548 560,530 C566,500 535,440 505,400 L480,80 C480,56 420,56 418,80 L380,400 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<g clip-path="url(#m5clip)">
+<rect x="340" y="440" width="240" height="130" fill="#5eead4" opacity="0.75"/>
+<rect x="340" y="395" width="240" height="45" fill="#fdba74" opacity="0.85"/>
+<rect x="340" y="300" width="240" height="95" fill="#fde68a" opacity="0.85"/>
+</g>
+<path d="M362,466 L470,470 C500,480 520,505 530,530 C536,545 556,548 560,530 C566,500 535,440 505,400 L480,80 C480,56 420,56 418,80 L380,400 Z" fill="none" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="356" y1="405" x2="356" y2="462" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+<text x="298" y="260" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">M4</text>
+<text x="448" y="200" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">M5</text>
+<text x="350" y="580" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Würfelbein</text>
+<text x="150" y="420" font-size="18" fill="#c2410c" text-anchor="middle">Gelenk M4/M5</text>
+<line x1="215" y1="428" x2="350" y2="434" stroke="#c2410c" stroke-width="2"/>
+<line x1="566" y1="505" x2="600" y2="505" stroke="#334155" stroke-width="2"/>
+<circle cx="618" cy="505" r="16" fill="#0f766e"/>
+<text x="618" y="512" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="642" y="512" font-size="19" font-weight="700" fill="#1f2937">Tuberositas</text>
+<line x1="505" y1="418" x2="600" y2="418" stroke="#334155" stroke-width="2"/>
+<circle cx="618" cy="418" r="16" fill="#0f766e"/>
+<text x="618" y="425" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="642" y="425" font-size="19" font-weight="700" fill="#1f2937">Jones-Zone</text>
+<line x1="495" y1="348" x2="600" y2="348" stroke="#334155" stroke-width="2"/>
+<circle cx="618" cy="348" r="16" fill="#0f766e"/>
+<text x="618" y="355" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="642" y="355" font-size="19" font-weight="700" fill="#1f2937">Schaft</text>
+<text x="24" y="690" font-size="18" fill="#1f2937" xml:space="preserve">1  Abriss an der Tuberositas: häufigste Form, meist funktionell</text>
+<text x="24" y="716" font-size="18" fill="#1f2937" xml:space="preserve">2  Übergang Basis zu Schaft auf Höhe des Gelenks zu M4 (Jones):</text>
+<text x="24" y="742" font-size="18" fill="#1f2937" xml:space="preserve">    schlecht durchblutet, heilt langsamer, öfter Pseudarthrose</text>
+<text x="24" y="768" font-size="18" fill="#1f2937" xml:space="preserve">3  Proximaler Schaft (etwa die ersten 1,5 cm): oft Ermüdungsbruch</text>
+<text x="24" y="794" font-size="18" fill="#1f2937" xml:space="preserve">Rechter Fuß von oben, außen ist rechts. Schema.</text>
+</svg>

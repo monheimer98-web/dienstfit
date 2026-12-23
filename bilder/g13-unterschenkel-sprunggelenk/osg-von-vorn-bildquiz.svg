@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Rechtes oberes Sprunggelenk von vorn als Schema: Wadenbein mit Außenknöchel links, Schienbein mit Innenknöchel rechts, Sprungbein in der Gabel, Syndesmose als graue Bänder zwischen den Unterschenkelknochen</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechtes oberes Sprunggelenk von vorn (Schema)</text>
+<g transform="translate(150 60) scale(1.45)">
+<path d="M130,0 L290,0 L292,200 C300,240 325,260 330,300 L332,370 Q330,388 314,388 Q300,386 298,370 L292,330 Q200,318 112,326 L104,300 C100,260 122,240 128,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M40,0 L72,0 L74,200 C78,260 92,300 92,340 L88,420 Q80,440 62,436 Q42,430 40,410 L34,330 C30,290 36,240 40,200 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round" transform="translate(0 0)"/>
+<path d="M118,334 Q200,318 290,336 L292,372 Q296,420 260,440 L150,444 Q100,440 96,400 L98,360 Q104,340 118,334 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<line x1="84" y1="258" x2="112" y2="262" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="85.56" y1="271" x2="111.35" y2="275" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="87.12" y1="284" x2="110.7" y2="288" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="88.68" y1="297" x2="110.05" y2="301" stroke="#64748b" stroke-width="4" stroke-linecap="round"/><line x1="90.24" y1="310" x2="109.4" y2="314" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="150" y="735" font-size="20" font-weight="400" fill="#1f2937" text-anchor="middle">lateral</text>
+<text x="650" y="735" font-size="20" font-weight="400" fill="#1f2937" text-anchor="middle">medial</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Unterkühlung: Stadien nach dem Schweizer System und Kriterien für ein ECPR-Zentrum</title>
+  <rect width="800" height="640" fill="#ffffff"/>
+  <!-- Thermometer -->
+  <rect x="60" y="40" width="40" height="400" rx="20" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <circle cx="80" cy="470" r="36" fill="#2563eb" stroke="#334155" stroke-width="3"/>
+  <rect x="70" y="140" width="20" height="320" fill="#2563eb"/>
+  <!-- Bänder -->
+  <rect x="130" y="40" width="640" height="96" fill="#eff6ff" stroke="#94a3b8"/>
+  <rect x="130" y="136" width="640" height="96" fill="#dbeafe" stroke="#94a3b8"/>
+  <rect x="130" y="232" width="640" height="96" fill="#bfdbfe" stroke="#94a3b8"/>
+  <rect x="130" y="328" width="640" height="96" fill="#93c5fd" stroke="#94a3b8"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="140" y="70" font-weight="bold">I, leicht: 35 bis 32 °C</text>
+    <text x="140" y="98">wach, zittert noch</text>
+    <text x="140" y="166" font-weight="bold">II, mittel: 32 bis 28 °C</text>
+    <text x="140" y="194">Bewusstsein vermindert, Zittern weniger oder weg</text>
+    <text x="140" y="262" font-weight="bold">III, schwer: 28 bis 24 °C</text>
+    <text x="140" y="290">bewusstlos, Puls und Atmung noch da</text>
+    <text x="140" y="358" font-weight="bold">IV, tief: unter 24 °C</text>
+    <text x="140" y="386">keine Lebenszeichen</text>
+  </g>
+  <g font-size="18" fill="#1f2937" text-anchor="end">
+    <text x="760" y="358">nach Zeichen schätzen, wenn</text>
+    <text x="760" y="384">kein Tiefthermometer da ist</text>
+  </g>
+  <!-- ECPR -->
+  <rect x="130" y="450" width="640" height="170" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="150" y="482" font-weight="bold" fill="#c2410c">Direkt in ein ECPR-Zentrum (Risiko für Kreislaufstillstand)</text>
+    <text x="150" y="514">Puls unter 45 pro Minute, systolisch unter 90 mmHg,</text>
+    <text x="150" y="540">ventrikuläre Rhythmusstörung, Kerntemperatur unter 30 °C</text>
+    <text x="150" y="572">Kreislaufstillstand: Wiedererwärmen mit VA-ECMO,</text>
+    <text x="150" y="598">Reanimation nach a01, unter 30 °C mit Besonderheiten</text>
+  </g>
+</svg>

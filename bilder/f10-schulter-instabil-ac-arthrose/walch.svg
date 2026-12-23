@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Form der Gelenkpfanne bei primärer Omarthrose nach Walch in der modifizierten Fassung, Typ A1 bis D, Querschnitt einer rechten Schulter, Schema</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Pfannenform bei Omarthrose nach Walch (modifiziert)</text>
+<g transform="translate(10,70)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">A1</text>
+<path d="M 124 62 Q 138 110 124 158 L 140 164 L 182 182 L 182 102 L 138 58 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="72.0" cy="110.0" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">Kopf mittig,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">wenig Abrieb</text>
+</g>
+<g transform="translate(207,70)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">A2</text>
+<path d="M 124 62 Q 175 110 124 158 L 140 164 L 186 182 L 186 102 L 138 58 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="92.0" cy="110.0" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">Kopf mittig,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">tiefer Abrieb</text>
+</g>
+<g transform="translate(404,70)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">B1</text>
+<path d="M 124 62 Q 138 110 124 158 L 140 164 L 182 182 L 182 102 L 138 58 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="73.5" cy="126.0" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">Kopf hinten,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">Spalt hinten eng</text>
+</g>
+<g transform="translate(601,70)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">B2</text>
+<path d="M 124 62 Q 140 86 134.8 112.3 A 56 56 0 0 1 116.1 181.9 L 132 188 L 182 205 L 182 102 L 138 58 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="84" cy="136" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">Kopf hinten,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">Pfanne doppelt</text>
+</g>
+<g transform="translate(10,350)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">B3</text>
+<path d="M 132 60 Q 160 118 112 160 L 128 166 L 182 184 L 182 100 L 146 56 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="66.0" cy="128.0" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">hinten abgerieben,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">Pfanne gekippt</text>
+</g>
+<g transform="translate(207,350)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">C</text>
+<path d="M 136 58 Q 150 112 104 160 L 120 166 L 182 184 L 182 98 L 150 54 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="62.5" cy="122.0" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">angeboren,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">stark gekippt</text>
+</g>
+<g transform="translate(404,350)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+<text x="12" y="28" font-size="22" font-weight="bold" fill="#1f2937">D</text>
+<path d="M 112 60 Q 156 104 132 160 L 148 166 L 182 184 L 182 100 L 126 56 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="67.5" cy="94.0" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="95" y="234" font-size="18" fill="#1f2937" text-anchor="middle">Kopf vorn,</text>
+<text x="95" y="256" font-size="18" fill="#1f2937" text-anchor="middle">Pfanne nach vorn</text>
+</g>
+<g transform="translate(601,350)">
+<rect x="0" y="0" width="190" height="270" rx="10" fill="#f1f5f9" stroke="#e5e7eb" stroke-width="2"/>
+<text x="14" y="40" font-size="18" fill="#1f2937">Rechte Schulter</text>
+<text x="14" y="70" font-size="18" fill="#1f2937">wie im CT:</text>
+<text x="14" y="100" font-size="18" fill="#1f2937">oben vorn,</text>
+<text x="14" y="130" font-size="18" fill="#1f2937">unten hinten,</text>
+<text x="14" y="160" font-size="18" fill="#1f2937">links der Kopf,</text>
+<text x="14" y="190" font-size="18" fill="#1f2937">rechts die Pfanne</text>
+<text x="14" y="236" font-size="18" fill="#1f2937">Schema</text>
+</g>
+</svg>

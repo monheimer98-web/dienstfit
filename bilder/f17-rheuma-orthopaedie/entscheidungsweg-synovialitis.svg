@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg bei anhaltender Synovialitis trotz Basistherapie: Radiosynoviorthese, Synovialektomie, Tenosynovialektomie oder rekonstruktiver Eingriff (Schema)</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker></defs>
+<text x="20" y="38" font-size="26" font-weight="bold" fill="#1f2937">Gelenk bleibt dick trotz Basistherapie</text>
+<rect x="150" y="60" width="500" height="84" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="400.0" y="90" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Rheumatologie und orthopädische</text>
+<text x="400.0" y="114" font-size="18" fill="#1f2937" text-anchor="middle">Rheumatologie entscheiden gemeinsam</text>
+<line x1="400" y1="144" x2="400" y2="176" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="150" y="178" width="500" height="84" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400.0" y="208" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Bildgebung vor dem Eingriff</text>
+<text x="400.0" y="232" font-size="18" fill="#1f2937" text-anchor="middle">MRT mit Kontrastmittel, Ultraschall, Röntgen</text>
+<line x1="400" y1="262" x2="133" y2="312" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="400" y1="262" x2="400" y2="312" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="400" y1="262" x2="667" y2="312" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="18" y="314" width="230" height="110" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="133.0" y="344" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Gelenk noch gut</text>
+<text x="133.0" y="368" font-size="18" fill="#1f2937" text-anchor="middle">Larsen bis 2,</text>
+<text x="133.0" y="392" font-size="18" fill="#1f2937" text-anchor="middle">keine Randusuren</text>
+<rect x="285" y="314" width="230" height="110" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400.0" y="344" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Sehnenscheide</text>
+<text x="400.0" y="368" font-size="18" fill="#1f2937" text-anchor="middle">befallen</text>
+<text x="400.0" y="392" font-size="18" fill="#1f2937" text-anchor="middle">(oft Handrücken)</text>
+<rect x="552" y="314" width="230" height="110" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="667.0" y="344" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Gelenk zerstört</text>
+<text x="667.0" y="368" font-size="18" fill="#1f2937" text-anchor="middle">große Erosionen,</text>
+<text x="667.0" y="392" font-size="18" fill="#1f2937" text-anchor="middle">Fehlstellung</text>
+<line x1="133" y1="424" x2="133" y2="466" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="400" y1="424" x2="400" y2="466" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="667" y1="424" x2="667" y2="466" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<rect x="18" y="468" width="230" height="150" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="133.0" y="498" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Radiosynoviorthese</text>
+<text x="133.0" y="522" font-size="18" fill="#1f2937" text-anchor="middle">(Nuklearmedizin)</text>
+<text x="133.0" y="546" font-size="18" fill="#1f2937" text-anchor="middle">oder Synovialektomie</text>
+<text x="133.0" y="570" font-size="18" fill="#1f2937" text-anchor="middle">arthroskopisch</text>
+<text x="133.0" y="594" font-size="18" fill="#1f2937" text-anchor="middle">oder offen</text>
+<rect x="285" y="468" width="230" height="150" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400.0" y="498" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Tenosynovialektomie</text>
+<text x="400.0" y="522" font-size="18" fill="#1f2937" text-anchor="middle">früh: schützt vor</text>
+<text x="400.0" y="546" font-size="18" fill="#1f2937" text-anchor="middle">dem Sehnenriss</text>
+<rect x="552" y="468" width="230" height="150" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="667.0" y="498" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Arthrodese,</text>
+<text x="667.0" y="522" font-size="18" fill="#1f2937" text-anchor="middle">Resektion oder</text>
+<text x="667.0" y="546" font-size="18" fill="#1f2937" text-anchor="middle">Gelenkersatz</text>
+<text x="667.0" y="570" font-size="18" fill="#1f2937" text-anchor="middle">(je nach Gelenk)</text>
+<rect x="18" y="646" width="764" height="90" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="400.0" y="676" font-size="18" fill="#1f2937" text-anchor="middle">Immer: Gewebe zur Histologie (mit Synovialitis-Score), bei Frage nach Kristallen</text>
+<text x="400.0" y="700" font-size="18" fill="#1f2937" text-anchor="middle">ein Teil der Proben in Alkohol statt in Formalin. Danach feste Kontrolltermine.</text>
+</svg>

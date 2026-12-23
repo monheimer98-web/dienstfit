@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1070" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Hypoglykämie auf Station</title>
+<desc>Flussdiagramm: Unterzucker erkennen, je nach Bewusstsein oral Glukose, Glukose 40 Prozent intravenös oder Glukagon, Kontrolle, Nachsorge.</desc>
+<rect x="0" y="0" width="800" height="1070" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="60" y="20" width="680" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="56.599999999999994" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">BZ unter 70 mg/dl (3,9 mmol/l)</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">oder Zeichen: Schwitzen, Zittern, Verwirrtheit</tspan></text>
+<line x1="400" y1="104" x2="400" y2="132" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="60" y="134" width="680" height="56" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="168.3" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">Kurz ABCDE, BZ bestätigen, Insulin-Perfusor stoppen</tspan></text>
+<line x1="400" y1="190" x2="400" y2="212" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="140" y1="212" x2="660" y2="212" stroke="#334155" stroke-width="2.5"/>
+<line x1="140" y1="212" x2="140" y2="236" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="400" y1="212" x2="400" y2="236" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="660" y1="212" x2="660" y2="236" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="15" y="238" width="250" height="70" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="140" y="267.6" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="140" dy="0" font-weight="bold">Wach, kann selbst</tspan><tspan x="140" dy="23.400000000000002" font-weight="bold">essen und trinken</tspan></text>
+<rect x="275" y="238" width="250" height="70" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="267.6" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Wach, braucht Hilfe,</tspan><tspan x="400" dy="23.400000000000002" font-weight="bold">kann schlucken</tspan></text>
+<rect x="535" y="238" width="250" height="70" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="660" y="267.6" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="660" dy="0" font-weight="bold">Bewusstlos oder</tspan><tspan x="660" dy="23.400000000000002" font-weight="bold">kann nicht schlucken</tspan></text>
+<line x1="140" y1="308" x2="140" y2="336" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="400" y1="308" x2="400" y2="336" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="660" y1="308" x2="660" y2="336" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="15" y="338" width="250" height="110" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="140" y="375.90000000000003" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="140" dy="0" font-weight="normal">15–20 g Glukose oral,</tspan><tspan x="140" dy="23.400000000000002" font-weight="normal">z. B. 200 ml</tspan><tspan x="140" dy="23.400000000000002" font-weight="normal">Fruchtsaft</tspan></text>
+<rect x="275" y="338" width="250" height="110" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="387.6" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">30 g Glukose oral,</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">beim Trinken helfen</tspan></text>
+<rect x="535" y="338" width="250" height="190" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="660" y="380.8" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="660" dy="0" font-weight="bold">Zugang liegt:</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">50 ml Glukose 40 %</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">i.v.</tspan><tspan x="660" dy="23.400000000000002" font-weight="bold">kein Zugang:</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">Glukagon 1 mg</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">i.m. oder s.c.</tspan></text>
+<line x1="140" y1="448" x2="140" y2="552" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="400" y1="448" x2="400" y2="552" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="660" y1="528" x2="660" y2="552" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="15" y="554" width="510" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="270" y="591.9" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="270" dy="0" font-weight="normal">Nach 15 min BZ messen.</tspan><tspan x="270" dy="23.400000000000002" font-weight="normal">Noch unter 70: wiederholen,</tspan><tspan x="270" dy="23.400000000000002" font-weight="normal">höchstens 3-mal, dann i.v. oder Glukagon</tspan></text>
+<rect x="535" y="554" width="250" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="660" y="580.1999999999999" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="660" dy="0" font-weight="normal">Kein Erwachen nach</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">5 min: wiederholen.</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">Glukagon: nach 10 min</tspan><tspan x="660" dy="23.400000000000002" font-weight="normal">Glukose i.v.</tspan></text>
+<line x1="270" y1="664" x2="270" y2="702" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<line x1="660" y1="664" x2="660" y2="702" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="15" y="704" width="770" height="130" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="740.1999999999999" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Wieder wach und BZ über 70:</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">20 g lang wirksame Kohlenhydrate oder Mahlzeit</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">nach Glukagon 40 g; nüchtern: Glukose 10 % 100 ml/h</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">nächstes Insulin nicht einfach weglassen, Plan prüfen</tspan></text>
+<line x1="400" y1="834" x2="400" y2="864" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="15" y="866" width="770" height="140" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="894" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Danach: Ursache suchen, BZ 24–48 h engmaschig</tspan><tspan x="400" dy="23.4" font-weight="normal">Sulfonylharnstoff oder lang wirkendes Insulin: Gefahr</tspan><tspan x="400" dy="23.4" font-weight="normal">hält 24–36 h an, bei schwacher Niere länger.</tspan><tspan x="400" dy="23.4" font-weight="normal">Schwere Hypo unter Sulfonylharnstoff: 24–72 h Glukose-</tspan><tspan x="400" dy="23.4" font-weight="normal">Infusion und EKG-Monitor, Hintergrund rufen</tspan></text>
+<text x="400" y="1045" font-size="18" text-anchor="middle" fill="#334155"><tspan x="400" dy="0" font-weight="normal">Schema nach DDG 2025, S3 Typ-1-Diabetes 2023, JBDS 2023</tspan></text>
+</svg>

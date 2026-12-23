@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 792" font-family="system-ui, sans-serif">
+<title>Ablauf der Wirbelsäulenuntersuchung in neun Stationen</title>
+<rect x="0" y="0" width="800" height="792" fill="#ffffff"/>
+<text x="20" y="34" font-size="24" fill="#1f2937" font-weight="700">Wirbelsäule: neun Stationen, immer gleich</text>
+<rect x="20" y="54" width="760" height="62" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="85.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="92" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="82" y="80" font-size="20" fill="#1f2937" font-weight="700">Fragen</text>
+<text x="82" y="104" font-size="18" fill="#1f2937">Rücken oder Bein? Warnzeichen, Blase, Darm, Gefühl im Schritt</text>
+<polyline points="394.0,118.0 400.0,125.0 406.0,118.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="127" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="158.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="165" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="82" y="153" font-size="20" fill="#1f2937" font-weight="700">Gang</text>
+<text x="82" y="177" font-size="18" fill="#1f2937">frei gehen, Zehengang (S1), Fersengang (L5, L4)</text>
+<polyline points="394.0,191.0 400.0,198.0 406.0,191.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="200" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="231.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="238" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="82" y="226" font-size="20" fill="#1f2937" font-weight="700">Stand</text>
+<text x="82" y="250" font-size="18" fill="#1f2937">Lot, Schultern, Becken, Vorbeugetest, Einbeinstand</text>
+<polyline points="394.0,264.0 400.0,271.0 406.0,264.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="273" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="304.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="311" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="82" y="299" font-size="20" fill="#1f2937" font-weight="700">Beweglichkeit</text>
+<text x="82" y="323" font-size="18" fill="#1f2937">Finger-Boden-Abstand, Schober, Ott, zur Seite, nach hinten</text>
+<polyline points="394.0,337.0 400.0,344.0 406.0,337.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="346" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="377.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="384" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="82" y="372" font-size="20" fill="#1f2937" font-weight="700">Tasten und Klopfen</text>
+<text x="82" y="396" font-size="18" fill="#1f2937">Dornfortsätze, Muskeln, Kreuz-Darmbein-Gelenk</text>
+<polyline points="394.0,410.0 400.0,417.0 406.0,410.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="419" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="450.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="457" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="82" y="445" font-size="20" fill="#1f2937" font-weight="700">Liegen: Nerv dehnen</text>
+<text x="82" y="469" font-size="18" fill="#1f2937">Lasègue beidseits, Bragard, umgekehrter Lasègue</text>
+<polyline points="394.0,483.0 400.0,490.0 406.0,483.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="492" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="523.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="530" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">7</text>
+<text x="82" y="518" font-size="20" fill="#1f2937" font-weight="700">Neurostatus</text>
+<text x="82" y="542" font-size="18" fill="#1f2937">Kraft 0 bis 5, Reflexe, Gefühl, Babinski, immer beidseits</text>
+<polyline points="394.0,556.0 400.0,563.0 406.0,556.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="565" width="760" height="62" rx="10" fill="#dbeafe" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="596.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="603" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">8</text>
+<text x="82" y="591" font-size="20" fill="#1f2937" font-weight="700">Nachbarn</text>
+<text x="82" y="615" font-size="18" fill="#1f2937">Hüfte drehen, Fußpulse tasten, bei Bedarf HWS und Arme</text>
+<polyline points="394.0,629.0 400.0,636.0 406.0,629.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="638" width="760" height="62" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<circle cx="50.0" cy="669.0" r="16" fill="#0f766e" stroke="none" stroke-width="0"/><text x="50" y="676" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">9</text>
+<text x="82" y="664" font-size="20" fill="#1f2937" font-weight="700">Entscheiden, diktieren</text>
+<text x="82" y="688" font-size="18" fill="#1f2937">Notfall? Bild nötig? Befund in derselben Reihenfolge</text>
+<rect x="20" y="714" width="760" height="64" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="740" font-size="20" fill="#c2410c" font-weight="700" text-anchor="middle">Blase gestört, taub im Schritt, Kraftgrad 3 oder</text>
+<text x="400" y="766" font-size="20" fill="#c2410c" font-weight="700" text-anchor="middle">schlechter, Lähmung nimmt zu: Hintergrund sofort</text>
+</svg>

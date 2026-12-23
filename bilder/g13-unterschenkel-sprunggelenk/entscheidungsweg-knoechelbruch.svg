@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg beim Knöchelbruch als Schema: Fehlstellung sofort reponieren, Röntgen streng seitlich und als Mortise-Aufnahme, Weber-Typ und Innenseite beurteilen, isolierter Außenknöchelbruch mit Stehaufnahme prüfen, stabile Brüche funktionell, instabile operativ, ältere Patienten mit Vorerkrankungen gemeinsam mit dem Oberarzt entscheiden</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Knöchelbruch: der Weg zur Entscheidung</text>
+<rect x="170" y="60" width="460" height="74" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/><text x="400" y="91" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Fehlstellung oder Haut gespannt?</text>
+<text x="400" y="115" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">ja: sofort reponieren, schienen, Hintergrund</text>
+
+<line x1="400" y1="134" x2="400" y2="166" stroke="#0f766e" stroke-width="3"/><polygon points="400,166 393,154 407,154" fill="#0f766e" transform="rotate(0 400 166)"/>
+<rect x="170" y="168" width="460" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="3"/><text x="400" y="199" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Röntgen OSG, Fibula tasten</text>
+<text x="400" y="223" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">streng seitlich und Mortise; Fibula bis zum Knie</text>
+
+<line x1="400" y1="242" x2="400" y2="274" stroke="#0f766e" stroke-width="3"/><polygon points="400,274 393,262 407,262" fill="#0f766e" transform="rotate(0 400 274)"/>
+<rect x="150" y="276" width="500" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="3"/><text x="400" y="307" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Wo bricht die Fibula? Ist die Innenseite heil?</text>
+<text x="400" y="331" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Weber A, B, C; Innenknöchel, medialer Spalt</text>
+
+<line x1="260" y1="350" x2="140" y2="410" stroke="#0f766e" stroke-width="3"/><polygon points="140,410 133,398 147,398" fill="#0f766e" transform="rotate(63.434948822922024 140 410)"/>
+<line x1="400" y1="350" x2="400" y2="410" stroke="#0f766e" stroke-width="3"/><polygon points="400,410 393,398 407,398" fill="#0f766e" transform="rotate(0 400 410)"/>
+<line x1="540" y1="350" x2="660" y2="410" stroke="#0f766e" stroke-width="3"/><polygon points="660,410 653,398 667,398" fill="#0f766e" transform="rotate(-63.43494882292201 660 410)"/>
+<rect x="20" y="412" width="240" height="110" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/><text x="140" y="437" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Weber A, isoliert,</text>
+<text x="140" y="461" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">kaum verschoben</text>
+<text x="140" y="485" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">funktionell, Belastung</text>
+<text x="140" y="509" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">nach Schmerz</text>
+
+<rect x="280" y="412" width="240" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="3"/><text x="400" y="437" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Weber B, isoliert,</text>
+<text x="400" y="461" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Gabel kongruent</text>
+<text x="400" y="485" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Stehaufnahme innerhalb</text>
+<text x="400" y="509" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">einer Woche</text>
+
+<rect x="540" y="412" width="240" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/><text x="660" y="437" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Weber C, bi-, tri-</text>
+<text x="660" y="461" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">malleolär, Spalt weit</text>
+<text x="660" y="485" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">instabil: OP-Planung</text>
+<text x="660" y="509" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">mit Oberarzt</text>
+
+<line x1="350" y1="522" x2="260" y2="590" stroke="#0f766e" stroke-width="3"/><polygon points="260,590 253,578 267,578" fill="#0f766e" transform="rotate(52.92692668268958 260 590)"/>
+<line x1="450" y1="522" x2="540" y2="590" stroke="#0f766e" stroke-width="3"/><polygon points="540,590 533,578 547,578" fill="#0f766e" transform="rotate(-52.9269266826896 540 590)"/>
+<rect x="30" y="592" width="360" height="110" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/><text x="210" y="617" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Stehaufnahme stabil</text>
+<text x="210" y="641" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Orthese oder Gips etwa 3 Wochen,</text>
+<text x="210" y="665" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Belastung nach Schmerz</text>
+<text x="210" y="689" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">(Studie: 3 Wochen reichen)</text>
+
+<rect x="430" y="592" width="340" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/><text x="600" y="629" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Spalt weitet sich</text>
+<text x="600" y="653" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">instabil: OP-Indikation</text>
+<text x="600" y="677" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">prüft der Oberarzt</text>
+
+<rect x="60" y="740" width="680" height="120" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/><text x="400" y="770" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Älter als 60, Diabetes, Neuropathie, schlechte Haut?</text>
+<text x="400" y="794" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Gemeinsam mit dem Oberarzt abwägen: OP oder eng anmodellierter Gips;</text>
+<text x="400" y="818" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">bei Neuropathie nicht einfach frei belasten lassen.</text>
+<text x="400" y="842" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Thromboseprophylaxe bei Ruhigstellung immer mitdenken.</text>
+
+</svg>

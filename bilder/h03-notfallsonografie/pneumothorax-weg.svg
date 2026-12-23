@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 740" font-family="system-ui, sans-serif">
+  <title>Pneumothorax im Ultraschall: Schritt für Schritt vom Lungengleiten zum Lungenpunkt</title>
+  <rect x="0" y="0" width="800" height="740" fill="#ffffff"/>
+  <defs>
+    <marker id="p" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <rect x="140" y="16" width="520" height="70" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="400" y="44" font-weight="bold">Rückenlage, höchster Punkt vorn</text>
+    <text x="400" y="70">3. bis 4. Rippenzwischenraum, längs, zwei Rippenschatten</text>
+    <line x1="400" y1="86" x2="400" y2="116" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <rect x="200" y="120" width="400" height="56" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="400" y="154" font-weight="bold">Lungengleiten an der Pleuralinie?</text>
+    <line x1="600" y1="148" x2="636" y2="148" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <text x="618" y="138">ja</text>
+    <rect x="640" y="120" width="146" height="56" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="713" y="144">hier kein</text>
+    <text x="713" y="166">Pneumothorax</text>
+    <line x1="400" y1="176" x2="400" y2="206" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <text x="412" y="198" text-anchor="start">nein</text>
+    <rect x="200" y="210" width="400" height="56" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="400" y="244" font-weight="bold">B-Linien oder Lungenpuls?</text>
+    <line x1="600" y1="238" x2="636" y2="238" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <text x="618" y="228">ja</text>
+    <rect x="640" y="210" width="146" height="56" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="713" y="234">hier kein</text>
+    <text x="713" y="256">Pneumothorax</text>
+    <line x1="400" y1="266" x2="400" y2="296" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <text x="412" y="288" text-anchor="start">nein</text>
+    <rect x="200" y="300" width="400" height="56" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="400" y="334" font-weight="bold" fill="#c2410c">Verdacht auf Pneumothorax</text>
+    <line x1="300" y1="356" x2="200" y2="396" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <line x1="500" y1="356" x2="600" y2="396" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+    <rect x="20" y="400" width="370" height="170" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="205" y="428" font-weight="bold" fill="#c2410c">instabil</text>
+    <text x="205" y="456">nur den höchsten Punkt prüfen;</text>
+    <text x="205" y="480">kein Gleiten, keine B-Linien,</text>
+    <text x="205" y="504">kein Lungenpuls: sofort laut</text>
+    <text x="205" y="528">melden, Entlastung ohne Bild</text>
+    <text x="205" y="552">(Teamleader, Kapitel a23)</text>
+    <rect x="410" y="400" width="370" height="170" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="595" y="428" font-weight="bold">stabil</text>
+    <text x="595" y="456">nach seitlich und unten</text>
+    <text x="595" y="480">wandern: Lungenpunkt suchen</text>
+    <text x="595" y="504">(beweist ihn); immer</text>
+    <text x="595" y="528">mit Röntgen oder CT</text>
+    <text x="595" y="552">bestätigen und abschätzen</text>
+    <rect x="20" y="594" width="760" height="130" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="400" y="622" font-weight="bold">Gleiten fehlt auch ohne Pneumothorax</text>
+    <text x="400" y="650">bei Verwachsungen, Bullae, nach Pleurodese, Überblähung, einseitiger Intubation.</text>
+    <text x="400" y="676">Kein Lungenpunkt schließt nichts aus: Bei ganz kollabierter Lunge gibt es keinen.</text>
+    <text x="400" y="702">Gleiten schließt nur an der geschallten Stelle aus. Immer Seiten vergleichen.</text>
+  </g>
+</svg>

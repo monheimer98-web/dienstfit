@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Schema eines Röntgenbilds des distalen Oberschenkels von vorn bei einem Jugendlichen: unscharfe Destruktion in der Metaphyse mit Weichteilschatten, strahlenförmiger Periostreaktion und abgehobenem Periost am oberen Rand</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<rect x="150" y="20" width="500" height="520" rx="12" fill="#1f2937"/>
+<text x="170" y="52" font-size="18" fill="#e5e7eb">Schema</text>
+
+<!-- Weichteilschatten -->
+<path d="M488,190 C560,200 590,260 588,310 C586,360 556,400 488,410 Z" fill="#4b5563"/>
+
+<!-- Femurschaft und Kondylen -->
+<path d="M330,30 L470,30 L476,300 C500,330 540,370 540,410 C540,440 500,450 470,450 L430,436 L410,450 L330,450 C290,450 260,440 260,410 C260,370 300,330 324,300 Z" fill="#d6d3cb"/>
+<!-- Markraum -->
+<path d="M352,30 L448,30 L452,290 L348,290 Z" fill="#b8b3a7"/>
+<!-- Wachstumsfuge -->
+<path d="M282,388 C330,374 470,374 520,388" fill="none" stroke="#6b7280" stroke-width="5"/>
+<!-- Tibia angedeutet -->
+<path d="M280,470 L520,470 L512,540 L288,540 Z" fill="#d6d3cb"/>
+
+<!-- unscharfe Destruktion in der Metaphyse -->
+<g fill="#6b7280">
+  <circle cx="400" cy="250" r="5"/><circle cx="420" cy="262" r="6"/><circle cx="380" cy="270" r="5"/><circle cx="440" cy="280" r="6"/>
+  <circle cx="410" cy="292" r="7"/><circle cx="460" cy="300" r="6"/><circle cx="388" cy="306" r="5"/><circle cx="432" cy="318" r="7"/>
+  <circle cx="470" cy="326" r="5"/><circle cx="404" cy="334" r="6"/><circle cx="452" cy="346" r="6"/><circle cx="426" cy="356" r="5"/>
+  <circle cx="370" cy="330" r="4"/><circle cx="480" cy="270" r="5"/><circle cx="364" cy="290" r="4"/>
+</g>
+<!-- Lücke in der lateralen Kortikalis -->
+<path d="M472,230 L490,234 L494,360 L478,370 Z" fill="#9ca3af"/>
+
+<!-- spikuläre Periostreaktion -->
+<g stroke="#f3f4f6" stroke-width="2.5">
+  <line x1="490" y1="240" x2="540" y2="226"/>
+  <line x1="491" y1="258" x2="548" y2="250"/>
+  <line x1="492" y1="276" x2="554" y2="274"/>
+  <line x1="492" y1="294" x2="558" y2="298"/>
+  <line x1="497" y1="312" x2="562" y2="322"/>
+  <line x1="503" y1="330" x2="562" y2="346"/>
+  <line x1="513" y1="348" x2="560" y2="368"/>
+</g>
+<!-- abgehobenes Periost oben -->
+<path d="M478,170 L478,222 L506,222 Z" fill="#f3f4f6"/>
+</svg>

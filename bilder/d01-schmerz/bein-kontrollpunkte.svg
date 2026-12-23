@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Rechtes Bein nach Knie-TEP von vorn, mit nummerierten Kontrollpunkten</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechtes Bein nach Knie-TEP, Ansicht von vorn</text>
+
+  <!-- Bein (Haut) -->
+  <path d="M290,60 C284,200 308,330 326,400 C314,462 308,522 330,600 C346,668 360,716 362,742
+           L338,838 Q340,872 382,872 L498,872 Q520,866 508,832 L440,742
+           C442,716 456,668 470,600 C492,522 486,462 474,400 C492,330 516,200 510,60 Z"
+        fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+
+  <!-- Zehen angedeutet -->
+  <line x1="398" y1="872" x2="398" y2="850" stroke="#b07a5a" stroke-width="1.5"/>
+  <line x1="424" y1="872" x2="424" y2="848" stroke="#b07a5a" stroke-width="1.5"/>
+  <line x1="450" y1="872" x2="450" y2="846" stroke="#b07a5a" stroke-width="1.5"/>
+  <line x1="474" y1="872" x2="474" y2="842" stroke="#b07a5a" stroke-width="1.5"/>
+
+  <!-- Fibulaköpfchen angedeutet (lateral = links im Bild) -->
+  <ellipse cx="326" cy="468" rx="12" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+
+  <!-- Verband über dem Knie -->
+  <rect x="345" y="318" width="112" height="160" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="401" y1="334" x2="401" y2="462" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <!-- Schmerzkatheter Oberschenkel innen (medial = rechts im Bild) -->
+  <rect x="468" y="212" width="34" height="34" rx="5" fill="#e0f2fe" stroke="#475569" stroke-width="1.5" opacity="0.9"/>
+  <path d="M486,228 C540,210 600,190 680,180" fill="none" stroke="#475569" stroke-width="3"/>
+  <rect x="680" y="160" width="70" height="44" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+
+  <!-- Unterschenkel-Logen angedeutet -->
+  <path d="M352,520 C350,570 360,620 378,680" fill="none" stroke="#e7a6a0" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M448,520 C452,570 442,620 424,680" fill="none" stroke="#e7a6a0" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Seitenangaben -->
+  <text x="150" y="420" font-size="18" fill="#64748b" text-anchor="middle">außen</text>
+  <text x="650" y="420" font-size="18" fill="#64748b" text-anchor="middle">innen</text>
+
+  <text x="400" y="895" font-size="18" fill="#64748b" text-anchor="middle">Schema, eigene Zeichnung</text>
+</svg>

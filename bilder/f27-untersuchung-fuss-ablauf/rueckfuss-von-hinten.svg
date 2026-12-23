@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" font-family="system-ui, sans-serif">
+<title>Rückfußachse rechts von hinten: normal, Knickfuß, Zehenspitzenstand</title>
+<rect width="800" height="456" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<text x="400" y="34" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="700">Rechter Fuß von hinten: die Fersenachse</text>
+<ellipse cx="168" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="185" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><path d="M90 90 Q96 165 100 207 L160 207 Q164 165 170 90Z" fill="#f6d7c3" stroke="#f6d7c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90 90 Q96 165 100 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M170 90 Q164 165 160 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(-5 130 215)"><path d="M100 201 Q84 245 86 295 Q90 327 130 327 Q170 327 174 295 Q176 245 160 201" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><ellipse cx="97" cy="193" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="163" cy="205" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><line x1="130.0" y1="95.0" x2="130.0" y2="215.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="130.0" y1="215.0" x2="139.2" y2="319.6" stroke="#0f766e" stroke-width="5" />
+<line x1="35.0" y1="343.0" x2="240.0" y2="343.0" stroke="#334155" stroke-width="3" />
+<ellipse cx="433" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="450" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="467" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="484" cy="332" rx="10" ry="9" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><path d="M355 90 Q361 165 365 207 L425 207 Q429 165 435 90Z" fill="#f6d7c3" stroke="#f6d7c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M355 90 Q361 165 365 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M435 90 Q429 165 425 195" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(-17 395 215)"><path d="M365 201 Q349 245 351 295 Q355 327 395 327 Q435 327 439 295 Q441 245 425 201" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><ellipse cx="362" cy="193" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="428" cy="205" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><line x1="395.0" y1="95.0" x2="395.0" y2="215.0" stroke="#c2410c" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="395.0" y1="215.0" x2="425.7" y2="315.4" stroke="#c2410c" stroke-width="5" />
+<line x1="300.0" y1="343.0" x2="505.0" y2="343.0" stroke="#334155" stroke-width="3" />
+<path d="M617 340 Q613 300 635 280 L699 280 Q725 305 719 340Z" fill="#f6d7c3" stroke="#334155" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625 90 Q631 120 635 162 L695 162 Q699 120 705 90Z" fill="#f6d7c3" stroke="#f6d7c3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M625 90 Q631 120 635 150" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M705 90 Q699 120 695 150" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="rotate(9 665 170)"><path d="M635 156 Q619 200 621 250 Q625 282 665 282 Q705 282 709 250 Q711 200 695 156" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><ellipse cx="632" cy="148" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><ellipse cx="698" cy="160" rx="9" ry="13" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/><line x1="665.0" y1="95.0" x2="665.0" y2="170.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="665.0" y1="170.0" x2="648.6" y2="273.7" stroke="#0f766e" stroke-width="5" />
+<line x1="570.0" y1="343.0" x2="775.0" y2="343.0" stroke="#334155" stroke-width="3" />
+<text x="665" y="322" font-size="18" fill="#1f2937" text-anchor="middle">Vorfuß</text>
+<text x="130" y="72" font-size="22" fill="#0f766e" text-anchor="middle" font-weight="700">Normal</text>
+<text x="130" y="414" font-size="19" fill="#1f2937" text-anchor="middle">leichter Valgus,</text>
+<text x="130" y="438" font-size="19" fill="#1f2937" text-anchor="middle">1 bis 2 Zehen außen</text>
+<text x="38" y="372" font-size="18" fill="#475569" text-anchor="start">innen</text>
+<text x="234" y="372" font-size="18" fill="#475569" text-anchor="end">außen</text>
+<text x="395" y="72" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="700">Knickfuß</text>
+<text x="395" y="414" font-size="19" fill="#1f2937" text-anchor="middle">Ferse kippt nach außen,</text>
+<text x="395" y="438" font-size="19" fill="#1f2937" text-anchor="middle">„too many toes“</text>
+<text x="303" y="372" font-size="18" fill="#475569" text-anchor="start">innen</text>
+<text x="499" y="372" font-size="18" fill="#475569" text-anchor="end">außen</text>
+<text x="665" y="72" font-size="22" fill="#0f766e" text-anchor="middle" font-weight="700">Zehenstand, gesund</text>
+<text x="665" y="414" font-size="19" fill="#1f2937" text-anchor="middle">Ferse kippt nach innen</text>
+<text x="665" y="438" font-size="19" fill="#1f2937" text-anchor="middle">(Varus)</text>
+<text x="573" y="372" font-size="18" fill="#475569" text-anchor="start">innen</text>
+<text x="769" y="372" font-size="18" fill="#475569" text-anchor="end">außen</text>
+
+</svg>

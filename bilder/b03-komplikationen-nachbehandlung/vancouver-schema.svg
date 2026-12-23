@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Periprothetische Femurfraktur an der Hüft-TEP: vier typische Bruchorte für die Vancouver-Einteilung (Schema)</title>
+  <defs>
+    <marker id="pfeilv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Bruch am Prothesenschaft: Wo liegt er?</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#334155">Schema, linker Oberschenkel von vorn, innen = links im Bild</text>
+
+  <!-- Pfanne (Metallschale) -->
+  <path d="M259,226 A58,58 0 0 1 341,144" fill="none" stroke="#475569" stroke-width="14"/>
+  <path d="M259,226 A58,58 0 0 1 341,144" fill="none" stroke="#94a3b8" stroke-width="10"/>
+  <!-- Femur -->
+  <path d="M345,870 L345,400 Q340,380 322,360 Q310,345 330,333 Q345,320 352,300 L392,255 L430,205 Q450,185 475,195 Q492,212 482,252 Q470,310 455,360 L455,870 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Bruchkante unten (Ausschnitt) -->
+  <path d="M345,870 L370,860 L392,872 L415,860 L436,872 L455,870" fill="none" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Schaft der Prothese -->
+  <line x1="378" y1="262" x2="305" y2="190" stroke="#475569" stroke-width="30" stroke-linecap="round"/>
+  <line x1="378" y1="262" x2="305" y2="190" stroke="#94a3b8" stroke-width="26" stroke-linecap="round"/>
+  <path d="M366,272 L424,224 L440,242 L418,330 L408,600 Q400,618 392,600 L382,330 Z" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+  <!-- Kopf -->
+  <circle cx="300" cy="185" r="42" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Bruchlinien (ohne Namen) -->
+  <path d="M452,228 L466,240 L458,252 L476,266" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318,350 L330,342 L326,334 L340,326" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M346,560 L370,572 L390,588 M412,596 L432,606 L455,622" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M346,772 L372,780 L396,770 L420,782 L455,776" fill="none" stroke="#c2410c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Orientierung -->
+  <line x1="560" y1="610" x2="414" y2="608" stroke="#334155" stroke-width="2" marker-end="url(#pfeilv)"/>
+  <text x="570" y="616" font-size="20" fill="#1f2937">Schaftspitze</text>
+  <text x="560" y="460" font-size="18" fill="#334155">Prothesenschaft</text>
+  <line x1="556" y1="454" x2="416" y2="440" stroke="#334155" stroke-width="2" marker-end="url(#pfeilv)"/>
+  <text x="40" y="820" font-size="18" fill="#c2410c">orange: Bruchlinien</text>
+</svg>

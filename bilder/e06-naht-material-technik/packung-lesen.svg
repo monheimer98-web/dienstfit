@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="system-ui, sans-serif">
+<title>Erfundenes Packungsetikett eines Fadens ohne Beschriftung der Felder (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Eine Packung lesen (erfundenes Muster)</text>
+<rect x="40" y="60" width="720" height="380" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<rect x="40" y="60" width="720" height="54" rx="14" fill="#e9d5ff" stroke="#334155" stroke-width="1.5"/>
+<text x="64" y="95" font-size="22" fill="#1f2937" font-weight="700">NAHTMATERIAL MUSTER</text>
+<text x="736" y="95" font-size="20" fill="#1f2937" font-weight="700" text-anchor="end">REF 0000-M</text>
+<text x="64" y="176" font-size="52" fill="#1f2937" font-weight="700">2-0</text>
+<text x="64" y="206" font-size="20" fill="#1f2937">(3 metric)</text>
+<text x="330" y="160" font-size="22" fill="#1f2937" font-weight="700">Polyglactin 910, beschichtet</text>
+<text x="330" y="190" font-size="20" fill="#1f2937">geflochten, violett, resorbierbar</text>
+<path d="M80 262 A44 44 0 0 0 168 262" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="218" cy="278" r="15" fill="none" stroke="#475569" stroke-width="4"/>
+<circle cx="218" cy="278" r="3" fill="#475569"/>
+<text x="64" y="340" font-size="20" fill="#1f2937">1/2 Kreis, 26 mm</text>
+<text x="330" y="290" font-size="32" fill="#1f2937" font-weight="700">70 cm</text>
+<text x="440" y="290" font-size="20" fill="#1f2937">1 Faden</text>
+<path d="M40 362 H760" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="384" width="146" height="34" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="137" y="408" font-size="18" fill="#1f2937" text-anchor="middle">STERILE | EO</text>
+<circle cx="282" cy="401" r="19" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="282" y="409" font-size="22" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+<path d="M269 415 L295 387" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="384" width="54" height="34" rx="0" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="387" y="408" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">LOT</text>
+<text x="424" y="408" font-size="18" fill="#1f2937">A1B2C3</text>
+<path d="M560 384 H584 L574 401 L584 418 H560 L570 401 Z" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="598" y="408" font-size="18" fill="#1f2937" font-weight="700">2029-06</text>
+</svg>

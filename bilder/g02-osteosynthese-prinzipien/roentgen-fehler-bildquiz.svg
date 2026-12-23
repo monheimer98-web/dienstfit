@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Schema eines Röntgenbilds nach Plattenosteosynthese an einem Röhrenknochen nahe einem Gelenk, ohne Beschriftung: Platte an der linken Seite, mehrere Querschrauben, ein offener Querspalt in der Mitte, eine Schraube ragt weit über die Gegenseite hinaus, eine Schraube ist von einem hellen Saum umgeben, eine Schraube ist gebrochen, eine schräge Schraube im Gelenkende reicht über die Gelenkfläche hinaus</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<!-- Gelenkpartner -->
+<path d="M282 630 Q400 670 518 630 L518 700 L282 700 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Knochen -->
+<path d="M340 20 L460 20 L460 470 Q470 540 510 600 Q400 640 290 600 Q330 540 340 470 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<line x1="365" y1="20" x2="365" y2="480" stroke="#e4d6b4" stroke-width="2"/>
+<line x1="435" y1="20" x2="435" y2="480" stroke="#e4d6b4" stroke-width="2"/>
+<!-- Bruchspalt -->
+<path d="M340 324 L370 327 L395 322 L425 328 L460 324 L460 337 L425 341 L395 335 L370 340 L340 337 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<!-- Saum um eine Schraube -->
+<rect x="338" y="170" width="124" height="20" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4"/>
+<!-- Platte -->
+<path d="M329 150 L329 470 Q312 540 284 588" fill="none" stroke="#475569" stroke-width="20" stroke-linecap="round"/>
+<path d="M329 150 L329 470 Q312 540 284 588" fill="none" stroke="#94a3b8" stroke-width="14" stroke-linecap="round"/>
+<!-- Schrauben -->
+<g stroke="#475569" stroke-width="8" stroke-linecap="round">
+<line x1="322" y1="180" x2="466" y2="180"/>
+<line x1="322" y1="230" x2="512" y2="230"/>
+<line x1="322" y1="280" x2="466" y2="280"/>
+<line x1="322" y1="380" x2="466" y2="380"/>
+<line x1="322" y1="430" x2="388" y2="430"/>
+<line x1="400" y1="432" x2="466" y2="432"/>
+<line x1="318" y1="510" x2="486" y2="530"/>
+<line x1="300" y1="556" x2="468" y2="626"/>
+</g>
+<text x="660" y="690" font-size="18" fill="#64748b" text-anchor="middle">Schema</text>
+</svg>

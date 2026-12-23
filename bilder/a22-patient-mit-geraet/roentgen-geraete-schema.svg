@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema Röntgen-Thorax p.a. mit Schrittmacher- oder ICD-Aggregat, zwei Sonden, Port mit Katheter und zentralem Venenkatheter über die Halsvene</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Schema Röntgen-Thorax p.a.</text>
+<!-- Film -->
+<rect x="40" y="46" width="720" height="580" rx="6" fill="#1f2937"/>
+<text x="64" y="80" font-size="24" font-weight="700" fill="#f8fafc">R</text>
+<text x="718" y="80" font-size="24" font-weight="700" fill="#f8fafc">L</text>
+<!-- Lungen -->
+<path d="M 380 120 Q 250 110 170 200 Q 120 330 150 520 Q 260 560 370 520 Z" fill="#374151"/>
+<path d="M 420 120 Q 550 110 630 200 Q 680 330 650 520 Q 540 560 430 520 Z" fill="#374151"/>
+<!-- Wirbelsäule -->
+<rect x="382" y="60" width="36" height="560" fill="#6b7280"/>
+<!-- Herzschatten -->
+<path d="M 360 230 Q 320 260 330 330 Q 335 420 400 470 Q 520 500 590 440 Q 610 370 540 320 Q 470 270 420 240 Z" fill="#9ca3af"/>
+<!-- Schlüsselbeine -->
+<path d="M 130 130 Q 250 105 370 118" fill="none" stroke="#d1d5db" stroke-width="9" stroke-linecap="round"/>
+<path d="M 430 118 Q 550 105 670 130" fill="none" stroke="#d1d5db" stroke-width="9" stroke-linecap="round"/>
+<!-- Rippenandeutung -->
+<g fill="none" stroke="#4b5563" stroke-width="4">
+<path d="M 380 170 Q 250 160 160 220"/><path d="M 420 170 Q 550 160 640 220"/>
+<path d="M 380 240 Q 250 230 150 300"/><path d="M 420 240 Q 550 230 650 300"/>
+<path d="M 380 310 Q 250 300 145 380"/><path d="M 420 310 Q 550 300 655 380"/>
+<path d="M 380 380 Q 250 370 148 455"/><path d="M 420 380 Q 550 370 652 455"/>
+</g>
+<!-- ZVK über die rechte Halsvene -->
+<path d="M 300 50 L 318 120 Q 340 170 372 182 L 380 215" fill="none" stroke="#f8fafc" stroke-width="5"/>
+<!-- Port rechts unter dem Schlüsselbein -->
+<path d="M 250 170 Q 300 150 340 175 Q 352 200 352 250 L 350 280" fill="none" stroke="#f8fafc" stroke-width="4"/>
+<circle cx="230" cy="170" r="24" fill="#f8fafc"/>
+<circle cx="230" cy="170" r="11" fill="#9ca3af"/>
+<!-- Schrittmacher oder ICD links -->
+<path d="M 532 152 C 470 150 420 140 392 175 L 372 230 Q 362 280 385 335" fill="none" stroke="#f8fafc" stroke-width="4"/>
+<path d="M 532 162 C 475 165 430 158 404 190 L 386 245 Q 390 330 480 440" fill="none" stroke="#f8fafc" stroke-width="4"/>
+<rect x="525" y="125" width="76" height="54" rx="16" fill="#f8fafc"/>
+</svg>

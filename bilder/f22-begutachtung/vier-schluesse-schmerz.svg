@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Vier mögliche Schlussfolgerungen am Ende einer Schmerzbegutachtung nach der Leitlinie Schmerzbegutachtung</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="40" y="48" font-size="26" font-weight="700" fill="#1f2937">Schmerzgutachten: vier mögliche Schlüsse</text>
+
+  <rect x="40" y="76" width="720" height="110" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="60" y="112" font-size="20" font-weight="700" fill="#1f2937">Vorher geklärt:</text>
+  <text x="60" y="142" font-size="19" fill="#1f2937">Diagnosen und Einschränkungen im Vollbeweis,</text>
+  <text x="60" y="170" font-size="19" fill="#1f2937">Dauer, Prognose, Kontextfaktoren, Konsistenz</text>
+
+  <!-- 1 -->
+  <rect x="40" y="210" width="350" height="250" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="78" cy="250" r="22" fill="#0f766e"/>
+  <text x="78" y="257" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="112" y="258" font-size="21" font-weight="700" fill="#1f2937">Besteht</text>
+  <text x="60" y="306" font-size="19" fill="#1f2937">und ist weder willentlich</text>
+  <text x="60" y="334" font-size="19" fill="#1f2937">noch durch Therapie</text>
+  <text x="60" y="362" font-size="19" fill="#1f2937">(mehr) zu überwinden</text>
+  <text x="60" y="442" font-size="19" font-weight="700" fill="#0f766e">Einschränkung gilt</text>
+
+  <!-- 2 -->
+  <rect x="410" y="210" width="350" height="250" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="448" cy="250" r="22" fill="#0f766e"/>
+  <text x="448" y="257" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="482" y="258" font-size="21" font-weight="700" fill="#1f2937">Besteht</text>
+  <text x="430" y="306" font-size="19" fill="#1f2937">aber durch Therapie in</text>
+  <text x="430" y="334" font-size="19" fill="#1f2937">absehbarer Zeit und in</text>
+  <text x="430" y="362" font-size="19" fill="#1f2937">wesentlichem Umfang</text>
+  <text x="430" y="390" font-size="19" fill="#1f2937">überwindbar</text>
+  <text x="430" y="442" font-size="19" font-weight="700" fill="#0f766e">Behandlung benennen</text>
+
+  <!-- 3 -->
+  <rect x="40" y="480" width="350" height="250" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <circle cx="78" cy="520" r="22" fill="#c2410c"/>
+  <text x="78" y="527" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="112" y="528" font-size="21" font-weight="700" fill="#1f2937">Besteht</text>
+  <text x="60" y="576" font-size="19" fill="#1f2937">aber mit eigener</text>
+  <text x="60" y="604" font-size="19" fill="#1f2937">Willensanstrengung in</text>
+  <text x="60" y="632" font-size="19" fill="#1f2937">wesentlichem Umfang</text>
+  <text x="60" y="660" font-size="19" fill="#1f2937">überwindbar</text>
+  <text x="60" y="700" font-size="19" font-weight="700" fill="#c2410c">Ressourcen begründen</text>
+
+  <!-- 4 -->
+  <rect x="410" y="480" width="350" height="250" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <circle cx="448" cy="520" r="22" fill="#c2410c"/>
+  <text x="448" y="527" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="482" y="528" font-size="21" font-weight="700" fill="#1f2937">Nicht überzeugt</text>
+  <text x="430" y="576" font-size="19" fill="#1f2937">dass die Einschränkung</text>
+  <text x="430" y="604" font-size="19" fill="#1f2937">in der geklagten Form</text>
+  <text x="430" y="632" font-size="19" fill="#1f2937">besteht</text>
+  <text x="430" y="700" font-size="19" font-weight="700" fill="#c2410c">Befunde konkret nennen</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 790" font-family="system-ui, sans-serif">
+<title>Bildquiz: Hüft-TEP rechts von vorn, Schema ohne Beschriftung</title>
+<rect x="0" y="0" width="800" height="790" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c2410c"/></marker></defs>
+<g transform="translate(110 -20) scale(1.18)"><path d="M352 96 C300 58 185 46 112 76 C92 140 120 214 150 246 C160 258 166 268 170 282 C200 330 220 340 238 340 C236 380 240 430 258 472 L336 476 C370 470 396 452 396 440 L396 388 C364 360 330 340 312 300 C300 260 316 180 352 96 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/><ellipse cx="318" cy="408" rx="36" ry="30" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/><path d="M288 306 C286 334 292 352 299 352 C306 352 311 334 308 310" fill="none" stroke="#8a6d3b" stroke-width="4"/>
+<path d="M122 312 C126 298 150 284 182 272 L232 334 C222 356 214 384 206 408 L214 420 L198 434 C192 480 190 560 192 660 L130 660 C130 560 128 470 118 400 C112 360 114 330 122 312 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M180.8 269.2 A46 46 0 0 1 249.2 330.8 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/><path d="M186.8 274.6 A38 38 0 0 1 243.2 325.4 Z" fill="#dbeafe" stroke="#475569" stroke-width="1.5"/>
+<path d="M146 332 L200 312 L216 332 C204 362 193 420 189 470 L184 628 L150 630 C148 560 146 470 146 420 Z" fill="#e5e7eb" stroke="#334155" stroke-width="1.5"/><path d="M160 336 L198 320 C192 360 182 420 178 470 L174 600 L162 602 C160 540 158 470 160 420 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/><path d="M190 326 L206 304 L218 312 L202 334 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/><circle cx="215.0" cy="300.0" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/></g>
+<text x="400" y="36" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Hüft-TEP rechts, a.p. (Schema)</text>
+</svg>

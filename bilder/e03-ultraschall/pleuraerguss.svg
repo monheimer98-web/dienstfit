@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="system-ui, sans-serif">
+<title>Schema für ein Bildquiz: Flankenschnitt rechts in der hinteren Axillarlinie mit Leber, Zwerchfell und einem Befund oberhalb des Zwerchfells</title>
+<rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Flankenschnitt rechts, hintere Axillarlinie (Schema)</text>
+<path d="M330 56 Q400 70 470 56 L760 420 Q400 470 40 420 Z" fill="#4b5563"/>
+<!-- Leber rechts im Bild (fusswärts) -->
+<path d="M430 60 Q440 64 470 56 L760 420 Q600 440 470 436 Q420 300 520 180 Q470 110 430 60 Z" fill="#6b7280"/>
+<!-- Erguss (echofrei) -->
+<path d="M400 64 Q540 160 460 436 Q250 444 120 420 Q210 300 280 200 Q340 120 400 64 Z" fill="#0b0f14"/>
+<!-- komprimierte Lunge -->
+<path d="M290 190 Q330 210 360 260 Q330 300 280 280 Q240 250 250 220 Q260 196 290 190 Z" fill="#9ca3af"/>
+<!-- Zwerchfell -->
+<path d="M410 66 Q560 160 470 436" fill="none" stroke="#f9fafb" stroke-width="8"/>
+<!-- Wirbelsäule: Punkte setzen sich nach kranial fort -->
+<rect x="520" y="400" width="34" height="22" fill="#f9fafb"/>
+<rect x="430" y="404" width="34" height="22" fill="#f9fafb"/>
+<rect x="340" y="404" width="34" height="22" fill="#f9fafb"/>
+<rect x="250" y="402" width="34" height="22" fill="#f9fafb"/>
+<rect x="520" y="424" width="34" height="18" fill="#111827"/>
+<rect x="430" y="428" width="34" height="18" fill="#111827"/>
+<rect x="340" y="428" width="34" height="18" fill="#111827"/>
+<rect x="250" y="426" width="34" height="18" fill="#111827"/>
+<text x="40" y="470" font-size="18" fill="#1f2937">kopfwärts links im Bild</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+  <title>Schema: Brüche am Oberarm bei Schulterprothese nach Wright und Cofield, Typ A, B und C nach der Lage zur Schaftspitze</title>
+  <rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+  <text x="400" y="26" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Wright und Cofield: Lage zur Schaftspitze</text>
+  <g transform="translate(150,70)">
+    <path d="M-50,60 Q-40,30 -10,28 L35,28 Q60,35 58,80 Q55,115 40,150 L38,600 L-38,600 L-40,155 Q-46,120 -45,90 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <line x1="-20" y1="62" x2="-52" y2="78" stroke="#94a3b8" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="-62" cy="82" r="38" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <path d="M-22,58 L22,58 L16,330 Q0,346 -16,330 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <line x1="-60" y1="341" x2="60" y2="341" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M-38,225 L-20,250 L-28,262 L-6,290 L-14,302 L10,328 L4,340 L38,360" fill="none" stroke="#c2410c" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <text x="150" y="58" font-size="26" font-weight="700" fill="#c2410c" text-anchor="middle">A</text>
+  <text x="150" y="712" font-size="18" fill="#1f2937" text-anchor="middle">um die Spitze,</text>
+  <text x="150" y="736" font-size="18" fill="#1f2937" text-anchor="middle">nach oben laufend</text>
+  <g transform="translate(410,70)">
+    <path d="M-50,60 Q-40,30 -10,28 L35,28 Q60,35 58,80 Q55,115 40,150 L38,600 L-38,600 L-40,155 Q-46,120 -45,90 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <line x1="-20" y1="62" x2="-52" y2="78" stroke="#94a3b8" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="-62" cy="82" r="38" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <path d="M-22,58 L22,58 L16,330 Q0,346 -16,330 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <line x1="-60" y1="341" x2="60" y2="341" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M-38,322 L-18,345 L-26,357 L-2,385 L-10,397 L14,424 L8,436 L38,455" fill="none" stroke="#c2410c" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <text x="410" y="58" font-size="26" font-weight="700" fill="#c2410c" text-anchor="middle">B</text>
+  <text x="410" y="712" font-size="18" fill="#1f2937" text-anchor="middle">um die Spitze,</text>
+  <text x="410" y="736" font-size="18" fill="#1f2937" text-anchor="middle">nach unten laufend</text>
+  <g transform="translate(670,70)">
+    <path d="M-50,60 Q-40,30 -10,28 L35,28 Q60,35 58,80 Q55,115 40,150 L38,600 L-38,600 L-40,155 Q-46,120 -45,90 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+    <line x1="-20" y1="62" x2="-52" y2="78" stroke="#94a3b8" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="-62" cy="82" r="38" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <path d="M-22,58 L22,58 L16,330 Q0,346 -16,330 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <line x1="-60" y1="341" x2="60" y2="341" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M-38,470 L-14,478 L-18,490 L12,494 L8,506 L38,510" fill="none" stroke="#c2410c" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <text x="670" y="58" font-size="26" font-weight="700" fill="#c2410c" text-anchor="middle">C</text>
+  <text x="670" y="712" font-size="18" fill="#1f2937" text-anchor="middle">deutlich unter</text>
+  <text x="670" y="736" font-size="18" fill="#1f2937" text-anchor="middle">der Spitze</text>
+  <line x1="20" y1="771" x2="60" y2="771" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="70" y="777" font-size="18" fill="#1f2937">Höhe der Schaftspitze</text>
+  <text x="780" y="777" font-size="18" fill="#475569" text-anchor="end">Schema, eigene Zeichnung</text>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 730" font-family="system-ui, sans-serif">
+<title>Schober-Zeichen und Ott-Zeichen im Stehen und beim Vorbeugen</title>
+<rect x="0" y="0" width="800" height="730" fill="#ffffff"/>
+<text x="20" y="34" font-size="23" fill="#1f2937" font-weight="700">Schober und Ott: die Haut über der Wirbelsäule wird länger</text>
+<g transform="translate(0,26)">
+<path d="M170,330 L170,520" fill="none" stroke="#d9a88c" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,330 L170,520" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176,530 L130,532" fill="none" stroke="#d9a88c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M176,530 L130,532" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,330 C150,270 195,190 170,120" fill="none" stroke="#d9a88c" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,330 C150,270 195,190 170,120" fill="none" stroke="#f6d7c3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160,140 L150,300" fill="none" stroke="#d9a88c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160,140 L150,300" fill="none" stroke="#f6d7c3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="158.0" cy="66.0" r="32" fill="#f6d7c3" stroke="#d9a88c" stroke-width="3"/>
+<polyline points="194.8,314.7 194.4,312.7 194.0,310.5 193.6,308.3 193.4,306.0 193.1,303.7 193.0,301.3 192.8,298.9 192.7,296.4 192.7,293.8 192.7,291.2 192.8,288.6 192.9,285.9 193.0,283.1 193.2,280.3 193.5,277.4 193.7,274.5 194.0,271.6 194.4,268.6 194.7,265.6 195.1,262.5" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="196.9,250.2 197.8,244.2 198.8,238.1 199.7,231.8 200.7,225.5 201.6,219.1 202.5,212.5 203.4,205.9 204.1,199.2 204.8,192.4 205.3,185.5 205.6,178.6 205.8,171.5 205.7,164.4 205.5,157.2 204.9,150.0 204.1,142.7 202.9,135.4 201.4,128.0 199.5,120.6 197.3,113.2" fill="none" stroke="#2563eb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="194.8" cy="314.7" r="7" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
+<circle cx="195.1" cy="262.5" r="7" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
+<circle cx="196.9" cy="250.2" r="7" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<circle cx="197.3" cy="113.2" r="7" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text x="170" y="572" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">stehen</text>
+<text x="222" y="119" font-size="18" fill="#2563eb" font-weight="700">C7</text>
+<text x="222" y="188" font-size="20" fill="#2563eb" font-weight="700">Ott: 30 cm</text>
+<text x="222" y="289" font-size="20" fill="#c2410c" font-weight="700">Schober: 10 cm</text>
+<text x="222" y="337" font-size="18" fill="#c2410c" font-weight="700">S1 (oder L5)</text>
+<path d="M640,330 L640,520" fill="none" stroke="#d9a88c" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640,330 L640,520" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646,530 L600,532" fill="none" stroke="#d9a88c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646,530 L600,532" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640,330 C630,235 545,215 490,300" fill="none" stroke="#d9a88c" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640,330 C630,235 545,215 490,300" fill="none" stroke="#f6d7c3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,320 L520,470" fill="none" stroke="#d9a88c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,320 L520,470" fill="none" stroke="#f6d7c3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="470.0" cy="356.0" r="32" fill="#f6d7c3" stroke="#d9a88c" stroke-width="3"/>
+<polyline points="665.4,310.9 664.5,306.4 663.4,302.0 662.2,297.6 660.9,293.4 659.6,289.2 658.1,285.2 656.4,281.2 654.7,277.3 652.9,273.5 651.0,269.8 648.9,266.2 646.8,262.7 644.5,259.3 642.1,256.0 639.7,252.8 637.1,249.8 634.4,246.8 631.6,244.0 628.8,241.3 625.8,238.7" fill="none" stroke="#c2410c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="612.5,229.6 605.8,226.1 598.7,223.2 591.5,221.0 584.0,219.4 576.5,218.5 568.9,218.2 561.2,218.6 553.6,219.6 546.0,221.3 538.5,223.5 531.1,226.4 523.9,229.8 516.8,233.8 509.9,238.3 503.1,243.3 496.6,248.9 490.2,255.0 484.0,261.6 478.1,268.7 472.3,276.3" fill="none" stroke="#2563eb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="665.4" cy="310.9" r="7" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
+<circle cx="625.8" cy="238.7" r="7" fill="#ffffff" stroke="#c2410c" stroke-width="4"/>
+<circle cx="612.5" cy="229.6" r="7" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<circle cx="472.3" cy="276.3" r="7" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+<text x="600" y="572" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">maximal vorbeugen, Knie gestreckt</text>
+<text x="700" y="283" font-size="20" fill="#c2410c" font-weight="700">10 cm</text>
+<text x="700" y="307" font-size="20" fill="#c2410c" font-weight="700">+ 5 cm</text>
+<text x="470" y="150" font-size="20" fill="#2563eb" font-weight="700">30 cm + 3 bis 4 cm</text>
+<polyline points="560.0,158.0 550.4,206.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="518.0,494.0 518.0,538.0" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="505" y="524" font-size="18" fill="#1f2937" font-weight="700" text-anchor="end">FBA</text>
+<polyline points="60.0,546.0 370.0,546.0" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430.0,546.0 760.0,546.0" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="592" width="760" height="98" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="36" y="620" font-size="18" fill="#1f2937">Beide Maße in einem Satz diktieren: „Schober 10/15 cm, Ott 30/33 cm“.</text>
+<text x="36" y="646" font-size="18" fill="#1f2937">FBA: Abstand der Fingerspitzen zum Boden in cm. Hüfte und Rücken zählen mit.</text>
+<text x="36" y="672" font-size="18" fill="#1f2937">Die Normwerte schwanken je nach Quelle. Wichtig ist der eigene Verlauf.</text>
+</g>
+</svg>

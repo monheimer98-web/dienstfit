@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Berlin-Definition des Polytraumas 2014 als Schema</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+</marker>
+</defs>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Polytrauma nach der Berlin-Definition (2014)</text>
+
+<!-- Anatomie -->
+<rect x="30" y="64" width="330" height="220" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="195" y="98" font-size="21" font-weight="700" fill="#0f766e" text-anchor="middle">Verletzungen</text>
+<text x="195" y="150" font-size="20" fill="#1f2937" text-anchor="middle">mindestens</text>
+<text x="195" y="178" font-size="20" fill="#1f2937" text-anchor="middle">2 Körperregionen</text>
+<text x="195" y="206" font-size="20" fill="#1f2937" text-anchor="middle">mit je AIS ≥ 3</text>
+<text x="195" y="256" font-size="18" fill="#334155" text-anchor="middle">(AIS 3 = schwer)</text>
+
+<!-- Plus -->
+<text x="398" y="196" font-size="56" font-weight="700" fill="#334155" text-anchor="middle">+</text>
+
+<!-- Physiologie -->
+<rect x="436" y="64" width="334" height="300" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="603" y="98" font-size="21" font-weight="700" fill="#c2410c" text-anchor="middle">mindestens 1 davon</text>
+<text x="456" y="140" font-size="19" fill="#1f2937">• systolisch ≤ 90 mmHg</text>
+<text x="456" y="180" font-size="19" fill="#1f2937">• GCS ≤ 8</text>
+<text x="456" y="220" font-size="19" fill="#1f2937">• Basenüberschuss ≤ −6,0</text>
+<text x="456" y="260" font-size="19" fill="#1f2937">• INR ≥ 1,4 oder</text>
+<text x="476" y="286" font-size="19" fill="#1f2937">PTT ≥ 40 s</text>
+<text x="456" y="326" font-size="19" fill="#1f2937">• Alter ≥ 70 Jahre</text>
+
+<!-- Ergebnis -->
+<line x1="195" y1="284" x2="330" y2="420" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<line x1="603" y1="364" x2="490" y2="420" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="160" y="424" width="480" height="74" rx="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="470" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">= Polytrauma</text>
+<text x="400" y="534" font-size="18" fill="#334155" text-anchor="middle">Nach Pape u. a. 2014, internationaler Konsens auf Registerdaten</text>
+</svg>

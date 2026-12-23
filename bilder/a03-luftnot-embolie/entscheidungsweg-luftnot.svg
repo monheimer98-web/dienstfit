@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 862" font-family="system-ui, sans-serif">
+<title>Luftnot nach TEP: Entscheidungsweg (Schema)</title>
+<desc>Vier Schritte: hingehen und Sauerstoff, Instabilität prüfen, untersuchen und messen, dann vom Befund zur wahrscheinlichsten Ursache.</desc>
+<rect x="0" y="0" width="800" height="862" fill="#ffffff"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#1f2937" text-anchor="start">Luftnot nach TEP: der Weg in den ersten Minuten</text>
+<rect x="20" y="60" width="760" height="64" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="32" y="86" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">1  Hingehen. Aufsetzen, Sauerstoff, Monitor:</text>
+<text x="32" y="111" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">   SpO₂, Atemfrequenz, Puls, Blutdruck, wach?</text>
+<line x1="400" y1="124" x2="400" y2="146" stroke="#334155" stroke-width="3"/>
+<polygon points="400,146 395.3,134.9 404.7,134.9" fill="#334155"/>
+<rect x="20" y="148" width="480" height="90" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="32" y="174" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">2  Instabil?</text>
+<text x="32" y="199" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">RR syst. unter 90, Bewusstsein getrübt,</text>
+<text x="32" y="224" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">SpO₂ unter 92 % trotz über 6 l O₂/min</text>
+<line x1="500" y1="193" x2="528" y2="193" stroke="#c2410c" stroke-width="3"/>
+<polygon points="528,193 516.9,197.7 516.9,188.3" fill="#c2410c"/>
+<rect x="530" y="148" width="250" height="90" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="542" y="174" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Ja: Hilfe nach</text>
+<text x="542" y="199" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Hausregel, Hinter-</text>
+<text x="542" y="224" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">grund rufen, ABCDE</text>
+<line x1="280" y1="238" x2="280" y2="260" stroke="#334155" stroke-width="3"/>
+<polygon points="280,260 275.3,248.9 284.7,248.9" fill="#334155"/>
+<rect x="20" y="262" width="760" height="64" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="32" y="288" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">3  Untersuchen und messen: Lunge abhören, beide Beine,</text>
+<text x="32" y="313" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">   12-Kanal-EKG, BGA, Zugang mit Blut, Kurve und Bilanz</text>
+<line x1="400" y1="326" x2="400" y2="348" stroke="#334155" stroke-width="3"/>
+<polygon points="400,348 395.3,336.9 404.7,336.9" fill="#334155"/>
+<text x="20" y="372" font-size="20" font-weight="700" fill="#1f2937" text-anchor="start">4  Was du findest, und woran du dann zuerst denkst</text>
+<rect x="20" y="388" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="414" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Lunge frei, Puls schnell, Bein dick</text>
+<line x1="420" y1="408" x2="446" y2="408" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,408 434.9,412.7 434.9,403.3" fill="#0f766e"/>
+<rect x="448" y="388" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="414" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Lungenembolie, Thrombose</text>
+<rect x="20" y="436" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="462" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Feuchte RG, Orthopnoe, viel Volumen</text>
+<line x1="420" y1="456" x2="446" y2="456" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,456 434.9,460.7 434.9,451.3" fill="#0f766e"/>
+<rect x="448" y="436" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="462" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Lungenödem, Überwässerung</text>
+<rect x="20" y="484" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="510" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Giemen, verlängerte Ausatmung</text>
+<line x1="420" y1="504" x2="446" y2="504" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,504 434.9,508.7 434.9,499.3" fill="#0f766e"/>
+<rect x="448" y="484" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="510" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">COPD- oder Asthma-Anfall</text>
+<rect x="20" y="532" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="558" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Fieber, Husten, Infiltrat</text>
+<line x1="420" y1="552" x2="446" y2="552" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,552 434.9,556.7 434.9,547.3" fill="#0f766e"/>
+<rect x="448" y="532" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="558" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Pneumonie, Aspiration</text>
+<rect x="20" y="580" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="606" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Einseitig leises Atemgeräusch</text>
+<line x1="420" y1="600" x2="446" y2="600" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,600 434.9,604.7 434.9,595.3" fill="#0f766e"/>
+<rect x="448" y="580" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="606" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Pneumothorax, Atelektase</text>
+<rect x="20" y="628" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="654" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Schläfrig, langsame Atmung</text>
+<line x1="420" y1="648" x2="446" y2="648" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,648 434.9,652.7 434.9,643.3" fill="#0f766e"/>
+<rect x="448" y="628" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="654" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Opioide</text>
+<rect x="20" y="676" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="702" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Blass, Hb fällt, Drainage voll</text>
+<line x1="420" y1="696" x2="446" y2="696" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,696 434.9,700.7 434.9,691.3" fill="#0f766e"/>
+<rect x="448" y="676" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="702" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Blutung, Anämie</text>
+<rect x="20" y="724" width="400" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="750" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Brustschmerz, ST-Veränderung</text>
+<line x1="420" y1="744" x2="446" y2="744" stroke="#0f766e" stroke-width="3"/>
+<polygon points="446,744 434.9,748.7 434.9,739.3" fill="#0f766e"/>
+<rect x="448" y="724" width="332" height="40" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="460" y="750" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">Herzinfarkt</text>
+<rect x="20" y="778" width="760" height="64" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="32" y="804" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Unklar oder schlechter: Hintergrund rufen.</text>
+<text x="32" y="829" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">„Angst“ erst, wenn das Gefährliche ausgeschlossen ist.</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Rechte Hüfte von vorn mit halbem Becken, Schema ohne Beschriftung, für das Bildquiz</title>
+  <rect width="800" height="640" fill="#ffffff"/>
+  <path d="M284.0,220.3 A92,92 0 0 1 409.7,346.0 Q420,385 432,415 L445,520 Q470,575 545,565 L705,522 L765,470 L765,382 L605,372 Q505,338 470,298 L548,112 Q470,38 330,62 Q262,130 284.0,220.3 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="585" cy="452" rx="72" ry="48" fill="#ffffff" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M424,318 Q420,384 440,388 Q458,384 452,322" fill="none" stroke="#8b7348" stroke-width="3"/>
+  <path d="M251.2,286.1 A80,80 0 1 1 302.6,375.2 Q270,410 263,438 Q290,458 262,480 L255,592 L190,592 L176,420 Q148,380 168,322 L196,333 Q222,318 251.2,286.1 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <text x="400" y="630" font-size="18" fill="#1f2937" text-anchor="middle">Rechte Hüfte von vorn, Schema: außen links, innen rechts.</text>
+</svg>

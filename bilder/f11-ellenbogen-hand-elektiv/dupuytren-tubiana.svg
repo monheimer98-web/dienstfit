@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, sans-serif">
+<title>Finger von der Seite, Schema in fünf Feldern: Morbus Dupuytren, Stadien N und I bis IV nach Tubiana mit zunehmendem Streckdefizit</title>
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Morbus Dupuytren: Stadien nach Tubiana (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Hand von der Seite, Finger nach rechts; gemessen wird das Streckdefizit des Fingers</text>
+<rect x="4" y="90" width="152" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="14" y="174" width="54" height="52" rx="16" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<polyline points="60,200 100.0,200.0 128.0,200.0 147.8,202.8" fill="none" stroke="#c9a58c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,200 100.0,200.0 128.0,200.0 147.8,202.8" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="220" r="8" fill="#0f766e"/>
+<line x1="60" y1="200" x2="146" y2="200" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="80" y="118" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">N</text>
+<text x="80" y="360" font-size="18" fill="#1f2937" text-anchor="middle">Knoten,</text>
+<text x="80" y="386" font-size="18" fill="#1f2937" text-anchor="middle">kein Defizit</text>
+<rect x="164" y="90" width="152" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="174" y="174" width="54" height="52" rx="16" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<polyline points="220,200 254.6,220.0 277.6,236.1 292.2,249.7" fill="none" stroke="#c9a58c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="220,200 254.6,220.0 277.6,236.1 292.2,249.7" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 190 222 L 220 220 L 250.6 226.9" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="212" cy="220" r="8" fill="#0f766e"/>
+<line x1="220" y1="200" x2="306" y2="200" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="240" y="118" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">I</text>
+<text x="240" y="360" font-size="18" fill="#1f2937" text-anchor="middle">11 bis 45°</text>
+<text x="240" y="386" font-size="18" fill="#1f2937" text-anchor="middle"></text>
+<rect x="324" y="90" width="152" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="334" y="174" width="54" height="52" rx="16" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<polyline points="380,200 410.6,225.7 420.2,252.0 424.4,271.6" fill="none" stroke="#c9a58c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="380,200 410.6,225.7 420.2,252.0 424.4,271.6" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 350 222 L 380 220 L 405.5 231.8" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="372" cy="220" r="8" fill="#0f766e"/>
+<line x1="380" y1="200" x2="466" y2="200" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="400" y="118" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">II</text>
+<text x="400" y="360" font-size="18" fill="#1f2937" text-anchor="middle">46 bis 90°</text>
+<text x="400" y="386" font-size="18" fill="#1f2937" text-anchor="middle"></text>
+<rect x="484" y="90" width="152" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="494" y="174" width="54" height="52" rx="16" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<polyline points="540,200 562.9,232.8 553.4,259.1 544.0,276.7" fill="none" stroke="#c9a58c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="540,200 562.9,232.8 553.4,259.1 544.0,276.7" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 510 222 L 540 220 L 556.4 237.4" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="532" cy="220" r="8" fill="#0f766e"/>
+<line x1="540" y1="200" x2="626" y2="200" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="560" y="118" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">III</text>
+<text x="560" y="360" font-size="18" fill="#1f2937" text-anchor="middle">91 bis 135°</text>
+<text x="560" y="386" font-size="18" fill="#1f2937" text-anchor="middle"></text>
+<rect x="644" y="90" width="152" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="654" y="174" width="54" height="52" rx="16" fill="#f6d7c3" stroke="#c9a58c" stroke-width="2"/>
+<polyline points="700,200 713.7,237.6 689.4,251.6 670.9,259.1" fill="none" stroke="#c9a58c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="700,200 713.7,237.6 689.4,251.6 670.9,259.1" fill="none" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 670 222 L 700 220 L 706.2 240.3" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="692" cy="220" r="8" fill="#0f766e"/>
+<line x1="700" y1="200" x2="786" y2="200" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="720" y="118" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">IV</text>
+<text x="720" y="360" font-size="18" fill="#1f2937" text-anchor="middle">über 135°</text>
+<text x="720" y="386" font-size="18" fill="#1f2937" text-anchor="middle"></text>
+<text x="400" y="446" font-size="18" fill="#334155" text-anchor="middle">grün: Knoten und Strang; gestrichelt: gestreckte Stellung</text>
+<text x="400" y="472" font-size="18" fill="#334155" text-anchor="middle">Gradgrenzen nach der DEGRO-Leitlinie 2022</text>
+</svg>

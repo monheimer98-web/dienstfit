@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>Analabszess: vier Lagen im Frontalschnitt durch Enddarm und Analkanal (Schema ohne Beschriftung der Abszesse)</title>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wo liegt der Analabszess? (Frontalschnitt, Schema)</text>
+
+<!-- Fettgewebe der Fossa ischioanalis und oberhalb des Levators -->
+<rect x="60" y="70" width="680" height="490" fill="#fef3c7"/>
+
+<!-- Levator ani -->
+<path d="M 80 250 L 300 382 L 312 404 L 70 270 Z" fill="#e7a6a0" stroke="#9f5f58" stroke-width="1.5"/>
+<path d="M 720 250 L 500 382 L 488 404 L 730 270 Z" fill="#e7a6a0" stroke="#9f5f58" stroke-width="1.5"/>
+
+<!-- Darmwand Rektum oben -->
+<rect x="340" y="70" width="32" height="320" fill="#f4b6a6" stroke="#9f5f58" stroke-width="1"/>
+<rect x="428" y="70" width="32" height="320" fill="#f4b6a6" stroke="#9f5f58" stroke-width="1"/>
+<!-- Lumen -->
+<rect x="372" y="70" width="56" height="490" fill="#ffffff"/>
+<!-- Schleimhaut / Anoderm -->
+<rect x="364" y="70" width="8" height="490" fill="#f6d7c3"/>
+<rect x="428" y="70" width="8" height="490" fill="#f6d7c3"/>
+
+<!-- Innerer Schließmuskel (verdickte Ringmuskulatur) -->
+<rect x="342" y="390" width="22" height="130" fill="#d98b84" stroke="#9f5f58" stroke-width="1.5"/>
+<rect x="436" y="390" width="22" height="130" fill="#d98b84" stroke="#9f5f58" stroke-width="1.5"/>
+<!-- Äußerer Schließmuskel -->
+<rect x="296" y="392" width="34" height="156" fill="#e7a6a0" stroke="#9f5f58" stroke-width="1.5"/>
+<rect x="470" y="392" width="34" height="156" fill="#e7a6a0" stroke="#9f5f58" stroke-width="1.5"/>
+
+<!-- Haut unten -->
+<rect x="60" y="548" width="304" height="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1"/>
+<rect x="436" y="548" width="304" height="20" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1"/>
+
+<!-- Abszesse (ohne Namen, für das Bildquiz) -->
+<g fill="#fde68a" stroke="#c2410c" stroke-width="3">
+  <ellipse cx="545" cy="285" rx="52" ry="34"/>
+  <ellipse cx="190" cy="440" rx="62" ry="46"/>
+  <ellipse cx="464" cy="455" rx="9" ry="34"/>
+  <ellipse cx="350" cy="535" rx="24" ry="11"/>
+</g>
+
+<!-- Beschriftung der Strukturen -->
+<g font-size="18" fill="#1f2937">
+  <text x="200" y="110">Rektum</text><line x1="268" y1="104" x2="340" y2="130" stroke="#334155" stroke-width="1.5"/>
+  <line x1="120" y1="200" x2="170" y2="290" stroke="#334155" stroke-width="1.5"/>
+  <text x="70" y="192">M. levator ani</text>
+  <text x="620" y="440">innerer</text>
+  <text x="620" y="462">Schließmuskel</text>
+  <line x1="616" y1="452" x2="448" y2="500" stroke="#334155" stroke-width="1.5"/>
+  <text x="620" y="512">äußerer</text>
+  <text x="620" y="534">Schließmuskel</text>
+  <line x1="616" y1="522" x2="490" y2="530" stroke="#334155" stroke-width="1.5"/>
+  <text x="70" y="604">Haut</text>
+  <line x1="110" y1="598" x2="140" y2="566" stroke="#334155" stroke-width="1.5"/>
+  <text x="400" y="604" text-anchor="middle">Analöffnung</text>
+  <line x1="400" y1="586" x2="400" y2="566" stroke="#334155" stroke-width="1.5"/>
+</g>
+<text x="400" y="640" font-size="18" fill="#334155" text-anchor="middle">Gelb: Abszess. Jede Lage kommt auf beiden Seiten vor.</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 866" font-family="system-ui, sans-serif">
+  <title>Ampel: Laborwerte nach Hüft- oder Knie-TEP, normal nach OP, abklären, sofort handeln</title>
+  <rect x="0" y="0" width="800" height="866" fill="#ffffff"/>
+  <text x="400" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Labor nach Hüft- oder Knie-TEP: die Ampel</text>
+  <rect x="10" y="60" width="162" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+  <text x="91" y="92" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Wert</text>
+  <rect x="172" y="60" width="206" height="50" fill="#86efac" stroke="#334155" stroke-width="1.5"/>
+  <text x="275" y="92" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Normal nach OP</text>
+  <rect x="378" y="60" width="206" height="50" fill="#fde047" stroke="#334155" stroke-width="1.5"/>
+  <text x="481" y="92" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Abklären</text>
+  <rect x="584" y="60" width="206" height="50" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <text x="687" y="92" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Sofort handeln</text>
+  <rect x="10" y="110" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="157" font-size="18" font-weight="700" fill="#1f2937">Hb</text>
+  <rect x="172" y="110" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="134" font-size="18" fill="#1f2937">fällt in den</text>
+  <text x="181" y="157" font-size="18" fill="#1f2937">ersten Tagen,</text>
+  <text x="181" y="180" font-size="18" fill="#1f2937">dann stabil</text>
+  <rect x="378" y="110" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="145.5" font-size="18" fill="#1f2937">fällt weiter,</text>
+  <text x="387" y="168.5" font-size="18" fill="#1f2937">Bein schwillt</text>
+  <rect x="584" y="110" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="134" font-size="18" fill="#1f2937">unter 7 g/dl, über 65</text>
+  <text x="593" y="157" font-size="18" fill="#1f2937">nach OP unter 8;</text>
+  <text x="593" y="180" font-size="18" fill="#1f2937">Kreislauf instabil</text>
+  <rect x="10" y="192" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="239" font-size="18" font-weight="700" fill="#1f2937">Thrombozyten</text>
+  <rect x="172" y="192" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="216" font-size="18" fill="#1f2937">Tief um Tag 2,</text>
+  <text x="181" y="239" font-size="18" fill="#1f2937">steigt bis Tag 4,</text>
+  <text x="181" y="262" font-size="18" fill="#1f2937">Woche 2 oft hoch</text>
+  <rect x="378" y="192" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="227.5" font-size="18" fill="#1f2937">unter 100:</text>
+  <text x="387" y="250.5" font-size="18" fill="#1f2937">Ursache suchen</text>
+  <rect x="584" y="192" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="216" font-size="18" fill="#1f2937">minus 50 % ab Tag 5</text>
+  <text x="593" y="239" font-size="18" fill="#1f2937">unter Heparin;</text>
+  <text x="593" y="262" font-size="18" fill="#1f2937">unter 50 + Blutung</text>
+  <rect x="10" y="274" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="321" font-size="18" font-weight="700" fill="#1f2937">Leukozyten</text>
+  <rect x="172" y="274" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="309.5" font-size="18" fill="#1f2937">leichter Anstieg</text>
+  <text x="181" y="332.5" font-size="18" fill="#1f2937">um Tag 2</text>
+  <rect x="378" y="274" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="309.5" font-size="18" fill="#1f2937">Anstieg mit</text>
+  <text x="387" y="332.5" font-size="18" fill="#1f2937">Fieber oder Fokus</text>
+  <rect x="584" y="274" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="309.5" font-size="18" fill="#1f2937">Neutrophile</text>
+  <text x="593" y="332.5" font-size="18" fill="#1f2937">unter 0,5/nl</text>
+  <rect x="10" y="356" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="403" font-size="18" font-weight="700" fill="#1f2937">CRP</text>
+  <rect x="172" y="356" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="391.5" font-size="18" fill="#1f2937">Gipfel Tag 2 bis 3,</text>
+  <text x="181" y="414.5" font-size="18" fill="#1f2937">dann Abfall</text>
+  <rect x="378" y="356" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="403" font-size="18" fill="#1f2937">fällt nicht ab</text>
+  <rect x="584" y="356" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="391.5" font-size="18" fill="#1f2937">steigt wieder,</text>
+  <text x="593" y="414.5" font-size="18" fill="#1f2937">dazu Sepsiszeichen</text>
+  <rect x="10" y="438" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="485" font-size="18" font-weight="700" fill="#1f2937">CK</text>
+  <rect x="172" y="438" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="473.5" font-size="18" fill="#1f2937">steigt deutlich,</text>
+  <text x="181" y="496.5" font-size="18" fill="#1f2937">Gipfel um Tag 2</text>
+  <rect x="378" y="438" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="473.5" font-size="18" fill="#1f2937">steigt nach</text>
+  <text x="387" y="496.5" font-size="18" fill="#1f2937">Tag 3 weiter</text>
+  <rect x="584" y="438" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="462" font-size="18" fill="#1f2937">sehr hoch, dazu</text>
+  <text x="593" y="485" font-size="18" fill="#1f2937">Kalium, Kreatinin</text>
+  <text x="593" y="508" font-size="18" fill="#1f2937">oder dunkler Urin</text>
+  <rect x="10" y="520" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="567" font-size="18" font-weight="700" fill="#1f2937">Calcium</text>
+  <rect x="172" y="520" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="544" font-size="18" fill="#1f2937">gesamt niedrig</text>
+  <text x="181" y="567" font-size="18" fill="#1f2937">bei tiefem Albumin,</text>
+  <text x="181" y="590" font-size="18" fill="#1f2937">ionisiert normal</text>
+  <rect x="378" y="520" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="555.5" font-size="18" fill="#1f2937">ionisiert niedrig,</text>
+  <text x="387" y="578.5" font-size="18" fill="#1f2937">keine Beschwerden</text>
+  <rect x="584" y="520" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="544" font-size="18" fill="#1f2937">korr. unter 1,9</text>
+  <text x="593" y="567" font-size="18" fill="#1f2937">oder Kribbeln;</text>
+  <text x="593" y="590" font-size="18" fill="#1f2937">über 3,5</text>
+  <rect x="10" y="602" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="649" font-size="18" font-weight="700" fill="#1f2937">Quick/INR</text>
+  <rect x="172" y="602" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="649" font-size="18" fill="#1f2937">normal</text>
+  <rect x="378" y="602" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="637.5" font-size="18" fill="#1f2937">leicht verändert,</text>
+  <text x="387" y="660.5" font-size="18" fill="#1f2937">keine Blutung</text>
+  <rect x="584" y="602" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="626" font-size="18" fill="#1f2937">mit Blutung oder</text>
+  <text x="593" y="649" font-size="18" fill="#1f2937">Thrombozyten und</text>
+  <text x="593" y="672" font-size="18" fill="#1f2937">Fibrinogen fallen</text>
+  <rect x="10" y="684" width="162" height="82" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="18" y="731" font-size="18" font-weight="700" fill="#1f2937">ALT (Leber)</text>
+  <rect x="172" y="684" width="206" height="82" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+  <text x="181" y="708" font-size="18" fill="#1f2937">unter dem</text>
+  <text x="181" y="731" font-size="18" fill="#1f2937">Zweifachen der</text>
+  <text x="181" y="754" font-size="18" fill="#1f2937">Obergrenze</text>
+  <rect x="378" y="684" width="206" height="82" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+  <text x="387" y="731" font-size="18" fill="#1f2937">2- bis 15-fach</text>
+  <rect x="584" y="684" width="206" height="82" fill="#fee2e2" stroke="#334155" stroke-width="1.5"/>
+  <text x="593" y="719.5" font-size="18" fill="#1f2937">über 15-fach oder</text>
+  <text x="593" y="742.5" font-size="18" fill="#1f2937">INR hoch, verwirrt</text>
+  <text x="400" y="796" text-anchor="middle" font-size="18" fill="#1f2937">Lernschema. Es gelten die Grenzen deines Labors</text>
+  <text x="400" y="821" text-anchor="middle" font-size="18" fill="#1f2937">und der Hausstandard. Kalium, Natrium, Niere: Kapitel A15.</text>
+  <text x="400" y="846" text-anchor="middle" font-size="18" fill="#1f2937">Hb und Transfusion: Kapitel A10. HIT: Kapitel D02.</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1376" font-family="system-ui, sans-serif">
+<title>Zeitstrahl einer Nacht in der Notaufnahme von 17 bis 7 Uhr mit Dringlichkeit je Patient</title>
+<rect x="0" y="0" width="800" height="1376" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Die Nacht in der Notaufnahme</text>
+<circle cx="72" cy="66" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="90" y="72" font-size="18" fill="#1f2937">Lebensgefahr</text>
+<circle cx="342" cy="66" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="360" y="72" font-size="18" fill="#1f2937">dringend, Hintergrund oft sofort</text>
+<circle cx="72" cy="98" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="90" y="104" font-size="18" fill="#1f2937">selbst versorgen</text>
+<circle cx="342" cy="98" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="360" y="104" font-size="18" fill="#1f2937">Dienstbeginn, Übergabe</text>
+<circle cx="72" cy="130" r="11" fill="#ffffff" stroke="#475569" stroke-width="2"/><circle cx="72" cy="130" r="16" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="96" y="136" font-size="18" fill="#1f2937">mehreres gleichzeitig</text>
+<line x1="130" y1="170" x2="130" y2="1320" stroke="#334155" stroke-width="3"/>
+<text x="108" y="176" font-size="18" fill="#1f2937" text-anchor="end">17:00</text>
+<circle cx="130" cy="170" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="158" y="176" font-size="18" fill="#1f2937">Dienstbeginn: Übergabe vom Tagdienst</text>
+<text x="108" y="222" font-size="18" fill="#1f2937" text-anchor="end">17:00</text>
+<circle cx="130" cy="216" r="16" fill="none" stroke="#0f766e" stroke-width="3"/>
+<circle cx="130" cy="216" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="222" font-size="18" fill="#1f2937">Dienstbeginn: neun am Board, einer über der Zielzeit</text>
+<text x="108" y="268" font-size="18" fill="#1f2937" text-anchor="end">17:40</text>
+<circle cx="130" cy="262" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="158" y="268" font-size="18" fill="#1f2937">Kabine 3: Kind, der Arm hängt</text>
+<text x="108" y="314" font-size="18" fill="#1f2937" text-anchor="end">18:10</text>
+<circle cx="130" cy="308" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="158" y="314" font-size="18" fill="#1f2937">Kabine 5: umgeknickt, Weber B</text>
+<text x="108" y="360" font-size="18" fill="#1f2937" text-anchor="end">19:30</text>
+<circle cx="130" cy="354" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="360" font-size="18" fill="#1f2937">Kabine 2: 86 Jahre, Bein verkürzt</text>
+<text x="108" y="406" font-size="18" fill="#1f2937" text-anchor="end">20:05</text>
+<circle cx="130" cy="400" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="406" font-size="18" fill="#1f2937">Kabine 6: Handgelenk wie eine Gabel</text>
+<text x="108" y="452" font-size="18" fill="#1f2937" text-anchor="end">20:40</text>
+<circle cx="130" cy="446" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="452" font-size="18" fill="#1f2937">Kabine 4: Schnitt in die Hohlhand</text>
+<text x="108" y="498" font-size="18" fill="#1f2937" text-anchor="end">21:30</text>
+<circle cx="130" cy="492" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="498" font-size="18" fill="#1f2937">Kabine 1: offener Unterschenkel nach Motorradsturz</text>
+<text x="108" y="544" font-size="18" fill="#1f2937" text-anchor="end">21:45</text>
+<circle cx="130" cy="538" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="158" y="544" font-size="18" fill="#1f2937">Kabine 3: die Schulter ist raus</text>
+<text x="108" y="590" font-size="18" fill="#1f2937" text-anchor="end">22:00</text>
+<circle cx="130" cy="584" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="590" font-size="18" fill="#1f2937">Kabine 2: Sturz mit Platzwunde unter Apixaban</text>
+<text x="108" y="636" font-size="18" fill="#1f2937" text-anchor="end">23:10</text>
+<circle cx="130" cy="630" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="636" font-size="18" fill="#1f2937">Kabine 5: „Lymphknoten oder Abszess“ in der Leiste</text>
+<text x="108" y="682" font-size="18" fill="#1f2937" text-anchor="end">23:30</text>
+<circle cx="130" cy="676" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="682" font-size="18" fill="#1f2937">Kabine 6: Bauchschmerz rechts unten, 24 Jahre</text>
+<text x="108" y="728" font-size="18" fill="#1f2937" text-anchor="end">23:50</text>
+<circle cx="130" cy="722" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="728" font-size="18" fill="#1f2937">Telefon: Voranmeldung Motorrad gegen Leitplanke</text>
+<text x="108" y="774" font-size="18" fill="#1f2937" text-anchor="end">00:30</text>
+<circle cx="130" cy="768" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="774" font-size="18" fill="#1f2937">Kabine 4: Sturz auf den Lenker, eFAST</text>
+<text x="108" y="820" font-size="18" fill="#1f2937" text-anchor="end">00:40</text>
+<circle cx="130" cy="814" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="820" font-size="18" fill="#1f2937">Kabine 1: der junge Mann, der erst wach war</text>
+<text x="108" y="866" font-size="18" fill="#1f2937" text-anchor="end">01:20</text>
+<circle cx="130" cy="860" r="16" fill="none" stroke="#0f766e" stroke-width="3"/>
+<circle cx="130" cy="860" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="866" font-size="18" fill="#1f2937">Drei Anrufe zugleich: Schockraum, Kompartment, Hüfte</text>
+<text x="108" y="912" font-size="18" fill="#1f2937" text-anchor="end">02:10</text>
+<circle cx="130" cy="906" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="158" y="912" font-size="18" fill="#1f2937">Kabine 3: Finger in der Presse, Arbeitsunfall</text>
+<text x="108" y="958" font-size="18" fill="#1f2937" text-anchor="end">02:25</text>
+<circle cx="130" cy="952" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="958" font-size="18" fill="#1f2937">Kabine 5: „gegen eine Tür geschlagen“</text>
+<text x="108" y="1004" font-size="18" fill="#1f2937" text-anchor="end">03:05</text>
+<circle cx="130" cy="998" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="1004" font-size="18" fill="#1f2937">Kabine 6: „Verdacht auf Nierenkolik“</text>
+<text x="108" y="1050" font-size="18" fill="#1f2937" text-anchor="end">03:30</text>
+<circle cx="130" cy="1044" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="1050" font-size="18" fill="#1f2937">Kabine 2: der Gips, der drückt</text>
+<text x="108" y="1096" font-size="18" fill="#1f2937" text-anchor="end">03:50</text>
+<circle cx="130" cy="1090" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="1096" font-size="18" fill="#1f2937">Kabine 4: aus dem Bett gefallen, steife Wirbelsäule</text>
+<text x="108" y="1142" font-size="18" fill="#1f2937" text-anchor="end">04:20</text>
+<circle cx="130" cy="1136" r="11" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+<text x="158" y="1142" font-size="18" fill="#1f2937">Schockraum: Lenkradanprall, Blutdruck fällt</text>
+<text x="108" y="1188" font-size="18" fill="#1f2937" text-anchor="end">04:50</text>
+<circle cx="130" cy="1182" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="1188" font-size="18" fill="#1f2937">Kabine 6: heißes Knie</text>
+<text x="108" y="1234" font-size="18" fill="#1f2937" text-anchor="end">05:20</text>
+<circle cx="130" cy="1228" r="11" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+<text x="158" y="1234" font-size="18" fill="#1f2937">Kabine 3: „stärkste Schmerzen am After“</text>
+<text x="108" y="1280" font-size="18" fill="#1f2937" text-anchor="end">05:40</text>
+<circle cx="130" cy="1274" r="16" fill="none" stroke="#0f766e" stroke-width="3"/>
+<circle cx="130" cy="1274" r="11" fill="#facc15" stroke="#a16207" stroke-width="2"/>
+<text x="158" y="1280" font-size="18" fill="#1f2937">Schockraum und Kabine 8: neue Lähmung, Verlegung</text>
+<text x="108" y="1326" font-size="18" fill="#1f2937" text-anchor="end">06:50</text>
+<circle cx="130" cy="1320" r="11" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="158" y="1326" font-size="18" fill="#1f2937">Übergabe nach der Nacht</text>
+</svg>

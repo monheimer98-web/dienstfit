@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>Kalium intravenös auf Normalstation: vier Regeln</title>
+<desc>Regelkarte nach der Fachinformation Kaliumchlorid 7,45 Prozent: nur verdünnt, nur über Pumpe, höchstens 10 mmol pro Stunde, normalerweise höchstens 40 mmol pro Liter, nie als Bolus.</desc>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2937">Kalium i.v. auf Normalstation</text>
+<rect x="40" y="70" width="720" height="96" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="70" y="108" font-size="21" font-weight="bold" fill="#1f2937">1  Nur verdünnt, nie unverdünnt, nie als Bolus</text>
+<text x="70" y="140" font-size="18" fill="#1f2937">KCl 7,45 %: 1 ml = 1 mmol. In Trägerlösung geben, gut mischen</text>
+<rect x="40" y="180" width="720" height="96" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="70" y="218" font-size="21" font-weight="bold" fill="#1f2937">2  Höchstens 40 mmol pro Liter Lösung</text>
+<text x="70" y="250" font-size="18" fill="#1f2937">z. B. 20 mmol in 500 ml oder 40 mmol in 1000 ml</text>
+<rect x="40" y="290" width="720" height="96" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="70" y="328" font-size="21" font-weight="bold" fill="#1f2937">3  Höchstens 10 mmol pro Stunde, immer über Pumpe</text>
+<text x="70" y="360" font-size="18" fill="#1f2937">40 mmol in 1000 ml: mindestens 4 Stunden (250 ml/h)</text>
+<rect x="40" y="400" width="720" height="96" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+<text x="70" y="438" font-size="21" font-weight="bold" fill="#1f2937">4  Kontrolle: Kalium, Kreatinin, Magnesium</text>
+<text x="70" y="470" font-size="18" fill="#1f2937">Vorsicht: Niere, ACE-Hemmer, Sartan, K-sparende Diuretika</text>
+<rect x="40" y="510" width="720" height="124" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="548" font-size="21" font-weight="bold" text-anchor="middle" fill="#c2410c">Schneller als 10 mmol pro Stunde?</text>
+<text x="400" y="580" font-size="18" text-anchor="middle" fill="#1f2937">Bis 20 mmol/h nur bei schwerem, symptomatischem Mangel</text>
+<text x="400" y="608" font-size="18" text-anchor="middle" fill="#1f2937">(unter 2,5 mmol/l): Monitor, Hintergrund, Überwachung</text>
+</svg>

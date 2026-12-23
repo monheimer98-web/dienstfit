@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" font-family="system-ui, sans-serif">
+  <title>Stromunfall in der Notaufnahme: Ablauf und Überwachung</title>
+  <rect width="800" height="780" fill="#ffffff"/>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="100" y="16" width="600" height="96" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="400" y="46" font-size="20" font-weight="bold">Strom: Eigenschutz, dann xABCDE</text>
+    <text x="400" y="74">Spannung, Stromart, Weg, bewusstlos, Stillstand?</text>
+    <text x="400" y="100">12-Kanal-EKG, ganze Haut: Ein- und Austrittsstelle</text>
+  </g>
+  <line x1="400" y1="112" x2="400" y2="146" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <rect x="100" y="150" width="600" height="96" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="400" y="180" font-weight="bold">Bewusstlosigkeit, Kreislaufstillstand</text>
+    <text x="400" y="206" font-weight="bold">oder auffälliges EKG?</text>
+    <text x="400" y="232">(anfangs bei bis zu 30 % EKG-Veränderungen)</text>
+  </g>
+  <line x1="250" y1="246" x2="210" y2="296" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <line x1="550" y1="246" x2="590" y2="296" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <text x="196" y="280" font-size="20" font-weight="bold" fill="#c2410c">ja</text>
+  <text x="586" y="280" font-size="20" font-weight="bold" fill="#0f766e">nein</text>
+  <rect x="30" y="300" width="350" height="130" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="48" y="330" font-weight="bold">EKG-Monitor mindestens</text>
+    <text x="48" y="354" font-weight="bold">24 Stunden</text>
+    <text x="48" y="384">Hintergrund sofort,</text>
+    <text x="48" y="410">Rhythmus nach Kapitel a14</text>
+  </g>
+  <rect x="420" y="300" width="350" height="130" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="438" y="330" font-weight="bold">Kein langes Monitoring</text>
+    <text x="438" y="354" font-weight="bold">nötig (BBA)</text>
+    <text x="438" y="384">Haut und Hand trotzdem</text>
+    <text x="438" y="410">ansehen, Hintergrund fragen</text>
+  </g>
+  <rect x="30" y="456" width="740" height="306" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="48" y="488" font-weight="bold">Immer zusätzlich denken an</text>
+    <text x="48" y="520">Tiefe Muskelschäden unter kleiner Strommarke, vor allem</text>
+    <text x="48" y="546">über 1000 Volt: Kompartment prüfen, Puls fehlt erst spät</text>
+    <text x="48" y="578">Myoglobin und Herzenzyme; dunkler Urin: Ziel 2 ml/kg/h</text>
+    <text x="48" y="610">Begleitverletzungen durch Sturz oder Wurf: FAST, Trauma-Scan</text>
+    <text x="48" y="642">Strommarke ist ein Zentrumskriterium; Augen untersuchen lassen</text>
+    <text x="48" y="674">Lichtbogen ohne Durchfluss: behandeln wie eine Verbrennung</text>
+    <text x="48" y="706">Schulter nach Krampf: hintere Luxation (Kapitel h07)</text>
+    <text x="48" y="738" fill="#c2410c" font-weight="bold">Kompartmentverdacht: Hintergrund sofort (a19, g04)</text>
+  </g>
+</svg>

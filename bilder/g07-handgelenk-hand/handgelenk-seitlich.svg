@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Seitliche Handgelenkaufnahme, Schema: normale Linie Radius, Lunatum, Kapitatum; perilunäre Luxation; Lunatumluxation</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Seitliches Röntgen: stehen die drei in einer Linie?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema; palmar links, dorsal rechts; Radius, Lunatum, Kapitatum</text>
+
+<line x1="270" y1="90" x2="270" y2="520" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="530" y1="90" x2="530" y2="520" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- Panel 1: normal -->
+<text x="140" y="110" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">normal</text>
+<path d="M100,500 L100,330 Q140,355 180,330 L180,500 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M98,307 Q140,377 182,307 Q140,335 98,307 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="140" cy="275" rx="28" ry="46" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="140" y1="160" x2="140" y2="500" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="140" y="548" font-size="18" fill="#1f2937" text-anchor="middle">Kapitatum sitzt in der</text>
+<text x="140" y="572" font-size="18" fill="#1f2937" text-anchor="middle">Schale des Lunatums,</text>
+<text x="140" y="596" font-size="18" fill="#1f2937" text-anchor="middle">alle in einer Linie</text>
+
+<!-- Panel 2: perilunär -->
+<text x="400" y="110" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">perilunär luxiert</text>
+<path d="M360,500 L360,330 Q400,355 440,330 L440,500 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M358,307 Q400,377 442,307 Q400,335 358,307 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="462" cy="262" rx="28" ry="46" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="400" y1="160" x2="400" y2="500" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<path d="M412,232 C430,214 446,212 458,218" fill="none" stroke="#c2410c" stroke-width="3"/>
+<path d="M452,210 L462,220 L448,224 Z" fill="#c2410c"/>
+<text x="400" y="548" font-size="18" fill="#1f2937" text-anchor="middle">Lunatum bleibt auf dem</text>
+<text x="400" y="572" font-size="18" fill="#1f2937" text-anchor="middle">Radius, Kapitatum steht</text>
+<text x="400" y="596" font-size="18" fill="#1f2937" text-anchor="middle">meist dorsal daneben</text>
+
+<!-- Panel 3: Lunatumluxation -->
+<text x="660" y="110" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Lunatum luxiert</text>
+<path d="M620,500 L620,330 Q660,355 700,330 L700,500 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<g transform="rotate(-80 590 360)">
+  <path d="M548,352 Q590,422 632,352 Q590,380 548,352 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+</g>
+<ellipse cx="664" cy="296" rx="28" ry="46" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="660" y1="160" x2="660" y2="500" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="660" y="548" font-size="18" fill="#1f2937" text-anchor="middle">Lunatum nach palmar</text>
+<text x="660" y="572" font-size="18" fill="#1f2937" text-anchor="middle">gekippt: die ausgekippte</text>
+<text x="660" y="596" font-size="18" fill="#1f2937" text-anchor="middle">Teetasse</text>
+
+<text x="400" y="630" font-size="18" fill="#c2410c" text-anchor="middle">Beide: sofort Hintergrund, Medianus prüfen, Reposition als Notfall</text>
+</svg>

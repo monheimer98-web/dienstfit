@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 726" font-family="system-ui, sans-serif">
+<title>Untersuchung des Fußes in acht Stationen</title>
+<rect width="800" height="726" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<text x="400" y="38" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="700">Fuß untersuchen: acht Stationen</text>
+<rect x="20" y="62" width="640" height="70" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/><circle cx="60" cy="97" r="23" fill="#0f766e"/><text x="60" y="104" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="100" y="92" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Schuhe und Gang</text>
+<text x="100" y="119" font-size="20" fill="#1f2937" text-anchor="start">Sohle, Abrieb, Einlage, Hinken</text>
+<rect x="20" y="144" width="640" height="70" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/><circle cx="60" cy="179" r="23" fill="#0f766e"/><text x="60" y="186" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="100" y="174" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Stand von vorn</text>
+<text x="100" y="201" font-size="20" fill="#1f2937" text-anchor="start">Großzehe, Kleinzehen, Quergewölbe</text>
+<rect x="20" y="226" width="640" height="70" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/><circle cx="60" cy="261" r="23" fill="#0f766e"/><text x="60" y="268" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="100" y="256" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Stand von hinten</text>
+<text x="100" y="283" font-size="20" fill="#1f2937" text-anchor="start">Ferse, Zehen außen, Längsgewölbe</text>
+<rect x="20" y="308" width="640" height="70" rx="12" fill="#f8fafc" stroke="#0f766e" stroke-width="2.5"/><circle cx="60" cy="343" r="23" fill="#0f766e"/><text x="60" y="350" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="100" y="338" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Zehenspitzenstand</text>
+<text x="100" y="365" font-size="20" fill="#1f2937" text-anchor="start">beide, dann je ein Bein</text>
+<rect x="20" y="390" width="640" height="70" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2.5"/><circle cx="60" cy="425" r="23" fill="#1d4ed8"/><text x="60" y="432" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="100" y="420" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Sitzen: Haut, Durchblutung, Gefühl</text>
+<text x="100" y="447" font-size="20" fill="#1f2937" text-anchor="start">Sohle, Nägel, Pulse, Monofilament</text>
+<rect x="20" y="472" width="640" height="70" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2.5"/><circle cx="60" cy="507" r="23" fill="#1d4ed8"/><text x="60" y="514" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<text x="100" y="502" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Sitzen: Druckpunkte</text>
+<text x="100" y="529" font-size="20" fill="#1f2937" text-anchor="start">Schmerzhafte Stelle zuletzt</text>
+<rect x="20" y="554" width="640" height="70" rx="12" fill="#f8fafc" stroke="#1d4ed8" stroke-width="2.5"/><circle cx="60" cy="589" r="23" fill="#1d4ed8"/><text x="60" y="596" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">7</text>
+<text x="100" y="584" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Sitzen: Bewegen und Stabilität</text>
+<text x="100" y="611" font-size="20" fill="#1f2937" text-anchor="start">OSG, USG, Großzehe, Schublade</text>
+<rect x="20" y="636" width="640" height="70" rx="12" fill="#f8fafc" stroke="#c2410c" stroke-width="2.5"/><circle cx="60" cy="671" r="23" fill="#c2410c"/><text x="60" y="678" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">8</text>
+<text x="100" y="666" font-size="22" fill="#1f2937" text-anchor="start" font-weight="700">Bauchlage</text>
+<text x="100" y="693" font-size="20" fill="#1f2937" text-anchor="start">Achillessehne, Thompson-Test</text>
+<line x1="684.0" y1="62.0" x2="684.0" y2="378.0" stroke="#0f766e" stroke-width="5" />
+<text x="698" y="227" font-size="20" fill="#0f766e" text-anchor="start" font-weight="700">STEHEN</text>
+<line x1="684.0" y1="390.0" x2="684.0" y2="624.0" stroke="#1d4ed8" stroke-width="5" />
+<text x="698" y="514" font-size="20" fill="#1d4ed8" text-anchor="start" font-weight="700">SITZEN</text>
+<line x1="684.0" y1="636.0" x2="684.0" y2="706.0" stroke="#c2410c" stroke-width="5" />
+<text x="698" y="678" font-size="20" fill="#c2410c" text-anchor="start" font-weight="700">LIEGEN</text>
+
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1080" font-family="system-ui, sans-serif">
+  <title>Ablauf einer Begutachtung in der gesetzlichen Unfallversicherung in sechs Schritten, rechts jeweils, wer handelt</title>
+  <rect x="0" y="0" width="800" height="1080" fill="#ffffff"/>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <text x="40" y="48" font-size="26" font-weight="700" fill="#1f2937">Ablauf einer Begutachtung (Unfallversicherung)</text>
+  <text x="590" y="92" font-size="18" font-weight="700" fill="#0f766e">Wer handelt?</text>
+
+  <!-- Schritt 1 -->
+  <rect x="40" y="110" width="520" height="120" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="78" cy="170" r="22" fill="#0f766e"/>
+  <text x="78" y="177" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="115" y="158" font-size="21" font-weight="700" fill="#1f2937">Träger schlägt Gutachter vor</text>
+  <text x="115" y="192" font-size="20" fill="#1f2937">Versicherte wählt aus (§ 200 SGB VII)</text>
+  <text x="590" y="162" font-size="19" fill="#1f2937">UV-Träger,</text>
+  <text x="590" y="188" font-size="19" fill="#1f2937">Versicherte</text>
+  <line x1="300" y1="232" x2="300" y2="266" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+  <!-- Schritt 2 -->
+  <rect x="40" y="270" width="520" height="120" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="78" cy="330" r="22" fill="#0f766e"/>
+  <text x="78" y="337" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="115" y="318" font-size="21" font-weight="700" fill="#1f2937">Auftrag mit Fragen kommt an</text>
+  <text x="115" y="352" font-size="20" fill="#1f2937">Fragen, Frist, Unterlagen prüfen</text>
+  <text x="590" y="322" font-size="19" fill="#1f2937">beauftragte</text>
+  <text x="590" y="348" font-size="19" fill="#1f2937">Gutachterin</text>
+  <line x1="300" y1="392" x2="300" y2="426" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+  <!-- Schritt 3 -->
+  <rect x="40" y="430" width="520" height="120" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="78" cy="490" r="22" fill="#0f766e"/>
+  <text x="78" y="497" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="115" y="478" font-size="21" font-weight="700" fill="#1f2937">Akten lesen: Anknüpfungstatsachen</text>
+  <text x="115" y="512" font-size="20" fill="#1f2937">Erstbefund, Vorbefunde, Bilder</text>
+  <text x="590" y="482" font-size="19" font-weight="700" fill="#0f766e">du bereitest vor</text>
+  <line x1="300" y1="552" x2="300" y2="586" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+  <!-- Schritt 4 -->
+  <rect x="40" y="590" width="520" height="120" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="78" cy="650" r="22" fill="#0f766e"/>
+  <text x="78" y="657" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="115" y="638" font-size="21" font-weight="700" fill="#1f2937">Termin, Begegnung, Untersuchung</text>
+  <text x="115" y="672" font-size="20" fill="#1f2937">Messblatt vollständig ausfüllen</text>
+  <text x="590" y="642" font-size="19" fill="#1f2937">Begegnung: selbst</text>
+  <text x="590" y="668" font-size="19" font-weight="700" fill="#0f766e">du misst mit</text>
+  <line x1="300" y1="712" x2="300" y2="746" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+  <!-- Schritt 5 -->
+  <rect x="40" y="750" width="520" height="120" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="78" cy="810" r="22" fill="#0f766e"/>
+  <text x="78" y="817" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="115" y="798" font-size="21" font-weight="700" fill="#1f2937">Schreiben: binnen 3 Wochen</text>
+  <text x="115" y="832" font-size="20" fill="#1f2937">sonst Träger sofort benachrichtigen</text>
+  <text x="590" y="800" font-size="19" font-weight="700" fill="#0f766e">du: Entwurf</text>
+  <text x="590" y="826" font-size="19" fill="#1f2937">Gutachterin prüft</text>
+  <text x="590" y="852" font-size="19" fill="#1f2937">und unterschreibt</text>
+  <line x1="300" y1="872" x2="300" y2="906" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+  <!-- Schritt 6 -->
+  <rect x="40" y="910" width="520" height="120" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="78" cy="970" r="22" fill="#0f766e"/>
+  <text x="78" y="977" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="115" y="958" font-size="21" font-weight="700" fill="#1f2937">Träger prüft und würdigt</text>
+  <text x="115" y="992" font-size="20" fill="#1f2937">Bescheid: Unfallfolgen und MdE</text>
+  <text x="590" y="982" font-size="19" fill="#1f2937">UV-Träger</text>
+
+  <text x="40" y="1064" font-size="18" fill="#334155">Grün: Schritte, bei denen Weiterbildungsassistenten mitarbeiten</text>
+</svg>

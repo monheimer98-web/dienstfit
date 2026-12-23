@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="system-ui, sans-serif">
+<title>Ruhigstellung an Schulter und Oberarm im zeitlichen Ablauf (Schema nach den DGOU-Leitlinien)</title>
+<rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schulter und Oberarm: wie lange ruhig?</text>
+
+<!-- Achse: Woche 0 bis 12, x = 60 + 55*w -->
+<line x1="60" y1="420" x2="730" y2="420" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <line x1="60" y1="414" x2="60" y2="426" stroke="#334155" stroke-width="2"/><text x="60" y="448">0</text>
+  <line x1="115" y1="414" x2="115" y2="426" stroke="#334155" stroke-width="2"/><text x="115" y="448">1</text>
+  <line x1="170" y1="414" x2="170" y2="426" stroke="#334155" stroke-width="2"/><text x="170" y="448">2</text>
+  <line x1="225" y1="414" x2="225" y2="426" stroke="#334155" stroke-width="2"/><text x="225" y="448">3</text>
+  <line x1="280" y1="414" x2="280" y2="426" stroke="#334155" stroke-width="2"/><text x="280" y="448">4</text>
+  <line x1="390" y1="414" x2="390" y2="426" stroke="#334155" stroke-width="2"/><text x="390" y="448">6</text>
+  <line x1="500" y1="414" x2="500" y2="426" stroke="#334155" stroke-width="2"/><text x="500" y="448">8</text>
+  <line x1="610" y1="414" x2="610" y2="426" stroke="#334155" stroke-width="2"/><text x="610" y="448">10</text>
+  <line x1="720" y1="414" x2="720" y2="426" stroke="#334155" stroke-width="2"/><text x="720" y="448">12</text>
+</g>
+<text x="730" y="404" font-size="18" fill="#334155" text-anchor="end">Wochen</text>
+
+<!-- Zeile 1: Oberarmkopf -->
+<text x="60" y="80" font-size="20" font-weight="700" fill="#1f2937">Oberarmkopf, konservativ</text>
+<rect x="60" y="92" width="55" height="30" rx="5" fill="#0f766e"/>
+<rect x="115" y="92" width="110" height="30" rx="0" fill="#0f766e" opacity="0.35"/>
+<rect x="225" y="92" width="505" height="30" rx="5" fill="#99f6e4"/>
+<text x="240" y="114" font-size="18" fill="#1f2937">früh bewegen, bis zur Schmerzgrenze</text>
+<text x="60" y="148" font-size="18" fill="#334155">kurz ruhig (z. B. Gilchrist); 1 Woche war kurzfristig besser</text>
+<text x="60" y="172" font-size="18" fill="#334155">als 3 Wochen, nach 1 Jahr kaum Unterschied</text>
+
+<!-- Zeile 2: Oberarmschaft -->
+<text x="60" y="220" font-size="20" font-weight="700" fill="#1f2937">Oberarmschaft, konservativ</text>
+<rect x="60" y="232" width="165" height="30" rx="5" fill="#0f766e"/>
+<text x="70" y="254" font-size="18" fill="#ffffff">Gilchrist + U</text>
+<rect x="225" y="232" width="495" height="30" rx="5" fill="#99f6e4"/>
+<text x="240" y="254" font-size="18" fill="#1f2937">Brace (Sarmiento) 8 bis 10 Wochen, bewegen</text>
+<text x="60" y="288" font-size="18" fill="#334155">2 bis 3 Wochen Gilchrist mit Gips-U-Schiene oder Desault,</text>
+<text x="60" y="312" font-size="18" fill="#334155">N. radialis vorher und im Verlauf prüfen</text>
+
+<!-- Zeile 3: Schlüsselbein -->
+<text x="60" y="356" font-size="20" font-weight="700" fill="#1f2937">Schlüsselbein, Schaftmitte</text>
+<text x="60" y="384" font-size="18" fill="#334155">Schlinge oder Rucksackverband: Rucksack ohne belegten Vorteil</text>
+
+<!-- Legende -->
+<rect x="60" y="474" width="34" height="18" rx="4" fill="#0f766e"/>
+<text x="102" y="489" font-size="18" fill="#1f2937">ruhiggestellt</text>
+<rect x="240" y="474" width="34" height="18" rx="4" fill="#99f6e4"/>
+<text x="282" y="489" font-size="18" fill="#1f2937">funktionell, mit Bewegung</text>
+<text x="60" y="526" font-size="18" fill="#334155">Schema; Zeiten nach Leitlinie, im Einzelfall nach Anordnung.</text>
+</svg>

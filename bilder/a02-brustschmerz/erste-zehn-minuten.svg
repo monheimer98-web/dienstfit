@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 604" font-family="system-ui, sans-serif">
+<title>Brustschmerz: die ersten zehn Minuten (Schema)</title>
+<desc>Ablauf in sechs Schritten von der Ankunft am Bett bis zur Entscheidung STEMI oder kein STEMI.</desc>
+<rect x="0" y="0" width="800" height="604" fill="#ffffff"/>
+<text x="20" y="38" font-size="22" font-weight="600" fill="#1f2937">Brustschmerz: die ersten zehn Minuten</text>
+<line x1="90" y1="80" x2="90" y2="534" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="70" width="140" height="56" rx="28" fill="#0f766e"/>
+<text x="90" y="105" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">sofort</text>
+<rect x="176" y="70" width="604" height="56" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="192" y="105" font-size="19" fill="#1f2937">Hingehen, ansehen: wach? Atmung? Haut? Puls?</text>
+<rect x="20" y="154" width="140" height="56" rx="28" fill="#0f766e"/>
+<text x="90" y="189" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">sofort</text>
+<rect x="176" y="154" width="604" height="56" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="192" y="189" font-size="19" fill="#1f2937">Monitor, Defi ans Bett, RR, SpO₂, Atemfrequenz</text>
+<rect x="20" y="238" width="140" height="56" rx="28" fill="#0f766e"/>
+<text x="90" y="273" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">bis 10 min</text>
+<rect x="176" y="238" width="604" height="56" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="192" y="273" font-size="19" fill="#1f2937">12-Kanal-EKG schreiben und selbst lesen</text>
+<rect x="20" y="322" width="140" height="56" rx="28" fill="#0f766e"/>
+<text x="90" y="357" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">parallel</text>
+<rect x="176" y="322" width="604" height="56" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="192" y="357" font-size="19" fill="#1f2937">Zugang, Blut: Troponin, Blutbild, Kreatinin, Gerinnung</text>
+<rect x="20" y="406" width="140" height="56" rx="28" fill="#c2410c"/>
+<text x="90" y="441" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">STEMI?</text>
+<rect x="176" y="406" width="604" height="56" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="192" y="441" font-size="19" fill="#1f2937">112 und Zentrum mit Herzkatheter anrufen, Hintergrund</text>
+<rect x="20" y="490" width="140" height="56" rx="28" fill="#0f766e"/>
+<text x="90" y="525" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">kein STEMI</text>
+<rect x="176" y="490" width="604" height="56" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="192" y="525" font-size="19" fill="#1f2937">Instabil: wie STEMI. Sonst EKG, Troponin, Hintergrund</text>
+</svg>

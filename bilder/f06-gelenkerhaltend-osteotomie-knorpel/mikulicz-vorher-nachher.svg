@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1120" font-family="system-ui, sans-serif">
+  <title>Traglinie (Mikulicz-Linie) vor und nach aufklappender Umstellungsosteotomie, Schema eines rechten Beins von vorn</title>
+  <rect x="0" y="0" width="800" height="1120" fill="#ffffff"/>
+  <text x="40.0" y="44.0" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">Traglinie vor und nach Umstellung (Schema)</text>
+  <text x="40.0" y="76.0" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">rechtes Bein von vorn: lateral links, medial rechts; übertrieben</text>
+  <text x="60.0" y="118.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">vorher: Varus (O-Bein)</text>
+  <text x="440.0" y="118.0" font-size="21" font-weight="700" fill="#1f2937" text-anchor="start">nachher: geplant</text>
+  <line x1="130.0" y1="618.0" x2="192.0" y2="931.0" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/><line x1="130.0" y1="618.0" x2="192.0" y2="931.0" stroke="#f3e9d2" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="130.0" cy="610.0" r="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <ellipse cx="192.0" cy="939.0" rx="10" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="170.0" y1="228.0" x2="186.0" y2="526.0" stroke="#b79f6e" stroke-width="46" stroke-linecap="round"/><line x1="170.0" y1="228.0" x2="186.0" y2="526.0" stroke="#f3e9d2" stroke-width="40" stroke-linecap="round"/>
+  <line x1="210.0" y1="170.0" x2="176.0" y2="222.0" stroke="#b79f6e" stroke-width="36" stroke-linecap="round"/><line x1="210.0" y1="170.0" x2="176.0" y2="222.0" stroke="#f3e9d2" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="144.0" cy="214.0" r="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="150.0" y1="220.0" x2="170.0" y2="248.0" stroke="#b79f6e" stroke-width="32" stroke-linecap="round"/><line x1="150.0" y1="220.0" x2="170.0" y2="248.0" stroke="#f3e9d2" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="210.0" cy="170.0" r="32" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M124.0 520.0 Q120.0 562.0 156.0 562.0 Q186.0 564.0 186.0 552.0 Q186.0 564.0 216.0 562.0 Q252.0 562.0 248.0 520.0 Q216.0 498.0 186.0 498.0 Q156.0 498.0 124.0 520.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="186.0" y1="600.0" x2="232.0" y2="923.0" stroke="#b79f6e" stroke-width="44" stroke-linecap="round"/><line x1="186.0" y1="600.0" x2="232.0" y2="923.0" stroke="#f3e9d2" stroke-width="38" stroke-linecap="round"/>
+  <path d="M126.0 570.0 L246.0 570.0 Q250.0 596.0 216.0 622.0 L156.0 622.0 Q122.0 596.0 126.0 570.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="186.0" y1="610.0" x2="232.0" y2="915.0" stroke="#f3e9d2" stroke-width="36" stroke-linecap="round"/>
+  <ellipse cx="232.0" cy="945.0" rx="30" ry="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="567.0" y1="618.0" x2="582.0" y2="931.0" stroke="#b79f6e" stroke-width="18" stroke-linecap="round"/><line x1="567.0" y1="618.0" x2="582.0" y2="931.0" stroke="#f3e9d2" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="567.0" cy="610.0" r="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <ellipse cx="582.0" cy="939.0" rx="10" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="560.0" y1="228.0" x2="623.0" y2="526.0" stroke="#b79f6e" stroke-width="46" stroke-linecap="round"/><line x1="560.0" y1="228.0" x2="623.0" y2="526.0" stroke="#f3e9d2" stroke-width="40" stroke-linecap="round"/>
+  <line x1="600.0" y1="170.0" x2="566.0" y2="222.0" stroke="#b79f6e" stroke-width="36" stroke-linecap="round"/><line x1="600.0" y1="170.0" x2="566.0" y2="222.0" stroke="#f3e9d2" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="534.0" cy="214.0" r="20" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="540.0" y1="220.0" x2="560.0" y2="248.0" stroke="#b79f6e" stroke-width="32" stroke-linecap="round"/><line x1="540.0" y1="220.0" x2="560.0" y2="248.0" stroke="#f3e9d2" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="600.0" cy="170.0" r="32" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M561.0 520.0 Q557.0 562.0 593.0 562.0 Q623.0 564.0 623.0 552.0 Q623.0 564.0 653.0 562.0 Q689.0 562.0 685.0 520.0 Q653.0 498.0 623.0 498.0 Q593.0 498.0 561.0 520.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="623.0" y1="600.0" x2="622.0" y2="923.0" stroke="#b79f6e" stroke-width="44" stroke-linecap="round"/><line x1="623.0" y1="600.0" x2="622.0" y2="923.0" stroke="#f3e9d2" stroke-width="38" stroke-linecap="round"/>
+  <path d="M563.0 570.0 L683.0 570.0 Q687.0 596.0 653.0 622.0 L593.0 622.0 Q559.0 596.0 563.0 570.0 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <line x1="623.0" y1="610.0" x2="622.0" y2="915.0" stroke="#f3e9d2" stroke-width="36" stroke-linecap="round"/>
+  <ellipse cx="622.0" cy="945.0" rx="30" ry="13" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M589.0 634.0 L667.0 620.0 L667.0 644.0 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+  <rect x="667.0" y="590.0" width="12" height="120" rx="4" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <line x1="210.0" y1="170.0" x2="232.0" y2="945.0" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="210" cy="170" r="7" fill="#0f766e"/>
+  <circle cx="232" cy="945" r="7" fill="#0f766e"/>
+  <circle cx="186" cy="570" r="6" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="221.4" cy="570" r="7" fill="#c2410c"/>
+  <line x1="600.0" y1="170.0" x2="622.0" y2="945.0" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="600" cy="170" r="7" fill="#0f766e"/>
+  <circle cx="622" cy="945" r="7" fill="#0f766e"/>
+  <circle cx="623" cy="570" r="6" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="611.4" cy="570" r="7" fill="#c2410c"/>
+  <text x="40.0" y="470.0" font-size="18" font-weight="700" fill="#334155" text-anchor="start">lateral</text>
+  <text x="268.0" y="470.0" font-size="18" font-weight="700" fill="#334155" text-anchor="start">medial</text>
+  <text x="448.0" y="470.0" font-size="18" font-weight="700" fill="#334155" text-anchor="start">lateral</text>
+  <text x="700.0" y="470.0" font-size="18" font-weight="700" fill="#334155" text-anchor="start">medial</text>
+  <text x="262.0" y="640.0" font-size="19" font-weight="700" fill="#c2410c" text-anchor="start">etwa 20 %</text>
+  <text x="262.0" y="664.0" font-size="18" font-weight="400" fill="#c2410c" text-anchor="start">von medial</text>
+  <text x="262.0" y="686.0" font-size="18" font-weight="400" fill="#c2410c" text-anchor="start">gemessen</text>
+  <text x="692.0" y="640.0" font-size="19" font-weight="700" fill="#c2410c" text-anchor="start">etwa 60 %</text>
+  <text x="692.0" y="664.0" font-size="18" font-weight="400" fill="#c2410c" text-anchor="start">medial</text>
+  <text x="692.0" y="686.0" font-size="18" font-weight="400" fill="#c2410c" text-anchor="start">gemessen</text>
+  <text x="682.0" y="760.0" font-size="18" font-weight="400" fill="#475569" text-anchor="start">Platte</text>
+  <line x1="678.0" y1="754.0" x2="682.0" y2="700.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="440.0" y="724.0" font-size="18" font-weight="700" fill="#0f766e" text-anchor="start">Keil offen</text>
+  <line x1="532.0" y1="716.0" x2="618.0" y2="642.0" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="40.0" y1="990.0" x2="90.0" y2="990.0" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <text x="104.0" y="996.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Traglinie: Hüftkopfmitte zu Sprunggelenkmitte</text>
+  <circle cx="65" cy="1024" r="7" fill="#c2410c"/>
+  <text x="104.0" y="1030.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Schnittpunkt mit dem Tibiaplateau, 0 % = medial</text>
+  <circle cx="65" cy="1058" r="6" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="104.0" y="1064.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Kniemitte. Normal 35 bis 55 %. Ziel nach</text>
+  <text x="104.0" y="1090.0" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Umstellung 50 bis 65 %, legt der Operateur fest</text>
+</svg>

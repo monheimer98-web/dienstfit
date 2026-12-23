@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Arthrose des oberen Sprunggelenks, Stadien nach Tanaka (Takakura), Schema von vorn: Gelenkspalt innen und über der Talusrolle</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">OSG-Arthrose: Stadien nach Tanaka (Schema)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Röntgen von vorn im Stand, innen jeweils links</text>
+<g transform="translate(10,90)">
+<text x="75" y="20" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">1</text>
+<path d="M 30 40 L 120 40 L 122 150 L 40 150 L 36 205 Q 26 214 18 204 L 14 150 Q 14 120 30 100 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 128 40 L 146 40 L 150 210 Q 142 222 132 210 L 126 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 50 205 L 50 168 Q 52 160 50 160 L 110 160 Q 122 160 124 170 L 124 205 Q 80 240 50 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 14 150 L 6 156 L 16 160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 122 150 L 130 146 L 126 156 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="2" y="250" font-size="18" fill="#334155">innen</text>
+<text x="150" y="250" font-size="18" fill="#334155" text-anchor="end">außen</text>
+</g>
+<g transform="translate(168,90)">
+<text x="75" y="20" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">2</text>
+<path d="M 30 40 L 120 40 L 122 150 L 40 150 L 36 205 Q 26 214 18 204 L 14 150 Q 14 120 30 100 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 128 40 L 146 40 L 150 210 Q 142 222 132 210 L 126 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 50 205 L 50 162 Q 52 154 50 154 L 110 160 Q 122 160 124 170 L 124 205 Q 80 240 50 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 14 150 L 6 156 L 16 160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 122 150 L 130 146 L 126 156 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="2" y="250" font-size="18" fill="#334155">innen</text>
+<text x="150" y="250" font-size="18" fill="#334155" text-anchor="end">außen</text>
+</g>
+<g transform="translate(326,90)">
+<text x="75" y="20" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">3A</text>
+<path d="M 30 40 L 120 40 L 122 150 L 40 150 L 36 205 Q 26 214 18 204 L 14 150 Q 14 120 30 100 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 128 40 L 146 40 L 150 210 Q 142 222 132 210 L 126 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 40 205 L 40 162 Q 42 154 50 154 L 110 160 Q 122 160 124 170 L 124 205 Q 80 240 40 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 14 150 L 6 156 L 16 160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 122 150 L 130 146 L 126 156 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="2" y="250" font-size="18" fill="#334155">innen</text>
+<text x="150" y="250" font-size="18" fill="#334155" text-anchor="end">außen</text>
+</g>
+<g transform="translate(484,90)">
+<text x="75" y="20" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">3B</text>
+<path d="M 30 40 L 120 40 L 122 150 L 40 150 L 36 205 Q 26 214 18 204 L 14 150 Q 14 120 30 100 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 128 40 L 146 40 L 150 210 Q 142 222 132 210 L 126 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 40 205 L 40 158 Q 42 150 50 150 L 110 158 Q 122 158 124 168 L 124 205 Q 80 240 40 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 14 150 L 6 156 L 16 160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 122 150 L 130 146 L 126 156 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="2" y="250" font-size="18" fill="#334155">innen</text>
+<text x="150" y="250" font-size="18" fill="#334155" text-anchor="end">außen</text>
+</g>
+<g transform="translate(642,90)">
+<text x="75" y="20" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">4</text>
+<path d="M 30 40 L 120 40 L 122 150 L 40 150 L 36 205 Q 26 214 18 204 L 14 150 Q 14 120 30 100 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 128 40 L 146 40 L 150 210 Q 142 222 132 210 L 126 150 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 40 205 L 40 158 Q 42 150 50 150 L 110 150 Q 122 150 124 160 L 124 205 Q 80 240 40 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 14 150 L 6 156 L 16 160 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 122 150 L 130 146 L 126 156 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="2" y="250" font-size="18" fill="#334155">innen</text>
+<text x="150" y="250" font-size="18" fill="#334155" text-anchor="end">außen</text>
+</g>
+<text x="40" y="388" font-size="19" fill="#1f2937">1: Spalt erhalten, erste Sklerose und Osteophyten</text>
+<text x="40" y="418" font-size="19" fill="#1f2937">2: Spalt innen verschmälert</text>
+<text x="40" y="448" font-size="19" fill="#1f2937">3A: Knochen auf Knochen, nur in der inneren Rinne</text>
+<text x="40" y="478" font-size="19" fill="#1f2937">3B: Knochenkontakt reicht bis auf die Talusrolle</text>
+<text x="40" y="508" font-size="19" fill="#1f2937">4: Knochenkontakt im ganzen Gelenk</text>
+<text x="40" y="545" font-size="18" fill="#c2410c">Ab 3B gilt der Erhalt des Gelenks als nicht mehr sinnvoll.</text>
+</svg>

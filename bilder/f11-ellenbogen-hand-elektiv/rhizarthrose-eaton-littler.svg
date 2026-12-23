@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" font-family="system-ui, sans-serif">
+<title>Daumensattelgelenk im Röntgen von vorn, Schema in vier Feldern: Stadien I bis IV der Rhizarthrose nach Eaton und Littler</title>
+<rect x="0" y="0" width="800" height="960" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Rhizarthrose: Stadien nach Eaton und Littler (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Daumensattelgelenk im Röntgen von vorn, Schema:</text>
+<text x="400" y="86" font-size="18" fill="#334155" text-anchor="middle">oben Mittelhandknochen I, Mitte Trapezium, unten Kahnbein</text>
+<rect x="10" y="110" width="380" height="400" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M 154 140 L 240 140 L 252 250 Q 200 236 142 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 140 272 Q 200 258 254 272 L 264 342 L 134 342 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 120 358 L 270 358 Q 280 408 230 420 L 130 420 Q 104 392 120 358 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="320" y1="261" x2="270" y2="261" stroke="#0f766e" stroke-width="3"/>
+<polygon points="266,261 278,255 278,267" fill="#0f766e"/>
+<text x="32" y="140" font-size="26" font-weight="700" fill="#0f766e" text-anchor="start">I</text>
+<text x="200" y="456" font-size="18" fill="#1f2937" text-anchor="middle">Konturen glatt, Spalt normal</text>
+<text x="200" y="480" font-size="18" fill="#1f2937" text-anchor="middle">oder durch Erguss weiter</text>
+<rect x="410" y="110" width="380" height="400" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M 554 140 L 640 140 L 652 250 Q 600 236 542 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 540 262 Q 600 248 654 262 L 664 332 L 534 332 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 520 348 L 670 348 Q 680 398 630 410 L 530 410 Q 504 382 520 348 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 542 250 q -6 -2 -10 3" fill="none" stroke="#b79f6e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="525" cy="268" r="3" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="720" y1="256" x2="670" y2="256" stroke="#0f766e" stroke-width="3"/>
+<polygon points="666,256 678,250 678,262" fill="#0f766e"/>
+<text x="432" y="140" font-size="26" font-weight="700" fill="#0f766e" text-anchor="start">II</text>
+<text x="600" y="456" font-size="18" fill="#1f2937" text-anchor="middle">Spalt etwas enger, kleine</text>
+<text x="600" y="480" font-size="18" fill="#1f2937" text-anchor="middle">Osteophyten unter 2 mm</text>
+<rect x="10" y="540" width="380" height="400" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M 154 570 L 240 570 L 252 680 Q 200 666 142 680 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 140 684 Q 200 670 254 684 L 264 754 L 134 754 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 120 770 L 270 770 Q 280 820 230 832 L 130 832 Q 104 804 120 770 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 144 680 Q 200 666 252 680" fill="none" stroke="#7c6a45" stroke-width="7"/>
+<path d="M 140 684 Q 200 670 254 684" fill="none" stroke="#7c6a45" stroke-width="7"/>
+<path d="M 142 680 q -16 -2 -20 8" fill="none" stroke="#b79f6e" stroke-width="8" stroke-linecap="round"/>
+<circle cx="120" cy="690" r="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="320" y1="682" x2="270" y2="682" stroke="#0f766e" stroke-width="3"/>
+<polygon points="266,682 278,676 278,688" fill="#0f766e"/>
+<text x="32" y="570" font-size="26" font-weight="700" fill="#0f766e" text-anchor="start">III</text>
+<text x="200" y="886" font-size="18" fill="#1f2937" text-anchor="middle">Spalt deutlich enger, Sklerose,</text>
+<text x="200" y="910" font-size="18" fill="#1f2937" text-anchor="middle">Osteophyten über 2 mm</text>
+<rect x="410" y="540" width="380" height="400" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M 554 570 L 640 570 L 652 680 Q 600 666 542 680 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 540 684 Q 600 670 654 684 L 664 754 L 534 754 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 520 758 L 670 758 Q 680 808 630 820 L 530 820 Q 504 792 520 758 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 544 680 Q 600 666 652 680" fill="none" stroke="#7c6a45" stroke-width="7"/>
+<path d="M 540 684 Q 600 670 654 684" fill="none" stroke="#7c6a45" stroke-width="7"/>
+<path d="M 542 680 q -16 -2 -20 8" fill="none" stroke="#b79f6e" stroke-width="8" stroke-linecap="round"/>
+<circle cx="520" cy="690" r="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="534" y1="756" x2="664" y2="756" stroke="#c2410c" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="720" y1="682" x2="670" y2="682" stroke="#0f766e" stroke-width="3"/>
+<polygon points="666,682 678,676 678,688" fill="#0f766e"/>
+<text x="432" y="570" font-size="26" font-weight="700" fill="#0f766e" text-anchor="start">IV</text>
+<text x="600" y="886" font-size="18" fill="#1f2937" text-anchor="middle">wie III, dazu Arthrose</text>
+<text x="600" y="910" font-size="18" fill="#1f2937" text-anchor="middle">zum Kahnbein (STT)</text>
+</svg>

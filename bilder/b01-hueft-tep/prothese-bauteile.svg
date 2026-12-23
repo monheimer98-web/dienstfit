@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Bauteile einer Hüft-TEP auseinandergezogen: Pfanne, Inlay, Kopf, Konus und Schaft (Schema)</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Die Bauteile einer Hüft-TEP (Schema)</text>
+  <text x="20" y="66" font-size="18" fill="#1f2937">auseinandergezogen entlang der Halsachse</text>
+
+  <!-- Schaft -->
+  <path d="M 331 479 L 285 450 C 275 470 278 520 288 600 L 305 840 Q 318 868 332 840 L 352 600 C 360 540 368 515 351 499 Z"
+        fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Hals -->
+  <path d="M 331 479 L 395 415 L 415 435 L 351 499 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Konus -->
+  <path d="M 397 417 L 419 399 L 431 411 L 413 433 Z" fill="#cbd5e1" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Kopf -->
+  <circle cx="483" cy="347" r="55" fill="#f1f5f9" stroke="#475569" stroke-width="3"/>
+  <path d="M 455 330 A 35 35 0 0 1 490 312" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Inlay (Polyethylen) -->
+  <path d="M 606 344 A 85 85 0 0 0 486 224 L 504 242 A 60 60 0 0 1 588 326 Z"
+        fill="#dbeafe" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Pfanne (Metallschale) -->
+  <path d="M 688 284 A 100 100 0 0 0 546 142 L 555 151 A 87 87 0 0 1 679 275 Z"
+        fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Halsachse -->
+  <path d="M 300 530 L 720 110" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 7" fill="none"/>
+
+  <!-- Beschriftung -->
+  <g font-size="18" fill="#1f2937">
+    <text x="530" y="150" font-weight="bold" text-anchor="end">Pfanne</text>
+    <text x="530" y="172" text-anchor="end">Metallschale</text>
+    <text x="625" y="380" font-weight="bold">Inlay</text>
+    <text x="625" y="402">Polyethylen</text>
+    <text x="625" y="424">oder Keramik</text>
+    <text x="415" y="300" font-weight="bold" text-anchor="end">Kopf</text>
+    <text x="415" y="322" text-anchor="end">Keramik oder Metall</text>
+    <text x="460" y="470" font-weight="bold">Konus</text>
+    <text x="460" y="492">Steckverbindung Kopf und Schaft</text>
+    <text x="120" y="660" font-weight="bold">Schaft</text>
+    <text x="80" y="682">im Markraum</text>
+  </g>
+  <g stroke="#334155" stroke-width="1.5" fill="none">
+    <path d="M 456 465 L 426 422"/>
+    <path d="M 185 655 L 290 655"/>
+  </g>
+
+  <!-- Verankerung -->
+  <g font-size="18" fill="#1f2937">
+    <text x="420" y="640" font-weight="bold">Verankerung</text>
+    <text x="420" y="668">Zementfrei: Pfanne press-fit,</text>
+    <text x="420" y="690">Implantate wachsen ein.</text>
+    <text x="420" y="722">Zementiert: Knochenzement</text>
+    <text x="420" y="744">zwischen Implantat und Knochen.</text>
+    <text x="420" y="776">Hybrid: Pfanne zementfrei,</text>
+    <text x="420" y="798">Schaft zementiert.</text>
+  </g>
+</svg>

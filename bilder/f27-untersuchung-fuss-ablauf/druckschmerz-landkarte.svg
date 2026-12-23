@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 645" font-family="system-ui, sans-serif">
+<title>Rechter Fuß: Sohle, Innenseite und Außenseite ohne Beschriftung</title>
+<rect width="800" height="645" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<text x="400" y="32" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="700">Rechter Fuß: Wo tut es weh?</text>
+<text x="150" y="70" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="700">Fußsohle</text>
+<text x="38" y="300" font-size="18" fill="#475569" text-anchor="middle">außen</text>
+<text x="264" y="300" font-size="18" fill="#475569" text-anchor="middle">innen</text>
+<path d="M96 560 Q82 600 120 622 Q160 636 188 612 Q208 590 196 540 Q186 470 196 420 Q226 330 224 270 Q222 220 190 206 Q150 196 108 214 Q70 236 66 290 Q66 350 84 420 Q100 490 96 560Z" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="206" cy="166" rx="20" ry="30" fill="#f6d7c3" stroke="#334155" stroke-width="3"/><ellipse cx="168" cy="160" rx="12" ry="24" fill="#f6d7c3" stroke="#334155" stroke-width="3"/><ellipse cx="140" cy="166" rx="11" ry="22" fill="#f6d7c3" stroke="#334155" stroke-width="3"/><ellipse cx="113" cy="178" rx="11" ry="20" fill="#f6d7c3" stroke="#334155" stroke-width="3"/><ellipse cx="86" cy="196" rx="11" ry="18" fill="#f6d7c3" stroke="#334155" stroke-width="3"/><path d="M198 250L170 440" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M198 250L170 440" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="198" cy="250" r="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><path d="M163 240L152 432" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M163 240L152 432" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="163" cy="240" r="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><path d="M138 246L136 434" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M138 246L136 434" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="138" cy="246" r="11" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><path d="M113 258L120 440" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M113 258L120 440" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="113" cy="258" r="11" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><path d="M89 276L106 450" fill="none" stroke="#b79f6e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M89 276L106 450" fill="none" stroke="#f3e9d2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="89" cy="276" r="11" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/><path d="M158 578 Q160 480 192 290" fill="none" stroke="#0f766e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M158 578 Q148 480 138 285" fill="none" stroke="#0f766e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M158 578 Q138 490 100 305" fill="none" stroke="#0f766e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="590" y="70" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="700">Innenseite</text>
+<g transform="translate(770 95) scale(-1 1)"><path d="M58 0 Q66 70 62 120 Q50 160 42 185 Q36 226 70 230 Q130 232 170 224 Q230 232 285 230 Q335 230 340 212 Q338 196 305 192 Q245 170 205 145 Q160 115 146 70 Q142 30 144 0" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M66 0 Q72 80 64 130 L56 180" fill="none" stroke="#cbd5e1" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="112" cy="112" rx="19" ry="25" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><ellipse cx="190" cy="172" rx="14" ry="11" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><circle cx="272" cy="208" r="15" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M88 0 Q84 90 88 120 Q98 150 134 158 L178 170" fill="none" stroke="#7c3aed" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+</g><text x="590" y="353" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="700">Außenseite</text>
+<g transform="translate(420 375)"><path d="M58 0 Q66 70 62 120 Q50 160 42 185 Q36 226 70 230 Q130 232 170 224 Q230 232 285 230 Q335 230 340 212 Q338 196 305 192 Q245 170 205 145 Q160 115 146 70 Q142 30 144 0" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M66 0 Q72 80 64 130 L56 180" fill="none" stroke="#cbd5e1" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<ellipse cx="108" cy="122" rx="18" ry="27" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><ellipse cx="205" cy="208" rx="17" ry="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M84 0 Q78 100 84 135 Q96 166 130 178 L192 206" fill="none" stroke="#2563eb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M118 138 L152 142" fill="none" stroke="#16a34a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

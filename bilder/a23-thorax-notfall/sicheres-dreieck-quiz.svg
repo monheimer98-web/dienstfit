@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Rechte Brustkorbseite von der Seite mit erhobenem Arm, Schema: sicheres Dreieck für Thoraxdrainage und Pleurapunktion mit nummerierten Punkten für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Rechte Seite, Arm über dem Kopf: das sichere Dreieck</text>
+<!-- Arm nach oben hinten -->
+<path d="M 335 200 Q 300 130 250 60 L 340 52 Q 390 120 470 196 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<!-- Rumpf seitlich: links Rücken, rechts Brust -->
+<path d="M 170 200 Q 160 400 190 660 L 640 660 Q 690 430 665 230 Q 640 190 560 185 L 470 196 Q 400 230 335 200 Q 250 185 170 200 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<!-- Rippen schräg -->
+<g fill="none" stroke="#b79f6e" stroke-width="7" stroke-linecap="round" stroke-opacity="0.75">
+<path d="M 200 250 Q 420 260 650 300"/>
+<path d="M 195 300 Q 420 312 655 352"/>
+<path d="M 192 350 Q 420 364 658 404"/>
+<path d="M 192 400 Q 420 416 660 456"/>
+<path d="M 194 450 Q 420 468 660 508"/>
+<path d="M 197 500 Q 420 520 656 560"/>
+<path d="M 202 550 Q 420 572 650 610"/>
+</g>
+<!-- M. latissimus dorsi (hinten) -->
+<path d="M 172 205 Q 260 194 335 202 Q 370 212 402 216 L 262 452 Q 232 545 196 640 Q 165 420 172 205 Z" fill="#e7a6a0" fill-opacity="0.85" stroke="#334155" stroke-width="2"/>
+<!-- M. pectoralis major (vorn) -->
+<path d="M 470 198 Q 560 186 662 232 Q 676 330 668 420 Q 640 470 580 460 L 402 216 Q 440 205 470 198 Z" fill="#e7a6a0" fill-opacity="0.85" stroke="#334155" stroke-width="2"/>
+<!-- Sicheres Dreieck: Seiten = Seitenrand M. pectoralis major (vorn) und Vorderrand M. latissimus dorsi (hinten), Basis = Brustwarzenhöhe, Spitze in der Achsel -->
+<path d="M 402 216 L 262 452 L 574 452 Z" fill="#0f766e" fill-opacity="0.16" stroke="#0f766e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Horizontale Linie Brustwarzenhöhe -->
+<line x1="200" y1="452" x2="690" y2="452" stroke="#0f766e" stroke-width="2" stroke-dasharray="9 7"/>
+<!-- Brustwarze -->
+<circle cx="668" cy="452" r="8" fill="#c89b86" stroke="#334155" stroke-width="2"/>
+<!-- Mittlere Axillarlinie -->
+<line x1="402" y1="216" x2="402" y2="650" stroke="#334155" stroke-width="2" stroke-dasharray="5 6"/>
+<!-- Orientierung -->
+<text x="60" y="420" font-size="20" font-weight="700" fill="#1f2937">hinten</text>
+<text x="700" y="560" font-size="20" font-weight="700" fill="#1f2937">vorn</text>
+<!-- Nummern (ohne Namen) -->
+<g font-size="19" font-weight="700" fill="#ffffff">
+<circle cx="485" cy="330" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="485" y="337" text-anchor="middle">1</text>
+<circle cx="334" cy="330" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="334" y="337" text-anchor="middle">2</text>
+<circle cx="612" cy="452" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="612" y="459" text-anchor="middle">3</text>
+<circle cx="402" cy="190" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="402" y="197" text-anchor="middle">4</text>
+<circle cx="402" cy="400" r="17" fill="#0f766e" stroke="#ffffff" stroke-width="3"/><text x="402" y="407" text-anchor="middle">5</text>
+<circle cx="402" cy="600" r="17" fill="#334155" stroke="#ffffff" stroke-width="3"/><text x="402" y="607" text-anchor="middle">6</text>
+</g>
+<text x="400" y="696" text-anchor="middle" font-size="18" fill="#1f2937">Schema. Immer am Oberrand der Rippe eingehen, nie darunter.</text>
+</svg>

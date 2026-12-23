@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+  <title>Ein Endoprotheseneingriff, vier Dokumentationswege: EPZ-Bogen für EndoCert, QS-Bogen der gesetzlichen Qualitätssicherung, Endoprothesenregister EPRD, Implantateregister IRD, dazu die Meldung von Vorkommnissen an das BfArM (Schema)</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+  <text x="20" y="36" font-size="24" font-weight="bold" fill="#1f2937">Ein Eingriff, vier Wege (Schema)</text>
+
+  <!-- Mitte -->
+  <rect x="240" y="320" width="320" height="76" rx="12" fill="#1f2937"/>
+  <text x="400" y="352" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Hüft- oder Knie-TEP</text>
+  <text x="400" y="380" font-size="18" fill="#ffffff" text-anchor="middle">ein Patient, ein Eingriff</text>
+
+  <g stroke="#334155" stroke-width="2.5" fill="none">
+    <path d="M 300 320 L 230 272" marker-end="url(#pf)"/>
+    <path d="M 500 320 L 570 272" marker-end="url(#pf)"/>
+    <path d="M 300 396 L 230 444" marker-end="url(#pf)"/>
+    <path d="M 500 396 L 570 444" marker-end="url(#pf)"/>
+  </g>
+
+  <g font-size="18" fill="#1f2937">
+    <!-- oben links: EPZ-Bogen -->
+    <rect x="20" y="64" width="360" height="206" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+    <text x="36" y="96" font-size="21" font-weight="bold" fill="#0f766e">EPZ-Bogen (EndoCert)</text>
+    <text x="36" y="126">Wofür: Zertifikat des</text>
+    <text x="36" y="150">EndoProthetikZentrums</text>
+    <text x="36" y="178">Was: Qualitätsindikatoren,</text>
+    <text x="36" y="202">z. B. Inklination, Beinachse,</text>
+    <text x="36" y="226">OP-Zeit, Komplikationen</text>
+    <text x="36" y="254">Wer prüft: Zertifizierer</text>
+
+    <!-- oben rechts: QS-Bogen -->
+    <rect x="420" y="64" width="360" height="206" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+    <text x="436" y="96" font-size="21" font-weight="bold" fill="#2563eb">QS-Bogen (gesetzlich)</text>
+    <text x="436" y="126">Wofür: gesetzliche</text>
+    <text x="436" y="150">Qualitätssicherung (DeQS-RL)</text>
+    <text x="436" y="178">Beispiel Hüfte: Komplika-</text>
+    <text x="436" y="202">tionen, Gehfähigkeit,</text>
+    <text x="436" y="226">Wechsel binnen 90 Tagen</text>
+    <text x="436" y="254">Wer wertet: IQTIG für G-BA</text>
+
+    <!-- unten links: EPRD -->
+    <rect x="20" y="446" width="360" height="176" rx="12" fill="#fefce8" stroke="#a16207" stroke-width="3"/>
+    <text x="36" y="478" font-size="21" font-weight="bold" fill="#a16207">EPRD</text>
+    <text x="36" y="508">Wofür: Standzeit der</text>
+    <text x="36" y="532">Implantate, Vergleich</text>
+    <text x="36" y="560">Freiwillig seit 2012,</text>
+    <text x="36" y="584">für EPZ verpflichtend</text>
+    <text x="36" y="608">Patient wird aufgeklärt</text>
+
+    <!-- unten rechts: IRD -->
+    <rect x="420" y="446" width="360" height="176" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="3"/>
+    <text x="436" y="478" font-size="21" font-weight="bold" fill="#6d28d9">Implantateregister (IRD)</text>
+    <text x="436" y="508">Wofür: staatliches Register</text>
+    <text x="436" y="532">für Sicherheit und Qualität</text>
+    <text x="436" y="560">Pflicht für Hüfte und Knie</text>
+    <text x="436" y="584">seit 1. Januar 2025</text>
+    <text x="436" y="608">Ohne Meldung: Abschlag</text>
+  </g>
+
+  <!-- Vorkommnis -->
+  <rect x="20" y="652" width="760" height="110" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="36" y="684" font-size="21" font-weight="bold" fill="#c2410c">Extra: Vorkommnis mit einem Medizinprodukt</text>
+    <text x="36" y="714">Verdacht auf schwerwiegendes Vorkommnis, z. B. Bruch</text>
+    <text x="36" y="740">oder Produktfehler: unverzüglich an das BfArM (§ 3 MPAMIV)</text>
+  </g>
+  <text x="20" y="790" font-size="18" fill="#1f2937">Die vier Wege ersetzen einander nicht.</text>
+</svg>

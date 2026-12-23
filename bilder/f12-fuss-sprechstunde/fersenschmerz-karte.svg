@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Fersen- und Rückfußschmerz, Fuß von innen, Schema: wo welche Ursache typisch weh tut</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Fersenschmerz: der Ort verrät viel (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">rechter Fuß von innen, Zehen links, Ferse rechts</text>
+<!-- Haut: Unterschenkel und Fuß -->
+<path d="M 300 80 L 300 330 C 290 380 240 420 160 440 C 90 455 60 480 60 510 C 60 535 90 545 140 545 L 500 560 C 560 562 600 545 610 500 C 616 460 600 420 590 380 C 580 330 560 250 556 80 Z" fill="#f6d7c3" stroke="#c9a58d" stroke-width="2"/>
+<!-- Innenknöchel -->
+<ellipse cx="420" cy="360" rx="34" ry="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Fersenbein -->
+<path d="M 430 430 L 560 410 C 596 420 604 470 590 520 L 470 534 C 440 510 426 470 430 430 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Achillessehne -->
+<path d="M 540 90 L 566 90 C 572 250 586 360 592 420 L 570 424 C 560 360 548 250 540 90 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<!-- Plantarfaszie -->
+<path d="M 480 534 C 380 548 260 548 150 538" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+
+<!-- Markierungen -->
+<g fill="#0f766e" fill-opacity="0.35" stroke="#0f766e" stroke-width="3">
+  <circle cx="568" cy="300" r="18"/>
+  <circle cx="588" cy="428" r="16"/>
+  <circle cx="490" cy="530" r="16"/>
+  <circle cx="540" cy="548" r="14"/>
+  <circle cx="468" cy="392" r="16"/>
+</g>
+<g stroke="#0f766e" stroke-width="2">
+  <line x1="586" y1="300" x2="640" y2="250"/>
+  <line x1="604" y1="428" x2="640" y2="400"/>
+  <line x1="540" y1="562" x2="560" y2="610"/>
+  <line x1="480" y1="544" x2="380" y2="610"/>
+  <line x1="452" y1="392" x2="360" y2="250"/>
+</g>
+<g font-size="18" fill="#1f2937">
+  <text x="644" y="226" font-weight="700">1 Sehne</text>
+  <text x="644" y="248">2–6 cm über</text>
+  <text x="644" y="270">dem Ansatz</text>
+  <text x="644" y="396" font-weight="700">2 Ansatz</text>
+  <text x="644" y="418">am Fersen-</text>
+  <text x="644" y="440">bein</text>
+  <text x="470" y="636" font-weight="700">3 Fersenpolster</text>
+  <text x="470" y="658">Mitte unten</text>
+  <text x="170" y="636" font-weight="700">4 Plantarfaszie</text>
+  <text x="170" y="658">innen vorn am Fersenbein</text>
+  <text x="120" y="210" font-weight="700">5 hinter und unter</text>
+  <text x="120" y="232">dem Innenknöchel</text>
+</g>
+<text x="40" y="700" font-size="18" fill="#334155">1, 2 Achillessehne · 3 Fettpolster · 4 Plantarfasziitis · 5 Tarsaltunnel, Tibialis posterior</text>
+</svg>

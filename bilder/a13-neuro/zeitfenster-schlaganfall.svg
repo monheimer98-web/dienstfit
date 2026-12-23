@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Zeitfenster für Lyse und Thrombektomie</title>
+<desc>Zeitachse ab dem Zeitpunkt zuletzt gesund gesehen mit Lyse bis 4,5 Stunden und Thrombektomie bis 6 Stunden, im erweiterten Fenster nur mit Bildgebung.</desc>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="40" font-size="24" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Die Uhr läuft ab „zuletzt gesund gesehen“</tspan></text>
+<line x1="60" y1="470" x2="760" y2="470" stroke="#334155" stroke-width="3"/>
+<line x1="60.0" y1="462" x2="60.0" y2="478" stroke="#334155" stroke-width="2"/>
+<line x1="191.2" y1="462" x2="191.2" y2="478" stroke="#334155" stroke-width="2"/>
+<line x1="235.0" y1="462" x2="235.0" y2="478" stroke="#334155" stroke-width="2"/>
+<line x1="322.5" y1="462" x2="322.5" y2="478" stroke="#334155" stroke-width="2"/>
+<line x1="526.7" y1="462" x2="526.7" y2="478" stroke="#334155" stroke-width="2"/>
+<line x1="760.0" y1="462" x2="760.0" y2="478" stroke="#334155" stroke-width="2"/>
+<text x="60.0" y="502" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="60.0" dy="0" font-weight="normal">0</tspan></text>
+<text x="191.2" y="502" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="191.2" dy="0" font-weight="normal">4,5</tspan></text>
+<text x="235.0" y="502" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="235.0" dy="0" font-weight="normal">6</tspan></text>
+<text x="322.5" y="502" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="322.5" dy="0" font-weight="normal">9</tspan></text>
+<text x="526.7" y="502" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="526.7" dy="0" font-weight="normal">16</tspan></text>
+<text x="760.0" y="502" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="760.0" dy="0" font-weight="normal">24 h</tspan></text>
+<text x="400" y="536" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">Stunden seit „zuletzt gesund gesehen“ (nicht seit dem Entdecken)</tspan></text>
+<text x="60" y="96" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="60" dy="0" font-weight="bold">Lyse (i.v. Thrombolyse)</tspan></text>
+<rect x="60.0" y="110" width="131.2" height="46" rx="6" fill="#99f6e4" stroke="#0f766e" stroke-width="2"/>
+<rect x="191.2" y="110" width="131.3" height="46" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="182" font-size="18" text-anchor="start" fill="#1f2937"><tspan x="60" dy="0" font-weight="normal">Bis 4,5 h Standard. 4,5 bis 9 h nur mit Mismatch in CT oder MRT.</tspan></text>
+<text x="60" y="226" font-size="20" text-anchor="start" fill="#1f2937"><tspan x="60" dy="0" font-weight="bold">Thrombektomie (Katheter)</tspan></text>
+<rect x="60.0" y="240" width="175.0" height="46" rx="6" fill="#99f6e4" stroke="#0f766e" stroke-width="2"/>
+<rect x="235.0" y="240" width="525.0" height="46" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="312" font-size="18" text-anchor="start" fill="#1f2937"><tspan x="60" dy="0" font-weight="normal">Bis 6 h Standard. 6 bis 24 h, wenn CT/MRT rettbares Gewebe zeigen.</tspan></text>
+<rect x="40" y="334" width="720" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="364" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">Frisch operiert oder wirksam antikoaguliert?</tspan><tspan x="400" dy="23.4" font-weight="normal">Die Lyse ist dann meist nicht möglich.</tspan><tspan x="400" dy="23.4" font-weight="normal">Die Thrombektomie bleibt möglich: trotzdem sofort anmelden.</tspan></text>
+</svg>

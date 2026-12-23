@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1060" font-family="system-ui, sans-serif">
+<title>Hoher Blutzucker: harmlos oder gefährlich?</title>
+<desc>Entscheidungsweg bei hohem Blutzucker: Wert bestätigen, Patient ansehen, Ketone messen, dann einordnen in Korrektur, Ketose, Ketoazidose oder hyperosmolares Syndrom.</desc>
+<rect x="0" y="0" width="800" height="1060" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect x="60" y="20" width="680" height="60" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="56.3" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">BZ hoch, z. B. 420 mg/dl vor dem Schlafen</tspan></text>
+<line x1="400" y1="80" x2="400" y2="104" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="60" y="106" width="680" height="84" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="142.60000000000002" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">1. Wert bestätigen: Hände waschen, neu messen,</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">bei HI oder Zweifel venös im Labor oder per BGA</tspan></text>
+<line x1="400" y1="190" x2="400" y2="214" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="60" y="216" width="680" height="110" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="253.9" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">2. Patienten ansehen: Übelkeit, Erbrechen, Bauch-</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">schmerz, tiefe Atmung, trüb, ausgetrocknet?</tspan><tspan x="400" dy="23.400000000000002" font-weight="normal">Typ-1-Diabetes? SGLT2-Hemmer? Kortison?</tspan></text>
+<line x1="400" y1="326" x2="400" y2="350" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="60" y="352" width="680" height="60" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="388.3" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="bold">3. Ketone im Blut messen (kapillär)</tspan></text>
+<line x1="400" y1="412" x2="400" y2="436" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="20" y="438" width="360" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="200" y="488.6" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Ketone unter 1,5 mmol/l,</tspan><tspan x="200" dy="23.400000000000002" font-weight="normal">Patient wohl</tspan></text>
+<line x1="380" y1="494" x2="414" y2="494" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="416" y="438" width="364" height="112" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="598" y="476.90000000000003" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="598" dy="0" font-weight="normal">Kein Notfall: Ursache suchen,</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">Korrektur nach Schema,</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">nach 1 h wieder messen</tspan></text>
+<rect x="20" y="562" width="360" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="200" y="624.3" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Ketone 1,5 bis 3 mmol/l</tspan></text>
+<line x1="380" y1="618" x2="414" y2="618" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="416" y="562" width="364" height="112" rx="10" fill="#fefce8" stroke="#a16207" stroke-width="2"/>
+<text x="598" y="612.5999999999999" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="598" dy="0" font-weight="normal">Venöse BGA,</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">Hintergrund anrufen</tspan></text>
+<rect x="20" y="686" width="360" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="200" y="724.9" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">Ketone ab 3 mmol/l</tspan><tspan x="200" dy="23.4" font-weight="normal">und dazu pH unter 7,3</tspan><tspan x="200" dy="23.4" font-weight="normal">oder Bikarbonat unter 18</tspan></text>
+<line x1="380" y1="742" x2="414" y2="742" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="416" y="686" width="364" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="598" y="724.9" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="598" dy="0" font-weight="bold">Ketoazidose:</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">Hintergrund, Volumen,</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">Verlegung planen</tspan></text>
+<rect x="20" y="810" width="360" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="200" y="860.5999999999999" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="200" dy="0" font-weight="normal">BZ über 600, Ketone</tspan><tspan x="200" dy="23.400000000000002" font-weight="normal">niedrig, ausgetrocknet</tspan></text>
+<line x1="380" y1="866" x2="414" y2="866" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="416" y="810" width="364" height="112" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="598" y="848.9" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="598" dy="0" font-weight="bold">Hyperosmolares Syndrom:</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">Hintergrund, Volumen,</tspan><tspan x="598" dy="23.400000000000002" font-weight="normal">Intensivstation</tspan></text>
+<rect x="20" y="938" width="760" height="60" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="974.3" font-size="18" text-anchor="middle" fill="#1f2937"><tspan x="400" dy="0" font-weight="normal">Unter SGLT2-Hemmer: Ketone auch bei normalem BZ!</tspan></text>
+<text x="400" y="1034" font-size="18" text-anchor="middle" fill="#334155"><tspan x="400" dy="0" font-weight="normal">Schema nach DDG 2025, JBDS 2023, CPOC 2022</tspan></text>
+</svg>

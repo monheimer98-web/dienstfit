@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Ablauf einer Erythrozytentransfusion mit den Fristen von der Probe bis zur Aufbewahrung der Unterlagen</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Transfusion: der Weg und seine Fristen</text>
+<line x1="70" y1="80" x2="70" y2="820" stroke="#334155" stroke-width="4"/>
+<g fill="#0f766e">
+  <circle cx="70" cy="100" r="12"/><circle cx="70" cy="210" r="12"/><circle cx="70" cy="320" r="12"/>
+  <circle cx="70" cy="430" r="12"/><circle cx="70" cy="540" r="12"/><circle cx="70" cy="650" r="12"/>
+  <circle cx="70" cy="770" r="12"/>
+</g>
+<g font-size="18" fill="#1f2937">
+  <text x="100" y="98" font-weight="700">Anforderung und Probe</text>
+  <text x="100" y="124">Röhrchen vor der Abnahme beschriften: Name, Vorname,</text>
+  <text x="100" y="148">Geburtsdatum. Schein vollständig, mit Dringlichkeit.</text>
+
+  <text x="100" y="208" font-weight="700">Kreuzprobe und Antikörpersuchtest</text>
+  <text x="100" y="234">gültig: Entnahmetag plus 3 Tage; danach neue Probe.</text>
+  <text x="100" y="258">Ausnahme bis 7 Tage nur nach Absprache mit dem Labor.</text>
+
+  <text x="100" y="318" font-weight="700">Konserve am Bett prüfen</text>
+  <text x="100" y="344">Empfänger, Nummer, Blutgruppe, Verfall, Beutel heil,</text>
+  <text x="100" y="368">Kreuzprobe noch gültig. Selbst, persönlich.</text>
+
+  <text x="100" y="428" font-weight="700" fill="#0f766e">Bedside-Test, dann Start</text>
+  <text x="100" y="454">unmittelbar davor, am Patienten; die Ärztin leitet ein.</text>
+  <text x="100" y="478">Angestochenes EK innerhalb von 6 Stunden geben.</text>
+
+  <text x="100" y="538" font-weight="700">Überwachen</text>
+  <text x="100" y="564">während und nach der Gabe; Beispiel der Arbeitsanweisung:</text>
+  <text x="100" y="588">mindestens 30 Minuten Nachbeobachtung.</text>
+
+  <text x="100" y="648" font-weight="700">Beutel aufheben</text>
+  <text x="100" y="674">mit Besteck, abgeklemmt, 24 Stunden bei 1 bis 10 °C.</text>
+  <text x="100" y="698">Wirkung über das Hb kontrollieren und notieren.</text>
+
+  <text x="100" y="768" font-weight="700">Dokumentation</text>
+  <text x="100" y="794">Patientenakte 15 Jahre, chargenbezogene Daten 30 Jahre</text>
+  <text x="100" y="818">(Rückverfolgung, Look-back).</text>
+</g>
+</svg>

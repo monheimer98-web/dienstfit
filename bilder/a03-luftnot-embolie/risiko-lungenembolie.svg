@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 706" font-family="system-ui, sans-serif">
+<title>Lungenembolie: Risiko einteilen (Schema nach ESC 2019)</title>
+<desc>Erst Kreislauf, dann sPESI, rechter Ventrikel und Troponin: hohes, intermediär-hohes, intermediär-niedriges und niedriges Risiko.</desc>
+<rect x="0" y="0" width="800" height="706" fill="#ffffff"/>
+<text x="20" y="38" font-size="22" font-weight="700" fill="#1f2937" text-anchor="start">Lungenembolie: Risiko einteilen (nach ESC 2019)</text>
+<rect x="20" y="60" width="760" height="92" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="32" y="87" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Kreislauf instabil?</text>
+<text x="32" y="112" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Stillstand, Schock, RR syst. unter 90 mmHg oder Abfall um</text>
+<text x="32" y="137" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">mindestens 40 mmHg über mehr als 15 Minuten</text>
+<line x1="200" y1="152" x2="200" y2="180" stroke="#c2410c" stroke-width="3"/>
+<polygon points="200,180 195.3,168.9 204.7,168.9" fill="#c2410c"/>
+<text x="212" y="174" font-size="19" font-weight="700" fill="#c2410c" text-anchor="start">ja</text>
+<line x1="600" y1="152" x2="600" y2="180" stroke="#334155" stroke-width="3"/>
+<polygon points="600,180 595.3,168.9 604.7,168.9" fill="#334155"/>
+<text x="612" y="174" font-size="19" font-weight="700" fill="#334155" text-anchor="start">nein</text>
+<rect x="20" y="182" width="370" height="230" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="32" y="212" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Hohes Risiko</text>
+<text x="32" y="238" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Reperfusion nötig.</text>
+<text x="32" y="264" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Bis 3 Wochen nach großer OP</text>
+<text x="32" y="290" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">ist die Lyse absolut</text>
+<text x="32" y="316" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">kontraindiziert: Zentrum mit</text>
+<text x="32" y="342" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Embolektomie oder Katheter.</text>
+<text x="32" y="368" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Heparin (UFH), 112, Hinter-</text>
+<text x="32" y="394" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">grund, Notarzt.</text>
+<rect x="410" y="182" width="370" height="116" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="422" y="221" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">sPESI ab 1 Punkt?</text>
+<text x="422" y="246" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">RV-Belastung in CT/Echo?</text>
+<text x="422" y="271" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Troponin erhöht?</text>
+<line x1="595" y1="298" x2="595" y2="320" stroke="#334155" stroke-width="3"/>
+<polygon points="595,320 590.3,308.9 599.7,308.9" fill="#334155"/>
+<rect x="410" y="322" width="370" height="90" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="422" y="348" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Intermediär-hoch</text>
+<text x="422" y="373" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">RV-Belastung UND Troponin:</text>
+<text x="422" y="398" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">überwachen, Rescue bei Schock</text>
+<rect x="20" y="432" width="370" height="142" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="32" y="459" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Intermediär-niedrig</text>
+<text x="32" y="484" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">sPESI ab 1, höchstens eins von</text>
+<text x="32" y="509" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">RV-Belastung und Troponin;</text>
+<text x="32" y="534" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">oder sPESI 0, aber RV oder</text>
+<text x="32" y="559" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">Troponin auffällig</text>
+<rect x="410" y="432" width="370" height="142" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="422" y="471" font-size="19" font-weight="700" fill="#1f2937" text-anchor="start">Niedrig</text>
+<text x="422" y="496" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">sPESI 0 (PESI I bis II),</text>
+<text x="422" y="521" font-size="19" font-weight="400" fill="#1f2937" text-anchor="start">RV und Troponin normal</text>
+<rect x="20" y="594" width="760" height="92" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="32" y="621" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">sPESI, je 1 Punkt: Alter über 80, Krebs, chronische Herzinsuf-</text>
+<text x="32" y="646" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">fizienz oder Lungenkrankheit, Puls ab 110/min, RR syst.</text>
+<text x="32" y="671" font-size="18" font-weight="400" fill="#1f2937" text-anchor="start">unter 100 mmHg, SaO₂ unter 90 %</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" font-family="system-ui, sans-serif">
+<title>Ablauf nach Nadelstich- oder Schnittverletzung von den Sofortmaßnahmen bis zu den Nachkontrollen</title>
+<rect x="0" y="0" width="800" height="960" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Nadelstich: was wann passiert</text>
+<rect x="30" y="62" width="740" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+  <rect x="30" y="182" width="740" height="96" rx="10"/>
+  <rect x="30" y="302" width="740" height="96" rx="10"/>
+  <rect x="30" y="542" width="740" height="96" rx="10"/>
+  <rect x="30" y="662" width="740" height="264" rx="10"/>
+</g>
+<rect x="30" y="422" width="740" height="96" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="4"/>
+<g stroke="#334155" stroke-width="2">
+  <line x1="400" y1="158" x2="400" y2="180"/><line x1="400" y1="278" x2="400" y2="300"/>
+  <line x1="400" y1="398" x2="400" y2="420"/><line x1="400" y1="518" x2="400" y2="540"/>
+  <line x1="400" y1="638" x2="400" y2="660"/>
+</g>
+<g font-size="18" fill="#1f2937">
+  <text x="50" y="96" font-weight="700" fill="#c2410c">1  Sofort, in Sekunden</text>
+  <text x="76" y="124">Wunde bluten lassen, desinfizieren; Schleimhaut, Auge spülen</text>
+  <text x="76" y="148">(genau im Kapitel Zugang, Blutentnahme)</text>
+  <text x="50" y="216" font-weight="700">2  Melden und sofort zum D-Arzt</text>
+  <text x="76" y="244">Arbeitsunfall; Hergang, Instrument, Material notieren</text>
+  <text x="76" y="268">Dienst übergeben, nicht bis Schichtende warten</text>
+  <text x="50" y="336" font-weight="700">3  Indexperson, mit Einwilligung</text>
+  <text x="76" y="364">HIV-Test, HBsAg, HCV; bekannte HIV-Viruslast erfragen</text>
+  <text x="76" y="388">eigene Basisblutentnahme: HIV, HCV, HBV-Marker</text>
+  <text x="50" y="456" font-weight="700" fill="#0f766e">4  HIV-PEP: entscheiden und starten</text>
+  <text x="76" y="484">ideal innerhalb von 2 Stunden, spätestens bis 24 Stunden</text>
+  <text x="76" y="508">(Schleimhaut bis 72 Stunden); Dauer 28 bis 30 Tage</text>
+  <text x="50" y="576" font-weight="700">5  Hepatitis B nach Impfstatus</text>
+  <text x="76" y="604">aktuelles Anti-HBs entscheidet; Impfstoff und, wenn nötig,</text>
+  <text x="76" y="628">Immunglobulin so früh wie möglich, innerhalb von 48 Stunden</text>
+  <text x="50" y="696" font-weight="700">6  Nachkontrollen</text>
+  <text x="76" y="728">HIV: Antikörpertest 6 Wochen nach Ende der PEP</text>
+  <text x="76" y="756">HCV (Index positiv oder unbekannt):</text>
+  <text x="96" y="784">sofort Anti-HCV und ALT</text>
+  <text x="96" y="812">nach 2 bis 4 Wochen HCV-RNA, wenn negativ</text>
+  <text x="96" y="840">nach 6 bis 8 Wochen wiederholen</text>
+  <text x="96" y="868">nach 12 und 24 Wochen Anti-HCV und ALT</text>
+  <text x="76" y="904">Fieber in den Wochen danach: an akute HIV-Infektion denken</text>
+</g>
+</svg>

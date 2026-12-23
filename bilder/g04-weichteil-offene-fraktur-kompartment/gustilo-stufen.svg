@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Einteilung offener Frakturen nach Gustilo und Anderson als Treppe: Typ I, II, IIIA, IIIB und IIIC mit steigendem Weichteilschaden und Infektionsrisiko, eigenes Schema</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Offene Fraktur nach Gustilo und Anderson</text>
+<text x="400" y="64" font-size="18" fill="#1f2937" text-anchor="middle">Je höher die Stufe, desto größer Schaden und Infektionsrisiko</text>
+<!-- Treppe -->
+<rect x="24" y="250" width="144" height="60" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="176" y="210" width="144" height="100" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="328" y="170" width="144" height="140" fill="#e7a6a0" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="130" width="144" height="180" fill="#e7a6a0" stroke="#334155" stroke-width="2"/>
+<rect x="632" y="90" width="144" height="220" fill="#fecaca" stroke="#c2410c" stroke-width="3"/>
+<text x="96" y="290" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">I</text>
+<text x="248" y="250" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">II</text>
+<text x="400" y="210" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">IIIA</text>
+<text x="552" y="170" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">IIIB</text>
+<text x="704" y="130" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">IIIC</text>
+<!-- Symbole: Wundgröße -->
+<line x1="80" y1="300" x2="112" y2="300" stroke="#c2410c" stroke-width="4"/>
+<line x1="216" y1="290" x2="280" y2="290" stroke="#c2410c" stroke-width="4"/>
+<!-- Knochen gedeckt IIIA -->
+<rect x="360" y="270" width="80" height="16" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M352 262 Q400 240 448 262" fill="none" stroke="#334155" stroke-width="3"/>
+<!-- Knochen frei IIIB -->
+<rect x="512" y="270" width="80" height="16" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M500 262 Q520 250 530 262 M574 262 Q584 250 604 262" fill="none" stroke="#334155" stroke-width="3"/>
+<!-- Arterie IIIC -->
+<path d="M650 270 L690 270 M718 270 L758 270" stroke="#dc2626" stroke-width="6"/>
+<path d="M694 260 L714 280 M714 260 L694 280" stroke="#c2410c" stroke-width="3"/>
+<!-- Klammer Typ III -->
+<path d="M332 330 L332 342 L772 342 L772 330" fill="none" stroke="#0f766e" stroke-width="3"/>
+<text x="552" y="370" font-size="18" font-weight="700" fill="#0f766e" text-anchor="middle">Wundinfekte 1984: IIIA 4 %, IIIB 52 %, IIIC 42 %</text>
+<!-- Beschreibungen -->
+<g font-size="18" fill="#1f2937">
+<text x="30" y="420">Wunde</text><text x="30" y="444">unter 1 cm,</text><text x="30" y="468">kaum</text><text x="30" y="492">Schmutz</text>
+<text x="182" y="420">Wunde</text><text x="182" y="444">über 1 cm,</text><text x="182" y="468">mäßiger</text><text x="182" y="492">Weichteil-</text><text x="182" y="516">schaden</text>
+<text x="334" y="420">schwerer</text><text x="334" y="444">Schaden,</text><text x="334" y="468">Knochen</text><text x="334" y="492">noch gut</text><text x="334" y="516">gedeckt</text>
+<text x="486" y="420">Weichteil-</text><text x="486" y="444">verlust,</text><text x="486" y="468">Knochen</text><text x="486" y="492">liegt frei</text>
+<text x="638" y="420">Arterie</text><text x="638" y="444">verletzt,</text><text x="638" y="468">muss</text><text x="638" y="492">versorgt</text><text x="638" y="516">werden</text>
+</g>
+<line x1="24" y1="392" x2="776" y2="392" stroke="#334155" stroke-width="1"/>
+<rect x="24" y="560" width="752" height="116" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="592" font-size="18" fill="#1f2937">Hochrasanz zählt mindestens als IIIA, egal wie klein die Wunde ist.</text>
+<text x="40" y="620" font-size="18" fill="#1f2937">Endgültig eingeteilt wird meist erst im OP, nach dem Débridement.</text>
+<text x="40" y="648" font-size="18" fill="#1f2937">Nachts gilt: Wunde über einem Bruch heißt offene Fraktur.</text>
+</svg>

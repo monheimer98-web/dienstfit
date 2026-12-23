@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1060" font-family="system-ui, sans-serif">
+  <title>Beinachsen: mechanische und anatomische Achse, Varus und Valgus (Schema)</title>
+  <rect x="0" y="0" width="800" height="1060" fill="#ffffff"/>
+  <text x="40" y="44" font-size="26" font-weight="700" fill="#1f2937">Beinachsen (Schema, rechtes Bein von vorn)</text>
+  <text x="40" y="76" font-size="19" fill="#1f2937">lateral links, medial rechts; Winkel übertrieben</text>
+
+  <!-- Femur -->
+  <g fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round">
+    <path d="M440 178 L372 200 Q352 214 362 238 L380 250 L392 560 Q356 566 352 586 L488 586 Q486 566 452 558 L436 250 Q446 228 456 214 Z"/>
+    <circle cx="470" cy="170" r="40"/>
+    <!-- Tibia -->
+    <path d="M354 600 L486 600 Q484 630 452 650 L428 700 L410 936 Q416 950 414 962 L366 962 Q364 950 372 936 L390 700 L372 650 Q352 630 354 600 Z"/>
+    <!-- Fibula -->
+    <path d="M330 620 Q344 606 356 622 L352 930 L338 930 Z"/>
+    <!-- Talus -->
+    <path d="M362 966 L418 966 Q420 990 390 996 Q362 990 362 966 Z"/>
+  </g>
+
+  <!-- Gelenklinie senkrecht zur mechanischen Achse -->
+  <line x1="320" y1="583" x2="520" y2="603" stroke="#334155" stroke-width="3"/>
+
+  <!-- anatomische Femurachse -->
+  <line x1="408" y1="230" x2="428" y2="594" stroke="#334155" stroke-width="3" stroke-dasharray="10 7"/>
+  <!-- mechanische Achse Hüfte–Sprunggelenk -->
+  <line x1="470" y1="170" x2="390" y2="980" stroke="#0f766e" stroke-width="4"/>
+  <!-- Zentren -->
+  <circle cx="470" cy="170" r="9" fill="#0f766e"/>
+  <circle cx="428" cy="594" r="9" fill="#0f766e"/>
+  <circle cx="390" cy="978" r="9" fill="#0f766e"/>
+
+  <!-- Winkel zwischen den Femurachsen -->
+  <path d="M419 452 Q431 462 442 452" fill="none" stroke="#c2410c" stroke-width="3"/>
+
+  <!-- Beschriftung links -->
+  <text x="40" y="160" font-size="19" font-weight="700" fill="#1f2937">Hüftkopfzentrum</text>
+  <line x1="216" y1="156" x2="458" y2="168" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="40" y="300" font-size="19" font-weight="700" fill="#334155">anatomische</text>
+  <text x="40" y="324" font-size="19" font-weight="700" fill="#334155">Femurachse</text>
+  <text x="40" y="348" font-size="18" fill="#1f2937">(Markraum, gestrichelt)</text>
+  <line x1="214" y1="320" x2="410" y2="320" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="40" y="432" font-size="19" font-weight="700" fill="#c2410c">Winkel ca. 5–7°</text>
+  <text x="40" y="456" font-size="18" fill="#1f2937">= Valguswinkel am</text>
+  <text x="40" y="480" font-size="18" fill="#1f2937">Markraumstab</text>
+  <line x1="216" y1="430" x2="420" y2="456" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="40" y="560" font-size="19" font-weight="700" fill="#1f2937">Kniezentrum</text>
+  <line x1="172" y1="556" x2="418" y2="590" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="40" y="660" font-size="19" font-weight="700" fill="#1f2937">Gelenklinie</text>
+  <text x="40" y="684" font-size="18" fill="#1f2937">bei mechanischer</text>
+  <text x="40" y="708" font-size="18" fill="#1f2937">Ausrichtung senkrecht</text>
+  <text x="40" y="732" font-size="18" fill="#1f2937">zur Achse</text>
+  <line x1="172" y1="650" x2="330" y2="592" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="40" y="830" font-size="19" font-weight="700" fill="#0f766e">mechanische Achse</text>
+  <text x="40" y="854" font-size="18" fill="#1f2937">Hüfte, Knie, Sprung-</text>
+  <text x="40" y="878" font-size="18" fill="#1f2937">gelenk auf einer Linie</text>
+  <line x1="240" y1="826" x2="404" y2="832" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="40" y="1000" font-size="19" font-weight="700" fill="#1f2937">Sprunggelenkszentrum</text>
+  <line x1="274" y1="994" x2="380" y2="982" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Trennlinie -->
+  <line x1="580" y1="120" x2="580" y2="1030" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Mini 1: gerade -->
+  <g>
+    <line x1="700" y1="140" x2="700" y2="380" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+    <polyline points="700,140 700,260 700,380" fill="none" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <circle cx="700" cy="140" r="8" fill="#0f766e"/><circle cx="700" cy="260" r="8" fill="#0f766e"/><circle cx="700" cy="380" r="8" fill="#0f766e"/>
+    <text x="600" y="414" font-size="19" font-weight="700" fill="#1f2937">gerade (180°)</text>
+  </g>
+  <!-- Mini 2: Varus -->
+  <g>
+    <line x1="700" y1="460" x2="700" y2="700" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+    <polyline points="700,460 650,580 700,700" fill="none" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <circle cx="700" cy="460" r="8" fill="#0f766e"/><circle cx="650" cy="580" r="8" fill="#c2410c"/><circle cx="700" cy="700" r="8" fill="#0f766e"/>
+    <text x="600" y="734" font-size="19" font-weight="700" fill="#1f2937">Varus (O-Bein)</text>
+    <text x="600" y="758" font-size="18" fill="#1f2937">Knie liegt außen</text>
+  </g>
+  <!-- Mini 3: Valgus -->
+  <g>
+    <line x1="680" y1="800" x2="680" y2="980" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+    <polyline points="680,800 730,890 680,980" fill="none" stroke="#b79f6e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <circle cx="680" cy="800" r="8" fill="#0f766e"/><circle cx="730" cy="890" r="8" fill="#c2410c"/><circle cx="680" cy="980" r="8" fill="#0f766e"/>
+    <text x="600" y="1014" font-size="19" font-weight="700" fill="#1f2937">Valgus (X-Bein)</text>
+    <text x="600" y="1040" font-size="18" fill="#1f2937">Knie liegt innen</text>
+  </g>
+</svg>

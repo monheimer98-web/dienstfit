@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Rechtes Knie, rechter Innenknöchel und rechte Schulter von vorn mit Knochen als Schema für das Bildquiz zu den intraossären Punktionsorten; drei Ausschnitte in eigenem Maßstab, die Strukturen sind nicht beschriftet (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<defs>
+<clipPath id="schulterfeld"><rect x="404" y="76" width="396" height="352"/></clipPath>
+</defs>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Intraossäre Punktionsorte beim Erwachsenen (Schema)</text>
+<line x1="400" y1="48" x2="400" y2="790" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="400" y1="486" x2="800" y2="486" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- Ausschnitt 1: rechtes Knie von vorn -->
+<text x="200" y="64" font-size="18" fill="#1f2937" text-anchor="middle">Rechtes Knie, von vorn</text>
+<g stroke="#b79f6e" stroke-width="3" fill="#f3e9d2">
+<path d="M42,365 L58,365 L60,606 L40,606 Z"/>
+<ellipse cx="48" cy="345" rx="28" ry="25"/>
+<path d="M140,80 L270,80 L276,168 Q380,192 380,248 Q378,270 358,274 L52,274 Q32,270 32,248 Q32,192 134,168 Z"/>
+<path d="M34,288 L380,288 Q396,330 365,380 L300,452 L294,606 L146,606 L140,452 L80,392 Q22,332 34,288 Z"/>
+<ellipse cx="205" cy="410" rx="32" ry="40"/>
+<ellipse cx="210" cy="172" rx="74" ry="84"/>
+</g>
+<path d="M30,606 L60,598 L90,612 L120,598 L150,612 L180,598 L210,612 L240,598 L270,612 L300,600" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<g font-size="18" fill="#334155">
+<text x="20" y="646">lateral</text>
+<text x="384" y="646" text-anchor="end">medial</text>
+<text x="200" y="684" text-anchor="middle">Schaft gekürzt</text>
+</g>
+
+<!-- Ausschnitt 2: rechte Schulter von vorn, vergrößert -->
+<text x="600" y="64" font-size="18" fill="#1f2937" text-anchor="middle">Rechte Schulter, von vorn</text>
+<g clip-path="url(#schulterfeld)">
+<g transform="translate(-368 -26) scale(1.5)" stroke="#b79f6e" stroke-width="2" fill="#f3e9d2">
+<path d="M640,140 Q700,150 770,190 L745,430 Q700,380 660,300 Q640,250 632,200 Z"/>
+<path d="M520,88 Q560,74 600,86 Q680,98 770,112 L770,132 Q680,120 600,108 Q560,104 522,108 Z"/>
+<circle cx="590" cy="162" r="48"/>
+<ellipse cx="548" cy="180" rx="18" ry="27"/>
+<path d="M546,200 Q560,228 568,244 L568,600 L610,600 L610,244 Q622,220 634,196"/>
+</g>
+</g>
+<g font-size="18" fill="#334155">
+<text x="416" y="452">lateral</text>
+<text x="784" y="452" text-anchor="end">medial</text>
+<text x="600" y="476" text-anchor="middle">Arm angelegt, Hand auf dem Bauch</text>
+</g>
+
+<!-- Ausschnitt 3: rechter Innenknöchel von vorn -->
+<text x="600" y="514" font-size="18" fill="#1f2937" text-anchor="middle">Rechtes Sprunggelenk, von vorn</text>
+<g stroke="#b79f6e" stroke-width="3" fill="#f3e9d2">
+<path d="M500,530 L534,530 L540,700 Q540,756 514,758 Q490,752 494,700 Z"/>
+<path d="M546,718 Q612,700 672,718 L668,770 L550,770 Z"/>
+<path d="M560,530 L680,530 L688,660 Q722,690 718,730 Q706,752 682,748 L672,712 Q612,700 560,712 Z"/>
+</g>
+<g font-size="18" fill="#334155">
+<text x="416" y="790">lateral</text>
+<text x="784" y="790" text-anchor="end">medial</text>
+</g>
+</svg>

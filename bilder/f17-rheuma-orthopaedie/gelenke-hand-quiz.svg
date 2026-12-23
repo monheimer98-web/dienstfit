@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Rechte Hand von dorsal mit markierten Gelenken zum Zuordnen (Schema)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Welches Gelenk ist das?</text>
+<text x="20" y="66" font-size="19" fill="#1f2937">Rechte Hand, Handrücken, Daumen links (Schema)</text>
+<polyline points="322.8,545.2 273.5,468.4 250.3,422.0 235.8,378.5" fill="none" stroke="#334155" stroke-width="39.15" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="322.8,545.2 273.5,468.4 250.3,422.0 235.8,378.5" fill="none" stroke="#f6d7c3" stroke-width="33.35" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="317.0" y="153.8" width="34.8" height="261.0" rx="17.4" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="359.0" y="124.8" width="37.7" height="290.0" rx="18.8" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="404.0" y="146.5" width="34.8" height="268.2" rx="17.4" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="447.5" y="211.8" width="29.0" height="203.0" rx="14.5" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="328.6" y="559.8" width="139.2" height="116.0" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="305.4" y="371.2" width="185.6" height="217.5" rx="30" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<circle cx="377.9" cy="184.2" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="334.4" cy="288.6" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="421.4" cy="385.8" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="322.8" cy="545.2" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="398.2" cy="581.5" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+<circle cx="250.3" cy="422.0" r="13" fill="#0f766e" stroke="#ffffff" stroke-width="3"/>
+</svg>

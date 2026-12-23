@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 645" font-family="system-ui, sans-serif">
+<title>Einzelknopfnaht in drei Schritten und ein typischer Fehler, Querschnitt (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="645" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Einzelknopfnaht: Stichfolge im Querschnitt</text>
+<rect x="20" y="100" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="100" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="100" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="205" y="100" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="100" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="100" width="175" height="9" rx="0" fill="#d9a48c"/>
+<rect x="420" y="100" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="100" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="100" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="605" y="100" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="100" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="100" width="175" height="9" rx="0" fill="#d9a48c"/>
+<rect x="20" y="400" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="400" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="400" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="205" y="400" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="400" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="400" width="175" height="9" rx="0" fill="#d9a48c"/>
+<rect x="420" y="400" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="400" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="400" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="605" y="400" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="400" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="400" width="175" height="9" rx="0" fill="#d9a48c"/>
+<circle cx="38" cy="74" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="38" y="80" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">1</text>
+<text x="60" y="80" font-size="18" fill="#1f2937">Senkrecht einstechen</text>
+<path d="M130 94 L130 100 C112 160 118 218 200 218" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 98 h16 v16" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="128" font-size="18" fill="#c2410c" font-weight="700">90°</text>
+<text x="20" y="278" font-size="18" fill="#1f2937">In der Tiefe breiter fassen als oben.</text>
+<circle cx="438" cy="74" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="438" y="80" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+<text x="460" y="80" font-size="18" fill="#1f2937">Gegenseite gleich tief, gleich weit</text>
+<path d="M530 94 L530 100 C512 160 518 218 600 218 C682 218 688 160 670 100 L670 92" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M527 172 H596" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M604 172 H673" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="565" y="192" font-size="18" fill="#c2410c" font-weight="700" text-anchor="middle">a</text>
+<text x="635" y="192" font-size="18" fill="#c2410c" font-weight="700" text-anchor="middle">a</text>
+<text x="420" y="278" font-size="18" fill="#1f2937">Strecke a ist auf beiden Seiten gleich.</text>
+<circle cx="38" cy="374" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="38" y="380" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">3</text>
+<text x="60" y="380" font-size="18" fill="#1f2937">Knoten neben die Wunde</text>
+<path d="M130 396 C112 460 118 518 200 518 C282 518 288 460 270 396 Z" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="396" r="8" fill="#0f766e"/>
+<path d="M130 396 l-26 -10 M130 396 l-30 6" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="578" font-size="18" fill="#1f2937">Ränder berühren sich, stülpen sich leicht auf.</text>
+<circle cx="438" cy="374" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="2"/><text x="438" y="380" font-size="18" fill="#c2410c" font-weight="700" text-anchor="middle">!</text>
+<text x="460" y="380" font-size="18" fill="#c2410c" font-weight="700">So nicht: flach und schräg</text>
+<path d="M490 396 C540 434 570 442 600 442 C630 442 660 434 710 396" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="600" cy="500" rx="20" ry="36" fill="#ffffff" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="632" y="508" font-size="18" fill="#c2410c" font-weight="700">Totraum</text>
+<text x="420" y="578" font-size="18" fill="#1f2937">Rand rollt ein, unten bleibt ein Hohlraum.</text>
+<rect x="60" y="604" width="24" height="16" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<text x="92" y="619" font-size="18" fill="#1f2937">Haut (Epidermis, Dermis)</text>
+<rect x="400" y="604" width="24" height="16" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<text x="432" y="619" font-size="18" fill="#1f2937">Subkutis (Fettgewebe)</text>
+</svg>

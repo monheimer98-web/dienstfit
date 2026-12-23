@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 904" font-family="system-ui, sans-serif">
+<title>Blutgasanalyse in fünf Schritten</title>
+<desc>Fünf Schritte zum Lesen der Blutgasanalyse: pH, primäre Störung, Kompensation, Anionenlücke, Laktat und Oxygenierung.</desc>
+<rect x="0" y="0" width="800" height="904" fill="#ffffff"/>
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="400" y="36" font-size="24" font-weight="bold" text-anchor="middle" fill="#1f2937">Blutgasanalyse in fünf Schritten</text>
+<text x="400" y="74" font-size="18" text-anchor="middle" fill="#1f2937">Erst der Patient, dann die Zahlen. Venöse BGA reicht für pH,</text>
+<text x="400" y="98" font-size="18" text-anchor="middle" fill="#1f2937">Bikarbonat, Kalium, Laktat, Hyperkapnie-Ausschluss; nicht für den</text>
+<text x="400" y="122" font-size="18" text-anchor="middle" fill="#1f2937">Sauerstoff.</text>
+<rect x="110" y="142" width="670" height="73.4" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.2"/>
+<text x="124" y="176.0" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">pH: zu sauer oder zu basisch?</text>
+<text x="124" y="202.0" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Unter 7,35 Azidämie, über 7,45 Alkalämie.</text>
+<circle cx="55" cy="178.7" r="30" fill="#334155"/>
+<text x="55" y="186.7" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="445" y1="217.4" x2="445" y2="241.4" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="245.4" width="670" height="120.2" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2"/>
+<text x="124" y="279.4" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Wer ist schuld?</text>
+<text x="124" y="305.4" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">pCO2 hoch und pH niedrig: respiratorisch. Bikarbonat</text>
+<text x="124" y="328.8" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">niedrig und pH niedrig: metabolisch. Umgekehrt für die</text>
+<text x="124" y="352.2" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Alkalose.</text>
+<circle cx="55" cy="305.5" r="30" fill="#0f766e"/>
+<text x="55" y="313.5" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="445" y1="367.6" x2="445" y2="391.6" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="395.6" width="670" height="120.2" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2"/>
+<text x="124" y="429.6" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Passt die Kompensation?</text>
+<text x="124" y="455.6" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Metabolische Azidose: erwarteter pCO2 = 1,5 × HCO3 + 8</text>
+<text x="124" y="479.0" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">(± 2) mmHg. Passt es nicht, steckt eine zweite Störung</text>
+<text x="124" y="502.4" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">dahinter.</text>
+<circle cx="55" cy="455.7" r="30" fill="#0f766e"/>
+<text x="55" y="463.7" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="445" y1="517.8" x2="445" y2="541.8" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="545.8000000000001" width="670" height="120.2" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2"/>
+<text x="124" y="579.8" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Anionenlücke</text>
+<text x="124" y="605.8" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Na − (Cl + HCO3), normal etwa 12 mmol/l. Erhöht: Laktat,</text>
+<text x="124" y="629.2" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Ketone, Niere, Gifte. Bei niedrigem Albumin ist der</text>
+<text x="124" y="652.6" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Normalwert kleiner.</text>
+<circle cx="55" cy="605.9" r="30" fill="#0f766e"/>
+<text x="55" y="613.9" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="445" y1="668.0" x2="445" y2="692.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pfeil)"/>
+<rect x="110" y="696.0000000000001" width="670" height="120.2" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.2"/>
+<text x="124" y="730.0" font-size="20" font-weight="bold" text-anchor="start" fill="#1f2937">Laktat und Sauerstoff</text>
+<text x="124" y="756.0" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Laktat über 2 mmol/l ernst nehmen (Sepsis, Schock,</text>
+<text x="124" y="779.4" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">Blutung). Sauerstoff nur arteriell oder kapillär</text>
+<text x="124" y="802.8" font-size="18" font-weight="normal" text-anchor="start" fill="#1f2937">beurteilen.</text>
+<circle cx="55" cy="756.1" r="30" fill="#c2410c"/>
+<text x="55" y="764.1" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<text x="20" y="856.2000000000002" font-size="18" fill="#1f2937">Schema nach MSD Manual (2025), S3-Leitlinie Sauerstoff (2021) und</text>
+<text x="20" y="880.2000000000002" font-size="18" fill="#1f2937">S3-Leitlinie Sepsis (2025).</text>
+</svg>

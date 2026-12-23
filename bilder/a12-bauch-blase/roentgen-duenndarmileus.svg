@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Bildfrage: Schema einer Abdomen-Übersichtsaufnahme im Stehen</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<rect x="80" y="20" width="640" height="760" rx="10" fill="#374151"/>
+<rect x="120" y="40" width="560" height="720" rx="120" fill="#6b7280"/>
+<path d="M 390 70 Q 260 80 170 140" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+<path d="M 410 70 Q 540 80 630 140" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+<path d="M 390 110 Q 260 120 170 180" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+<path d="M 410 110 Q 540 120 630 180" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+<rect x="374" y="60" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="108" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="156" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="204" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="252" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="300" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="348" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="396" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="444" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="492" width="52" height="40" rx="6" fill="#d1d5db"/>
+<rect x="374" y="540" width="52" height="40" rx="6" fill="#d1d5db"/>
+<path d="M 368 585 Q 250 555 185 610 Q 170 680 225 718 Q 300 700 368 665 Z" fill="#cbd5e1"/>
+<path d="M 432 585 Q 550 555 615 610 Q 630 680 575 718 Q 500 700 432 665 Z" fill="#cbd5e1"/>
+<path d="M 372 570 L 428 570 L 418 690 Q 400 705 382 690 Z" fill="#d1d5db"/>
+<circle cx="250" cy="745" r="26" fill="#cbd5e1"/><circle cx="550" cy="745" r="26" fill="#cbd5e1"/>
+<rect x="210" y="230" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 213 264 L 367 264 L 367 260 Q 367 283 344 283 L 236 283 Q 213 283 213 260 Z" fill="#9ca3af"/>
+<line x1="230" y1="235" x2="230" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="250" y1="235" x2="250" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="270" y1="235" x2="270" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="290" y1="235" x2="290" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="310" y1="235" x2="310" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="330" y1="235" x2="330" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="350" y1="235" x2="350" y2="264" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="380" y="250" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 383 284 L 537 284 L 537 280 Q 537 303 514 303 L 406 303 Q 383 303 383 280 Z" fill="#9ca3af"/>
+<line x1="400" y1="255" x2="400" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="420" y1="255" x2="420" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="440" y1="255" x2="440" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="460" y1="255" x2="460" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="480" y1="255" x2="480" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="500" y1="255" x2="500" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="520" y1="255" x2="520" y2="284" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="250" y="320" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 253 354 L 407 354 L 407 350 Q 407 373 384 373 L 276 373 Q 253 373 253 350 Z" fill="#9ca3af"/>
+<line x1="270" y1="325" x2="270" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="290" y1="325" x2="290" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="310" y1="325" x2="310" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="330" y1="325" x2="330" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="350" y1="325" x2="350" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="370" y1="325" x2="370" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="390" y1="325" x2="390" y2="354" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="430" y="340" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 433 374 L 587 374 L 587 370 Q 587 393 564 393 L 456 393 Q 433 393 433 370 Z" fill="#9ca3af"/>
+<line x1="450" y1="345" x2="450" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="470" y1="345" x2="470" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="490" y1="345" x2="490" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="510" y1="345" x2="510" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="530" y1="345" x2="530" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="550" y1="345" x2="550" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="570" y1="345" x2="570" y2="374" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="200" y="410" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 203 444 L 357 444 L 357 440 Q 357 463 334 463 L 226 463 Q 203 463 203 440 Z" fill="#9ca3af"/>
+<line x1="220" y1="415" x2="220" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="240" y1="415" x2="240" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="260" y1="415" x2="260" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="280" y1="415" x2="280" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="300" y1="415" x2="300" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="320" y1="415" x2="320" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="340" y1="415" x2="340" y2="444" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="380" y="430" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 383 464 L 537 464 L 537 460 Q 537 483 514 483 L 406 483 Q 383 483 383 460 Z" fill="#9ca3af"/>
+<line x1="400" y1="435" x2="400" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="420" y1="435" x2="420" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="440" y1="435" x2="440" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="460" y1="435" x2="460" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="480" y1="435" x2="480" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="500" y1="435" x2="500" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="520" y1="435" x2="520" y2="464" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="270" y="500" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 273 534 L 427 534 L 427 530 Q 427 553 404 553 L 296 553 Q 273 553 273 530 Z" fill="#9ca3af"/>
+<line x1="290" y1="505" x2="290" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="310" y1="505" x2="310" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="330" y1="505" x2="330" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="350" y1="505" x2="350" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="370" y1="505" x2="370" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="390" y1="505" x2="390" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="410" y1="505" x2="410" y2="534" stroke="#e5e7eb" stroke-width="2.5"/>
+<rect x="450" y="515" width="160" height="56" rx="26" fill="#0b0f19" stroke="#e5e7eb" stroke-width="3"/>
+<path d="M 453 549 L 607 549 L 607 545 Q 607 568 584 568 L 476 568 Q 453 568 453 545 Z" fill="#9ca3af"/>
+<line x1="470" y1="520" x2="470" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="490" y1="520" x2="490" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="510" y1="520" x2="510" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="530" y1="520" x2="530" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="550" y1="520" x2="550" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="570" y1="520" x2="570" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<line x1="590" y1="520" x2="590" y2="549" stroke="#e5e7eb" stroke-width="2.5"/>
+<text x="104" y="60" font-size="26" font-weight="700" fill="#ffffff">R</text>
+<text x="400" y="826" font-size="20" fill="#1f2937" text-anchor="middle">Schema: Abdomen im Stehen</text>
+</svg>

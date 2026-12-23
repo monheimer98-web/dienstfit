@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="system-ui, sans-serif">
+<title>Zeitleiste: wie lange Nerv und Muskel eine Minderdurchblutung aushalten (Schema)</title>
+<rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+<text x="40" y="44" font-size="22" font-weight="bold" fill="#1f2937">Die Uhr läuft ab Beginn der Minderdurchblutung</text>
+<!-- Ziel Ischämie -->
+<text x="330" y="94" font-size="18" fill="#c2410c">Ziel bei Ischämie: Gefäß in 6 h offen</text>
+<line x1="420" y1="100" x2="420" y2="180" stroke="#c2410c" stroke-width="3" stroke-dasharray="6 4"/>
+<!-- Bänder: 0 bis 12 h auf x 80 bis 760 -->
+<rect x="80" y="112" width="170" height="44" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<rect x="250" y="112" width="170" height="44" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/>
+<rect x="420" y="112" width="340" height="44" fill="#fecaca" stroke="#c2410c" stroke-width="1.5"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+<text x="165" y="140">handeln</text>
+<text x="335" y="140">es wird knapp</text>
+<text x="590" y="140">bleibende Schäden</text>
+</g>
+<!-- Achse -->
+<line x1="80" y1="180" x2="760" y2="180" stroke="#334155" stroke-width="3"/>
+<g stroke="#334155" stroke-width="2">
+<line x1="80" y1="172" x2="80" y2="188"/><line x1="193" y1="172" x2="193" y2="188"/><line x1="307" y1="172" x2="307" y2="188"/><line x1="420" y1="172" x2="420" y2="188"/><line x1="533" y1="172" x2="533" y2="188"/><line x1="647" y1="172" x2="647" y2="188"/><line x1="760" y1="172" x2="760" y2="188"/>
+</g>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+<text x="80" y="210">0</text><text x="193" y="210">2</text><text x="307" y="210">4</text><text x="420" y="210">6</text><text x="533" y="210">8</text><text x="647" y="210">10</text><text x="760" y="210">12 h</text>
+</g>
+<!-- Anmerkungen -->
+<g stroke="#0f766e" stroke-width="2">
+<line x1="137" y1="180" x2="137" y2="244"/>
+<line x1="278" y1="180" x2="278" y2="322"/>
+<line x1="307" y1="214" x2="307" y2="246"/>
+</g>
+<circle cx="137" cy="180" r="6" fill="#0f766e"/>
+<rect x="250" y="174" width="57" height="12" fill="#0f766e" fill-opacity="0.6"/>
+<circle cx="307" cy="180" r="6" fill="#0f766e"/>
+<g font-size="18" fill="#1f2937">
+<text x="30" y="264" font-weight="bold">ca. 1 h:</text>
+<text x="30" y="288">Nerv leitet nicht mehr</text>
+<text x="200" y="344" font-weight="bold">3 bis 4 h:</text>
+<text x="200" y="368">Muskel hält das ohne Dauerschaden aus</text>
+<text x="316" y="264" font-weight="bold">ca. 4 h:</text>
+<text x="316" y="288">Nerv kann bleibend geschädigt sein</text>
+</g>
+<text x="40" y="424" font-size="18" font-weight="bold" fill="#c2410c">Kompartment: Fasziotomie sofort nach der Diagnose.</text>
+<text x="40" y="452" font-size="18" fill="#1f2937">Schema; Richtwerte aus Studien, kein Freibrief zum Warten</text>
+</svg>

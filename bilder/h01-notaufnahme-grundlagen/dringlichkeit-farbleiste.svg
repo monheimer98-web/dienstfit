@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Fünf Dringlichkeitsstufen nach dem Manchester-Triage-System mit Farbe und längster Zeit bis zum ersten Arztkontakt (Schema)</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Dringlichkeit nach Manchester-Triage-System</text>
+<text x="400" y="70" font-size="18" fill="#334155" text-anchor="middle">Schema: längste Zeit bis zum ersten Arztkontakt</text>
+
+<!-- Stufe 1 -->
+<rect x="40" y="95" width="120" height="70" rx="8" fill="#dc2626"/>
+<text x="100" y="142" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="185" y="125" font-size="24" font-weight="700" fill="#1f2937">Sofort</text>
+<text x="185" y="152" font-size="18" fill="#334155">rot</text>
+<text x="760" y="140" font-size="28" font-weight="700" fill="#1f2937" text-anchor="end">0 min</text>
+
+<!-- Stufe 2 -->
+<rect x="40" y="177" width="120" height="70" rx="8" fill="#f97316"/>
+<text x="100" y="224" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="185" y="207" font-size="24" font-weight="700" fill="#1f2937">Sehr dringend</text>
+<text x="185" y="234" font-size="18" fill="#334155">orange</text>
+<text x="760" y="222" font-size="28" font-weight="700" fill="#1f2937" text-anchor="end">10 min</text>
+
+<!-- Stufe 3 -->
+<rect x="40" y="259" width="120" height="70" rx="8" fill="#facc15"/>
+<text x="100" y="306" font-size="36" font-weight="700" fill="#1f2937" text-anchor="middle">3</text>
+<text x="185" y="289" font-size="24" font-weight="700" fill="#1f2937">Dringend</text>
+<text x="185" y="316" font-size="18" fill="#334155">gelb</text>
+<text x="760" y="304" font-size="28" font-weight="700" fill="#1f2937" text-anchor="end">30 min</text>
+
+<!-- Stufe 4 -->
+<rect x="40" y="341" width="120" height="70" rx="8" fill="#16a34a"/>
+<text x="100" y="388" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="185" y="371" font-size="24" font-weight="700" fill="#1f2937">Normal</text>
+<text x="185" y="398" font-size="18" fill="#334155">grün</text>
+<text x="760" y="386" font-size="28" font-weight="700" fill="#1f2937" text-anchor="end">90 min</text>
+
+<!-- Stufe 5 -->
+<rect x="40" y="423" width="120" height="70" rx="8" fill="#2563eb"/>
+<text x="100" y="470" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="185" y="453" font-size="24" font-weight="700" fill="#1f2937">Nicht dringend</text>
+<text x="185" y="480" font-size="18" fill="#334155">blau</text>
+<text x="760" y="468" font-size="28" font-weight="700" fill="#1f2937" text-anchor="end">120 min</text>
+
+<!-- Hinweise -->
+<rect x="40" y="515" width="720" height="100" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="60" y="548" font-size="20" font-weight="700" fill="#0f766e">Zielzeit vorbei oder Zustand verändert?</text>
+<text x="60" y="578" font-size="18" fill="#1f2937">Dann wird neu eingeschätzt. Die Stufe ist kein Urteil</text>
+<text x="60" y="602" font-size="18" fill="#1f2937">für die ganze Nacht, sondern eine Momentaufnahme.</text>
+</svg>

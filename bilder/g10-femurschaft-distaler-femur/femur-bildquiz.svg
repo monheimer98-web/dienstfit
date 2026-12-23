@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+<title>Schema eines rechten Oberschenkelknochens von vorn mit Hüftkopf, Schenkelhals, großem und kleinem Rollhügel, Schaft mit Markraum, beiden Femurkondylen und der Notch, darunter Schienbeinkopf und außen das Wadenbeinköpfchen. Medial am Schaft verläuft die Oberschenkelarterie und zieht gestrichelt hinter den distalen Femur. Ohne Namen an den Strukturen, für das Bildquiz.</title>
+<rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Rechter Oberschenkel von vorn, Schema</text>
+<text x="40" y="80" font-size="20" font-weight="700" fill="#334155">lateral</text>
+<text x="760" y="80" font-size="20" font-weight="700" fill="#334155" text-anchor="end">medial</text>
+<!-- Femur -->
+<path d="M490,100 C450,105 410,110 380,115 C350,110 330,125 335,160 C340,200 355,240 365,280 L368,760 C368,800 330,820 312,850 C300,880 305,915 340,920 C370,925 385,905 395,885 C405,876 415,876 422,888 C432,915 455,930 485,925 C510,918 514,880 498,850 C480,815 438,795 436,760 L436,330 C450,325 472,312 468,296 C464,283 448,282 440,272 C455,250 482,215 505,175 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="520" cy="130" r="48" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<!-- Markraum -->
+<line x1="382" y1="310" x2="382" y2="760" stroke="#b79f6e" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="422" y1="340" x2="422" y2="760" stroke="#b79f6e" stroke-width="2" stroke-dasharray="10 8"/>
+<!-- Tibia und Fibula -->
+<path d="M315,942 L495,942 C500,962 470,976 456,990 L456,1000 L352,1000 L352,990 C336,976 310,962 315,942 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="300" cy="978" rx="16" ry="22" fill="#efe2c4" stroke="#b79f6e" stroke-width="4"/>
+<!-- Arterie: medial am Schaft, distal hinter dem Knochen -->
+<path d="M552,210 L470,690" fill="none" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+<path d="M470,690 C455,760 430,820 418,905" fill="none" stroke="#dc2626" stroke-width="5" stroke-dasharray="12 9"/>
+<text x="790" y="990" font-size="18" fill="#334155" text-anchor="end">Schema</text>
+<text x="560" y="960" font-size="18" fill="#334155">gestrichelt: hinter</text>
+<text x="560" y="982" font-size="18" fill="#334155">dem Knochen</text>
+</svg>

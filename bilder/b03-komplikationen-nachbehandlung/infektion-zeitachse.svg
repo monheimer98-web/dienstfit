@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Periprothetische Infektion: früh, verzögert oder über das Blut nach der Implantation, und akut oder chronisch nach der Dauer der Beschwerden</title>
+  <defs>
+    <marker id="pfeilz" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Infektion der Prothese: zwei Uhren</text>
+  <text x="40" y="76" font-size="20" font-weight="700" fill="#0f766e">1. Zeit seit der OP (woher kommt der Keim?)</text>
+  <text x="760" y="76" text-anchor="end" font-size="18" fill="#64748b">nicht maßstäblich</text>
+
+  <rect x="60" y="96" width="180" height="56" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="240" y="96" width="520" height="56" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+  <text x="150" y="131" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">früh</text>
+  <text x="500" y="131" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">verzögert (low grade)</text>
+
+  <line x1="60" y1="178" x2="770" y2="178" stroke="#334155" stroke-width="3" marker-end="url(#pfeilz)"/>
+  <line x1="60" y1="168" x2="60" y2="188" stroke="#334155" stroke-width="3"/>
+  <line x1="240" y1="168" x2="240" y2="188" stroke="#334155" stroke-width="3"/>
+  <text x="60" y="212" text-anchor="middle" font-size="18" fill="#1f2937">OP</text>
+  <text x="240" y="212" text-anchor="middle" font-size="18" fill="#1f2937">ca. 3 Monate</text>
+  <text x="760" y="212" text-anchor="end" font-size="18" fill="#1f2937">bis wenige Jahre</text>
+
+  <text x="70" y="240" font-size="18" fill="#334155">beim Eingriff,</text>
+  <text x="70" y="264" font-size="18" fill="#334155">S. aureus,</text>
+  <text x="70" y="288" font-size="18" fill="#334155">Streptokokken</text>
+  <text x="250" y="240" font-size="18" fill="#334155">wenig virulente Keime</text>
+  <text x="250" y="264" font-size="18" fill="#334155">(KNS, Cutibacterium)</text>
+  <text x="250" y="288" font-size="18" fill="#334155">oft nur Schmerz, frühe Lockerung</text>
+
+  <rect x="60" y="298" width="700" height="40" fill="#fde8e8" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="70" y="324" font-size="18" fill="#1f2937">über das Blut: jederzeit, plötzlich nach schmerzfreier Zeit</text>
+
+  <line x1="40" y1="348" x2="760" y2="348" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="40" y="384" font-size="20" font-weight="700" fill="#0f766e">2. Wie lange bestehen die Beschwerden? (entscheidet die OP)</text>
+
+  <rect x="40" y="404" width="345" height="160" rx="12" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="60" y="440" font-size="20" font-weight="700" fill="#1f2937">akut</text>
+  <text x="60" y="470" font-size="18" fill="#1f2937">Beschwerden kürzer als</text>
+  <text x="60" y="496" font-size="18" fill="#1f2937">etwa 3 bis 4 Wochen</text>
+  <text x="60" y="530" font-size="18" font-weight="700" fill="#0f766e">Prothese erhalten möglich</text>
+  <text x="60" y="554" font-size="18" fill="#1f2937">(DAIR, wenn sie fest sitzt)</text>
+
+  <rect x="415" y="404" width="345" height="160" rx="12" fill="#fde8e8" stroke="#c2410c" stroke-width="2"/>
+  <text x="435" y="440" font-size="20" font-weight="700" fill="#1f2937">chronisch</text>
+  <text x="435" y="470" font-size="18" fill="#1f2937">länger, Biofilm fertig,</text>
+  <text x="435" y="496" font-size="18" fill="#1f2937">oder Prothese locker</text>
+  <text x="435" y="530" font-size="18" font-weight="700" fill="#c2410c">Wechsel der Prothese</text>
+  <text x="435" y="554" font-size="18" fill="#1f2937">(ein- oder zweizeitig)</text>
+</svg>

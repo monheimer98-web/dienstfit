@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Schema des 4AT-Delirtests mit Punktwerten</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">4AT: Delir-Kurztest in 2 bis 3 Minuten</text>
+
+  <rect x="20" y="60" width="760" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="54" cy="94" r="20" fill="#0f766e"/>
+  <text x="54" y="101" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+  <text x="88" y="101" font-size="20" font-weight="700" fill="#1f2937">Wachheit (ansehen, ansprechen)</text>
+  <text x="88" y="131" font-size="18" fill="#1f2937">normal, oder nach Wecken unter 10 s schläfrig</text>
+  <text x="760" y="131" text-anchor="end" font-size="18" font-weight="700" fill="#0f766e">0</text>
+  <text x="88" y="158" font-size="18" fill="#1f2937">deutlich auffällig: sehr schläfrig oder agitiert</text>
+  <text x="760" y="158" text-anchor="end" font-size="18" font-weight="700" fill="#c2410c">4</text>
+
+  <rect x="20" y="186" width="760" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="54" cy="220" r="20" fill="#0f766e"/>
+  <text x="54" y="227" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+  <text x="88" y="227" font-size="20" font-weight="700" fill="#1f2937">AMT4: Alter, Geburtsdatum, Ort, Jahr</text>
+  <text x="88" y="257" font-size="18" fill="#1f2937">kein Fehler 0, ein Fehler 1</text>
+  <text x="760" y="257" text-anchor="end" font-size="18" font-weight="700" fill="#0f766e">0 / 1</text>
+  <text x="88" y="284" font-size="18" fill="#1f2937">zwei oder mehr Fehler, oder nicht testbar</text>
+  <text x="760" y="284" text-anchor="end" font-size="18" font-weight="700" fill="#c2410c">2</text>
+
+  <rect x="20" y="312" width="760" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="54" cy="346" r="20" fill="#0f766e"/>
+  <text x="54" y="353" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+  <text x="88" y="353" font-size="20" font-weight="700" fill="#1f2937">Aufmerksamkeit: Monate rückwärts ab Dezember</text>
+  <text x="88" y="383" font-size="18" fill="#1f2937">7 oder mehr richtig 0; weniger oder lehnt ab 1</text>
+  <text x="760" y="383" text-anchor="end" font-size="18" font-weight="700" fill="#0f766e">0 / 1</text>
+  <text x="88" y="410" font-size="18" fill="#1f2937">kann nicht beginnen (zu krank, zu schläfrig)</text>
+  <text x="760" y="410" text-anchor="end" font-size="18" font-weight="700" fill="#c2410c">2</text>
+
+  <rect x="20" y="438" width="760" height="112" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="54" cy="472" r="20" fill="#0f766e"/>
+  <text x="54" y="479" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+  <text x="88" y="479" font-size="20" font-weight="700" fill="#1f2937">Akute Änderung oder schwankender Verlauf</text>
+  <text x="88" y="509" font-size="18" fill="#1f2937">Beginn in den letzten 2 Wochen, noch in den letzten 24 h?</text>
+  <text x="88" y="536" font-size="18" fill="#1f2937">Pflege, Angehörige, Akte fragen. Nein 0, ja 4</text>
+  <text x="760" y="536" text-anchor="end" font-size="18" font-weight="700" fill="#c2410c">0 / 4</text>
+
+  <rect x="20" y="570" width="244" height="86" rx="10" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+  <text x="142" y="604" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">4 oder mehr</text>
+  <text x="142" y="634" text-anchor="middle" font-size="18" fill="#1f2937">mögliches Delir</text>
+  <rect x="278" y="570" width="244" height="86" rx="10" fill="#fef3c7" stroke="#b79f6e" stroke-width="2"/>
+  <text x="400" y="604" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">1 bis 3</text>
+  <text x="400" y="634" text-anchor="middle" font-size="18" fill="#1f2937">kognitive Störung?</text>
+  <rect x="536" y="570" width="244" height="86" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="658" y="604" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">0</text>
+  <text x="658" y="634" text-anchor="middle" font-size="18" fill="#1f2937">Delir unwahrscheinlich</text>
+  <text x="400" y="688" text-anchor="middle" font-size="18" fill="#334155">Schema nach the4at.com, eigene Darstellung</text>
+</svg>

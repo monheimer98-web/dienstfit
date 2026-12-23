@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Schema eines ausgefüllten Aufklärungsbogens ohne Beschriftung (für das Bildquiz)</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="400" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Ein Aufklärungsbogen: wo steht was?</text>
+
+  <!-- Blatt -->
+  <rect x="150" y="70" width="500" height="800" rx="6" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+
+  <!-- Feld 1: Kopf -->
+  <rect x="170" y="90" width="460" height="80" rx="4" fill="#e5e7eb"/>
+  <rect x="190" y="105" width="220" height="12" rx="3" fill="#94a3b8"/>
+  <rect x="190" y="128" width="160" height="12" rx="3" fill="#94a3b8"/>
+  <rect x="190" y="151" width="260" height="8" rx="3" fill="#94a3b8"/>
+  <rect x="520" y="110" width="40" height="40" rx="4" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <rect x="572" y="110" width="40" height="40" rx="4" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <path d="M528,130 L538,142 L554,116" fill="none" stroke="#0f766e" stroke-width="4"/>
+
+  <!-- Feld 2: vorgedruckte Risiken mit Ankreuzfeldern -->
+  <g fill="#ffffff" stroke="#475569" stroke-width="2">
+    <rect x="180" y="200" width="20" height="20"/>
+    <rect x="180" y="235" width="20" height="20"/>
+    <rect x="180" y="270" width="20" height="20"/>
+    <rect x="180" y="305" width="20" height="20"/>
+    <rect x="180" y="340" width="20" height="20"/>
+  </g>
+  <g fill="#94a3b8">
+    <rect x="215" y="204" width="300" height="10" rx="3"/>
+    <rect x="215" y="239" width="260" height="10" rx="3"/>
+    <rect x="215" y="274" width="330" height="10" rx="3"/>
+    <rect x="215" y="309" width="240" height="10" rx="3"/>
+    <rect x="215" y="344" width="290" height="10" rx="3"/>
+  </g>
+  <g fill="none" stroke="#0f766e" stroke-width="3">
+    <path d="M183,210 L190,218 L199,202"/>
+    <path d="M183,245 L190,253 L199,237"/>
+    <path d="M183,315 L190,323 L199,307"/>
+  </g>
+
+  <!-- Feld 3: Skizze -->
+  <rect x="170" y="385" width="460" height="140" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M300,410 C340,400 380,402 410,420 C420,440 415,460 400,470" fill="none" stroke="#475569" stroke-width="3"/>
+  <circle cx="385" cy="462" r="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M395,480 L440,515" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <path d="M460,430 C480,440 485,455 470,465" fill="none" stroke="#c2410c" stroke-width="3"/>
+
+  <!-- Feld 4: handschriftliche Ergänzungen -->
+  <g fill="none" stroke="#1f2937" stroke-width="2">
+    <path d="M180,565 c15,-8 25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0"/>
+    <path d="M180,600 c15,-8 25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0"/>
+    <path d="M180,635 c15,-8 25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0 s25,8 40,0"/>
+  </g>
+
+  <!-- Feld 5: Datum, Uhrzeit, Unterschriften -->
+  <line x1="180" y1="740" x2="380" y2="740" stroke="#334155" stroke-width="2"/>
+  <line x1="420" y1="740" x2="620" y2="740" stroke="#334155" stroke-width="2"/>
+  <path d="M200,730 c10,-25 20,20 35,-5 s15,-15 30,5 s20,-10 40,-2" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <path d="M440,732 c15,-20 25,15 40,-8 s20,10 35,-3 s15,-12 35,4" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <rect x="180" y="680" width="120" height="10" rx="3" fill="#94a3b8"/>
+
+  <!-- Feld 6: Kopie -->
+  <rect x="372" y="792" width="50" height="60" rx="3" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <rect x="384" y="782" width="50" height="60" rx="3" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <path d="M446,812 L470,812 M462,804 L470,812 L462,820" fill="none" stroke="#0f766e" stroke-width="3"/>
+</svg>

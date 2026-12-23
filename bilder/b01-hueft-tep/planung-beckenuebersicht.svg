@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 970" font-family="system-ui, sans-serif">
+  <title>Planung an der Beckenübersicht: Bezugslinie durch die Tränenfiguren, Beinlänge, Offset und CCD-Winkel (Schema)</title>
+  <defs>
+    <marker id="spitze" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+    </marker>
+    <g id="haelfte">
+      <path d="M 75 270 C 60 170 170 115 290 125 C 345 130 372 160 382 205 L 372 320 C 368 350 378 380 392 410 L 398 520 C 380 545 350 560 320 560 C 330 600 305 618 288 604 C 274 590 272 555 276 520 L 266 470 L 183 390 C 160 375 140 365 120 350 C 95 325 80 300 75 270 Z"
+            fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="335" cy="520" rx="38" ry="30" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/>
+      <path d="M 293 438 C 287 475 293 490 303 491 C 315 491 319 470 313 438" fill="none" stroke="#8a7347" stroke-width="3"/>
+      <path d="M 205 385 C 175 400 145 412 125 425 C 108 440 110 480 122 520 L 150 820 L 218 820 L 222 610 C 230 595 248 585 248 568 C 248 552 236 548 228 540 C 226 515 240 480 262 462 Z"
+            fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="235" cy="420" r="50" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+      <path d="M 183 390 A 60 60 0 0 1 291 441" fill="none" stroke="#8a7347" stroke-width="5"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="800" height="970" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Planung an der Beckenübersicht (Schema)</text>
+  <text x="20" y="66" font-size="18" fill="#1f2937">Links im Bild die rechte Seite des Patienten</text>
+
+  <!-- Kreuzbein -->
+  <path d="M 330 175 L 470 175 L 445 370 L 355 370 Z" fill="#efe2c4" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <use xlink:href="#haelfte"/>
+  <use xlink:href="#haelfte" transform="translate(800,0) scale(-1,1)"/>
+
+  <!-- Bezugslinie Tränenfiguren -->
+  <path d="M 30 491 L 770 491" stroke="#0f766e" stroke-width="3" fill="none"/>
+
+  <!-- Beinlänge a und b -->
+  <g stroke="#0f766e" stroke-width="3" fill="none">
+    <path d="M 262 494 L 262 565" marker-start="url(#spitze)" marker-end="url(#spitze)"/>
+    <path d="M 538 494 L 538 565" marker-start="url(#spitze)" marker-end="url(#spitze)"/>
+    <path d="M 240 568 L 275 568 M 525 568 L 560 568" stroke-width="2"/>
+  </g>
+  <g font-size="22" font-weight="bold" fill="#0f766e">
+    <text x="270" y="538">a</text>
+    <text x="518" y="538">b</text>
+  </g>
+
+  <!-- Offset links im Bild -->
+  <path d="M 170 400 L 186 820" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+  <path d="M 174 420 L 232 420" stroke="#0f766e" stroke-width="3" fill="none" marker-start="url(#spitze)" marker-end="url(#spitze)"/>
+  <circle cx="235" cy="420" r="5" fill="#0f766e"/>
+  <text x="60" y="275" font-size="20" font-weight="bold" fill="#0f766e">Offset</text>
+  <path d="M 110 282 L 200 414" stroke="#334155" stroke-width="1.5" fill="none"/>
+
+  <!-- CCD rechts im Bild -->
+  <path d="M 630 400 L 614 820" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+  <path d="M 565 420 L 640 477" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+  <circle cx="565" cy="420" r="5" fill="#0f766e"/>
+  <path d="M 625.9 507.4 A 40 40 0 0 1 595.5 443.2" stroke="#0f766e" stroke-width="4" fill="none"/>
+  <text x="672" y="610" font-size="20" font-weight="bold" fill="#0f766e">CCD</text>
+  <text x="672" y="634" font-size="18" fill="#1f2937">Erwachsene</text>
+  <text x="672" y="656" font-size="18" fill="#1f2937">etwa 125°</text>
+  <path d="M 670 603 L 606 480" stroke="#334155" stroke-width="1.5" fill="none"/>
+
+  <!-- Kalibrierkugel -->
+  <circle cx="400" cy="760" r="22" fill="#e5e7eb" stroke="#475569" stroke-width="3"/>
+  <text x="400" y="812" font-size="18" fill="#1f2937" text-anchor="middle">Kalibrierkugel</text>
+
+  <!-- Legende -->
+  <g font-size="18" fill="#1f2937">
+    <text x="20" y="862">Türkise Linie: durch die unteren Enden der Tränenfiguren.</text>
+    <text x="20" y="888">a, b: bis zur Spitze des Trochanter minor; a − b ≈ Beinlängendifferenz.</text>
+    <text x="20" y="914">Offset: Abstand der Kopfmitte von der Schaftachse.</text>
+    <text x="20" y="940">CCD: Winkel zwischen Hals- und Schaftachse.</text>
+  </g>
+</svg>

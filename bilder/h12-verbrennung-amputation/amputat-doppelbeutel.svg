@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Amputat versorgen mit der Doppelbeutelmethode (Schema)</title>
+  <rect width="800" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g font-size="22" font-weight="bold" fill="#0f766e" text-anchor="middle">
+    <text x="130" y="40">1</text><text x="400" y="40">2</text><text x="670" y="40">3</text>
+  </g>
+  <!-- 1: Finger in feuchter Kompresse -->
+  <rect x="40" y="120" width="180" height="120" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="70" y="160" width="120" height="40" rx="20" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+  <path d="M170 166 Q186 180 170 194" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <g stroke="#cbd5e1" stroke-width="1.5"><line x1="50" y1="138" x2="210" y2="138"/><line x1="50" y1="150" x2="210" y2="150"/><line x1="50" y1="210" x2="210" y2="210"/><line x1="50" y1="222" x2="210" y2="222"/></g>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="130" y="276">grob reinigen,</text>
+    <text x="130" y="300">in sterile, feuchte</text>
+    <text x="130" y="324">Kompressen</text>
+  </g>
+  <line x1="232" y1="180" x2="282" y2="180" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <!-- 2: innerer Beutel -->
+  <path d="M300 100 L500 100 L500 250 Q400 270 300 250 Z" fill="#eef2ff" fill-opacity="0.6" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="300" y1="112" x2="500" y2="112" stroke="#2563eb" stroke-width="2"/>
+  <rect x="330" y="140" width="140" height="80" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="350" y="162" width="100" height="36" rx="18" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="400" y="296">in einen dichten,</text>
+    <text x="400" y="320">inneren Plastikbeutel</text>
+  </g>
+  <line x1="512" y1="180" x2="552" y2="180" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+  <!-- 3: äußerer Beutel mit Eiswasser -->
+  <path d="M560 70 L780 70 L780 300 Q670 324 560 300 Z" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <path d="M562 150 L778 150 L778 298 Q670 322 562 298 Z" fill="#bfdbfe" fill-opacity="0.8"/>
+  <g fill="#ffffff" stroke="#60a5fa" stroke-width="2">
+    <rect x="575" y="160" width="28" height="28" rx="4"/><rect x="740" y="166" width="28" height="28" rx="4"/>
+    <rect x="590" y="250" width="28" height="28" rx="4"/><rect x="735" y="246" width="28" height="28" rx="4"/>
+  </g>
+  <path d="M618 165 L722 165 L722 270 Q670 282 618 270 Z" fill="#eef2ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="632" y="200" width="76" height="30" rx="15" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <rect x="600" y="84" width="140" height="44" rx="6" fill="#fef9c3" stroke="#b79f6e" stroke-width="2"/>
+  <text x="670" y="113" font-size="18" fill="#1f2937" text-anchor="middle">Name, Uhrzeit</text>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <text x="670" y="350">in äußeren Beutel mit</text>
+    <text x="670" y="374">Eiswasser: 1/3 Eis,</text>
+    <text x="670" y="398">2/3 Wasser, verschließen</text>
+  </g>
+  <!-- Warnungen -->
+  <rect x="40" y="430" width="720" height="190" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="60" y="462" font-weight="bold" fill="#c2410c">Nie: Amputat direkt auf Eis oder Kühlakku (Kälteschaden)</text>
+    <text x="60" y="494">Kühlung „indirekt“: Eis berührt nur den inneren Beutel.</text>
+    <text x="60" y="524">Stumpf: Blutung stillen, steril verbinden, schienen.</text>
+    <text x="60" y="554">Teilamputation: nichts durchtrennen, Gewebebrücke schützen.</text>
+    <text x="60" y="584">Alle Teile mitnehmen oder nachbringen lassen.</text>
+    <text x="60" y="610">Zielklinik vorher anmelden: Amputation ankündigen.</text>
+  </g>
+</svg>

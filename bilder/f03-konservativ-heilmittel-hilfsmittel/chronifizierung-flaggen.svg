@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Zeitachse beim Kreuzschmerz ohne gefährliche Ursache: rote Flaggen jederzeit, nach 4 Wochen gelbe und blaue Flaggen erfragen, ab 6 Wochen multimodale Schmerztherapie prüfen, wenn weniger nicht half</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1f2937">Wann Schmerz chronisch zu werden droht</text>
+<text x="30" y="70" font-size="18" fill="#334155">Ohne gefährliche Ursache; Zeiten nach NVL 2017, abgelaufen</text>
+
+<rect x="30" y="95" width="740" height="100" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="48" y="128" font-size="20" font-weight="bold" fill="#c2410c">Jederzeit: rote Flaggen</text>
+<text x="48" y="160" font-size="18" fill="#1f2937">Bruch, Tumor, Infekt, Lähmung, Kaudasyndrom: sofort abklären</text>
+
+<line x1="60" y1="260" x2="740" y2="260" stroke="#334155" stroke-width="4" marker-end="url(#pf)"/>
+<circle cx="80" cy="260" r="9" fill="#334155"/>
+<circle cx="300" cy="260" r="9" fill="#0f766e"/>
+<circle cx="560" cy="260" r="9" fill="#0f766e"/>
+<text x="56" y="240" font-size="18" fill="#1f2937">Start</text>
+<text x="250" y="240" font-size="18" fill="#1f2937">4 Wochen</text>
+<text x="500" y="240" font-size="18" fill="#1f2937">6 Wochen</text>
+
+<rect x="30" y="290" width="230" height="200" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="44" y="322" font-size="20" font-weight="bold" fill="#1f2937">Akut</text>
+<text x="44" y="352" font-size="18" fill="#1f2937">aktiv bleiben</text>
+<text x="44" y="380" font-size="18" fill="#1f2937">keine Bettruhe</text>
+<text x="44" y="408" font-size="18" fill="#1f2937">kein Bild ohne</text>
+<text x="44" y="432" font-size="18" fill="#1f2937">rote Flagge</text>
+<text x="44" y="460" font-size="18" fill="#1f2937">Wärme selbst</text>
+
+<rect x="285" y="290" width="230" height="200" rx="10" fill="#fefce8" stroke="#b79f6e" stroke-width="2"/>
+<text x="299" y="322" font-size="20" font-weight="bold" fill="#1f2937">Ab 4 Wochen</text>
+<text x="299" y="352" font-size="18" fill="#1f2937">gelbe Flaggen:</text>
+<text x="299" y="380" font-size="18" fill="#1f2937">Angst, Vermeiden,</text>
+<text x="299" y="404" font-size="18" fill="#1f2937">Katastrophisieren</text>
+<text x="299" y="432" font-size="18" fill="#1f2937">blaue Flaggen:</text>
+<text x="299" y="456" font-size="18" fill="#1f2937">Arbeitsplatz</text>
+
+<rect x="540" y="290" width="230" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="554" y="322" font-size="20" font-weight="bold" fill="#0f766e">Ab 6 Wochen</text>
+<text x="554" y="352" font-size="18" fill="#1f2937">subakut, chronisch:</text>
+<text x="554" y="380" font-size="18" fill="#1f2937">multimodale</text>
+<text x="554" y="404" font-size="18" fill="#1f2937">Schmerztherapie</text>
+<text x="554" y="428" font-size="18" fill="#1f2937">prüfen, wenn</text>
+<text x="554" y="452" font-size="18" fill="#1f2937">weniger nicht half</text>
+
+<rect x="30" y="515" width="740" height="370" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="548" font-size="20" font-weight="bold" fill="#1f2937">Multimodal heißt</text>
+<text x="48" y="580" font-size="18" fill="#1f2937">ein Team aus mehreren Fächern mit gemeinsamem Plan:</text>
+<text x="48" y="612" font-size="18" fill="#1f2937">Ärztin oder Arzt, Physiotherapie, Psychotherapie,</text>
+<text x="48" y="640" font-size="18" fill="#1f2937">Ergotherapie, Pflege</text>
+<text x="48" y="680" font-size="18" fill="#1f2937">Bausteine: Schulung, Bewegung mit langsamer Steigerung,</text>
+<text x="48" y="708" font-size="18" fill="#1f2937">Verhaltenstherapie, Entspannung, Rückkehr zur Arbeit</text>
+<text x="48" y="748" font-size="18" fill="#1f2937">Gruppen höchstens 8 Personen</text>
+<text x="48" y="788" font-size="18" fill="#c2410c">Nicht dazu gehört: viele Anwendungen nebeneinander</text>
+<text x="48" y="816" font-size="18" fill="#c2410c">ohne gemeinsamen Plan</text>
+<text x="48" y="856" font-size="18" fill="#1f2937">Nach dem Programm: Plan für zu Hause und Arbeit</text>
+</svg>

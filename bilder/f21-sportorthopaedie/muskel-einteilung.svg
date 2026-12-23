@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Einteilung der Muskelverletzung nach dem Münchner Konsens, Schema</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Muskelverletzung: Münchner Einteilung (Schema)</text>
+<rect x="20" y="60" width="370" height="440" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="205" y="92" text-anchor="middle" font-size="21" font-weight="700" fill="#1f2937">Funktionell</text>
+<text x="205" y="118" text-anchor="middle" font-size="18" fill="#1f2937">kein sichtbarer Faserriss</text>
+<text x="40" y="160" font-size="20" font-weight="700" fill="#0f766e">1A</text>
+<text x="90" y="160" font-size="18" fill="#1f2937">Ermüdung, Tonus erhöht</text>
+<text x="40" y="208" font-size="20" font-weight="700" fill="#0f766e">1B</text>
+<text x="90" y="208" font-size="18" fill="#1f2937">Muskelkater</text>
+<text x="40" y="256" font-size="20" font-weight="700" fill="#0f766e">2A</text>
+<text x="90" y="256" font-size="18" fill="#1f2937">von der Wirbelsäule aus</text>
+<text x="40" y="304" font-size="20" font-weight="700" fill="#0f766e">2B</text>
+<text x="90" y="304" font-size="18" fill="#1f2937">neuromuskulär, Muskel</text>
+<rect x="60" y="360" width="290" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="60" y="379" width="290" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="60" y="398" width="290" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<text x="40" y="440" font-size="18" fill="#1f2937">MRT: unauffällig oder Ödem</text>
+<text x="40" y="472" font-size="18" font-weight="700" fill="#1f2937">Ausfall: Median 6 Tage</text>
+<rect x="410" y="60" width="370" height="440" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="595" y="92" text-anchor="middle" font-size="21" font-weight="700" fill="#1f2937">Strukturell</text>
+<text x="595" y="118" text-anchor="middle" font-size="18" fill="#1f2937">Faserriss sichtbar</text>
+<rect x="425" y="140" width="130" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="159" width="130" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="178" width="130" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="197" width="130" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="486" y="159" width="8" height="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="568" y="158" font-size="18" font-weight="700" fill="#0f766e">3A Teilriss klein</text>
+<text x="568" y="182" font-size="18" fill="#1f2937">unter Bündelbreite</text>
+<text x="568" y="206" font-size="18" fill="#1f2937">Median 13 Tage</text>
+<rect x="425" y="258" width="130" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="277" width="60.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="495.0" y="277" width="60.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="296" width="60.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="495.0" y="296" width="60.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="315" width="130" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<ellipse cx="490" cy="286" rx="16" ry="22" fill="#7f1d1d" fill-opacity="0.35"/>
+<rect x="483" y="275" width="14" height="35" fill="none" stroke="#0f766e" stroke-width="2"/>
+<text x="568" y="276" font-size="18" font-weight="700" fill="#0f766e">3B Teilriss mittel</text>
+<text x="568" y="300" font-size="18" fill="#1f2937">über Bündelbreite</text>
+<text x="568" y="324" font-size="18" fill="#1f2937">Median 32 Tage</text>
+<rect x="425" y="376" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="504.0" y="376" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="395" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="504.0" y="395" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="414" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="504.0" y="414" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="425" y="433" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="504.0" y="433" width="51.0" height="14" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<ellipse cx="490" cy="413" rx="22" ry="34" fill="#7f1d1d" fill-opacity="0.35"/>
+<text x="568" y="394" font-size="18" font-weight="700" fill="#0f766e">4 (sub)total</text>
+<text x="568" y="418" font-size="18" fill="#1f2937">oder Sehnenausriss</text>
+<text x="568" y="442" font-size="18" fill="#1f2937">Median 60 Tage</text>
+<rect x="20" y="516" width="760" height="64" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="555" font-size="19" fill="#1f2937"><tspan font-weight="700">Direkt:</tspan> Prellung (Kontusion), Verletzung von außen (Lazeration)</text>
+<text x="400" y="615" text-anchor="middle" font-size="18" fill="#334155">Tage: Ausfall im Profifußball, Oberschenkel, Median (Ekstrand 2013)</text>
+</svg>

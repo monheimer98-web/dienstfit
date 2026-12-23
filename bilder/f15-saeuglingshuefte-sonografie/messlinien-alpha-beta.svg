@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 790" font-family="system-ui, sans-serif">
+<title>Messlinien nach Graf als Schema: Grundlinie, Pfannendachlinie, Ausstelllinie, Winkel alpha und beta an einer reifen Hüfte</title>
+<rect x="0" y="0" width="800" height="790" fill="#ffffff"/>
+<rect x="16" y="40" width="384" height="470" fill="#e7a6a0" opacity="0.25"/>
+<rect x="4" y="40" width="12" height="470" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M330 478 Q410 448 492 472 L500 510 L322 510 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M330 478 Q410 448 492 472" fill="none" stroke="#b79f6e" stroke-width="5"/>
+<path d="M340 400 Q410 470 480 400 L492 472 Q410 448 330 478 Z" fill="#dbeafe" stroke="none"/>
+<path d="M400.0 40 L400.0 230.0 Q470 236 535.9 293.4 L575 300 L575 40 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="575" y="40" width="70" height="262" fill="#e5e7eb"/>
+<path d="M400.0 230.0 Q470 236 535.9 293.4 L520 370 L405 300 Z" fill="#dbeafe" stroke="none"/>
+<path d="M400.0 40 L400.0 230.0 Q470 236 535.9 293.4" fill="none" stroke="#b79f6e" stroke-width="5"/>
+<path d="M400.0 185.0 Q345 200 333.0 282.3 L340.2 288.2 A90 90 0 0 1 402.2 255.3 L400.0 230.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<path d="M400.0 185.0 Q345 200 333.0 282.3" fill="none" stroke="#334155" stroke-width="3"/>
+<circle cx="410.0" cy="345.0" r="90" fill="#dbeafe" stroke="#334155" stroke-width="2.5"/>
+<circle cx="380.0" cy="325.0" r="3" fill="#93c5fd"/>
+<circle cx="420.0" cy="305.0" r="3" fill="#93c5fd"/>
+<circle cx="445.0" cy="355.0" r="3" fill="#93c5fd"/>
+<circle cx="395.0" cy="375.0" r="3" fill="#93c5fd"/>
+<circle cx="430.0" cy="390.0" r="3" fill="#93c5fd"/>
+<circle cx="365.0" cy="360.0" r="3" fill="#93c5fd"/>
+<circle cx="410.0" cy="350.0" r="3" fill="#93c5fd"/>
+<path d="M319.0 290.3 L343.0 270.3 L339.0 294.3 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<path d="M332.7 275.4 A104 104 0 0 0 354.9 433.2 L366 470 L388 455" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="400.0" y="28.0" font-size="18" text-anchor="middle" font-weight="400" fill="#1f2937">kranial</text>
+<line x1="400.0" y1="45.0" x2="400.0" y2="520.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="12 8"/>
+<line x1="209.7" y1="141.3" x2="581.3" y2="314.5" stroke="#0f766e" stroke-width="4"/>
+<line x1="447.3" y1="193.1" x2="277.9" y2="325.4" stroke="#c2410c" stroke-width="4"/>
+<circle cx="400.0" cy="185.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="400.0" cy="230.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="535.9" cy="293.4" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<circle cx="333.0" cy="282.3" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<path d="M400.0 288.0 A58 58 0 0 0 452.6 254.5" fill="none" stroke="#0f766e" stroke-width="3.5"/>
+<text x="443.0" y="305.5" font-size="24" text-anchor="middle" font-weight="700" fill="#0f766e">α</text>
+<path d="M400.0 308.0 A78 78 0 0 1 338.5 278.0" fill="none" stroke="#c2410c" stroke-width="3.5"/>
+<text x="356.2" y="327.9" font-size="24" text-anchor="middle" font-weight="700" fill="#c2410c">β</text>
+<text x="410.0" y="178.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">Z-Punkt</text>
+<text x="610.0" y="296.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">Unterrand</text>
+<text x="150.0" y="124.0" font-size="18" text-anchor="start" font-weight="700" fill="#0f766e">Pfannendachlinie</text>
+<text x="412.0" y="64.0" font-size="18" text-anchor="start" font-weight="700" fill="#0f766e">Grundlinie</text>
+<text x="150.0" y="372.0" font-size="18" text-anchor="start" font-weight="700" fill="#c2410c">Ausstelllinie</text>
+<text x="20.0" y="560.0" font-size="18" text-anchor="start" font-weight="700" fill="#0f766e">Grundlinie:</text>
+<text x="190.0" y="560.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">durch den Z-Punkt, tangential am Echo des Os ilium</text>
+<text x="20.0" y="590.0" font-size="18" text-anchor="start" font-weight="700" fill="#0f766e">Pfannendachlinie:</text>
+<text x="190.0" y="590.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">Drehpunkt Unterrand, tangential an die knöcherne Pfanne</text>
+<text x="20.0" y="620.0" font-size="18" text-anchor="start" font-weight="700" fill="#c2410c">Ausstelllinie:</text>
+<text x="190.0" y="620.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">vom knöchernen Erker zur Mitte des Labrum</text>
+<text x="20.0" y="650.0" font-size="18" text-anchor="start" font-weight="700" fill="#0f766e">α:</text>
+<text x="190.0" y="650.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">zwischen Grundlinie und Pfannendachlinie, knöcherne Überdachung</text>
+<text x="20.0" y="680.0" font-size="18" text-anchor="start" font-weight="700" fill="#c2410c">β:</text>
+<text x="190.0" y="680.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">zwischen Grundlinie und Ausstelllinie, knorpelige Überdachung</text>
+<text x="20.0" y="720.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">Beispiel im Schema: α etwa 65°, β etwa 52°, also Typ Ia. Schema, nicht maßstäblich.</text>
+</svg>

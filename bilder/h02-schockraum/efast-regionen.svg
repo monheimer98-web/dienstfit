@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Rumpf von vorn, Schema ohne Beschriftung der Punkte: Wo schallst du bei der eFAST?</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Rumpf von vorn (Schema), Patient liegt auf dem Rücken</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Welche Region der eFAST gehört zu welchem Punkt?</text>
+<text x="90" y="110" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">rechts</text>
+<text x="710" y="110" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">links</text>
+<text x="90" y="134" font-size="18" fill="#334155" text-anchor="middle">(Patient)</text>
+<text x="710" y="134" font-size="18" fill="#334155" text-anchor="middle">(Patient)</text>
+
+<!-- Hals -->
+<path d="M352,84 L448,84 L452,140 L348,140 Z" fill="#f6d7c3" stroke="#c9a189" stroke-width="2"/>
+<!-- Rumpf -->
+<path d="M348,140 C300,146 214,160 190,196 C176,250 182,330 196,400 C206,470 214,540 218,620 C220,690 230,760 256,830 L544,830 C570,760 580,690 582,620 C586,540 594,470 604,400 C618,330 624,250 610,196 C586,160 500,146 452,140 Z" fill="#f6d7c3" stroke="#c9a189" stroke-width="2.5"/>
+<!-- Schlüsselbeine -->
+<path d="M226,182 C276,166 330,170 388,176" stroke="#b79f6e" stroke-width="9" stroke-linecap="round" fill="none"/>
+<path d="M574,182 C524,166 470,170 412,176" stroke="#b79f6e" stroke-width="9" stroke-linecap="round" fill="none"/>
+<!-- Brustbein -->
+<path d="M386,180 L414,180 L410,384 L400,408 L390,384 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<!-- Rippen rechts (Bildseite links) -->
+<g stroke="#b79f6e" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.75">
+<path d="M384,214 C320,212 258,224 228,250"/>
+<path d="M384,252 C318,252 254,266 222,296"/>
+<path d="M384,292 C318,294 252,310 220,342"/>
+<path d="M386,332 C320,338 256,356 224,388"/>
+<path d="M390,370 C330,382 270,404 238,436"/>
+<path d="M398,404 C350,424 300,452 262,486"/>
+<path d="M416,214 C480,212 542,224 572,250"/>
+<path d="M416,252 C482,252 546,266 578,296"/>
+<path d="M416,292 C482,294 548,310 580,342"/>
+<path d="M414,332 C480,338 544,356 576,388"/>
+<path d="M410,370 C470,382 530,404 562,436"/>
+<path d="M402,404 C450,424 500,452 538,486"/>
+</g>
+<!-- Nabel -->
+<circle cx="400" cy="610" r="6" fill="#c9a189"/>
+<!-- Beckenkämme und Leiste angedeutet -->
+<path d="M228,700 C250,676 286,666 316,672" stroke="#b79f6e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M572,700 C550,676 514,666 484,672" stroke="#b79f6e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M262,760 C310,800 360,816 400,818 C440,816 490,800 538,760" stroke="#c9a189" stroke-width="3" fill="none"/>
+<!-- Symphyse -->
+<rect x="388" y="800" width="24" height="22" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="400" y="878" font-size="18" fill="#334155" text-anchor="middle">Schema, nicht maßstäblich. Die Punkte in der Abfrage zuordnen.</text>
+</svg>

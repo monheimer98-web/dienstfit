@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Kopf von der Seite, schematisch, mit vier Stellen, an denen man Zeichen eines Schädelbasisbruchs sieht (ohne Beschriftung, für das Bildquiz)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<text x="400" y="40" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Kopf von der Seite (Schema)</text>
+<text x="400" y="68" font-size="18" fill="#334155" text-anchor="middle">Wo suchst du nach Zeichen eines Schädelbasisbruchs?</text>
+
+<!-- Kopf im Profil, Blick nach links -->
+<path d="M300,140 C240,170 230,230 240,270 L205,335 L238,350 C235,370 240,380 232,392 C240,402 238,412 236,420 C240,450 250,470 270,480 C320,500 370,500 400,480 L410,610 L560,610 C590,500 600,380 590,300 C575,180 480,110 380,115 C345,117 320,125 300,140 Z"
+      fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- Bluterguss um das Auge -->
+<ellipse cx="282" cy="258" rx="36" ry="28" fill="#6d28d9" fill-opacity="0.45"/>
+<!-- Auge -->
+<path d="M262,256 Q282,242 302,256 Q282,268 262,256 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="280" cy="256" r="6" fill="#334155"/>
+<!-- Augenbraue -->
+<path d="M258,232 Q282,222 306,234" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+
+<!-- Nasenloch und klare Flüssigkeit -->
+<ellipse cx="226" cy="340" rx="7" ry="4" fill="#334155"/>
+<path d="M224,346 C220,358 218,366 222,374 C226,380 232,376 231,368 C230,360 228,352 224,346 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+
+<!-- Mund -->
+<path d="M238,404 Q252,406 262,402" fill="none" stroke="#334155" stroke-width="2"/>
+
+<!-- Ohr -->
+<ellipse cx="452" cy="300" rx="26" ry="44" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<path d="M452,272 Q470,290 458,318" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<circle cx="446" cy="306" r="6" fill="#334155"/>
+<!-- Tropfen aus dem Gehörgang -->
+<path d="M444,314 C440,326 438,336 442,344 C446,350 452,346 451,338 C450,330 448,322 444,314 Z" fill="#dc2626" fill-opacity="0.6" stroke="#dc2626" stroke-width="2"/>
+
+<!-- Bluterguss hinter dem Ohr über dem Warzenfortsatz -->
+<ellipse cx="506" cy="370" rx="28" ry="24" fill="#6d28d9" fill-opacity="0.45"/>
+
+<text x="400" y="666" font-size="18" fill="#334155" text-anchor="middle">Beide Seiten ansehen, auch Ohr und Nase von innen.</text>
+</svg>

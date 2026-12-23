@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Vorschädigung als Oberbegriff, aufgeteilt in klinisch stumme Schadensanlage mit Alles-oder-nichts und manifeste Vorerkrankung, bei der nur der Verschlimmerungsanteil zählt</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+  <text x="40" y="48" font-size="26" font-weight="700" fill="#1f2937">Vorschädigung: zwei ganz verschiedene Fälle</text>
+
+  <rect x="220" y="80" width="360" height="90" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="118" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Vorschädigung</text>
+  <text x="400" y="150" font-size="18" fill="#334155" text-anchor="middle">Oberbegriff</text>
+  <path d="M 330 172 L 210 240" stroke="#334155" stroke-width="3" fill="none"/>
+  <path d="M 470 172 L 590 240" stroke="#334155" stroke-width="3" fill="none"/>
+
+  <!-- Schadensanlage -->
+  <rect x="40" y="240" width="345" height="420" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <text x="60" y="282" font-size="23" font-weight="700" fill="#0f766e">Schadensanlage</text>
+  <text x="60" y="320" font-size="19" fill="#1f2937">bisher klinisch stumm;</text>
+  <text x="60" y="346" font-size="19" fill="#1f2937">braucht noch einen</text>
+  <text x="60" y="372" font-size="19" fill="#1f2937">äußeren Anstoß</text>
+  <text x="60" y="420" font-size="19" font-weight="700" fill="#1f2937">Frage: Entstehung</text>
+  <text x="60" y="446" font-size="19" fill="#1f2937">des Erstschadens</text>
+  <rect x="60" y="480" width="305" height="150" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="212" y="522" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">Alles oder nichts</text>
+  <text x="212" y="560" font-size="18" fill="#1f2937" text-anchor="middle">Unfall wesentlich:</text>
+  <text x="212" y="586" font-size="18" fill="#1f2937" text-anchor="middle">ganzer Schaden versichert,</text>
+  <text x="212" y="612" font-size="18" fill="#1f2937" text-anchor="middle">kein Abzug</text>
+
+  <!-- Vorerkrankung -->
+  <rect x="415" y="240" width="345" height="420" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <text x="435" y="282" font-size="23" font-weight="700" fill="#c2410c">Vorerkrankung</text>
+  <text x="435" y="320" font-size="19" fill="#1f2937">vor dem Unfall schon</text>
+  <text x="435" y="346" font-size="19" fill="#1f2937">symptomatisch oder</text>
+  <text x="435" y="372" font-size="19" fill="#1f2937">behandelt</text>
+  <text x="435" y="420" font-size="19" font-weight="700" fill="#1f2937">Frage: Verschlimmerung</text>
+  <text x="435" y="446" font-size="19" fill="#1f2937">vorübergehend, dauernd?</text>
+  <rect x="435" y="480" width="305" height="150" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <text x="587" y="522" font-size="22" font-weight="700" fill="#c2410c" text-anchor="middle">Nur der Anteil</text>
+  <text x="587" y="560" font-size="18" fill="#1f2937" text-anchor="middle">entschädigt wird der</text>
+  <text x="587" y="586" font-size="18" fill="#1f2937" text-anchor="middle">unfallbedingte</text>
+  <text x="587" y="612" font-size="18" fill="#1f2937" text-anchor="middle">Verschlimmerungsanteil</text>
+</svg>

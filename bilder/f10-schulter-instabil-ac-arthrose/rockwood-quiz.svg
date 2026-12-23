@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="system-ui, sans-serif">
+<title>Beide Schultern von vorn im Röntgen-Schema mit Abstand zwischen Korakoid und Klavikula im Seitenvergleich (Bildfrage)</title>
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<text x="400" y="30" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Beide Schultern von vorn, Schema</text>
+<text x="40" y="70" font-size="20" font-weight="bold" fill="#1f2937">rechts</text>
+<text x="760" y="70" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="end">links</text>
+<rect x="372" y="112" width="56" height="120" rx="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<text x="400" y="262" font-size="18" fill="#1f2937" text-anchor="middle">Brustbein</text>
+<path d="M40,128 Q40,120 48,120 L116,120 L116,150 L48,150 Q40,150 40,142 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<rect x="120" y="118" width="248" height="28" rx="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M215,245 Q208,205 180,192 L148,190 Q138,196 146,204 L172,208 Q192,216 195,245 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<g transform="translate(800,0) scale(-1,1)">
+<path d="M40,128 Q40,120 48,120 L116,120 L116,150 L48,150 Q40,150 40,142 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M215,245 Q208,205 180,192 L148,190 Q138,196 146,204 L172,208 Q192,216 195,245 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+</g>
+<polygon points="432,118 680,34.6 680,62.6 432,146" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="168" y1="190" x2="168" y2="148" stroke="#0f766e" stroke-width="3"/>
+<line x1="158" y1="190" x2="178" y2="190" stroke="#0f766e" stroke-width="3"/>
+<line x1="158" y1="148" x2="178" y2="148" stroke="#0f766e" stroke-width="3"/>
+<text x="110" y="300" font-size="20" fill="#1f2937">Abstand 9 mm</text>
+<line x1="170" y1="282" x2="168" y2="196" stroke="#0f766e" stroke-width="2"/>
+<line x1="632" y1="190" x2="632" y2="81" stroke="#0f766e" stroke-width="3"/>
+<line x1="622" y1="190" x2="642" y2="190" stroke="#0f766e" stroke-width="3"/>
+<line x1="622" y1="81" x2="642" y2="81" stroke="#0f766e" stroke-width="3"/>
+<text x="560" y="300" font-size="20" fill="#1f2937">Abstand 22 mm</text>
+<line x1="630" y1="282" x2="632" y2="196" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="350" font-size="18" fill="#1f2937" text-anchor="middle">Abstand: Oberkante Korakoid bis Unterkante Klavikula</text>
+<text x="400" y="376" font-size="18" fill="#1f2937" text-anchor="middle">Im Axialbild steht die Klavikula nicht nach hinten verschoben.</text>
+</svg>

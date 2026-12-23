@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Korrekturpotenzial beim Kind als Schema: oben ein Röhrenknochen mit zwei Wachstumsfugen, die Korrektur ist nahe der Fuge groß und in Schaftmitte klein; darunter vier Kästen: Achsknick in der Bewegungsebene nahe der Fuge mit mindestens zwei Jahren Restwachstum korrigiert gut, Achsknick in der Frontalebene schlechter, Rotationsfehler und Stufe im Gelenk korrigieren nicht</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Was das Wachstum korrigiert und was nicht</text>
+<!-- Knochen -->
+<path d="M70,110 C70,90 150,88 160,110 L170,130 L630,130 L640,110 C650,88 730,90 730,110 L730,170 C730,192 650,192 640,170 L630,150 L170,150 L160,170 C150,192 70,192 70,170 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<rect x="128" y="96" width="10" height="88" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<rect x="662" y="96" width="10" height="88" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<text x="133" y="86" font-size="18" fill="#1f2937" text-anchor="middle">Fuge</text>
+<text x="667" y="86" font-size="18" fill="#1f2937" text-anchor="middle">Fuge</text>
+<!-- Balken Korrektur -->
+<defs><linearGradient id="k" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0f766e"/><stop offset="0.5" stop-color="#e5e7eb"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+<rect x="140" y="214" width="520" height="22" rx="6" fill="url(#k)"/>
+<text x="140" y="266" font-size="18" fill="#1f2937">nahe der Fuge: viel</text>
+<text x="660" y="266" font-size="18" fill="#1f2937" text-anchor="end">nahe der Fuge: viel</text>
+<text x="400" y="266" font-size="18" fill="#1f2937" text-anchor="middle">Schaftmitte: wenig</text>
+<!-- Kästen -->
+<rect x="30" y="300" width="360" height="140" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="50" y="334" font-size="19" font-weight="700" fill="#0f766e">Korrigiert gut</text>
+<text x="50" y="362" font-size="18" fill="#1f2937">Achsknick in der Bewegungsebene</text>
+<text x="50" y="388" font-size="18" fill="#1f2937">des Nachbargelenks, nahe der Fuge,</text>
+<text x="50" y="414" font-size="18" fill="#1f2937">mindestens 2 Jahre Restwachstum</text>
+<rect x="410" y="300" width="360" height="140" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="430" y="334" font-size="19" font-weight="700" fill="#c2410c">Korrigiert schlechter</text>
+<text x="430" y="362" font-size="18" fill="#1f2937">Achsknick seitlich (Frontalebene),</text>
+<text x="430" y="388" font-size="18" fill="#1f2937">Bruch in Schaftmitte, Kind nahe</text>
+<text x="430" y="414" font-size="18" fill="#1f2937">am Wachstumsende</text>
+<rect x="30" y="460" width="740" height="110" rx="10" fill="#fef2f2" stroke="#c2410c" stroke-width="3"/>
+<text x="50" y="494" font-size="19" font-weight="700" fill="#c2410c">Korrigiert nicht (nicht hinnehmen)</text>
+<text x="50" y="522" font-size="18" fill="#1f2937">Rotationsfehler, Stufe in der Gelenkfläche, Achsfehler im körpernahen</text>
+<text x="50" y="548" font-size="18" fill="#1f2937">Unterarmdrittel (zu weit von der Fuge entfernt)</text>
+<text x="400" y="610" font-size="18" fill="#1f2937" text-anchor="middle">Grenzwerte je Ort stehen in der Tabelle im Text. Entscheidung: Hintergrund.</text>
+</svg>

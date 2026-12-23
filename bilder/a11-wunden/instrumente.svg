@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Vier Instrumente für die Wundnaht, schematisch, mit vergrößerten Spitzen der Pinzetten (eigene Zeichnung)</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+
+<!-- 1: Nadelhalter -->
+<g stroke="#475569" stroke-width="2">
+  <circle cx="80" cy="66" r="22" fill="none" stroke="#b8860b" stroke-width="6"/>
+  <circle cx="80" cy="118" r="22" fill="none" stroke="#b8860b" stroke-width="6"/>
+  <path d="M100 58 L420 86 L420 92 L100 70 Z" fill="#94a3b8"/>
+  <path d="M100 126 L420 98 L420 92 L100 114 Z" fill="#94a3b8"/>
+  <!-- Sperre -->
+  <path d="M140 76 l8 6 l8 -6 l8 6 l8 -6 l8 6" fill="none" stroke-width="2"/>
+  <path d="M140 108 l8 -6 l8 6 l8 -6 l8 6 l8 -6" fill="none" stroke-width="2"/>
+  <circle cx="420" cy="92" r="8" fill="#cbd5e1"/>
+  <path d="M428 84 L540 88 L540 96 L428 100 Z" fill="#94a3b8"/>
+</g>
+<g stroke="#475569" stroke-width="1.5">
+  <line x1="450" y1="88" x2="458" y2="97"/><line x1="470" y1="88" x2="478" y2="97"/><line x1="490" y1="88" x2="498" y2="96"/><line x1="510" y1="88" x2="518" y2="96"/>
+  <line x1="458" y1="88" x2="450" y2="97"/><line x1="478" y1="88" x2="470" y2="97"/><line x1="498" y1="88" x2="490" y2="96"/><line x1="518" y1="88" x2="510" y2="96"/>
+</g>
+
+<!-- 2: chirurgische Pinzette -->
+<g stroke="#475569" stroke-width="2" fill="#94a3b8">
+  <path d="M40 250 Q40 240 60 240 L300 226 L560 247 L560 250 L300 234 L60 246 Z"/>
+  <path d="M40 250 Q40 260 60 260 L300 274 L560 253 L560 250 L300 266 L60 254 Z"/>
+</g>
+<g stroke="#475569" stroke-width="2">
+  <line x1="260" y1="232" x2="262" y2="240"/><line x1="275" y1="231" x2="277" y2="239"/><line x1="290" y1="230" x2="292" y2="238"/>
+  <line x1="260" y1="268" x2="262" y2="260"/><line x1="275" y1="269" x2="277" y2="261"/><line x1="290" y1="270" x2="292" y2="262"/>
+</g>
+<line x1="562" y1="250" x2="624" y2="250" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="690" cy="250" r="64" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<g stroke="#475569" stroke-width="2" fill="#94a3b8">
+  <path d="M634 224 L716 232 L716 242 L634 238 Z"/>
+  <path d="M704 242 L716 242 L710 258 Z"/>
+  <path d="M634 276 L728 268 L728 258 L634 262 Z"/>
+  <path d="M694 262 L706 262 L700 246 Z"/>
+  <path d="M716 260 L728 258 L722 244 Z"/>
+</g>
+
+<!-- 3: anatomische Pinzette -->
+<g stroke="#475569" stroke-width="2" fill="#94a3b8">
+  <path d="M40 400 Q40 390 60 390 L300 376 L560 397 L560 400 L300 384 L60 396 Z"/>
+  <path d="M40 400 Q40 410 60 410 L300 424 L560 403 L560 400 L300 416 L60 404 Z"/>
+</g>
+<g stroke="#475569" stroke-width="2">
+  <line x1="260" y1="382" x2="262" y2="390"/><line x1="275" y1="381" x2="277" y2="389"/><line x1="290" y1="380" x2="292" y2="388"/>
+  <line x1="260" y1="418" x2="262" y2="410"/><line x1="275" y1="419" x2="277" y2="411"/><line x1="290" y1="420" x2="292" y2="412"/>
+</g>
+<line x1="562" y1="400" x2="624" y2="400" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="690" cy="400" r="64" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<g stroke="#475569" stroke-width="2" fill="#94a3b8">
+  <path d="M636 370 L730 380 Q736 386 730 394 L636 388 Z"/>
+  <path d="M636 430 L730 420 Q736 414 730 406 L636 412 Z"/>
+</g>
+<g stroke="#334155" stroke-width="1.5">
+  <line x1="676" y1="386" x2="676" y2="392"/><line x1="684" y1="387" x2="684" y2="393"/><line x1="692" y1="388" x2="692" y2="394"/><line x1="700" y1="388" x2="700" y2="394"/><line x1="708" y1="389" x2="708" y2="395"/><line x1="716" y1="390" x2="716" y2="395"/>
+  <line x1="676" y1="414" x2="676" y2="408"/><line x1="684" y1="413" x2="684" y2="407"/><line x1="692" y1="412" x2="692" y2="406"/><line x1="700" y1="412" x2="700" y2="406"/><line x1="708" y1="411" x2="708" y2="405"/><line x1="716" y1="410" x2="716" y2="405"/>
+</g>
+
+<!-- 4: Schere -->
+<g stroke="#475569" stroke-width="2">
+  <circle cx="80" cy="516" r="22" fill="none" stroke-width="6"/>
+  <circle cx="80" cy="568" r="22" fill="none" stroke-width="6"/>
+  <path d="M100 508 L400 538 L400 546 L100 520 Z" fill="#94a3b8"/>
+  <path d="M100 576 L400 546 L400 538 L100 564 Z" fill="#94a3b8"/>
+  <circle cx="400" cy="542" r="9" fill="#cbd5e1"/>
+  <path d="M408 536 L660 530 Q668 534 660 538 L408 546 Z" fill="#94a3b8"/>
+  <path d="M408 548 L660 554 Q668 550 660 546 L408 538 Z" fill="#cbd5e1"/>
+</g>
+</svg>

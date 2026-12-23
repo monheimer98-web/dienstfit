@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Ringmodell des oberen Sprunggelenks als Schema: ein Ring aus Gelenkfläche der Tibia, Außenseite (Fibula, Syndesmose, Außenbänder) und Innenseite (Innenknöchel, Deltaband); ein Bruch an einer Stelle bleibt stabil, Unterbrechung an zwei Stellen macht den Ring instabil</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Der Ring um das Sprungbein</text>
+<text x="400" y="62" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">links außen: Fibula, Syndesmose, Außenbänder</text>
+<text x="400" y="86" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">rechts innen: Innenknöchel, Deltaband</text>
+<circle cx="200" cy="230" r="95" fill="none" stroke="#b79f6e" stroke-width="22"/><circle cx="200" cy="230" r="95" fill="none" stroke="#f3e9d2" stroke-width="16"/><ellipse cx="200" cy="240" rx="58" ry="44" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/><text x="200" y="247" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">Talus</text>
+<line x1="121.0" y1="230.0" x2="89.0" y2="230.0" stroke="#c2410c" stroke-width="9" stroke-linecap="round"/>
+<circle cx="600" cy="230" r="95" fill="none" stroke="#b79f6e" stroke-width="22"/><circle cx="600" cy="230" r="95" fill="none" stroke="#f3e9d2" stroke-width="16"/><ellipse cx="600" cy="240" rx="58" ry="44" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/><text x="600" y="247" font-size="19" font-weight="400" fill="#1f2937" text-anchor="middle">Talus</text>
+<line x1="521.0" y1="230.0" x2="489.0" y2="230.0" stroke="#c2410c" stroke-width="9" stroke-linecap="round"/><line x1="679.0" y1="230.0" x2="711.0" y2="230.0" stroke="#c2410c" stroke-width="9" stroke-linecap="round"/>
+<text x="200" y="116" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">oben: Gelenkfläche der Tibia</text>
+<text x="600" y="116" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">oben: Gelenkfläche der Tibia</text>
+<text x="200" y="405" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">eine Stelle unterbrochen</text>
+<text x="200" y="428" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">z. B. isolierter Außenknöchel</text>
+<text x="200" y="456" font-size="19" font-weight="700" fill="#0f766e" text-anchor="middle">Ring hält: eher stabil</text>
+<text x="600" y="405" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">zwei Stellen unterbrochen</text>
+<text x="600" y="428" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">z. B. außen plus innen</text>
+<text x="600" y="456" font-size="19" font-weight="700" fill="#c2410c" text-anchor="middle">Talus kann wandern: instabil</text>
+<text x="400" y="500" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Schema nach dem Ringprinzip; die echte Prüfung ist die Stehaufnahme oder der Stresstest.</text>
+</svg>

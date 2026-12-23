@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+  <title>DMS am Bein: Fuß von oben und Innenseite des Sprunggelenks, ohne Beschriftung (für das Bildquiz)</title>
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="400" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Wo prüfst du Durchblutung und Sensibilität?</text>
+
+  <!-- linkes Feld: rechter Fuß von oben (Zehen nach unten, Großzehe innen = rechts im Bild; Prüfung 22.12.2026 gespiegelt) -->
+  <rect x="20" y="70" width="370" height="430" rx="12" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="205" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Rechter Fuß von oben</text>
+  <g transform="translate(410,0) scale(-1,1)">
+    <path d="M150,130 L260,130 C262,200 275,270 290,330 C298,365 295,392 285,400 L135,402 C122,385 120,355 128,320 C138,265 148,200 150,130 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="152" cy="432" rx="22" ry="32" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="196" cy="428" rx="14" ry="24" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="228" cy="424" rx="13" ry="21" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="256" cy="418" rx="12" ry="18" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="279" cy="408" rx="11" ry="15" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="152" cy="450" rx="11" ry="9" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <path d="M198,150 C194,230 172,320 150,396" fill="none" stroke="#b79f6e" stroke-width="7" stroke-linecap="round"/>
+    <path d="M216,150 C212,210 206,260 196,310 C190,340 182,365 176,392" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="40" y="488" font-size="18" fill="#1f2937">außen</text>
+  <text x="370" y="488" text-anchor="end" font-size="18" fill="#1f2937">innen</text>
+
+  <!-- rechtes Feld: Innenseite rechtes Sprunggelenk -->
+  <rect x="410" y="70" width="370" height="430" rx="12" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="595" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">Rechtes Bein von innen</text>
+  <path d="M560,120 L560,300 C555,330 540,345 500,360 L455,375 C440,380 440,405 455,410 L690,412 C715,410 720,380 705,350 C690,330 660,320 652,300 C660,250 690,220 712,180 C720,150 705,130 690,120 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2.5"/>
+  <path d="M645,270 C640,310 636,338 626,362 C616,384 602,394 586,400" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="600" cy="330" r="18" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <text x="430" y="488" font-size="18" fill="#1f2937">vorn</text>
+  <text x="760" y="488" text-anchor="end" font-size="18" fill="#1f2937">hinten</text>
+
+</svg>

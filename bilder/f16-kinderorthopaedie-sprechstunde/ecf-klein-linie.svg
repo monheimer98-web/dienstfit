@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="system-ui, sans-serif">
+<title>Rechte Hüfte eines Jugendlichen im a.p.-Röntgenschema, links gesund, rechts mit abgerutschter Kopfkappe, jeweils mit einer gestrichelten Linie entlang der Oberkante des Schenkelhalses</title>
+<rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+<text x="200" y="34" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Gesund</text>
+<text x="600" y="34" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Kopfkappe abgerutscht</text>
+<line x1="400" y1="20" x2="400" y2="530" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M200,128 Q270,70 350,132 L350,160 Q272,100 212,146 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M215,185 L125,275 L112,248 L88,252 L84,300 L110,345 L112,500 L182,500 L182,390 Q186,350 175,325 L265,235 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="215" y1="185" x2="265" y2="235" stroke="#60a5fa" stroke-width="5"/>
+<path d="M215,185 A52,52 0 1 1 265,235 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="80" y1="320" x2="290" y2="110" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 6"/>
+<path d="M620,148 Q690,90 770,152 L770,180 Q692,120 632,166 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M615,185 L525,275 L512,248 L488,252 L484,300 L510,345 L512,500 L582,500 L582,390 Q586,350 575,325 L665,235 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="615" y1="185" x2="665" y2="235" stroke="#60a5fa" stroke-width="5"/>
+<path d="M635,205 A52,52 0 1 1 685,255 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<line x1="480" y1="320" x2="690" y2="110" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="60" y="525" font-size="18" fill="#1f2937">außen</text>
+<text x="345" y="525" font-size="18" fill="#1f2937" text-anchor="end">innen</text>
+<text x="460" y="525" font-size="18" fill="#1f2937">außen</text>
+<text x="745" y="525" font-size="18" fill="#1f2937" text-anchor="end">innen</text>
+</svg>

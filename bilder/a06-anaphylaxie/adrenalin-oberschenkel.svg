@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Adrenalin intramuskulär: mittleres Drittel des Oberschenkels, außen-vorn, Nadel senkrecht bis in den Muskel</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+
+  <text x="400" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Adrenalin i.m.: Außenseite des Oberschenkels</text>
+
+  <!-- Linkes Feld: rechter Oberschenkel von vorn -->
+  <text x="190" y="80" text-anchor="middle" font-size="18" fill="#1f2937">Leiste</text>
+  <path d="M100,90 C90,200 110,400 145,520 L245,520 C265,400 280,200 280,90 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Kniescheibe angedeutet -->
+  <ellipse cx="195" cy="535" rx="34" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <text x="195" y="578" text-anchor="middle" font-size="18" fill="#1f2937">Knie</text>
+
+  <!-- Drittel -->
+  <line x1="92" y1="233" x2="285" y2="233" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="100" y1="377" x2="280" y2="377" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="292" y="165" font-size="18" fill="#1f2937">oberes Drittel</text>
+  <text x="292" y="300" font-size="18" font-weight="700" fill="#0f766e">mittleres Drittel</text>
+  <text x="292" y="450" font-size="18" fill="#1f2937">unteres Drittel</text>
+
+  <!-- Seitenangabe -->
+  <text x="20" y="300" font-size="20" font-weight="700" fill="#1f2937">außen</text>
+  <text x="262" y="505" font-size="18" fill="#1f2937">innen</text>
+
+  <!-- Injektionszone -->
+  <ellipse cx="128" cy="305" rx="22" ry="58" fill="#0f766e" fill-opacity="0.22" stroke="#0f766e" stroke-width="3"/>
+  <line x1="116" y1="293" x2="140" y2="317" stroke="#0f766e" stroke-width="4"/>
+  <line x1="140" y1="293" x2="116" y2="317" stroke="#0f766e" stroke-width="4"/>
+
+  <!-- Rechtes Feld: Querschnitt -->
+  <text x="500" y="100" font-size="20" font-weight="700" fill="#1f2937">Nadel senkrecht</text>
+  <text x="500" y="126" font-size="20" font-weight="700" fill="#1f2937">bis in den Muskel</text>
+
+  <rect x="500" y="160" width="270" height="22" fill="#f6d7c3" stroke="#334155" stroke-width="1.5"/>
+  <rect x="500" y="182" width="270" height="58" fill="#fbe7c6" stroke="#334155" stroke-width="1.5"/>
+  <rect x="500" y="240" width="270" height="180" fill="#e7a6a0" stroke="#334155" stroke-width="1.5"/>
+  <ellipse cx="620" cy="418" rx="80" ry="30" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+  <text x="510" y="177" font-size="18" fill="#1f2937">Haut</text>
+  <text x="510" y="218" font-size="18" fill="#1f2937">Unterhautfett</text>
+  <text x="510" y="335" font-size="18" fill="#1f2937">Muskel</text>
+  <text x="620" y="424" text-anchor="middle" font-size="18" fill="#1f2937">Knochen</text>
+
+  <!-- Spritze und Nadel -->
+  <rect x="730" y="40" width="22" height="90" rx="3" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <rect x="736" y="18" width="10" height="24" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <line x1="741" y1="130" x2="741" y2="300" stroke="#475569" stroke-width="3"/>
+  <circle cx="741" cy="300" r="7" fill="#0f766e"/>
+  <text x="688" y="154" font-size="18" font-weight="700" fill="#0f766e">90°</text>
+
+  <text x="500" y="520" font-size="18" fill="#1f2937">Kanüle 21 G oder 23 G,</text>
+  <text x="500" y="545" font-size="18" fill="#1f2937">lang genug für den Muskel</text>
+</svg>

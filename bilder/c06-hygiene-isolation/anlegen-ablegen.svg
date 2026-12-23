@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+  <title>Ablauf Schutzkleidung bei Kontaktisolierung: Anlegen mit Händedesinfektion, Kittel, Handschuhe; Ablegen im Zimmer mit Handschuhe aus, Kittel aus, Händedesinfektion, dann Zimmer verlassen</title>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+
+  <text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Kontaktisolierung: anlegen und ablegen</text>
+
+  <!-- Reihe 1 -->
+  <text x="30" y="88" font-size="20" font-weight="700" fill="#0f766e">Anlegen, bevor du Patient oder Bett berührst</text>
+  <rect x="30" y="104" width="220" height="120" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="58" cy="132" r="18" fill="#0f766e"/>
+  <text x="58" y="139" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+  <text x="140" y="168" text-anchor="middle" font-size="20" fill="#1f2937">Hände</text>
+  <text x="140" y="194" text-anchor="middle" font-size="20" fill="#1f2937">desinfizieren</text>
+
+  <rect x="290" y="104" width="220" height="120" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="318" cy="132" r="18" fill="#0f766e"/>
+  <text x="318" y="139" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+  <text x="400" y="168" text-anchor="middle" font-size="20" fill="#1f2937">Schutzkittel</text>
+  <text x="400" y="194" text-anchor="middle" font-size="20" fill="#1f2937">anziehen</text>
+
+  <rect x="550" y="104" width="220" height="120" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="578" cy="132" r="18" fill="#0f766e"/>
+  <text x="578" y="139" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+  <text x="660" y="168" text-anchor="middle" font-size="18" fill="#1f2937">Handschuhe, Stulpe</text>
+  <text x="660" y="194" text-anchor="middle" font-size="18" fill="#1f2937">über das Bündchen</text>
+
+  <path d="M252,164 L286,164" stroke="#0f766e" stroke-width="4" fill="none"/>
+  <polygon points="288,164 276,157 276,171" fill="#0f766e"/>
+  <path d="M512,164 L546,164" stroke="#0f766e" stroke-width="4" fill="none"/>
+  <polygon points="548,164 536,157 536,171" fill="#0f766e"/>
+
+  <!-- Mitte -->
+  <rect x="200" y="250" width="400" height="44" rx="22" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <text x="400" y="279" text-anchor="middle" font-size="20" fill="#1f2937">Tätigkeit am Patienten</text>
+
+  <!-- Reihe 2 -->
+  <text x="30" y="336" font-size="20" font-weight="700" fill="#c2410c">Ablegen, noch im Zimmer</text>
+  <rect x="30" y="352" width="220" height="120" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <circle cx="58" cy="380" r="18" fill="#c2410c"/>
+  <text x="58" y="387" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+  <text x="140" y="416" text-anchor="middle" font-size="20" fill="#1f2937">Handschuhe</text>
+  <text x="140" y="442" text-anchor="middle" font-size="20" fill="#1f2937">ausziehen</text>
+
+  <rect x="290" y="352" width="220" height="120" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <circle cx="318" cy="380" r="18" fill="#c2410c"/>
+  <text x="318" y="387" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">5</text>
+  <text x="400" y="416" text-anchor="middle" font-size="20" fill="#1f2937">Schutzkittel</text>
+  <text x="400" y="442" text-anchor="middle" font-size="20" fill="#1f2937">ausziehen</text>
+
+  <rect x="550" y="352" width="220" height="120" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <circle cx="578" cy="380" r="18" fill="#c2410c"/>
+  <text x="578" y="387" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">6</text>
+  <text x="660" y="416" text-anchor="middle" font-size="18" fill="#1f2937">Hände desinfizieren,</text>
+  <text x="660" y="442" text-anchor="middle" font-size="18" fill="#1f2937">dann hinausgehen</text>
+
+  <path d="M252,412 L286,412" stroke="#c2410c" stroke-width="4" fill="none"/>
+  <polygon points="288,412 276,405 276,419" fill="#c2410c"/>
+  <path d="M512,412 L546,412" stroke="#c2410c" stroke-width="4" fill="none"/>
+  <polygon points="548,412 536,405 536,419" fill="#c2410c"/>
+
+  <text x="400" y="512" text-anchor="middle" font-size="18" fill="#334155">Maske und Brille nur bei Indikation, Reihenfolge laut Hygieneplan.</text>
+  <text x="400" y="540" text-anchor="middle" font-size="18" fill="#334155">Schema, Hausstandard geht vor.</text>
+</svg>

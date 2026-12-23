@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" font-family="system-ui, sans-serif">
+<title>Donati-Naht und Allgöwer-Naht in je zwei Schritten, Querschnitt (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="690" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Rückstichnähte: Schritt für Schritt</text>
+<text x="20" y="72" font-size="21" fill="#0f766e" font-weight="700">Donati</text>
+<text x="20" y="382" font-size="21" fill="#0f766e" font-weight="700">Allgöwer</text>
+<rect x="20" y="140" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="140" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="140" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="205" y="140" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="140" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="140" width="175" height="9" rx="0" fill="#d9a48c"/>
+<rect x="420" y="140" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="140" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="140" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="605" y="140" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="140" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="140" width="175" height="9" rx="0" fill="#d9a48c"/>
+<rect x="20" y="450" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="450" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="20" y="450" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="205" y="450" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="450" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="205" y="450" width="175" height="9" rx="0" fill="#d9a48c"/>
+<rect x="420" y="450" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="450" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="420" y="450" width="175" height="9" rx="0" fill="#d9a48c"/><rect x="605" y="450" width="175" height="150" rx="0" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="450" width="175" height="58" rx="0" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/><rect x="605" y="450" width="175" height="9" rx="0" fill="#d9a48c"/>
+<circle cx="38" cy="112" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="38" y="118" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">1</text>
+<text x="60" y="118" font-size="18" fill="#1f2937">Hin: weit vom Rand und tief</text>
+<path d="M80 134 L80 140 C70 230 130 268 200 268 C270 268 330 230 320 140 L320 132" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="316" font-size="18" fill="#1f2937">Beide Seiten gleich tief fassen.</text>
+<circle cx="438" cy="112" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="438" y="118" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+<text x="460" y="118" font-size="18" fill="#1f2937">Zurück: nah am Rand und flach</text>
+<path d="M480 134 L480 140 C470 230 530 268 600 268 C670 268 730 230 720 140 L720 132" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 134 C710 124 660 124 650 136" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650 140 C646 176 626 176 600 176 C574 176 554 176 550 138" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M550 136 C540 124 490 124 480 136" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="494" cy="128" r="8" fill="#0f766e"/>
+<text x="420" y="316" font-size="18" fill="#1f2937">Knoten auf der Seite des ersten Einstichs.</text>
+<circle cx="38" cy="422" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="38" y="428" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">1</text>
+<text x="60" y="428" font-size="18" fill="#1f2937">Hin: tief, drüben in der Haut bleiben</text>
+<path d="M80 444 L80 450 C70 540 130 578 200 578 C260 578 316 550 310 498" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#pa)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="626" font-size="18" fill="#1f2937">Auf der Gegenseite sticht nichts aus.</text>
+<circle cx="438" cy="422" r="13" fill="#ffffff" stroke="#1f2937" stroke-width="2"/><text x="438" y="428" font-size="18" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+<text x="460" y="428" font-size="18" fill="#1f2937">Zurück: flach in der Haut</text>
+<path d="M480 444 L480 450 C470 540 530 578 600 578 C660 578 716 550 710 498" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M710 498 C706 476 670 482 600 484 C570 484 552 480 550 448" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M550 446 C540 434 490 434 480 446" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="494" cy="438" r="8" fill="#0f766e"/>
+<text x="420" y="626" font-size="18" fill="#1f2937">Nur eine Seite hat Einstiche und Knoten.</text>
+<path d="M40 662 H80" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="668" font-size="18" fill="#1f2937">Hinweg und sichtbarer Faden</text>
+<path d="M430 662 H470" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="668" font-size="18" fill="#1f2937">Rückweg</text>
+</svg>

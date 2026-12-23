@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Querschnitt durch die Fingerbasis mit den vier Fingernerven und den Einstichwegen der Oberst-Leitungsanästhesie (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Fingerbasis im Querschnitt (Schema)</text>
+<text x="400" y="80" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">dorsal (Streckseite)</text>
+<text x="400" y="540" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">palmar (Beugeseite)</text>
+
+<!-- Haut und Unterhaut -->
+<ellipse cx="400" cy="300" rx="210" ry="190" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="400" cy="300" rx="192" ry="172" fill="#fef3c7" stroke="#b79f6e" stroke-width="1"/>
+<!-- Strecksehne -->
+<path d="M330 196 Q400 176 470 196 L466 210 Q400 192 334 210 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<!-- Knochen -->
+<ellipse cx="400" cy="290" rx="78" ry="62" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<ellipse cx="400" cy="290" rx="40" ry="30" fill="#fbf6ea" stroke="#b79f6e" stroke-width="1.5"/>
+<!-- Sehnenscheide und Beugesehnen -->
+<ellipse cx="400" cy="402" rx="62" ry="40" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<ellipse cx="400" cy="392" rx="40" ry="16" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<ellipse cx="400" cy="418" rx="44" ry="15" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<!-- palmare Gefäß-Nerven-Bündel -->
+<circle cx="296" cy="398" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="288" cy="424" r="13" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="504" cy="398" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="512" cy="424" r="13" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+<!-- dorsale Nerven -->
+<circle cx="282" cy="196" r="8" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+<circle cx="518" cy="196" r="8" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+
+<!-- Nadelwege -->
+<line x1="225" y1="150" x2="270" y2="402" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#pf)"/>
+<line x1="575" y1="150" x2="530" y2="402" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#pf)"/>
+<text x="120" y="130" font-size="18" fill="#0f766e">Einstich links</text>
+<text x="560" y="130" font-size="18" fill="#0f766e">Einstich rechts</text>
+<text x="400" y="580" font-size="18" fill="#1f2937" text-anchor="middle">Je Seite: erst dorsal deponieren, dann bis kurz vor palmar vorschieben.</text>
+</svg>

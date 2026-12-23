@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Nachtanruf sortieren: fünf Fragen am Telefon und drei mögliche Antworten</title>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="40" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">Der Anruf: erst fragen, dann entscheiden</text>
+
+<rect x="60" y="62" width="680" height="330" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="84" y="98" font-size="21" font-weight="700" fill="#1f2937">Fünf Fragen an die Pflege</text>
+<circle cx="100" cy="135" r="15" fill="#0f766e"/><text x="100" y="142" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="128" y="142" font-size="19" fill="#1f2937">Wer? Alter, welche OP, welcher Tag danach?</text>
+<circle cx="100" cy="185" r="15" fill="#0f766e"/><text x="100" y="192" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="128" y="192" font-size="19" fill="#1f2937">Was ist neu, seit wann, wie stark?</text>
+<circle cx="100" cy="235" r="15" fill="#0f766e"/><text x="100" y="242" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="128" y="242" font-size="19" fill="#1f2937">Vitalzeichen: Blutdruck, Puls, Sättigung,</text>
+<text x="128" y="268" font-size="19" fill="#1f2937">Atemfrequenz, Temperatur, Blutzucker</text>
+<circle cx="100" cy="310" r="15" fill="#0f766e"/><text x="100" y="317" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="128" y="317" font-size="19" fill="#1f2937">Wach und klar wie vorher?</text>
+<circle cx="100" cy="360" r="15" fill="#0f766e"/><text x="100" y="367" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="128" y="367" font-size="19" fill="#1f2937">Was bekommt er: Gerinnung, Opioide, Neues?</text>
+
+<line x1="400" y1="392" x2="400" y2="422" stroke="#334155" stroke-width="2.5"/>
+<line x1="140" y1="422" x2="660" y2="422" stroke="#334155" stroke-width="2.5"/>
+<line x1="140" y1="422" x2="140" y2="450" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="400" y1="422" x2="400" y2="450" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="660" y1="422" x2="660" y2="450" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+<rect x="20" y="454" width="240" height="420" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="140" y="490" font-size="22" font-weight="700" fill="#c2410c" text-anchor="middle">Sofort hin</text>
+<text x="36" y="528" font-size="18" fill="#1f2937">Vitalzeichen</text>
+<text x="36" y="552" font-size="18" fill="#1f2937">auffällig</text>
+<text x="36" y="590" font-size="18" fill="#1f2937">neu verwirrt,</text>
+<text x="36" y="614" font-size="18" fill="#1f2937">schläfrig</text>
+<text x="36" y="652" font-size="18" fill="#1f2937">neue Lähmung,</text>
+<text x="36" y="676" font-size="18" fill="#1f2937">Sehstörung</text>
+<text x="36" y="714" font-size="18" fill="#1f2937">Blutung, die nicht</text>
+<text x="36" y="738" font-size="18" fill="#1f2937">steht</text>
+<text x="36" y="776" font-size="18" fill="#1f2937">„stärkster</text>
+<text x="36" y="800" font-size="18" fill="#1f2937">Schmerz bisher“</text>
+<text x="36" y="838" font-size="18" fill="#1f2937">Pflege ist besorgt</text>
+
+<rect x="280" y="454" width="240" height="420" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="490" font-size="22" font-weight="700" fill="#0f766e" text-anchor="middle">Bald hin</text>
+<text x="296" y="528" font-size="18" fill="#1f2937">stabil, aber neu</text>
+<text x="296" y="552" font-size="18" fill="#1f2937">und unklar</text>
+<text x="296" y="590" font-size="18" fill="#1f2937">rotes Auge,</text>
+<text x="296" y="614" font-size="18" fill="#1f2937">Ausschlag,</text>
+<text x="296" y="638" font-size="18" fill="#1f2937">dicker Arm</text>
+<text x="296" y="676" font-size="18" fill="#1f2937">Medikament</text>
+<text x="296" y="700" font-size="18" fill="#1f2937">falsch gegeben</text>
+<text x="296" y="738" font-size="18" fill="#1f2937">Patient will</text>
+<text x="296" y="762" font-size="18" fill="#1f2937">gehen</text>
+
+<rect x="540" y="454" width="240" height="420" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="660" y="490" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Am Telefon</text>
+<text x="556" y="528" font-size="18" fill="#1f2937">bekanntes Problem,</text>
+<text x="556" y="552" font-size="18" fill="#1f2937">klare Ursache,</text>
+<text x="556" y="576" font-size="18" fill="#1f2937">Vitalzeichen gut</text>
+<text x="556" y="614" font-size="18" fill="#1f2937">Anordnung sofort</text>
+<text x="556" y="638" font-size="18" fill="#1f2937">schriftlich</text>
+<text x="556" y="676" font-size="18" fill="#1f2937">Rückruf vereinbaren:</text>
+<text x="556" y="700" font-size="18" fill="#1f2937">„Ruf mich, wenn …“</text>
+<text x="556" y="738" font-size="18" fill="#1f2937">später selbst</text>
+<text x="556" y="762" font-size="18" fill="#1f2937">ansehen</text>
+</svg>

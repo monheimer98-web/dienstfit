@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Merkblatt-Kern: wann sofort, wann zeitnah wiederkommen (Schema nach dem Entwurf der Leitlinie Stützverbände)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Mit Gips oder Schiene: wann wiederkommen?</text>
+
+<!-- Sofort -->
+<rect x="20" y="56" width="370" height="440" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="205" y="90" font-size="22" font-weight="700" fill="#c2410c" text-anchor="middle">Sofort, auch nachts</text>
+<text x="205" y="116" font-size="18" fill="#c2410c" text-anchor="middle">Notaufnahme</text>
+<g font-size="18" fill="#1f2937">
+  <text x="40" y="154">• neuer oder zunehmender</text>
+  <text x="58" y="178">Schmerz im Verband</text>
+  <text x="40" y="208">• Kribbeln, Taubheit</text>
+  <text x="40" y="238">• Lähmung</text>
+  <text x="40" y="268">• Finger oder Zehen blass,</text>
+  <text x="58" y="292">blau oder geschwollen,</text>
+  <text x="58" y="316">trotz Hochlagern</text>
+  <text x="40" y="346">• Wadenschmerz mit Schwellung</text>
+  <text x="40" y="376">• Luftnot, Brustschmerz,</text>
+  <text x="58" y="400">atemabhängiger Schmerz,</text>
+  <text x="58" y="424">Bluthusten</text>
+  <text x="40" y="454">• Fieber bei Wunde oder</text>
+  <text x="58" y="478">nach Operation</text>
+</g>
+
+<!-- Zeitnah -->
+<rect x="410" y="56" width="370" height="440" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="595" y="90" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Zeitverzögert</text>
+<text x="595" y="116" font-size="18" fill="#334155" text-anchor="middle">nach Absprache</text>
+<g font-size="18" fill="#1f2937">
+  <text x="430" y="154">• Druckstelle</text>
+  <text x="430" y="184">• Verband locker</text>
+  <text x="430" y="214">• Verband gebrochen</text>
+  <text x="430" y="244">• Scheuern oder Jucken</text>
+  <text x="430" y="274">• Verband nass</text>
+  <text x="430" y="304">• Haut verändert</text>
+  <text x="430" y="334">• Schwellung, die immer</text>
+  <text x="448" y="358">wiederkommt</text>
+  <text x="430" y="400" fill="#334155">Jede Klage über den Verband:</text>
+  <text x="430" y="424" fill="#334155" font-weight="700">ernst nehmen, ansehen,</text>
+  <text x="430" y="448" fill="#334155" font-weight="700">behandeln.</text>
+</g>
+<text x="20" y="530" font-size="18" fill="#334155">Schema nach dem Leitlinienentwurf Stützverbände, 7.7.2</text>
+</svg>

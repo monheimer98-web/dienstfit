@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg nach dem ersten Untersuchungsgang: Ganzkörper-CT oder erst Notfall-OP</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+</marker>
+</defs>
+<text x="400" y="36" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Erst CT oder erst Blutung stillen?</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Entscheidet der Teamleader mit dem Oberarzt (Schema)</text>
+
+<!-- Start -->
+<rect x="200" y="84" width="400" height="66" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="114" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Erster Untersuchungsgang</text>
+<text x="400" y="138" font-size="18" fill="#1f2937" text-anchor="middle">xABCDE mit eFAST</text>
+<line x1="400" y1="150" x2="400" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<!-- Frage 1 -->
+<polygon points="400,194 700,264 400,334 100,264" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="252" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Reanimation, „in extremis“ oder</text>
+<text x="400" y="280" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">systolisch unter 60 mmHg?</text>
+
+<!-- ja: links -->
+<line x1="100" y1="264" x2="60" y2="264" stroke="#334155" stroke-width="3"/>
+<line x1="60" y1="264" x2="60" y2="390" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="70" y="250" font-size="19" font-weight="700" fill="#c2410c">ja</text>
+<rect x="20" y="394" width="350" height="150" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="195" y="424" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Erst Blutung stillen</text>
+<text x="195" y="452" font-size="18" fill="#1f2937" text-anchor="middle">Notfall-OP oder Intervention,</text>
+<text x="195" y="476" font-size="18" fill="#1f2937" text-anchor="middle">reversible Ursachen behandeln.</text>
+<text x="195" y="500" font-size="18" fill="#1f2937" text-anchor="middle">Kein Ganzkörper-CT</text>
+<text x="195" y="524" font-size="18" fill="#1f2937" text-anchor="middle">unter Reanimation.</text>
+
+<!-- nein: rechts -->
+<line x1="700" y1="264" x2="740" y2="264" stroke="#334155" stroke-width="3"/>
+<line x1="740" y1="264" x2="740" y2="390" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="690" y="250" font-size="19" font-weight="700" fill="#0f766e" text-anchor="end">nein</text>
+<rect x="430" y="394" width="350" height="150" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="605" y="424" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Ganzkörper-CT, zeitnah</text>
+<text x="605" y="452" font-size="18" fill="#1f2937" text-anchor="middle">Kopf bis Becken, Kopf nativ,</text>
+<text x="605" y="476" font-size="18" fill="#1f2937" text-anchor="middle">traumaspezifisches Protokoll.</text>
+<text x="605" y="500" font-size="18" fill="#1f2937" text-anchor="middle">Kreislauf muss für das</text>
+<text x="605" y="524" font-size="18" fill="#1f2937" text-anchor="middle">Kontrastmittel reichen.</text>
+
+<!-- Blutungsquellen -->
+<text x="400" y="590" font-size="21" font-weight="700" fill="#1f2937" text-anchor="middle">Bleibt der Kreislauf instabil: Wo blutet es?</text>
+<rect x="20" y="610" width="245" height="190" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="142" y="640" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Bauch</text>
+<text x="142" y="668" font-size="18" fill="#1f2937" text-anchor="middle">freie Flüssigkeit,</text>
+<text x="142" y="692" font-size="18" fill="#1f2937" text-anchor="middle">nicht stabilisierbar:</text>
+<text x="142" y="720" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Notlaparotomie</text>
+<text x="142" y="748" font-size="18" fill="#1f2937" text-anchor="middle">unverzüglich</text>
+<text x="142" y="776" font-size="18" fill="#334155" text-anchor="middle">(Empf. 2.8.6)</text>
+
+<rect x="278" y="610" width="245" height="190" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400" y="640" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Becken</text>
+<text x="400" y="668" font-size="18" fill="#1f2937" text-anchor="middle">mechanisch instabil</text>
+<text x="400" y="692" font-size="18" fill="#1f2937" text-anchor="middle">und Kreislauf instabil:</text>
+<text x="400" y="720" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">Notfallstabilisierung</text>
+<text x="400" y="748" font-size="18" fill="#1f2937" text-anchor="middle">blutet es weiter:</text>
+<text x="400" y="772" font-size="18" fill="#1f2937" text-anchor="middle">Packing, Angio, OP</text>
+
+<rect x="536" y="610" width="245" height="190" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="658" y="640" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Thorax</text>
+<text x="658" y="668" font-size="18" fill="#1f2937" text-anchor="middle">Pneumo- oder</text>
+<text x="658" y="692" font-size="18" fill="#1f2937" text-anchor="middle">Hämatothorax,</text>
+<text x="658" y="720" font-size="18" font-weight="700" fill="#c2410c" text-anchor="middle">entlasten, Drainage</text>
+<text x="658" y="748" font-size="18" fill="#1f2937" text-anchor="middle">Tamponade: Chirurgie</text>
+<text x="658" y="776" font-size="18" fill="#334155" text-anchor="middle">(Kapitel a23)</text>
+
+<text x="400" y="838" font-size="18" fill="#334155" text-anchor="middle">Auch an Schock ohne Blutung im Bauch denken (Thorax, Becken, Rückenmark).</text>
+<text x="400" y="874" font-size="18" fill="#334155" text-anchor="middle">Quelle: S3 Polytrauma 2022, Empf. 2.5.5, 2.8.6, 2.9.4, 2.9.5</text>
+</svg>

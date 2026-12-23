@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Fehlstellung nach Femurschaftfraktur in drei Richtungen: Achsknick, Drehfehler, Verkürzung, mit Richtwerten aus einer Übersicht 2026 (Schema, rechter Oberschenkel von vorn)</title>
+  <defs>
+    <marker id="spitze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="bold" fill="#1f2937">Fehlstellung: drei Richtungen (Schema)</text>
+  <text x="20" y="62" font-size="18" fill="#334155">rechter Oberschenkel von vorn, Kopf innen (Bildseite rechts)</text>
+
+  <!-- Panel 1: Achsknick -->
+  <g>
+    <circle cx="160" cy="118" r="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    <path d="M144,128 L120,150 L104,140 L100,170 L112,178 L112,330 L136,330 L136,180 L150,140 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    <!-- unteres Segment gekippt -->
+    <g transform="rotate(-12 124 330)">
+      <path d="M112,330 L112,470 Q96,486 98,506 L150,506 Q152,486 136,470 L136,330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    </g>
+    <line x1="124" y1="200" x2="124" y2="520" stroke="#0f766e" stroke-width="2" stroke-dasharray="7 6"/>
+    <line x1="124" y1="330" x2="153" y2="466" stroke="#0f766e" stroke-width="2"/>
+    <path d="M124,440 A110,110 0 0,0 147,438" fill="none" stroke="#0f766e" stroke-width="4"/>
+    <text x="40" y="572" font-size="20" font-weight="bold" fill="#1f2937">Achsknick</text>
+    <text x="40" y="600" font-size="18" fill="#1f2937">über 5 bis 10°</text>
+    <text x="40" y="626" font-size="18" fill="#334155">vorn oder seitlich</text>
+  </g>
+
+  <!-- Panel 2: Drehfehler -->
+  <g>
+    <circle cx="420" cy="118" r="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    <path d="M404,128 L380,150 L364,140 L360,170 L372,178 L372,470 Q356,486 358,506 L410,506 Q412,486 396,470 L396,180 L410,140 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    <ellipse cx="384" cy="330" rx="56" ry="18" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="1 0"/>
+    <path d="M436,336 Q430,346 414,348" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#spitze)"/>
+    <line x1="372" y1="330" x2="396" y2="330" stroke="#c2410c" stroke-width="3"/>
+    <text x="300" y="572" font-size="20" font-weight="bold" fill="#1f2937">Drehfehler</text>
+    <text x="300" y="600" font-size="18" fill="#1f2937">über 10 bis 15°</text>
+    <text x="300" y="626" font-size="18" fill="#334155">zur Gegenseite</text>
+  </g>
+
+  <!-- Panel 3: Verkürzung -->
+  <g>
+    <!-- Gegenseite als gestrichelte Länge -->
+    <line x1="560" y1="96" x2="740" y2="96" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="560" y1="506" x2="740" y2="506" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="660" cy="150" r="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    <path d="M644,160 L620,182 L604,172 L600,202 L612,210 L612,440 Q596,456 598,476 L650,476 Q652,456 636,440 L636,212 L650,172 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+    <line x1="700" y1="476" x2="700" y2="506" stroke="#0f766e" stroke-width="3"/>
+    <line x1="690" y1="476" x2="710" y2="476" stroke="#0f766e" stroke-width="3"/>
+    <line x1="690" y1="506" x2="710" y2="506" stroke="#0f766e" stroke-width="3"/>
+    <text x="560" y="572" font-size="20" font-weight="bold" fill="#1f2937">Verkürzung</text>
+    <text x="560" y="600" font-size="18" fill="#1f2937">über 1 bis 2 cm</text>
+    <text x="560" y="626" font-size="18" fill="#334155">gestrichelt: Gegenseite</text>
+  </g>
+
+  <rect x="20" y="650" width="760" height="94" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="36" y="680" font-size="18" fill="#1f2937">Messen: Ganzbeinaufnahme im Stand, Torsions-CT, Gegenseite</text>
+  <text x="36" y="706" font-size="18" fill="#1f2937">Richtwerte Femurschaft aus einer Übersicht 2026; ob korrigiert</text>
+  <text x="36" y="732" font-size="18" fill="#1f2937">wird, entscheiden Beschwerden, Befund und Oberarzt.</text>
+</svg>

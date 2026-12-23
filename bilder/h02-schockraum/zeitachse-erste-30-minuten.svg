@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Zeitachse: von der Voranmeldung bis zur Entscheidung nach dem Ganzkörper-CT</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="36" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Die erste halbe Stunde (Schema)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Phasen in der üblichen Reihenfolge, Zeiten sind Anhaltswerte</text>
+
+<!-- senkrechte Achse -->
+<line x1="120" y1="96" x2="120" y2="840" stroke="#334155" stroke-width="4"/>
+<polygon points="110,836 130,836 120,860" fill="#334155"/>
+
+<!-- Phase 1 -->
+<circle cx="120" cy="120" r="14" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+<text x="20" y="127" font-size="18" fill="#334155">vorher</text>
+<text x="154" y="116" font-size="21" font-weight="700" fill="#1f2937">Voranmeldung</text>
+<text x="154" y="142" font-size="18" fill="#1f2937">Rettungsdienst meldet: Mechanismus, Verletzungen,</text>
+<text x="154" y="166" font-size="18" fill="#1f2937">xABCDE, Maßnahmen, Ankunftszeit. Alarm nach Kriterien.</text>
+
+<!-- Phase 2 -->
+<circle cx="120" cy="214" r="14" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+<text x="154" y="210" font-size="21" font-weight="700" fill="#1f2937">Vorbereiten und Team-Time-Out</text>
+<text x="154" y="236" font-size="18" fill="#1f2937">Namen und Rollen, Plan A und Plan B, Blut, Material,</text>
+<text x="154" y="260" font-size="18" fill="#1f2937">Schutzkleidung und Bleischürze anziehen</text>
+
+<!-- Ankunft -->
+<circle cx="120" cy="320" r="18" fill="#c2410c"/>
+<text x="20" y="327" font-size="20" font-weight="700" fill="#c2410c">0 min</text>
+<text x="154" y="316" font-size="21" font-weight="700" fill="#c2410c">Ankunft und Übergabe</text>
+<text x="154" y="342" font-size="18" fill="#1f2937">Alle hören zu, niemand arbeitet nebenher,</text>
+<text x="154" y="366" font-size="18" fill="#1f2937">Übergabe nach ABCDE an den Teamleader</text>
+
+<!-- Primary Survey -->
+<rect x="146" y="398" width="634" height="190" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<circle cx="120" cy="430" r="14" fill="#0f766e"/>
+<text x="166" y="430" font-size="21" font-weight="700" fill="#0f766e">Erster Untersuchungsgang (Primary Survey)</text>
+<text x="166" y="458" font-size="18" fill="#1f2937">x  starke äußere Blutung stoppen</text>
+<text x="166" y="484" font-size="18" fill="#1f2937">A  Atemweg mit HWS  ·  B  Atmung, Thorax entlasten</text>
+<text x="166" y="510" font-size="18" fill="#1f2937">C  Kreislauf, Becken, Zugänge, Blut, eFAST</text>
+<text x="166" y="536" font-size="18" fill="#1f2937">D  GCS, Pupillen, Bewegung  ·  E  ganz ansehen, wärmen</text>
+<text x="166" y="566" font-size="18" font-weight="700" fill="#0f766e">Nach jeder Änderung von vorn beginnen</text>
+
+<!-- CT -->
+<circle cx="120" cy="640" r="18" fill="#0f766e"/>
+<text x="14" y="634" font-size="18" font-weight="700" fill="#0f766e">im Mittel</text>
+<text x="14" y="656" font-size="18" font-weight="700" fill="#0f766e">25 min</text>
+<text x="154" y="636" font-size="21" font-weight="700" fill="#1f2937">Ganzkörper-CT, wenn möglich</text>
+<text x="154" y="662" font-size="18" fill="#1f2937">Kopf bis Becken. Sofortbefund an der Konsole.</text>
+<text x="154" y="686" font-size="18" fill="#1f2937">Nicht bei Reanimation, nicht bei systolisch unter 60.</text>
+
+<!-- 30 Minuten -->
+<line x1="100" y1="734" x2="780" y2="734" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="154" y="726" font-size="18" fill="#c2410c">bis 30 min: erweitertes Team (Oberärzte) ist da (Weißbuch)</text>
+
+<!-- Entscheidung -->
+<circle cx="120" cy="784" r="14" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+<text x="154" y="780" font-size="21" font-weight="700" fill="#1f2937">Entscheidung und Übergabe</text>
+<text x="154" y="806" font-size="18" fill="#1f2937">OP, Intervention, Intensivstation oder Verlegung.</text>
+<text x="154" y="830" font-size="18" fill="#1f2937">Später erneut untersuchen: Übersehenes suchen.</text>
+
+<text x="400" y="888" font-size="18" fill="#334155" text-anchor="middle">Quellen: S3 Polytrauma 2022, Kap. 2.2 bis 2.5; Weißbuch DGU 2019</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 630">
+  <title>Dermatome am rechten Bein, Schema ohne Beschriftung (Bildquiz)</title>
+  <rect x="0" y="0" width="800" height="630" fill="#ffffff"/>
+  <g transform="translate(25,0)"><!-- Bein von vorn (rechtes Bein) -->
+  <path d="M145 60 Q220 40 297 60 L280 300 Q276 330 272 360 L246 520 L266 590 L178 590 L195 520 L170 360 Q164 330 165 300 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <polygon points="152,175 205,148 282,282 270,318 238,306" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="230,322 274,306 271,360 246,520 230,520 230,360" fill="#a7f3d0" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="167,312 230,322 230,360 230,520 196,520 171,360" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="198,522 246,522 266,588 197,588" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="195,522 198,522 197,588 178,590" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <line x1="245" y1="575" x2="245" y2="590" stroke="#334155" stroke-width="1.5"/>
+  <line x1="227" y1="577" x2="227" y2="590" stroke="#334155" stroke-width="1.5"/>
+  <line x1="211" y1="578" x2="211" y2="590" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="245" cy="512" r="7" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="220" y="30" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">von vorn</text>
+  <text x="150" y="275" font-family="system-ui, sans-serif" font-size="18" fill="#475569" text-anchor="end">außen</text>
+  <text x="292" y="372" font-family="system-ui, sans-serif" font-size="18" fill="#475569">innen</text></g>
+  <!-- Bein von hinten (rechtes Bein) -->
+  <path d="M485 112 Q480 50 560 44 Q640 50 635 112 L615 300 Q620 330 620 360 L588 520 L592 586 L530 586 L533 520 L500 360 Q500 330 505 300 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M488 112 Q520 125 560 118" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M490 40 Q505 80 492 115 Q520 120 532 100 Q536 70 522 42 Z" fill="#fdba74" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="535,125 585,120 580,300 560,330 540,300" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="566,332 616,320 620,360 588,520 592,586 560,586 562,520 562,360" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <!-- Orientierung -->
+  <text x="560" y="30" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">von hinten</text>
+  <text x="482" y="372" font-family="system-ui, sans-serif" font-size="18" fill="#475569" text-anchor="end">innen</text>
+  <text x="628" y="275" font-family="system-ui, sans-serif" font-size="18" fill="#475569">außen</text>
+  <text x="400" y="622" font-family="system-ui, sans-serif" font-size="18" fill="#475569" text-anchor="middle">Schema ohne Beschriftung</text>
+</svg>

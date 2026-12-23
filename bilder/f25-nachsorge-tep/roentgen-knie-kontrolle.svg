@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 750" font-family="system-ui, sans-serif">
+<title>Schema eines Kontrollröntgenbilds der rechten Knie-TEP von vorn, ohne Beschriftung der gesuchten Punkte</title>
+<rect x="0" y="0" width="800" height="750" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="start">Kontrollröntgen: rechtes Knie von vorn (Schema)</text>
+<rect x="60" y="60" width="680" height="640" rx="0" fill="#111827" stroke="none" stroke-width="2"/>
+<path d="M 350 60 L 345 250 C 335 300 270 320 262 372 L 262 410 L 538 410 L 538 372 C 530 320 465 300 455 250 L 450 60 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 262 478 L 538 478 C 536 530 470 550 460 620 L 455 700 L 345 700 L 340 620 C 330 550 266 530 262 478 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 226 540 C 240 516 272 520 280 546 C 284 580 268 600 266 640 L 262 700 L 228 700 L 232 640 C 230 600 216 570 226 540 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400" cy="318" rx="54" ry="50" fill="#e6d5ad" stroke="#b79f6e" stroke-width="2"/>
+<path d="M 252 352 L 270 352 L 280 384 L 372 384 L 384 398 L 416 398 L 428 384 L 520 384 L 530 352 L 548 352 L 550 400 C 548 436 440 440 424 416 L 376 416 C 360 440 252 436 250 400 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="256" y="464" width="288" height="14" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<path d="M 386 478 L 414 478 L 410 580 L 390 580 Z" fill="#94a3b8" stroke="#475569" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="446" y="480" width="88" height="9" rx="2" fill="#111827" stroke="none" stroke-width="2"/>
+<rect x="92" y="90" width="46" height="46" rx="4" fill="#111827" stroke="#ffffff" stroke-width="2"/>
+<text x="115" y="122" font-size="26" fill="#ffffff" font-weight="bold" text-anchor="middle">R</text>
+<text x="20" y="730" font-size="18" fill="#1f2937" text-anchor="start">Blick von vorn: Die rechte Körperseite liegt links im Bild.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+  <title>Belastungsstufen des Gehens nach DGOU-Arbeitskreis und Begriffe der BOA 2024</title>
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Belastungsstufen des Gehens</text>
+  <text x="400" y="64" text-anchor="middle" font-size="18" fill="#1f2937">nach dem Arbeitskreis Traumarehabilitation der DGOU (2020)</text>
+  <rect x="8" y="84" width="184" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="100" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">entlastend</text>
+  <rect x="86" y="150" width="28" height="124" rx="8" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M82,274 L114,274 Q122,288 156,294 Q162,304 152,304 L78,304 Q72,292 82,274 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="20" y1="330" x2="180" y2="330" stroke="#334155" stroke-width="3"/>
+  <line x1="45" y1="150" x2="45" y2="330" stroke="#475569" stroke-width="5"/>
+  <line x1="45" y1="190" x2="63" y2="190" stroke="#475569" stroke-width="5"/>
+  <text x="100" y="372" text-anchor="middle" font-size="18" fill="#1f2937">Bein trägt nichts,</text>
+  <text x="100" y="396" text-anchor="middle" font-size="18" fill="#1f2937">selten nötig</text>
+  <rect x="208" y="84" width="184" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="300" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">minimal belastend</text>
+  <rect x="286" y="150" width="28" height="150" rx="8" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M282,300 L314,300 Q322,314 356,320 Q362,330 352,330 L278,330 Q272,318 282,300 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="220" y1="330" x2="380" y2="330" stroke="#334155" stroke-width="3"/>
+  <line x1="245" y1="150" x2="245" y2="330" stroke="#475569" stroke-width="5"/>
+  <line x1="245" y1="190" x2="263" y2="190" stroke="#475569" stroke-width="5"/>
+  <path d="M321.0,150 L327.0,150 L327.0,274 L335.0,274 L324,294 L313.0,274 L321.0,274 Z" fill="#0f766e"/>
+  <text x="300" y="372" text-anchor="middle" font-size="18" fill="#1f2937">Fuß rollt ab,</text>
+  <text x="300" y="396" text-anchor="middle" font-size="18" fill="#1f2937">nur Eigengewicht</text>
+  <rect x="408" y="84" width="184" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="500" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">teilbelastend</text>
+  <rect x="486" y="150" width="28" height="150" rx="8" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M482,300 L514,300 Q522,314 556,320 Q562,330 552,330 L478,330 Q472,318 482,300 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="420" y1="330" x2="580" y2="330" stroke="#334155" stroke-width="3"/>
+  <line x1="445" y1="150" x2="445" y2="330" stroke="#475569" stroke-width="5"/>
+  <line x1="445" y1="190" x2="463" y2="190" stroke="#475569" stroke-width="5"/>
+  <path d="M517.0,150 L531.0,150 L531.0,274 L539.0,274 L524,294 L509.0,274 L517.0,274 Z" fill="#0f766e"/>
+  <text x="500" y="372" text-anchor="middle" font-size="18" fill="#1f2937">Last in kg,</text>
+  <text x="500" y="396" text-anchor="middle" font-size="18" fill="#1f2937">Arzt legt sie fest</text>
+  <rect x="608" y="84" width="184" height="330" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="700" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2937">vollbelastend</text>
+  <rect x="686" y="150" width="28" height="150" rx="8" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M682,300 L714,300 Q722,314 756,320 Q762,330 752,330 L678,330 Q672,318 682,300 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+  <line x1="620" y1="330" x2="780" y2="330" stroke="#334155" stroke-width="3"/>
+  <line x1="645" y1="150" x2="645" y2="330" stroke="#475569" stroke-width="5" stroke-dasharray="8 6"/>
+  <line x1="645" y1="190" x2="663" y2="190" stroke="#475569" stroke-width="5" stroke-dasharray="8 6"/>
+  <path d="M711.0,150 L737.0,150 L737.0,274 L745.0,274 L724,294 L703.0,274 L711.0,274 Z" fill="#0f766e"/>
+  <text x="700" y="372" text-anchor="middle" font-size="18" fill="#1f2937">ganzes Gewicht,</text>
+  <text x="700" y="396" text-anchor="middle" font-size="18" fill="#1f2937">Stützen erlaubt</text>
+  <rect x="8" y="430" width="784" height="118" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="24" y="460" font-size="19" font-weight="bold" fill="#0f766e">Britischer Standard (BOA 2024): nur drei Begriffe</text>
+  <text x="24" y="488" font-size="18" fill="#1f2937">nicht belasten · begrenzt belasten · uneingeschränkt belasten</text>
+  <text x="24" y="514" font-size="18" fill="#1f2937">Grenzen als Tätigkeit oder Strecke, nicht in kg; immer mit Grund und Dauer.</text>
+  <text x="24" y="538" font-size="18" fill="#1f2937">Grüner Pfeil = Last auf dem Bein. Gestrichelte Stütze = darf, muss nicht.</text>
+</svg>

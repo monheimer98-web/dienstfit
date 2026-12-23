@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Darf ich antworten? Vier Fragen vor jeder Auskunft</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<defs>
+<marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="pfeilw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+</defs>
+<text x="400" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#1f2937">Darf ich antworten? Vier Fragen</text>
+<!-- 1 -->
+<rect x="40" y="80" width="470" height="110" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="80" cy="135" r="24" fill="#0f766e"/>
+<text x="80" y="143" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="120" y="122" font-size="22" font-weight="700" fill="#1f2937">Wer fragt?</text>
+<text x="120" y="152" font-size="18" fill="#334155">Absender, Aktenzeichen, Zweck,</text>
+<text x="120" y="176" font-size="18" fill="#334155">Rückruf nur über bekannte Nummer</text>
+<line x1="275" y1="190" x2="275" y2="232" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<!-- 2 -->
+<rect x="40" y="236" width="470" height="110" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="80" cy="291" r="24" fill="#0f766e"/>
+<text x="80" y="299" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="120" y="278" font-size="22" font-weight="700" fill="#1f2937">Mit welchem Recht?</text>
+<text x="120" y="308" font-size="18" fill="#334155">Gesetz, das die Auskunft erlaubt,</text>
+<text x="120" y="332" font-size="18" fill="#334155">oder Entbindung des Patienten</text>
+<line x1="510" y1="291" x2="536" y2="291" stroke="#c2410c" stroke-width="3" marker-end="url(#pfeilw)"/>
+<rect x="540" y="236" width="240" height="110" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="660" y="270" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">Weder noch?</text>
+<text x="660" y="298" text-anchor="middle" font-size="18" fill="#1f2937">nichts herausgeben,</text>
+<text x="660" y="322" text-anchor="middle" font-size="18" fill="#1f2937">Entbindung anfordern</text>
+<line x1="275" y1="346" x2="275" y2="388" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<!-- 3 -->
+<rect x="40" y="392" width="470" height="110" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="80" cy="447" r="24" fill="#0f766e"/>
+<text x="80" y="455" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="120" y="434" font-size="22" font-weight="700" fill="#1f2937">Was genau?</text>
+<text x="120" y="464" font-size="18" fill="#334155">Nur die gestellten Fragen,</text>
+<text x="120" y="488" font-size="18" fill="#334155">nur so viel wie dafür nötig</text>
+<line x1="275" y1="502" x2="275" y2="544" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<!-- 4 -->
+<rect x="40" y="548" width="470" height="110" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="80" cy="603" r="24" fill="#0f766e"/>
+<text x="80" y="611" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="120" y="590" font-size="22" font-weight="700" fill="#1f2937">Ist das meine Aufgabe?</text>
+<text x="120" y="620" font-size="18" fill="#334155">Hausweg, wer unterschreibt,</text>
+<text x="120" y="644" font-size="18" fill="#334155">Frist, Vergütung, Oberarzt</text>
+<line x1="275" y1="658" x2="275" y2="700" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="40" y="704" width="730" height="90" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="405" y="742" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Dann: sachlich, eigene Befunde mit Datum,</text>
+<text x="405" y="772" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Angaben des Patienten als solche, Unterschrift</text>
+</svg>

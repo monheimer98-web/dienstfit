@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="system-ui, sans-serif">
+<title>ST-Hebung richtig messen (Schema)</title><desc>Schematisch vergrößerter Herzschlag mit ST-Hebung.</desc>
+<defs><pattern id="qk" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22,0 L0,0 0,22" fill="none" stroke="#f5b5b5" stroke-width="0.4"/></pattern>
+<pattern id="qg" width="110" height="110" patternUnits="userSpaceOnUse"><rect width="110" height="110" fill="url(#qk)"/><path d="M110,0 L0,0 0,110" fill="none" stroke="#f5b5b5" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<text x="20" y="36" font-size="22" font-weight="600" fill="#1f2937">ST-Hebung richtig messen (Schema)</text>
+<rect x="0" y="56" width="800" height="390" fill="#fde8e8"/>
+<rect x="0" y="56" width="800" height="390" fill="url(#qg)"/>
+<path d="M110,330 L154,330 Q181.5,277.2 209,330 L242,330 L268.4,154 L286,363 L301.4,264 C338.8,187 382.8,187 431.2,330 L550,330" fill="none" stroke="#111827" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="110" y1="330" x2="540" y2="330" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="10 7"/>
+<text x="435.6" y="362" font-size="18" fill="#0f766e">Bezugslinie (PQ-Strecke)</text>
+<circle cx="301.4" cy="264" r="9" fill="none" stroke="#c2410c" stroke-width="3"/>
+<text x="317.4" y="298" font-size="20" font-weight="600" fill="#c2410c">J-Punkt</text>
+<line x1="275.4" y1="327" x2="275.4" y2="267" stroke="#c2410c" stroke-width="3"/>
+<path d="M268.4,318 L275.4,329 L282.4,318 Z M268.4,276 L275.4,265 L282.4,276 Z" fill="#c2410c"/>
+<text x="261.4" y="304" font-size="20" font-weight="600" fill="#c2410c" text-anchor="end">3 mm</text>
+<text x="171.5" y="287.6" font-size="18" fill="#1f2937">P</text>
+<text x="280.4" y="164" font-size="18" fill="#1f2937">R</text>
+<text x="366" y="170.6" font-size="18" fill="#1f2937">T</text>
+<text x="400.4" y="175.6" font-size="18" fill="#1f2937">ST-Strecke gewölbt nach oben</text>
+<text x="20" y="480" font-size="18" fill="#1f2937">Schema: gemessen wird am J-Punkt gegen die PQ-Strecke</text>
+</svg>

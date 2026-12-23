@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Beinachse von vorn: gerade, O-Bein mit Abstand zwischen den Knien, X-Bein mit Abstand zwischen den Innenknöcheln</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400.0" y="34.0" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Beinachse im Stand, von vorn</text>
+<polyline points="100.0,90.0 120.0,280.0 120.0,470.0" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="100.0,90.0 120.0,280.0 120.0,470.0" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="180.0,90.0 160.0,280.0 160.0,470.0" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="180.0,90.0 160.0,280.0 160.0,470.0" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="120.0" cy="278.0" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2" transform="rotate(0 120.0 278.0)"/>
+<ellipse cx="116.0" cy="492.0" rx="19" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 116.0 492.0)"/>
+<ellipse cx="160.0" cy="278.0" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2" transform="rotate(0 160.0 278.0)"/>
+<ellipse cx="164.0" cy="492.0" rx="19" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 164.0 492.0)"/>
+<polyline points="354.0,90.0 344.0,280.0 380.0,470.0" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="354.0,90.0 344.0,280.0 380.0,470.0" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="446.0,90.0 456.0,280.0 420.0,470.0" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="446.0,90.0 456.0,280.0 420.0,470.0" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="344.0" cy="278.0" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2" transform="rotate(0 344.0 278.0)"/>
+<ellipse cx="376.0" cy="492.0" rx="19" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 376.0 492.0)"/>
+<ellipse cx="456.0" cy="278.0" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2" transform="rotate(0 456.0 278.0)"/>
+<ellipse cx="424.0" cy="492.0" rx="19" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 424.0 492.0)"/>
+<polyline points="620.0,90.0 640.0,280.0 598.0,470.0" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="620.0,90.0 640.0,280.0 598.0,470.0" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="700.0,90.0 680.0,280.0 722.0,470.0" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="700.0,90.0 680.0,280.0 722.0,470.0" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="640.0" cy="278.0" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2" transform="rotate(0 640.0 278.0)"/>
+<ellipse cx="594.0" cy="492.0" rx="19" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 594.0 492.0)"/>
+<ellipse cx="680.0" cy="278.0" rx="15" ry="17" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2" transform="rotate(0 680.0 278.0)"/>
+<ellipse cx="726.0" cy="492.0" rx="19" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 726.0 492.0)"/>
+<line x1="364.0" y1="232.0" x2="364.0" y2="330.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="436.0" y1="232.0" x2="436.0" y2="330.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="366.0" y1="322.0" x2="434.0" y2="322.0" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="434.0,322.0 420.5,315.5 420.5,328.5" fill="#c2410c"/>
+<polygon points="366.0,322.0 379.5,328.5 379.5,315.5" fill="#c2410c"/>
+<line x1="618.0" y1="430.0" x2="618.0" y2="530.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="702.0" y1="430.0" x2="702.0" y2="530.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="620.0" y1="520.0" x2="700.0" y2="520.0" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+<polygon points="700.0,520.0 686.5,513.5 686.5,526.5" fill="#c2410c"/>
+<polygon points="620.0,520.0 633.5,526.5 633.5,513.5" fill="#c2410c"/>
+<text x="140.0" y="556.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">Gerade</text>
+<text x="140.0" y="582.0" font-size="18" text-anchor="middle" fill="#1f2937">Knie und Knöchel</text>
+<text x="140.0" y="606.0" font-size="18" text-anchor="middle" fill="#1f2937">berühren sich fast</text>
+<text x="400.0" y="556.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">O-Bein (Genu varum)</text>
+<text x="400.0" y="582.0" font-size="18" text-anchor="middle" fill="#1f2937">Knöchel zusammen,</text>
+<text x="400.0" y="606.0" font-size="18" text-anchor="middle" fill="#1f2937">Knieabstand messen</text>
+<text x="660.0" y="556.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">X-Bein (Genu valgum)</text>
+<text x="660.0" y="582.0" font-size="18" text-anchor="middle" fill="#1f2937">Knie zusammen,</text>
+<text x="660.0" y="606.0" font-size="18" text-anchor="middle" fill="#1f2937">Knöchelabstand messen</text>
+<text x="400.0" y="630.0" font-size="18" text-anchor="middle" fill="#334155">Schema. Kniescheiben zeigen nach vorn, beide Beine belastet.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Schmerzorte am Bauch und ihre häufigen Ursachen, Ansicht von vorn, neun Felder</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wo tut es weh? Häufige Ursachen nach Ort</text>
+
+<!-- Rumpf -->
+<path d="M 80 80 L 300 80 C 320 140 330 200 325 280 C 320 380 330 470 345 560 C 350 600 330 630 300 640 L 80 640 C 50 630 30 600 35 560 C 50 470 60 380 55 280 C 50 200 60 140 80 80 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<path d="M 75 190 Q 190 120 305 190" fill="none" stroke="#334155" stroke-width="3"/>
+<path d="M 70 585 L 150 628" fill="none" stroke="#334155" stroke-width="3"/>
+<path d="M 310 585 L 230 628" fill="none" stroke="#334155" stroke-width="3"/>
+<g stroke="#334155" stroke-width="2" stroke-dasharray="8 6">
+  <line x1="147" y1="200" x2="147" y2="570"/>
+  <line x1="233" y1="200" x2="233" y2="570"/>
+  <line x1="62" y1="320" x2="318" y2="320"/>
+  <line x1="62" y1="440" x2="322" y2="440"/>
+</g>
+<g font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">
+  <circle cx="103" cy="262" r="19" fill="#0f766e"/><text x="103" y="269">1</text>
+  <circle cx="190" cy="262" r="19" fill="#0f766e"/><text x="190" y="269">2</text>
+  <circle cx="277" cy="262" r="19" fill="#0f766e"/><text x="277" y="269">3</text>
+  <circle cx="103" cy="380" r="19" fill="#0f766e"/><text x="103" y="387">4</text>
+  <circle cx="190" cy="380" r="19" fill="#0f766e"/><text x="190" y="387">5</text>
+  <circle cx="277" cy="380" r="19" fill="#0f766e"/><text x="277" y="387">6</text>
+  <circle cx="103" cy="505" r="19" fill="#0f766e"/><text x="103" y="512">7</text>
+  <circle cx="190" cy="505" r="19" fill="#0f766e"/><text x="190" y="512">8</text>
+  <circle cx="277" cy="505" r="19" fill="#0f766e"/><text x="277" y="512">9</text>
+</g>
+<g font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">
+  <text x="22" y="110">R</text>
+  <text x="358" y="110">L</text>
+</g>
+<text x="190" y="672" font-size="18" fill="#334155" text-anchor="middle">Ansicht von vorn,</text>
+<text x="190" y="696" font-size="18" fill="#334155" text-anchor="middle">R = rechts des Patienten</text>
+
+<!-- Legende -->
+<g font-size="18" fill="#1f2937">
+  <text x="380" y="92"><tspan font-weight="700">1 Rechts oben:</tspan> Gallenblase,</text>
+  <text x="380" y="116">   Gallenwege (Kolik, Entzündung)</text>
+  <text x="380" y="150"><tspan font-weight="700">2 Mitte oben:</tspan> Ulkus, Pankreatitis,</text>
+  <text x="380" y="174">   Herzinfarkt (Hinterwand)</text>
+  <text x="380" y="208"><tspan font-weight="700">3 Links oben:</tspan> Pankreatitis, Milz</text>
+  <text x="380" y="242"><tspan font-weight="700">4 Rechte Flanke:</tspan> Niere, Harnleiter</text>
+  <text x="380" y="276"><tspan font-weight="700">5 Nabel:</tspan> Dünndarm, Darmgefäße,</text>
+  <text x="380" y="300">   Aorta, früher Appendizitisschmerz</text>
+  <text x="380" y="334"><tspan font-weight="700">6 Linke Flanke:</tspan> Niere, Harnleiter;</text>
+  <text x="380" y="358">   älterer Mensch: an die Aorta denken</text>
+  <text x="380" y="392"><tspan font-weight="700">7 Rechts unten:</tspan> Appendizitis,</text>
+  <text x="380" y="416">   Leistenbruch, Eileiterschwanger-</text>
+  <text x="380" y="440">   schaft, Ovarialtorsion</text>
+  <text x="380" y="474"><tspan font-weight="700">8 Mitte unten:</tspan> Harnverhalt,</text>
+  <text x="380" y="498">   Blasenentzündung, gynäkologisch</text>
+  <text x="380" y="532"><tspan font-weight="700">9 Links unten:</tspan> Divertikulitis,</text>
+  <text x="380" y="556">   Leistenbruch, Eileiterschwanger-</text>
+  <text x="380" y="580">   schaft, Ovarialtorsion</text>
+</g>
+
+<!-- Warnkasten -->
+<rect x="20" y="716" width="760" height="72" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="36" y="746" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#c2410c">Überall möglich:</tspan> Peritonitis, Ileus, Mesenterialischämie, Aneurysma.</text>
+<text x="36" y="774" font-size="18" fill="#1f2937"><tspan font-weight="700" fill="#c2410c">Außerhalb des Bauchs:</tspan> Herzinfarkt, basale Pneumonie, Ketoazidose.</text>
+</svg>

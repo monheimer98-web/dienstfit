@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 930" font-family="system-ui, sans-serif">
+<title>Sehnenzonen der rechten Hand, Schema: Beugesehnen palmar Zonen I bis V, Strecksehnen dorsal Zonen I bis VIII</title>
+<rect x="0" y="0" width="800" height="930" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Sehnenzonen: wo liegt die Wunde?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema, rechte Hand; Zonen am Mittelfinger gezeigt</text>
+<text x="190" y="110" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Beugeseite (palmar)</text>
+<text x="620" y="110" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Streckseite (dorsal)</text>
+<rect x="100" y="560" width="160" height="180" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="70" y="400" width="220" height="175" rx="34" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="72" y="215" width="50" height="225" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="126" y="165" width="50" height="275" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="180" y="150" width="50" height="290" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="234" y="190" width="50" height="250" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="72" y="402" width="216" height="60" fill="#f6d7c3"/>
+<g transform="rotate(35 260 520)"><rect x="234" y="350" width="52" height="190" rx="25" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/></g>
+<rect x="72" y="440" width="216" height="130" rx="30" fill="#f6d7c3"/>
+<line x1="80" y1="280" x2="114" y2="280" stroke="#b79f6e" stroke-width="2"/>
+<line x1="80" y1="345" x2="114" y2="345" stroke="#b79f6e" stroke-width="2"/>
+<line x1="134" y1="235" x2="168" y2="235" stroke="#b79f6e" stroke-width="2"/>
+<line x1="134" y1="312" x2="168" y2="312" stroke="#b79f6e" stroke-width="2"/>
+<line x1="188" y1="225" x2="222" y2="225" stroke="#b79f6e" stroke-width="2"/>
+<line x1="188" y1="300" x2="222" y2="300" stroke="#b79f6e" stroke-width="2"/>
+<line x1="242" y1="250" x2="276" y2="250" stroke="#b79f6e" stroke-width="2"/>
+<line x1="242" y1="320" x2="276" y2="320" stroke="#b79f6e" stroke-width="2"/>
+<line x1="205" y1="160" x2="205" y2="740" stroke="#94a3b8" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+<line x1="72" y1="262" x2="288" y2="262" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="72" y1="430" x2="288" y2="430" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="72" y1="560" x2="288" y2="560" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<line x1="72" y1="615" x2="288" y2="615" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="50" y="212" font-size="22" font-weight="700" fill="#0f766e" text-anchor="end">I</text>
+<text x="50" y="352" font-size="22" font-weight="700" fill="#0f766e" text-anchor="end">II</text>
+<text x="50" y="502" font-size="22" font-weight="700" fill="#0f766e" text-anchor="end">III</text>
+<text x="50" y="595" font-size="22" font-weight="700" fill="#0f766e" text-anchor="end">IV</text>
+<text x="50" y="686" font-size="22" font-weight="700" fill="#0f766e" text-anchor="end">V</text>
+<rect x="540" y="560" width="160" height="180" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="510" y="400" width="220" height="175" rx="34" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="512" y="190" width="50" height="250" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="566" y="150" width="50" height="290" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="620" y="165" width="50" height="275" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="674" y="215" width="50" height="225" rx="24" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/>
+<rect x="512" y="402" width="216" height="60" fill="#f6d7c3"/>
+<g transform="rotate(-35 540 520)"><rect x="514" y="350" width="52" height="190" rx="25" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2.5"/></g>
+<rect x="512" y="440" width="216" height="130" rx="30" fill="#f6d7c3"/>
+<line x1="520" y1="250" x2="554" y2="250" stroke="#b79f6e" stroke-width="2"/>
+<line x1="520" y1="320" x2="554" y2="320" stroke="#b79f6e" stroke-width="2"/>
+<line x1="574" y1="225" x2="608" y2="225" stroke="#b79f6e" stroke-width="2"/>
+<line x1="574" y1="300" x2="608" y2="300" stroke="#b79f6e" stroke-width="2"/>
+<line x1="628" y1="235" x2="662" y2="235" stroke="#b79f6e" stroke-width="2"/>
+<line x1="628" y1="312" x2="662" y2="312" stroke="#b79f6e" stroke-width="2"/>
+<line x1="682" y1="280" x2="716" y2="280" stroke="#b79f6e" stroke-width="2"/>
+<line x1="682" y1="345" x2="716" y2="345" stroke="#b79f6e" stroke-width="2"/>
+<line x1="591" y1="160" x2="591" y2="740" stroke="#94a3b8" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+<line x1="591" y1="225" x2="730" y2="225" stroke="#c2410c" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="225" r="5" fill="#c2410c"/>
+<text x="738" y="232" font-size="20" font-weight="700" fill="#c2410c">I</text>
+<line x1="591" y1="262" x2="730" y2="262" stroke="#0f766e" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="262" r="5" fill="#0f766e"/>
+<text x="738" y="269" font-size="20" font-weight="700" fill="#0f766e">II</text>
+<line x1="591" y1="300" x2="730" y2="300" stroke="#c2410c" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="300" r="5" fill="#c2410c"/>
+<text x="738" y="307" font-size="20" font-weight="700" fill="#c2410c">III</text>
+<line x1="591" y1="362" x2="730" y2="362" stroke="#0f766e" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="362" r="5" fill="#0f766e"/>
+<text x="738" y="369" font-size="20" font-weight="700" fill="#0f766e">IV</text>
+<line x1="591" y1="425" x2="730" y2="425" stroke="#c2410c" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="425" r="5" fill="#c2410c"/>
+<text x="738" y="432" font-size="20" font-weight="700" fill="#c2410c">V</text>
+<line x1="591" y1="495" x2="730" y2="495" stroke="#0f766e" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="495" r="5" fill="#0f766e"/>
+<text x="738" y="502" font-size="20" font-weight="700" fill="#0f766e">VI</text>
+<line x1="591" y1="588" x2="730" y2="588" stroke="#c2410c" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="588" r="5" fill="#c2410c"/>
+<text x="738" y="595" font-size="20" font-weight="700" fill="#c2410c">VII</text>
+<line x1="591" y1="680" x2="730" y2="680" stroke="#0f766e" stroke-width="1.8" opacity="0.8"/>
+<circle cx="591" cy="680" r="5" fill="#0f766e"/>
+<text x="738" y="687" font-size="20" font-weight="700" fill="#0f766e">VIII</text>
+<text x="20" y="770" font-size="18" fill="#1f2937">I: nur die tiefe Sehne (FDP)</text>
+<text x="20" y="793" font-size="18" fill="#1f2937">II: beide Sehnen in einer</text>
+<text x="20" y="816" font-size="18" fill="#1f2937">    Scheide, heikelste Zone</text>
+<text x="20" y="839" font-size="18" fill="#1f2937">III: Hohlhand, Nerv und</text>
+<text x="20" y="862" font-size="18" fill="#1f2937">    Gefäß oft mitverletzt</text>
+<text x="20" y="885" font-size="18" fill="#1f2937">IV: Karpaltunnel</text>
+<text x="20" y="908" font-size="18" fill="#1f2937">V: Unterarm</text>
+<text x="420" y="770" font-size="18" fill="#c2410c">ungerade Zonen = über Gelenken</text>
+<text x="420" y="793" font-size="18" fill="#1f2937">I: Endgelenk (Hammerfinger)</text>
+<text x="420" y="816" font-size="18" fill="#1f2937">III: Mittelgelenk (Knopfloch)</text>
+<text x="420" y="839" font-size="18" fill="#1f2937">V: Grundgelenk (Faustschlag)</text>
+<text x="420" y="862" font-size="18" fill="#1f2937">VI: Mittelhand, am häufigsten</text>
+<text x="420" y="885" font-size="18" fill="#1f2937">VII: Handgelenk</text>
+<text x="420" y="908" font-size="18" fill="#1f2937">VIII: Unterarm</text>
+</svg>

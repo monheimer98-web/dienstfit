@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Drei Nähte im Querschnitt, A, B und C, zum Erkennen typischer Fehler (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+
+<!-- A: Ränder eingestülpt -->
+<text x="30" y="60" font-size="30" font-weight="700" fill="#1f2937">A</text>
+<path d="M80 80 L340 80 Q390 80 396 150 L398 220 L80 220 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M720 80 L460 80 Q410 80 404 150 L402 220 L720 220 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M80 80 L340 80 Q390 80 396 150 L396 186 Q386 112 340 112 L80 112 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M720 80 L460 80 Q410 80 404 150 L404 186 Q414 112 460 112 L720 112 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M320 80 C330 124 370 134 400 134 C430 134 470 124 480 80" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M320 80 C330 62 470 62 480 80" fill="none" stroke="#0f766e" stroke-width="4"/>
+
+<!-- B: zu fest -->
+<text x="30" y="250" font-size="30" font-weight="700" fill="#1f2937">B</text>
+<path d="M80 290 L396 290 L398 410 L80 410 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M720 290 L404 290 L402 410 L720 410 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M80 290 L396 290 L396 340 L80 340 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M720 290 L404 290 L404 340 L720 340 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<rect x="322" y="291" width="73" height="48" fill="#f8fafc"/>
+<rect x="405" y="291" width="73" height="48" fill="#f8fafc"/>
+<path d="M330 290 L345 306 L360 290 Z M440 290 L455 306 L470 290 Z" fill="#ffffff" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M345 306 C335 380 370 392 400 392 C430 392 465 380 455 306" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M345 306 L455 306" fill="none" stroke="#0f766e" stroke-width="5"/>
+<circle cx="380" cy="306" r="7" fill="#0f766e"/>
+
+<!-- C: Totraum -->
+<text x="30" y="450" font-size="30" font-weight="700" fill="#1f2937">C</text>
+<path d="M80 470 L396 470 L398 548 L80 548 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M720 470 L404 470 L402 548 L720 548 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M80 470 L396 470 L396 500 L80 500 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M720 470 L404 470 L404 500 L720 500 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M352 514 Q400 500 448 514 Q456 540 400 546 Q344 540 352 514 Z" fill="#7f1d1d" opacity="0.75"/>
+<path d="M360 470 C356 496 376 504 400 504 C424 504 444 496 440 470" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M360 470 C368 458 432 458 440 470" fill="none" stroke="#0f766e" stroke-width="4"/>
+</svg>

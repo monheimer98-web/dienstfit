@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660">
+  <title>Lumbale Fusion von der Seite: Pedikelschrauben und Stab hinten, Cage im Bandscheibenfach</title>
+  <rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+  <g font-family="system-ui, sans-serif" font-size="20" fill="#1f2937">
+    <text x="20" y="34" font-weight="700">Fusion L4/L5 von der Seite (Schema)</text>
+    <text x="20" y="66">links: vorn (Bauch)</text>
+    <text x="780" y="66" text-anchor="end">rechts: hinten (Rücken)</text>
+  </g>
+  <!-- Nachbarbandscheiben -->
+  <rect x="280" y="92" width="220" height="24" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="280" y="494" width="220" height="24" rx="8" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <!-- Wirbelkörper -->
+  <rect x="270" y="118" width="240" height="160" rx="18" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <rect x="270" y="332" width="240" height="160" rx="18" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Bogen hinten -->
+  <path d="M510,170 L590,165 L640,130 L700,150 L690,250 L620,262 L560,232 L510,232 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M510,384 L590,379 L640,344 L700,364 L690,464 L620,476 L560,446 L510,446 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Cage im Bandscheibenfach -->
+  <rect x="320" y="282" width="150" height="46" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <g fill="#f3e9d2" stroke="#b79f6e" stroke-width="1.5">
+    <circle cx="350" cy="305" r="8"/><circle cx="380" cy="298" r="7"/><circle cx="410" cy="309" r="8"/><circle cx="440" cy="300" r="7"/>
+  </g>
+  <!-- Schrauben -->
+  <g stroke="#475569" stroke-width="3" fill="#94a3b8">
+    <rect x="330" y="190" width="330" height="18" rx="4"/>
+    <rect x="330" y="404" width="330" height="18" rx="4"/>
+    <rect x="655" y="180" width="34" height="38" rx="5"/>
+    <rect x="655" y="394" width="34" height="38" rx="5"/>
+  </g>
+  <g stroke="#475569" stroke-width="2">
+    <line x1="360" y1="190" x2="352" y2="208"/><line x1="390" y1="190" x2="382" y2="208"/><line x1="420" y1="190" x2="412" y2="208"/><line x1="450" y1="190" x2="442" y2="208"/><line x1="480" y1="190" x2="472" y2="208"/><line x1="510" y1="190" x2="502" y2="208"/>
+    <line x1="360" y1="404" x2="352" y2="422"/><line x1="390" y1="404" x2="382" y2="422"/><line x1="420" y1="404" x2="412" y2="422"/><line x1="450" y1="404" x2="442" y2="422"/><line x1="480" y1="404" x2="472" y2="422"/><line x1="510" y1="404" x2="502" y2="422"/>
+  </g>
+  <!-- Stab -->
+  <rect x="690" y="170" width="16" height="272" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#1f2937">
+    <text x="300" y="160">L4</text>
+    <text x="300" y="374">L5</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="20" fill="#1f2937">
+    <text x="20" y="215">Wirbelkörper</text>
+    <line x1="152" y1="210" x2="272" y2="230" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="300">Cage mit</text>
+    <text x="20" y="324">Knochen</text>
+    <line x1="110" y1="310" x2="318" y2="305" stroke="#334155" stroke-width="2"/>
+    <text x="20" y="510">Bandscheibe</text>
+    <line x1="140" y1="505" x2="280" y2="505" stroke="#334155" stroke-width="2"/>
+    <text x="514" y="112">Pedikelschraube</text>
+    <line x1="580" y1="118" x2="600" y2="188" stroke="#334155" stroke-width="2"/>
+    <text x="770" y="112" text-anchor="end">Stab</text>
+    <line x1="745" y1="118" x2="704" y2="172" stroke="#334155" stroke-width="2"/>
+    <text x="560" y="535">Wirbelbogen</text>
+    <line x1="620" y1="515" x2="650" y2="470" stroke="#334155" stroke-width="2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="19" fill="#1f2937">
+    <text x="20" y="574"><tspan font-weight="700">PLIF:</tspan> Cage von hinten, Duralsack wird zur Seite gehalten.</text>
+    <text x="20" y="604"><tspan font-weight="700">TLIF:</tspan> ein Zugang von hinten seitlich, am Foramen vorbei,</text>
+    <text x="20" y="632">weniger Zug am Duralsack. Bei beiden: Schrauben und Stäbe.</text>
+  </g>
+</svg>

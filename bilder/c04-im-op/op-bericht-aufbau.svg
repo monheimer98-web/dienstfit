@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+  <title>Aufbau eines OP-Berichts nach Hüft- oder Knie-TEP (Schema)</title>
+  <rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+  <text x="40" y="46" font-size="27" font-weight="700" fill="#1f2937">Der OP-Bericht: was hineingehört</text>
+  <text x="40" y="78" font-size="19" fill="#1f2937">Gerüst; die Hausvorlage geht vor (Schema)</text>
+
+  <rect x="40" y="100" width="720" height="870" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+
+  <g font-size="19" fill="#1f2937">
+    <rect x="40" y="100" width="720" height="44" rx="10" fill="#f0fdfa"/>
+    <text x="60" y="130" font-weight="700" fill="#0f766e">Kopf</text>
+    <text x="60" y="172">Datum, Beginn und Ende; geplant oder dringlich</text>
+    <text x="60" y="200">Operateur, Assistenz, Anästhesist</text>
+    <text x="60" y="228">Diagnose vor der OP und Diagnose nach dem Befund</text>
+    <text x="60" y="256">Eingriff mit Seite</text>
+
+    <rect x="40" y="276" width="720" height="44" fill="#f0fdfa"/>
+    <text x="60" y="306" font-weight="700" fill="#0f766e">Vorbereitung</text>
+    <text x="60" y="348">Lagerung und Polsterung; Blutsperre: Druck, Zeit an und aus</text>
+    <text x="60" y="376">Antibiotikum: was, wann (oder Verweis auf das Narkoseprotokoll)</text>
+    <text x="60" y="404">Hautantiseptik, Abdeckung, Team-Time-out erfolgt</text>
+
+    <rect x="40" y="424" width="720" height="44" fill="#f0fdfa"/>
+    <text x="60" y="454" font-weight="700" fill="#0f766e">Ablauf</text>
+    <text x="60" y="496">Zugang und Schnitt</text>
+    <text x="60" y="524">Befund (Knorpel, Knochen, Bänder, Besonderheiten)</text>
+    <text x="60" y="552">Schritte, Probe, Stabilität, Beinlänge</text>
+    <text x="60" y="580">Implantate mit Größe, Hersteller, Chargennummern</text>
+    <text x="60" y="608">Zement ja oder nein, mit oder ohne Antibiotikum</text>
+    <text x="60" y="636">Zusätzliche Schritte und warum</text>
+    <text x="60" y="664">Probleme, Komplikationen (z. B. Fissur, Blutung)</text>
+    <text x="60" y="692">Präparate, Abstriche, Proben</text>
+
+    <rect x="40" y="712" width="720" height="44" fill="#f0fdfa"/>
+    <text x="60" y="742" font-weight="700" fill="#0f766e">Abschluss</text>
+    <text x="60" y="784">Zählkontrolle vollständig (oder was abwich)</text>
+    <text x="60" y="812">Drainage, Wundverschluss, Verband; Blutverlust</text>
+    <text x="60" y="840">Nachbehandlung: Belastung, Bewegung, Röntgen,</text>
+    <text x="60" y="868">Thromboseprophylaxe, Besonderes für die Station</text>
+    <text x="60" y="896">Unterschrift, Zeitpunkt</text>
+    <text x="60" y="944" font-weight="700" fill="#c2410c">Zeitnah schreiben, so dass ein anderer Arzt weiterbehandeln kann.</text>
+  </g>
+</svg>

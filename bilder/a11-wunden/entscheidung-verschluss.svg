@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Entscheidungsbild: Wunde kleben, Klammerpflaster, nähen, klammern oder offen lassen (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wie verschließe ich die Wunde?</text>
+<text x="400" y="60" font-size="18" fill="#1f2937" text-anchor="middle">Erst nach Reinigung, Spülung und Exploration</text>
+
+<!-- Frage 1 -->
+<rect x="20" y="80" width="420" height="84" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="230" y="114" font-size="19" fill="#1f2937" text-anchor="middle">Sehne, Nerv, Gefäß, Gelenk</text>
+<text x="230" y="140" font-size="19" fill="#1f2937" text-anchor="middle">oder Prothese beteiligt?</text>
+<line x1="440" y1="122" x2="476" y2="122" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="458" y="112" font-size="18" fill="#1f2937" text-anchor="middle">Ja</text>
+<rect x="480" y="80" width="300" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="630" y="114" font-size="19" fill="#c2410c" text-anchor="middle" font-weight="700">Nicht selbst schließen:</text>
+<text x="630" y="140" font-size="19" fill="#1f2937" text-anchor="middle">Hintergrund, Fachkollegen</text>
+<line x1="230" y1="164" x2="230" y2="206" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="244" y="192" font-size="18" fill="#1f2937">Nein</text>
+
+<!-- Frage 2 -->
+<rect x="20" y="210" width="420" height="84" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="230" y="244" font-size="19" fill="#1f2937" text-anchor="middle">Biss, infiziert, stark verschmutzt</text>
+<text x="230" y="270" font-size="19" fill="#1f2937" text-anchor="middle">oder deutlich älter?</text>
+<line x1="440" y1="252" x2="476" y2="252" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="458" y="242" font-size="18" fill="#1f2937" text-anchor="middle">Ja</text>
+<rect x="480" y="210" width="300" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="630" y="244" font-size="19" fill="#c2410c" text-anchor="middle" font-weight="700">Meist offen lassen,</text>
+<text x="630" y="270" font-size="19" fill="#1f2937" text-anchor="middle">später verschließen</text>
+<line x1="230" y1="294" x2="230" y2="336" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="244" y="322" font-size="18" fill="#1f2937">Nein</text>
+
+<!-- Frage 3 -->
+<rect x="20" y="340" width="420" height="84" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="230" y="374" font-size="19" fill="#1f2937" text-anchor="middle">Tief, klaffend, unter Spannung</text>
+<text x="230" y="400" font-size="19" fill="#1f2937" text-anchor="middle">oder über einem Gelenk?</text>
+<line x1="440" y1="382" x2="476" y2="382" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="458" y="372" font-size="18" fill="#1f2937" text-anchor="middle">Ja</text>
+<rect x="480" y="340" width="300" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="630" y="374" font-size="19" fill="#0f766e" text-anchor="middle" font-weight="700">Nähen</text>
+<text x="630" y="400" font-size="19" fill="#1f2937" text-anchor="middle">bei Totraum tiefe Naht</text>
+<line x1="230" y1="424" x2="230" y2="466" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="244" y="452" font-size="18" fill="#1f2937">Nein</text>
+
+<!-- Frage 4 -->
+<rect x="20" y="470" width="420" height="84" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="230" y="504" font-size="19" fill="#1f2937" text-anchor="middle">Behaarte Kopfhaut, gerade,</text>
+<text x="230" y="530" font-size="19" fill="#1f2937" text-anchor="middle">kein Schädel-CT mehr geplant?</text>
+<line x1="440" y1="512" x2="476" y2="512" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="458" y="502" font-size="18" fill="#1f2937" text-anchor="middle">Ja</text>
+<rect x="480" y="470" width="300" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="630" y="504" font-size="19" fill="#0f766e" text-anchor="middle" font-weight="700">Klammern</text>
+<text x="630" y="530" font-size="19" fill="#1f2937" text-anchor="middle">(oder nähen)</text>
+<line x1="230" y1="554" x2="230" y2="596" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="244" y="582" font-size="18" fill="#1f2937">Nein</text>
+
+<!-- Frage 5 -->
+<rect x="20" y="600" width="420" height="84" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="230" y="634" font-size="19" fill="#1f2937" text-anchor="middle">Klein, glatt, trocken</text>
+<text x="230" y="660" font-size="19" fill="#1f2937" text-anchor="middle">und ohne Spannung?</text>
+<line x1="440" y1="642" x2="476" y2="642" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="458" y="632" font-size="18" fill="#1f2937" text-anchor="middle">Ja</text>
+<rect x="480" y="600" width="300" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="630" y="634" font-size="19" fill="#0f766e" text-anchor="middle" font-weight="700">Kleben oder</text>
+<text x="630" y="660" font-size="19" fill="#0f766e" text-anchor="middle" font-weight="700">Klammerpflaster</text>
+<line x1="230" y1="684" x2="230" y2="726" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="244" y="712" font-size="18" fill="#1f2937">Nein</text>
+
+<rect x="20" y="730" width="420" height="60" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="230" y="768" font-size="19" fill="#0f766e" text-anchor="middle" font-weight="700">Nähen</text>
+<text x="630" y="758" font-size="18" fill="#1f2937" text-anchor="middle">Im Zweifel: Hintergrund</text>
+<text x="630" y="782" font-size="18" fill="#1f2937" text-anchor="middle">fragen, nicht raten</text>
+</svg>

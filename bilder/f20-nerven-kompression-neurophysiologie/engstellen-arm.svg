@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Rechter Arm als Schema von vorn mit der Handfläche nach vorn, Daumen links im Bild. Gelb die drei Armnerven, gestrichelt wo sie hinten liegen. Fünf Engstellen als Punkte ohne Namen</title>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Engstellen der Armnerven: wo ist was?</text>
+<text x="400" y="62" font-size="18" fill="#1f2937" text-anchor="middle">rechter Arm von vorn, Handfläche nach vorn</text>
+<!-- Arm -->
+<path d="M300 90 L425 90 C428 170 430 250 432 318 C448 326 448 348 432 354 L402 628 L326 628 L300 354 C290 346 290 326 298 318 C296 250 298 170 300 90 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="3"/>
+<!-- Hand: Daumen links -->
+<g fill="#f6d7c3" stroke="#b79f6e" stroke-width="3">
+  <rect x="-12" y="0" width="26" height="92" rx="13" transform="translate(326,650) rotate(25)"/>
+  <rect x="320" y="690" width="21" height="100" rx="10"/>
+  <rect x="343" y="690" width="22" height="115" rx="11"/>
+  <rect x="367" y="690" width="22" height="108" rx="11"/>
+  <rect x="390" y="690" width="19" height="88" rx="9"/>
+  <rect x="316" y="615" width="96" height="100" rx="18"/>
+</g>
+<!-- Knochen schematisch -->
+<g stroke="#e2d3ad" stroke-width="16" stroke-linecap="round" fill="none">
+  <line x1="362" y1="100" x2="362" y2="318"/>
+  <line x1="326" y1="362" x2="338" y2="608"/>
+  <line x1="408" y1="362" x2="394" y2="608"/>
+</g>
+<ellipse cx="362" cy="330" rx="62" ry="14" fill="#e2d3ad"/>
+<!-- Nerven -->
+<g fill="none" stroke="#eab308" stroke-width="6" stroke-linecap="round">
+  <!-- N. medianus -->
+  <path d="M402 92 L400 300 L368 348 L364 610 L364 660"/>
+  <!-- N. ulnaris vorn, dann hinter dem Epicondylus, dann vorn ellenseitig -->
+  <path d="M418 92 L424 210"/>
+  <path d="M424 210 L432 300 L437 336 L424 368" stroke-dasharray="10 8"/>
+  <path d="M424 368 L398 610 L398 660"/>
+  <!-- N. radialis: hinten um den Oberarm, dann vorn außen -->
+  <path d="M390 92 L312 230" stroke-dasharray="10 8"/>
+  <path d="M312 230 L314 320 L318 352 L330 612"/>
+  <!-- tiefer Ast in die Supinatorloge (hinten) -->
+  <path d="M318 352 L332 430" stroke-dasharray="10 8"/>
+</g>
+<!-- Namen der Nerven -->
+<text x="292" y="520" font-size="18" fill="#1f2937" text-anchor="end">N. radialis</text>
+<line x1="296" y1="514" x2="322" y2="514" stroke="#334155" stroke-width="1.5"/>
+<text x="440" y="520" font-size="18" fill="#1f2937">N. ulnaris</text>
+<line x1="408" y1="514" x2="436" y2="514" stroke="#334155" stroke-width="1.5"/>
+<text x="356" y="560" font-size="18" fill="#1f2937" transform="rotate(-90 356 560)">N. medianus</text>
+<!-- Seiten -->
+<text x="40" y="290" font-size="18" fill="#1f2937">außen</text>
+<text x="40" y="314" font-size="18" fill="#1f2937">(Daumenseite)</text>
+<text x="760" y="290" font-size="18" fill="#1f2937" text-anchor="end">innen</text>
+<text x="760" y="314" font-size="18" fill="#1f2937" text-anchor="end">(Kleinfingerseite)</text>
+<text x="280" y="768" font-size="18" fill="#1f2937" text-anchor="end">Daumen</text>
+<!-- Legende -->
+<line x1="120" y1="838" x2="170" y2="838" stroke="#eab308" stroke-width="6"/>
+<text x="180" y="844" font-size="18" fill="#1f2937">Nerv vorn</text>
+<line x1="380" y1="838" x2="430" y2="838" stroke="#eab308" stroke-width="6" stroke-dasharray="10 8"/>
+<text x="440" y="844" font-size="18" fill="#1f2937">Nerv läuft hinten</text>
+<!-- Engstellen ohne Namen -->
+<g fill="#0f766e" stroke="#ffffff" stroke-width="2">
+  <circle cx="357" cy="150" r="10"/>
+  <circle cx="437" cy="336" r="10"/>
+  <circle cx="325" cy="391" r="10"/>
+  <circle cx="364" cy="632" r="10"/>
+  <circle cx="398" cy="640" r="10"/>
+</g>
+</svg>

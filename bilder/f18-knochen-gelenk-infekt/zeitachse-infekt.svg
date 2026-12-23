@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+  <title>Zeitfenster bei Protheseninfekt und frakturassoziierter Infektion: wann das Implantat bleiben kann (Schema)</title>
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Zeitfenster: Zeit seit OP und Dauer der Beschwerden</text>
+
+  <!-- Block 1: Protheseninfekt -->
+  <text x="20" y="84" font-size="21" font-weight="bold" fill="#1f2937">Protheseninfekt Hüfte und Knie (EBJIS 2025)</text>
+  <text x="20" y="114" font-size="18" fill="#334155">Zeit seit der Implantation</text>
+  <rect x="20" y="126" width="230" height="54" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="250" y="126" width="230" height="54" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="480" y="126" width="300" height="54" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+  <text x="135" y="160" font-size="19" text-anchor="middle" fill="#1f2937">bis 4 Wochen</text>
+  <text x="365" y="160" font-size="19" text-anchor="middle" fill="#1f2937">4 bis 12 Wochen</text>
+  <text x="630" y="160" font-size="19" text-anchor="middle" fill="#1f2937">über 12 Wochen</text>
+  <text x="135" y="206" font-size="18" text-anchor="middle" fill="#0f766e">früh akut: DAIR</text>
+  <text x="365" y="206" font-size="18" text-anchor="middle" fill="#b45309">DAIR, höheres Risiko</text>
+  <text x="630" y="206" font-size="18" text-anchor="middle" fill="#c2410c">DAIR nur bei akutem</text>
+  <text x="630" y="230" font-size="18" text-anchor="middle" fill="#c2410c">hämatogenem Infekt</text>
+
+  <text x="20" y="272" font-size="18" fill="#334155">Dauer der Beschwerden (zählt immer zusätzlich)</text>
+  <rect x="20" y="284" width="230" height="54" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="250" y="284" width="530" height="54" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+  <text x="135" y="318" font-size="19" text-anchor="middle" fill="#1f2937">unter 3 Wochen</text>
+  <text x="515" y="318" font-size="19" text-anchor="middle" fill="#1f2937">länger: chronisch, Biofilm reif, Wechsel</text>
+
+  <line x1="20" y1="366" x2="780" y2="366" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Block 2: FRI -->
+  <text x="20" y="404" font-size="21" font-weight="bold" fill="#1f2937">Infekt nach Osteosynthese (FRI, AWMF 187-047)</text>
+  <text x="20" y="434" font-size="18" fill="#334155">Zeit von der Index-OP bis zur Revision (nicht ab Beschwerdebeginn)</text>
+  <rect x="20" y="446" width="230" height="54" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <rect x="250" y="446" width="230" height="54" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="480" y="446" width="300" height="54" fill="#fee2e2" stroke="#c2410c" stroke-width="2"/>
+  <text x="135" y="480" font-size="19" text-anchor="middle" fill="#1f2937">bis 3 Wochen</text>
+  <text x="365" y="480" font-size="19" text-anchor="middle" fill="#1f2937">3 bis 10 Wochen</text>
+  <text x="630" y="480" font-size="19" text-anchor="middle" fill="#1f2937">über 10 Wochen</text>
+  <text x="135" y="526" font-size="18" text-anchor="middle" fill="#0f766e">86 bis 100 %</text>
+  <text x="365" y="526" font-size="18" text-anchor="middle" fill="#b45309">82 bis 89 %</text>
+  <text x="630" y="526" font-size="18" text-anchor="middle" fill="#c2410c">67 %: Wechsel oder</text>
+  <text x="630" y="550" font-size="18" text-anchor="middle" fill="#c2410c">Entfernung</text>
+
+  <text x="20" y="600" font-size="18" fill="#334155">Implantaterhalt nur, wenn es fest sitzt und die Weichteile gut sind.</text>
+  <text x="20" y="626" font-size="18" fill="#334155">Die Entscheidung trifft der Operateur.</text>
+</svg>

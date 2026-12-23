@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+  <title>Rechtes Bein von außen gesehen mit gestrichelten Messstellen für die Umfangmaße und einer gepunkteten Linie für die Beinlänge, ohne Beschriftung der Messstellen</title>
+  <rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+  <text x="40" y="50" font-size="26" font-weight="700" fill="#1f2937">Wo wird gemessen?</text>
+
+  <!-- Bein, Ansicht von außen, vorn ist rechts -->
+  <path d="M 290 100 L 485 100 L 478 150 C 485 250 475 380 462 470 C 478 485 480 520 455 545 C 452 650 446 760 440 850 C 442 870 446 885 460 895 L 640 940 C 662 945 668 970 645 977 L 350 977 C 325 975 318 950 332 930 C 340 905 345 870 350 840 C 310 760 285 660 300 600 C 310 570 330 550 338 535 C 328 510 325 490 330 470 C 315 380 285 260 280 200 C 278 160 285 120 290 100 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Darmbeinstachel, Kniescheibe, Außenknöchel -->
+  <circle cx="476" cy="150" r="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <ellipse cx="465" cy="500" rx="10" ry="24" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <circle cx="400" cy="880" r="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+  <!-- Kniegelenkspalt als Bezug -->
+  <line x1="300" y1="512" x2="470" y2="512" stroke="#334155" stroke-width="2"/>
+  <text x="80" y="518" font-size="20" fill="#334155">Gelenkspalt</text>
+  <line x1="200" y1="512" x2="292" y2="512" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Umfangmessstellen -->
+  <g stroke="#0f766e" stroke-width="4" stroke-dasharray="12 8" fill="none">
+    <line x1="298" y1="350" x2="476" y2="350"/>
+    <line x1="318" y1="430" x2="469" y2="430"/>
+    <line x1="333" y1="492" x2="473" y2="492"/>
+    <line x1="297" y1="630" x2="451" y2="630"/>
+    <line x1="338" y1="815" x2="443" y2="815"/>
+    <line x1="346" y1="878" x2="447" y2="878"/>
+    <line x1="502" y1="906" x2="505" y2="975"/>
+    <line x1="611" y1="934" x2="612" y2="975"/>
+  </g>
+
+  <!-- Beinlänge -->
+  <line x1="476" y1="150" x2="400" y2="894" stroke="#c2410c" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round"/>
+
+  <!-- Legende -->
+  <rect x="540" y="160" width="230" height="230" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="556" y="196" font-size="20" font-weight="700" fill="#1f2937">Rechtes Bein</text>
+  <text x="556" y="222" font-size="18" fill="#1f2937">von außen, vorn</text>
+  <text x="556" y="246" font-size="18" fill="#1f2937">ist rechts</text>
+  <line x1="556" y1="286" x2="606" y2="286" stroke="#0f766e" stroke-width="4" stroke-dasharray="12 8"/>
+  <text x="616" y="292" font-size="18" fill="#1f2937">Umfang</text>
+  <line x1="556" y1="336" x2="606" y2="336" stroke="#c2410c" stroke-width="4" stroke-dasharray="3 7" stroke-linecap="round"/>
+  <text x="616" y="342" font-size="18" fill="#1f2937">Beinlänge</text>
+  <text x="556" y="372" font-size="18" fill="#334155">auf 0,5 cm genau</text>
+</svg>

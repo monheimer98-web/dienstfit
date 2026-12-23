@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 695" font-family="system-ui, sans-serif">
+<title>Schema der Lendenwirbelsäule von vorn mit Bogenwurzeln, Dornfortsätzen und Kreuz-Darmbein-Gelenken</title>
+<rect x="0" y="0" width="800" height="695" fill="#ffffff"/>
+<text x="20" y="32" font-size="22" fill="#1f2937" font-weight="700">LWS von vorn (Schema): Bogenwurzeln und Gelenke</text>
+<text x="150" y="66" font-size="18" fill="#334155" font-weight="700" text-anchor="middle">rechte Seite</text>
+<text x="560" y="66" font-size="18" fill="#334155" font-weight="700" text-anchor="middle">linke Seite</text>
+<path d="M150,470 Q190,380 262,420 L258,520 Q250,600 214,640 L150,640 Z" fill="#faf5e8" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M550,470 Q510,380 438,420 L442,520 Q450,600 486,640 L550,640 Z" fill="#faf5e8" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="310.0,100.0 260.0,98.0 258.0,110.0 310.0,116.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="390.0,100.0 440.0,98.0 442.0,110.0 390.0,116.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300,84 L400,84 Q391,113.0 400,142 L300,142 Q309,113.0 300,84 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="323.0" cy="104.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 323.0 104.0)"/>
+<ellipse cx="377.0" cy="104.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 377.0 104.0)"/>
+<polygon points="350.0,110.0 343.0,132.0 350.0,148.0 357.0,132.0" fill="#e6d5ab" stroke="#8a6f3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="242" y="142" font-size="18" fill="#1f2937" font-weight="700">L1</text>
+<polygon points="307.6,171.0 257.0,169.0 255.0,181.0 307.6,187.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="392.4,171.0 443.0,169.0 445.0,181.0 392.4,187.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M297,155 L403,155 Q394,184.0 403,213 L297,213 Q306,184.0 297,155 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="321.0" cy="175.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 321.0 175.0)"/>
+<ellipse cx="379.0" cy="175.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 379.0 175.0)"/>
+<polygon points="350.0,181.0 343.0,203.0 350.0,219.0 357.0,203.0" fill="#e6d5ab" stroke="#8a6f3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="239" y="213" font-size="18" fill="#1f2937" font-weight="700">L2</text>
+<polygon points="305.2,243.0 254.0,241.0 252.0,253.0 305.2,259.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="394.8,243.0 446.0,241.0 448.0,253.0 394.8,259.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294,227 L406,227 Q397,256.0 406,285 L294,285 Q303,256.0 294,227 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="318.0" cy="247.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 318.0 247.0)"/>
+<ellipse cx="382.0" cy="247.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 382.0 247.0)"/>
+<polygon points="350.0,253.0 343.0,275.0 350.0,291.0 357.0,275.0" fill="#e6d5ab" stroke="#8a6f3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="285" font-size="18" fill="#1f2937" font-weight="700">L3</text>
+<polygon points="302.0,316.0 250.0,314.0 248.0,326.0 302.0,332.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="398.0,316.0 450.0,314.0 452.0,326.0 398.0,332.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M290,300 L410,300 Q401,329.0 410,358 L290,358 Q299,329.0 290,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="314.0" cy="320.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 314.0 320.0)"/>
+<ellipse cx="386.0" cy="320.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 386.0 320.0)"/>
+<polygon points="350.0,326.0 343.0,348.0 350.0,364.0 357.0,348.0" fill="#e6d5ab" stroke="#8a6f3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="358" font-size="18" fill="#1f2937" font-weight="700">L4</text>
+<polygon points="298.8,391.0 246.0,389.0 244.0,401.0 298.8,407.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="401.2,391.0 454.0,389.0 456.0,401.0 401.2,407.0" fill="#faf5e8" stroke="#b79f6e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286,375 L414,375 Q405,404.0 414,433 L286,433 Q295,404.0 286,375 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="309.0" cy="395.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 309.0 395.0)"/>
+<ellipse cx="391.0" cy="395.0" rx="8" ry="12" fill="#d9c391" stroke="#8a6f3a" stroke-width="3" transform="rotate(0 391.0 395.0)"/>
+<polygon points="350.0,401.0 343.0,423.0 350.0,439.0 357.0,423.0" fill="#e6d5ab" stroke="#8a6f3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="228" y="433" font-size="18" fill="#1f2937" font-weight="700">L5</text>
+<polygon points="266.0,451.0 300.0,447.0 400.0,447.0 434.0,451.0 438.0,509.0 390.0,619.0 310.0,619.0 262.0,509.0" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="499" font-size="20" fill="#1f2937" font-weight="700" text-anchor="middle">Kreuzbein</text>
+<path d="M260,463 Q252,509 282,577" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,463 Q448,509 418,577" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="596.0,108.0 377.0,104.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="377.0" cy="104.0" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="602" y="114" font-size="18" fill="#1f2937">Bogenwurzel:</text>
+<text x="602" y="136" font-size="18" fill="#1f2937">zwei „Augen“ je</text>
+<text x="602" y="158" font-size="18" fill="#1f2937">Wirbel, Abstand</text>
+<text x="602" y="180" font-size="18" fill="#1f2937">nimmt nach</text>
+<text x="602" y="202" font-size="18" fill="#1f2937">unten zu</text>
+<polyline points="596.0,262.0 350.0,275.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350.0" cy="275.0" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="602" y="268" font-size="18" fill="#1f2937">Dornfortsatz</text>
+<text x="602" y="290" font-size="18" fill="#1f2937">in der Mitte</text>
+<polyline points="596.0,338.0 444.0,320.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="444.0" cy="320.0" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="602" y="344" font-size="18" fill="#1f2937">Querfortsatz</text>
+<polyline points="596.0,520.0 445.0,509.0" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="445.0" cy="509.0" r="5" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="602" y="526" font-size="18" fill="#1f2937">Kreuz-Darmbein-</text>
+<text x="602" y="548" font-size="18" fill="#1f2937">Gelenk: Spalt</text>
+<text x="602" y="570" font-size="18" fill="#1f2937">beidseits gleich?</text>
+<text x="20" y="672" font-size="19" fill="#c2410c" font-weight="700">Fehlt ein „Auge“ oder ist es verwaschen: dem Oberarzt zeigen.</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 980" font-family="system-ui, sans-serif">
+<title>Neutral-Null-Methode an Hüfte und Knie: Beugung der Hüfte, Drehung der gebeugten Hüfte, Abspreizen der Hüfte, Beugung des Knies</title>
+<rect x="0" y="0" width="800" height="980" fill="#ffffff"/>
+<text x="400.0" y="34.0" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Drei Zahlen, die Null ist die Ausgangsstellung</text>
+<rect x="15" y="55" width="375" height="440" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="202.0" y="87.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">Hüfte: Streckung / Beugung</text>
+<rect x="35" y="300" width="335" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<circle cx="66.0" cy="274.0" r="20" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<line x1="98.0" y1="280.0" x2="180.0" y2="280.0" stroke="#334155" stroke-width="34" stroke-linecap="round"/>
+<line x1="98.0" y1="280.0" x2="180.0" y2="280.0" stroke="#f6d7c3" stroke-width="30" stroke-linecap="round"/>
+<g opacity="0.45">
+<line x1="180.0" y1="282.0" x2="345.0" y2="284.0" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="180.0" y1="282.0" x2="345.0" y2="284.0" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+</g>
+<line x1="180.0" y1="280.0" x2="146.2" y2="207.5" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="180.0" y1="280.0" x2="146.2" y2="207.5" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+<line x1="146.2" y1="207.5" x2="212.8" y2="233.7" stroke="#334155" stroke-width="22" stroke-linecap="round"/>
+<line x1="146.2" y1="207.5" x2="212.8" y2="233.7" stroke="#f6d7c3" stroke-width="18" stroke-linecap="round"/>
+<path d="M299.9,275.8 A120,120 0 0 0 167.5,160.7" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="161.5,161.3 177.0,166.1 177.2,155.5" fill="#0f766e"/>
+<text x="330.0" y="190.0" font-size="18" text-anchor="middle" fill="#0f766e">Beugung</text>
+<line x1="180.0" y1="280.0" x2="350.0" y2="280.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="330.0" y="268.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">0</text>
+<text x="202.0" y="352.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">gesund etwa 15-0-140</text>
+<text x="202.0" y="382.0" font-size="18" text-anchor="middle" fill="#1f2937">Beugekontraktur 20°,</text>
+<text x="202.0" y="406.0" font-size="18" text-anchor="middle" fill="#1f2937">Beugung bis 90°:</text>
+<text x="202.0" y="434.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">0-20-90</text>
+<rect x="410" y="55" width="375" height="440" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="597.0" y="87.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">Hüfte: Drehung bei 90° Beugung</text>
+<text x="597.0" y="112.0" font-size="18" text-anchor="middle" fill="#334155">rechtes Bein, sitzend, von vorn</text>
+<g opacity="0.45">
+<line x1="600.0" y1="200.0" x2="600.0" y2="310.0" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="600.0" y1="200.0" x2="600.0" y2="310.0" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+</g>
+<line x1="600.0" y1="200.0" x2="536.9" y2="290.1" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="600.0" y1="200.0" x2="536.9" y2="290.1" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+<ellipse cx="536.9" cy="294.1" rx="15" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 536.9 294.1)"/>
+<line x1="600.0" y1="200.0" x2="677.8" y2="277.8" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="600.0" y1="200.0" x2="677.8" y2="277.8" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+<ellipse cx="677.8" cy="281.8" rx="15" ry="10" fill="#f6d7c3" stroke="#334155" stroke-width="2" transform="rotate(0 677.8 281.8)"/>
+<circle cx="600.0" cy="200.0" r="24" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="230.0" x2="600.0" y2="335.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="600.0" y="355.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">0</text>
+<path d="M597.3,278.0 A78,78 0 0 1 556.4,264.7" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="551.4,261.3 562.6,273.8 567.4,264.4" fill="#0f766e"/>
+<path d="M602.7,278.0 A78,78 0 0 0 654.2,256.1" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="658.5,251.9 643.3,257.7 649.7,266.1" fill="#0f766e"/>
+<text x="498.0" y="332.0" font-size="18" text-anchor="middle" fill="#0f766e">Fuß nach außen</text>
+<text x="498.0" y="356.0" font-size="18" text-anchor="middle" fill="#0f766e">= innen drehen</text>
+<text x="600.0" y="168.0" font-size="18" text-anchor="middle" fill="#1f2937">Knie</text>
+<text x="702.0" y="332.0" font-size="18" text-anchor="middle" fill="#0f766e">Fuß nach innen</text>
+<text x="702.0" y="356.0" font-size="18" text-anchor="middle" fill="#0f766e">= außen drehen</text>
+<text x="597.0" y="395.0" font-size="18" text-anchor="middle" fill="#1f2937">außen / innen</text>
+<text x="597.0" y="425.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">gesund etwa 45-0-35</text>
+<text x="597.0" y="455.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">Koxarthrose z. B. 30-0-5</text>
+<text x="597.0" y="481.0" font-size="18" text-anchor="middle" fill="#334155">(erfundenes Beispiel)</text>
+<rect x="15" y="515" width="375" height="440" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="202.0" y="547.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">Hüfte: Abspreizen / Anführen</text>
+<text x="202.0" y="572.0" font-size="18" text-anchor="middle" fill="#334155">rechtes Bein von vorn</text>
+<path d="M150,600 L255,600 L240,640 Q202,665 165,640 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g opacity="0.45">
+<line x1="172.0" y1="632.0" x2="172.0" y2="782.0" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="172.0" y1="632.0" x2="172.0" y2="782.0" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+</g>
+<line x1="172.0" y1="632.0" x2="65.9" y2="738.1" stroke="#334155" stroke-width="26" stroke-linecap="round"/>
+<line x1="172.0" y1="632.0" x2="65.9" y2="738.1" stroke="#f6d7c3" stroke-width="22" stroke-linecap="round"/>
+<line x1="172.0" y1="632.0" x2="172.0" y2="802.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="190.0" y="804.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">0</text>
+<path d="M167.9,749.9 A118,118 0 0 1 94.6,721.1" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90.1,717.1 99.6,730.8 105.5,722.1" fill="#0f766e"/>
+<text x="75.0" y="660.0" font-size="18" text-anchor="middle" fill="#0f766e">außen</text>
+<path d="M176.1,749.9 A118,118 0 0 0 221.9,738.9" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="227.3,736.4 211.1,736.9 214.3,747.0" fill="#0f766e"/>
+<text x="262.0" y="745.0" font-size="18" text-anchor="middle" fill="#0f766e">innen</text>
+<text x="202.0" y="846.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">gesund etwa 45-0-25</text>
+<text x="202.0" y="876.0" font-size="18" text-anchor="middle" fill="#1f2937">Eine Hand am Beckenkamm:</text>
+<text x="202.0" y="900.0" font-size="18" text-anchor="middle" fill="#1f2937">Kippt das Becken, ist das</text>
+<text x="202.0" y="924.0" font-size="18" text-anchor="middle" fill="#1f2937">Ende der Bewegung erreicht.</text>
+<rect x="410" y="515" width="375" height="440" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="597.0" y="547.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">Knie: Streckung / Beugung</text>
+<rect x="430" y="770" width="335" height="10" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<line x1="460.0" y1="752.0" x2="755.0" y2="752.0" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="742.0" y="744.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">0</text>
+<line x1="460.0" y1="752.0" x2="570.0" y2="690.0" stroke="#334155" stroke-width="28" stroke-linecap="round"/>
+<line x1="460.0" y1="752.0" x2="570.0" y2="690.0" stroke="#f6d7c3" stroke-width="24" stroke-linecap="round"/>
+<line x1="570.0" y1="690.0" x2="692.0" y2="621.3" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="570.0" y1="690.0" x2="636.7" y2="771.1" stroke="#334155" stroke-width="24" stroke-linecap="round"/>
+<line x1="570.0" y1="690.0" x2="636.7" y2="771.1" stroke="#f6d7c3" stroke-width="20" stroke-linecap="round"/>
+<path d="M632.1,657.8 A70,70 0 0 1 619.8,739.1" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="615.6,743.4 629.9,734.7 621.6,728.3" fill="#0f766e"/>
+<text x="690.0" y="680.0" font-size="18" text-anchor="middle" fill="#0f766e">Beugung</text>
+<circle cx="570.0" cy="688.0" r="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<text x="597.0" y="820.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">gesund z. B. 5-0-140</text>
+<text x="597.0" y="850.0" font-size="18" text-anchor="middle" fill="#1f2937">10° Streckdefizit,</text>
+<text x="597.0" y="874.0" font-size="18" text-anchor="middle" fill="#1f2937">Beugung bis 100°:</text>
+<text x="597.0" y="904.0" font-size="20" text-anchor="middle" fill="#c2410c" font-weight="700">0-10-100</text>
+</svg>

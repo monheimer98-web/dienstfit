@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 990" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Schädel-CT nach leichter bis mittelschwerer Kopfverletzung bei Erwachsenen, nach der skandinavischen Leitlinie 2026</title>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="990" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Kopfverletzung, Erwachsene, GCS 9 bis 15</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Von oben nach unten prüfen. Die erste Stufe, die zutrifft, gilt.</text>
+
+<!-- Stufe 1 -->
+<rect x="20" y="86" width="430" height="178" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="38" y="116" font-size="20" font-weight="700" fill="#c2410c">1  Eines davon?</text>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="146">GCS 9 bis 13</text>
+  <text x="38" y="172">Krampfanfall nach dem Trauma</text>
+  <text x="38" y="198">neues neurologisches Defizit</text>
+  <text x="38" y="224">Zeichen eines Impressions- oder</text>
+  <text x="38" y="248">Schädelbasisbruchs</text>
+</g>
+<line x1="452" y1="175" x2="514" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="518" y="106" width="262" height="138" rx="10" fill="#c2410c"/>
+<g font-size="18" fill="#ffffff" font-weight="700">
+  <text x="536" y="140">CT und stationäre</text>
+  <text x="536" y="166">Aufnahme, auch</text>
+  <text x="536" y="192">wenn das CT</text>
+  <text x="536" y="218">unauffällig ist</text>
+</g>
+<text x="246" y="290" font-size="18" fill="#334155">nein</text>
+<line x1="232" y1="266" x2="232" y2="300" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<!-- Stufe 2 -->
+<rect x="20" y="304" width="430" height="128" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<text x="38" y="334" font-size="20" font-weight="700" fill="#0f766e">2  Eines davon?</text>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="364">GCS 14</text>
+  <text x="38" y="390">doppelte Plättchenhemmung</text>
+  <text x="38" y="416">liegender Ventrikelshunt</text>
+</g>
+<line x1="452" y1="368" x2="514" y2="368" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="518" y="318" width="262" height="100" rx="10" fill="#0f766e"/>
+<g font-size="18" fill="#ffffff" font-weight="700">
+  <text x="536" y="352">CT oder strukturierte</text>
+  <text x="536" y="378">Überwachung</text>
+</g>
+<text x="246" y="458" font-size="18" fill="#334155">nein, GCS 15</text>
+<line x1="232" y1="434" x2="232" y2="468" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<!-- Stufe 3 -->
+<rect x="20" y="472" width="430" height="256" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="3"/>
+<text x="38" y="502" font-size="20" font-weight="700" fill="#0f766e">3  Mindestens zwei von sechs?</text>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="534">Antikoagulation</text>
+  <text x="38" y="560">ein Plättchenhemmer</text>
+  <text x="38" y="586">vermutete Bewusstlosigkeit</text>
+  <text x="38" y="612">Erbrechen mehr als einmal</text>
+  <text x="38" y="638">Kopfplatzwunde, die versorgt</text>
+  <text x="38" y="662">werden muss</text>
+  <text x="38" y="688">Alter ab 65 Jahren</text>
+</g>
+<line x1="452" y1="580" x2="514" y2="580" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="518" y="510" width="262" height="160" rx="10" fill="#0f766e"/>
+<g font-size="18" fill="#ffffff" font-weight="700">
+  <text x="536" y="544">CT oder strukturierte</text>
+  <text x="536" y="570">Überwachung</text>
+  <text x="536" y="604" font-weight="400">mit Antikoagulation:</text>
+  <text x="536" y="630" font-weight="400">im Zweifel CT</text>
+</g>
+<text x="246" y="754" font-size="18" fill="#334155">nein, höchstens ein Faktor</text>
+<line x1="232" y1="730" x2="232" y2="766" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<!-- Stufe 4 -->
+<rect x="20" y="770" width="760" height="70" rx="10" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="38" y="800" font-weight="700">Kein CT nötig. Entlassen mit Merkblatt und Aufsicht,</text>
+  <text x="38" y="826">wenn nichts anderes dagegen spricht (Beschwerden, Umfeld, andere Verletzung).</text>
+</g>
+
+<!-- Fußnote -->
+<g font-size="18" fill="#334155">
+  <text x="20" y="874">Überwachung: GCS und Seitenzeichen alle 15 min in den ersten 3 h, dann alle</text>
+  <text x="20" y="900">30 min, mindestens 6 h nach dem Trauma. Biomarker statt CT nur bis 65 Jahre</text>
+  <text x="20" y="926">(S100B bis 6 h, nur ohne Verletzung außerhalb des Kopfes;</text>
+  <text x="20" y="952">GFAP, allein oder mit UCH-L1, bis 12 h).</text>
+  <text x="20" y="978" font-size="18" fill="#0f766e">Schema nach der skandinavischen Leitlinie 2026, vereinfacht.</text>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>Ende eines kindlichen Röhrenknochens im Längsschnitt (Schema), Zonen ohne Beschriftung</title>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2937">Kindlicher Röhrenknochen (Schema)</text>
+<!-- Metaphyse und Schaft -->
+<path d="M266,300 L534,300 C534,350 470,390 470,440 L470,612 L330,612 L330,440 C330,390 266,350 266,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Wachstumsfuge -->
+<rect x="262" y="282" width="276" height="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<!-- Epiphyse -->
+<path d="M266,282 L266,214 Q266,108 400,104 Q534,108 534,214 L534,282 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Gelenkknorpel als Kappe -->
+<path d="M252,220 Q252,70 400,66 Q548,70 548,220 L534,220 Q534,108 400,104 Q266,108 266,220 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5"/>
+<!-- Schaft gekürzt -->
+<path d="M322,612 L345,602 L370,620 L395,602 L420,620 L445,602 L478,612" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="400" y="648" font-size="18" fill="#334155" text-anchor="middle">Schaft gekürzt</text>
+</svg>

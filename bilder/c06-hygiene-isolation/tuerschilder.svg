@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+  <title>Vier schematische Türschilder für Isolierungsarten: Kontakt (MRSA, 4MRGN, VRE), Darm (C. difficile, Norovirus), Tröpfchen (Influenza, RSV, COVID-19) und Luft (offene Tuberkulose, Masern) mit der jeweils nötigen Schutzausrüstung</title>
+  <rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+
+  <text x="400" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Türschilder: vier Arten zu isolieren (Schema)</text>
+
+  <!-- Kontakt -->
+  <rect x="20" y="60" width="370" height="280" rx="14" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+  <rect x="20" y="60" width="370" height="48" rx="14" fill="#0f766e"/>
+  <rect x="20" y="90" width="370" height="18" fill="#0f766e"/>
+  <text x="205" y="93" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Kontakt</text>
+  <text x="36" y="140" font-size="18" fill="#1f2937">Einzelzimmer mit Nasszelle</text>
+  <text x="36" y="166" font-size="18" fill="#1f2937">oder Kohorte gleicher Erreger</text>
+  <text x="36" y="200" font-size="18" fill="#1f2937">Kittel und Handschuhe</text>
+  <text x="36" y="226" font-size="18" fill="#1f2937">bei direktem Kontakt</text>
+  <text x="36" y="260" font-size="18" fill="#1f2937">MRSA: zusätzlich MNS</text>
+  <text x="36" y="318" font-size="18" font-weight="700" fill="#0f766e">MRSA, 4MRGN, VRE</text>
+
+  <!-- Darm -->
+  <rect x="410" y="60" width="370" height="280" rx="14" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <rect x="410" y="60" width="370" height="48" rx="14" fill="#c2410c"/>
+  <rect x="410" y="90" width="370" height="18" fill="#c2410c"/>
+  <text x="595" y="93" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Darm</text>
+  <text x="426" y="140" font-size="18" fill="#1f2937">Einzelzimmer, eigene Toilette</text>
+  <text x="426" y="174" font-size="18" fill="#1f2937">Kittel und Handschuhe</text>
+  <text x="426" y="208" font-size="18" fill="#1f2937">C. difficile: Hände</text>
+  <text x="426" y="234" font-size="18" fill="#1f2937">desinfizieren und waschen</text>
+  <text x="426" y="268" font-size="18" fill="#1f2937">Noro: viruzid; Erbrechen: MNS</text>
+  <text x="426" y="318" font-size="18" font-weight="700" fill="#c2410c">C. difficile, Norovirus</text>
+
+  <!-- Tröpfchen -->
+  <rect x="20" y="360" width="370" height="280" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <rect x="20" y="360" width="370" height="48" rx="14" fill="#2563eb"/>
+  <rect x="20" y="390" width="370" height="18" fill="#2563eb"/>
+  <text x="205" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Tröpfchen</text>
+  <text x="36" y="440" font-size="18" fill="#1f2937">Einzelzimmer oder Kohorte</text>
+  <text x="36" y="474" font-size="18" fill="#1f2937">Mund-Nasen-Schutz,</text>
+  <text x="36" y="500" font-size="18" fill="#1f2937">ggf. FFP2</text>
+  <text x="36" y="534" font-size="18" fill="#1f2937">Kittel, Handschuhe im Nahfeld</text>
+  <text x="36" y="618" font-size="18" font-weight="700" fill="#2563eb">Influenza, RSV, COVID-19</text>
+
+  <!-- Luft -->
+  <rect x="410" y="360" width="370" height="280" rx="14" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="410" y="360" width="370" height="48" rx="14" fill="#334155"/>
+  <rect x="410" y="390" width="370" height="18" fill="#334155"/>
+  <text x="595" y="393" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Luft (aerogen)</text>
+  <text x="426" y="440" font-size="18" fill="#1f2937">Einzelzimmer, Isolierzimmer</text>
+  <text x="426" y="466" font-size="18" fill="#1f2937">nach Hygieneplan</text>
+  <text x="426" y="500" font-size="18" fill="#1f2937">FFP2 mit Dichtsitz</text>
+  <text x="426" y="534" font-size="18" fill="#1f2937">Patient: MNS beim Transport</text>
+  <text x="426" y="618" font-size="18" font-weight="700" fill="#334155">offene Tuberkulose, Masern</text>
+</svg>

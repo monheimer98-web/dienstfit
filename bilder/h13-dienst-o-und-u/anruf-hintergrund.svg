@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Der Anruf beim Hintergrund: was er für eine Entscheidung braucht</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="40" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Der Anruf beim Hintergrund</text>
+<text x="400" y="72" font-size="18" fill="#334155" text-anchor="middle">Erst die Frage, dann nur das, was er zum Entscheiden braucht</text>
+
+<g font-size="19" fill="#1f2937">
+<rect x="20" y="96" width="760" height="86" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="40" y="128" font-weight="700" fill="#0f766e">1 · Wer, wo, Kernfrage</text>
+<text x="40" y="160">„Notaufnahme, hier ist … Ich brauche deine Entscheidung zu …“</text>
+
+<rect x="20" y="194" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="226" font-weight="700">2 · Unfall und Uhrzeit</text>
+<text x="40" y="258">Wie passiert, wann, hohe Energie ja oder nein</text>
+
+<rect x="20" y="292" width="760" height="114" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="324" font-weight="700">3 · Befund</text>
+<text x="40" y="356">Durchblutung, Motorik, Gefühl vor und nach jeder Maßnahme,</text>
+<text x="40" y="386">Haut (Wunde, Spannung), Muskellogen, Begleitverletzungen</text>
+
+<rect x="20" y="418" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="450" font-weight="700">4 · Bilder</text>
+<text x="40" y="482">Was zu sehen ist, ob er die Bilder selbst ansehen kann</text>
+
+<rect x="20" y="516" width="760" height="114" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="548" font-weight="700">5 · Patient</text>
+<text x="40" y="580">Alter, Gerinnungshemmer, letzte Mahlzeit, wichtige</text>
+<text x="40" y="610">Vorerkrankungen, kann er selbst einwilligen?</text>
+
+<rect x="20" y="642" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="40" y="674" font-weight="700">6 · Schon getan</text>
+<text x="40" y="706">Schmerzmittel, Schiene, Antibiotikum, Tetanus, Blutabnahme</text>
+
+<rect x="20" y="740" width="760" height="140" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="40" y="772" font-weight="700" fill="#0f766e">7 · Bitte mit Zeit, dann Schleife schließen</text>
+<text x="40" y="804">„Bitte komm in den nächsten 30 Minuten.“ Oder: „Was soll bis</text>
+<text x="40" y="834">dahin passieren?“ Plan zurücksagen, Uhrzeit und Absprache</text>
+<text x="40" y="864">in die Akte</text>
+</g>
+</svg>

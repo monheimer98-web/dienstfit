@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema: Rumpf eines liegenden Patienten von vorn für ein Bildquiz zu den sechs Schallkopfpositionen der eFAST, Positionen unbeschriftet</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Rumpf von vorn, Patient liegt (Schema)</text>
+<text x="120" y="84" font-size="20" fill="#1f2937">rechts</text>
+<text x="620" y="84" font-size="20" fill="#1f2937">links</text>
+<!-- Hals und Rumpf -->
+<rect x="360" y="52" width="80" height="50" rx="10" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<path d="M250 110 Q400 90 550 110 Q600 130 590 220 Q575 330 560 420 Q570 520 540 600 L260 600 Q230 520 240 420 Q225 330 210 220 Q200 130 250 110 Z" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Rippenbogen -->
+<path d="M262 300 Q330 350 400 290 Q470 350 538 300" fill="none" stroke="#b79f6e" stroke-width="4"/>
+<!-- Brustbein -->
+<rect x="390" y="120" width="20" height="150" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Rippen angedeutet -->
+<path d="M270 160 Q330 175 386 160" fill="none" stroke="#b79f6e" stroke-width="2"/>
+<path d="M414 160 Q470 175 530 160" fill="none" stroke="#b79f6e" stroke-width="2"/>
+<path d="M262 205 Q330 222 386 205" fill="none" stroke="#b79f6e" stroke-width="2"/>
+<path d="M414 205 Q470 222 538 205" fill="none" stroke="#b79f6e" stroke-width="2"/>
+<path d="M258 250 Q330 268 386 250" fill="none" stroke="#b79f6e" stroke-width="2"/>
+<path d="M414 250 Q470 268 542 250" fill="none" stroke="#b79f6e" stroke-width="2"/>
+<!-- Nabel und Symphyse -->
+<circle cx="400" cy="440" r="7" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M350 580 Q400 596 450 580" fill="none" stroke="#b79f6e" stroke-width="5"/>
+<text x="400" y="630" font-size="18" fill="#1f2937" text-anchor="middle">Kopf oben, Füße unten</text>
+</svg>

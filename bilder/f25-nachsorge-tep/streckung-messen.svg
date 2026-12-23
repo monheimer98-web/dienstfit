@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 654" font-family="system-ui, sans-serif">
+<title>Schema zur Messung von Streckdefizit und Beugung am Knie in Rückenlage</title>
+<rect x="0" y="0" width="800" height="654" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="start">Streckung und Beugung messen (Neutral-Null)</text>
+<text x="20" y="76" font-size="18" fill="#1f2937" text-anchor="start">Streckdefizit: Das Knie kommt nicht auf 0°, unter der Kniekehle bleibt Luft.</text>
+<line x1="40" y1="262" x2="760" y2="262" stroke="#94a3b8" stroke-width="4"/>
+<line x1="110" y1="232" x2="377.6901125709288" y2="196.75792810058607" stroke="#f6d7c3" stroke-width="50" stroke-linecap="round"/>
+<line x1="377.6901125709288" y1="196.75792810058607" x2="645.3802251418576" y2="232.0" stroke="#f6d7c3" stroke-width="38" stroke-linecap="round"/>
+<line x1="377.6901125709288" y1="196.75792810058607" x2="625.5513279143814" y2="164.12638004557317" stroke="#c2410c" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 645 232 L 653 180" fill="none" stroke="#f6d7c3" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110" y1="232" x2="377.6901125709288" y2="196.75792810058607" stroke="#334155" stroke-width="4"/>
+<line x1="377.6901125709288" y1="196.75792810058607" x2="645.3802251418576" y2="232.0" stroke="#334155" stroke-width="4"/>
+<circle cx="377.6901125709288" cy="196.75792810058607" r="9" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<circle cx="110" cy="232" r="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 546.2 174.6 A 170 170 0 0 1 546.2 218.9" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="118" font-size="18" fill="#c2410c" font-weight="bold" text-anchor="start">fehlen bis 0°:</text>
+<text x="540" y="142" font-size="18" fill="#c2410c" font-weight="bold" text-anchor="start">hier 15°</text>
+<text x="40" y="292" font-size="18" fill="#1f2937" text-anchor="start">Liege</text>
+<text x="20" y="340" font-size="18" fill="#1f2937" text-anchor="start">Beugung: gemessen zwischen verlängertem Oberschenkel und Unterschenkel.</text>
+<line x1="40" y1="632" x2="760" y2="632" stroke="#94a3b8" stroke-width="4"/>
+<line x1="110" y1="604" x2="290.66526371689173" y2="403.35089712110357" stroke="#f6d7c3" stroke-width="50" stroke-linecap="round"/>
+<line x1="290.66526371689173" y1="403.35089712110357" x2="389.2542919019288" y2="588.7698916214782" stroke="#f6d7c3" stroke-width="38" stroke-linecap="round"/>
+<path d="M 389 589 L 437 597" fill="none" stroke="#f6d7c3" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="290.66526371689173" y1="403.35089712110357" x2="334.8278837365764" y2="354.30333863959555" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="110" y1="604" x2="290.66526371689173" y2="403.35089712110357" stroke="#334155" stroke-width="4"/>
+<line x1="290.66526371689173" y1="403.35089712110357" x2="389.2542919019288" y2="588.7698916214782" stroke="#334155" stroke-width="4"/>
+<circle cx="290.66526371689173" cy="403.35089712110357" r="9" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<circle cx="110" cy="604" r="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M 332.2 357.3 A 62 62 0 0 1 319.8 458.1" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="430" font-size="18" fill="#0f766e" font-weight="bold" text-anchor="start">hier 110° Beugung</text>
+<rect x="470" y="480" width="290" height="128" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="486" y="508" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">So notieren:</text>
+<text x="486" y="536" font-size="18" fill="#1f2937" text-anchor="start">0/15/110 = 15° fehlen zur</text>
+<text x="486" y="560" font-size="18" fill="#1f2937" text-anchor="start">Streckung, Beugung 110°</text>
+<text x="486" y="590" font-size="18" fill="#1f2937" text-anchor="start">0/0/120 = volle Streckung</text>
+</svg>

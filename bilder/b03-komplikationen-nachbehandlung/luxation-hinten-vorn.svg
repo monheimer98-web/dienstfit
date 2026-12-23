@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="system-ui, sans-serif">
+  <title>Luxation einer Hüft-TEP: Beinstellung bei hinterer und vorderer Luxation (Schema, Patient liegt, Blick von oben)</title>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="680" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Hüft-TEP luxiert: Wie liegt das Bein?</text>
+  <text x="400" y="62" text-anchor="middle" font-size="18" fill="#334155">Schema, Patient liegt auf dem Rücken, Blick von oben</text>
+  <line x1="400" y1="80" x2="400" y2="660" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Panel A: hintere Luxation -->
+  <text x="200" y="102" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">Hinten (häufig)</text>
+  <text x="150" y="130" text-anchor="middle" font-size="18" fill="#334155">gesund</text>
+  <text x="262" y="130" text-anchor="middle" font-size="18" fill="#334155">betroffen</text>
+  <rect x="105" y="140" width="190" height="56" rx="26" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <!-- gesundes Bein -->
+  <polyline points="150,180 150,330 150,480" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="150,180 150,330 150,480" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="330" r="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="150" cy="502" rx="14" ry="22" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <!-- betroffenes Bein: verkürzt, adduziert, innenrotiert -->
+  <polyline points="252,180 238,315 222,440" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="252,180 238,315 222,440" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="229" cy="315" r="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="212" cy="460" rx="14" ry="22" transform="rotate(40 212 460)" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <line x1="222" y1="470" x2="186" y2="500" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  <!-- Längenvergleich -->
+  <line x1="110" y1="480" x2="290" y2="480" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="262" y1="440" x2="262" y2="480" stroke="#0f766e" stroke-width="3" marker-start="url(#pfeil)" marker-end="url(#pfeil)"/>
+  <text x="30" y="560" font-size="19" fill="#1f2937">• verkürzt</text>
+  <text x="30" y="588" font-size="19" fill="#1f2937">• innenrotiert (Fuß nach innen)</text>
+  <text x="30" y="616" font-size="19" fill="#1f2937">• adduziert, leicht gebeugt</text>
+  <text x="30" y="644" font-size="19" fill="#1f2937">• federnd fixiert</text>
+
+  <!-- Panel B: vordere Luxation -->
+  <text x="600" y="102" text-anchor="middle" font-size="22" font-weight="700" fill="#c2410c">Vorn (seltener)</text>
+  <text x="550" y="130" text-anchor="middle" font-size="18" fill="#334155">gesund</text>
+  <text x="662" y="130" text-anchor="middle" font-size="18" fill="#334155">betroffen</text>
+  <rect x="505" y="140" width="190" height="56" rx="26" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <polyline points="550,180 550,330 550,480" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="550,180 550,330 550,480" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="550" cy="330" r="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="550" cy="502" rx="14" ry="22" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <!-- betroffenes Bein: außenrotiert, leicht abduziert, gestreckt -->
+  <polyline points="652,180 668,322 684,462" fill="none" stroke="#334155" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="652,180 668,322 684,462" fill="none" stroke="#f6d7c3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="678" cy="322" r="10" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <ellipse cx="697" cy="482" rx="14" ry="22" transform="rotate(-40 697 482)" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <line x1="688" y1="492" x2="724" y2="522" stroke="#0f766e" stroke-width="4" marker-end="url(#pfeil)"/>
+  <line x1="510" y1="480" x2="740" y2="480" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="430" y="560" font-size="19" fill="#1f2937">• außenrotiert (Fuß nach außen)</text>
+  <text x="430" y="588" font-size="19" fill="#1f2937">• abduziert, gestreckt oder gebeugt</text>
+  <text x="430" y="616" font-size="19" fill="#1f2937">• Kopf evtl. in der Leiste tastbar</text>
+  <text x="430" y="644" font-size="19" fill="#1f2937">• federnd fixiert</text>
+</svg>

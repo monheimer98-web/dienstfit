@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schrittmacher oder ICD: Lage von Aggregat und Sonden, Position der Defibrillator-Pads mit mehr als 8 cm Abstand</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Schrittmacher oder ICD: wohin die Pads?</text>
+<!-- Hals -->
+<rect x="285" y="48" width="90" height="40" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<!-- Rumpf -->
+<path d="M 170 125 Q 160 90 220 84 L 440 84 Q 500 90 490 125 L 500 545 L 160 545 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<!-- Schlüsselbeine -->
+<path d="M 205 112 Q 260 100 318 104" fill="none" stroke="#b79f6e" stroke-width="7" stroke-linecap="round"/>
+<path d="M 342 104 Q 400 100 455 112" fill="none" stroke="#b79f6e" stroke-width="7" stroke-linecap="round"/>
+<!-- Herz -->
+<ellipse cx="350" cy="335" rx="92" ry="74" transform="rotate(-25 350 335)" fill="#e7a6a0" stroke="#334155" stroke-width="2"/>
+<!-- 8-cm-Kreis um das Aggregat -->
+<circle cx="435" cy="148" r="78" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 7"/>
+<!-- Sonden -->
+<path d="M 408 150 C 370 150 335 140 325 190 L 318 262 Q 312 290 300 282" fill="none" stroke="#475569" stroke-width="5"/>
+<path d="M 408 158 C 372 160 342 150 334 196 L 326 268 Q 330 330 376 384" fill="none" stroke="#475569" stroke-width="5"/>
+<circle cx="300" cy="282" r="7" fill="#475569"/>
+<circle cx="376" cy="384" r="7" fill="#475569"/>
+<!-- Aggregat -->
+<rect x="405" y="126" width="62" height="46" rx="14" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+<!-- Pads -->
+<rect x="190" y="135" width="72" height="104" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<rect x="440" y="372" width="62" height="104" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<!-- Nummern im Bild -->
+<circle cx="436" cy="98" r="15" fill="#0f766e"/><text x="436" y="105" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<circle cx="500" cy="230" r="15" fill="#0f766e"/><text x="500" y="237" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">2</text>
+<circle cx="226" cy="187" r="15" fill="#0f766e"/><text x="226" y="194" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">3</text>
+<circle cx="471" cy="424" r="15" fill="#0f766e"/><text x="471" y="431" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">4</text>
+<circle cx="268" cy="298" r="15" fill="#334155"/><text x="268" y="305" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<!-- Legende rechts -->
+<g font-size="18" fill="#1f2937">
+<text x="545" y="120" font-weight="700">1 Aggregat</text>
+<text x="545" y="144">hier links unter dem</text>
+<text x="545" y="166">Schlüsselbein</text>
+<text x="545" y="216" font-weight="700" fill="#0f766e">2 Abstand zum Pad</text>
+<text x="545" y="240">mehr als 8 cm</text>
+<text x="545" y="290" font-weight="700">3 Pad rechts</text>
+<text x="545" y="314">unter dem Schlüsselbein</text>
+<text x="545" y="364" font-weight="700">4 Pad seitlich links</text>
+<text x="545" y="388">mittlere Axillarlinie</text>
+<text x="545" y="438" font-weight="700">5 Sonden</text>
+<text x="545" y="462">über die Vene in den</text>
+<text x="545" y="484">rechten Vorhof und die</text>
+<text x="545" y="506">rechte Kammer</text>
+</g>
+<text x="400" y="588" text-anchor="middle" font-size="18" fill="#c2410c" font-weight="700">Aggregat rechts oder Abstand nicht möglich:</text>
+<text x="400" y="614" text-anchor="middle" font-size="18" fill="#1f2937">Pads vorn und hinten kleben (anterior-posterior). Schema.</text>
+</svg>

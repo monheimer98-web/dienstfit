@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">
+  <title>Entscheidungsweg: letzte DOAK-Einnahme vor Hüft- oder Knie-TEP nach Wirkstoff und Nierenfunktion, kein Bridging, Wiederbeginn</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="700">DOAK vor Hüft- oder Knie-TEP: wann zuletzt?</text>
+
+  <rect x="20" y="58" width="760" height="86" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="38" y="90">1. Welches DOAK, welche Dosis, wann zuletzt genommen?</text>
+  <text x="38" y="124">2. Kreatinin-Clearance (Cockcroft-Gault) aktuell bestimmen</text>
+  <line x1="400" y1="144" x2="400" y2="172" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+
+  <rect x="20" y="176" width="760" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="400" y="211" text-anchor="middle" font-weight="700">Große Gelenk-OP und Spinale = hohes Blutungsrisiko</text>
+  <line x1="205" y1="232" x2="205" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+  <line x1="595" y1="232" x2="595" y2="262" stroke="#334155" stroke-width="2" marker-end="url(#pf)"/>
+
+  <!-- Spalte Faktor-Xa-Hemmer -->
+  <rect x="20" y="266" width="370" height="206" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="205" y="296" text-anchor="middle" font-weight="700">Apixaban, Rivaroxaban,</text>
+  <text x="205" y="320" text-anchor="middle" font-weight="700">Edoxaban</text>
+  <line x1="30" y1="334" x2="380" y2="334" stroke="#cbd5e1"/>
+  <text x="38" y="364">CrCl ≥ 30</text>
+  <text x="372" y="364" text-anchor="end" font-weight="700">≥ 48 h</text>
+  <text x="38" y="402">CrCl 15 bis 29</text>
+  <text x="372" y="402" text-anchor="end" font-weight="700">≥ 48 h</text>
+  <text x="38" y="440">CrCl unter 15</text>
+  <text x="372" y="440" text-anchor="end">nicht empfohlen</text>
+
+  <!-- Spalte Dabigatran -->
+  <rect x="410" y="266" width="370" height="206" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="595" y="308" text-anchor="middle" font-weight="700">Dabigatran</text>
+  <line x1="420" y1="334" x2="770" y2="334" stroke="#cbd5e1"/>
+  <text x="428" y="364">CrCl ≥ 80</text>
+  <text x="762" y="364" text-anchor="end" font-weight="700">≥ 48 h</text>
+  <text x="428" y="398">CrCl 50 bis 79</text>
+  <text x="762" y="398" text-anchor="end" font-weight="700">≥ 72 h</text>
+  <text x="428" y="432">CrCl 30 bis 49</text>
+  <text x="762" y="432" text-anchor="end" font-weight="700">≥ 96 h</text>
+  <text x="428" y="462">CrCl unter 30</text>
+  <text x="762" y="462" text-anchor="end">nicht angezeigt</text>
+
+  <!-- Warnkasten Spinale -->
+  <rect x="20" y="492" width="760" height="116" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="38" y="524" fill="#c2410c" font-weight="700">Spinale? Die Anästhesie-Regel (DGAI) ist länger:</text>
+  <text x="38" y="558">Rivaroxaban 48 bis 65 h, Apixaban 48 bis 75 h, Dabigatran 48 bis 90 h</text>
+  <text x="38" y="590">CrCl unter 50: Riva ≥ 65 h, Apix ≥ 75 h, Dabigatran mehr als 96 h</text>
+
+  <rect x="20" y="626" width="760" height="50" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+  <text x="400" y="658" text-anchor="middle" font-weight="700">Kein Bridging mit Heparin</text>
+
+  <rect x="20" y="694" width="760" height="86" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <text x="38" y="726">Nach der OP: NMH-Prophylaxe ab 6 bis 8 h, wenn die Blutung steht.</text>
+  <text x="38" y="760">Volle DOAK-Dosis erst nach 48 bis 72 h, mit dem Operateur klären.</text>
+
+  <text x="20" y="808" fill="#334155">Schema. Einzelfall mit Oberarzt und Anästhesie entscheiden.</text>
+</svg>

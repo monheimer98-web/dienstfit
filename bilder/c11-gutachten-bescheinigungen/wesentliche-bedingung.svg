@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Gesetzliche Unfallversicherung: wesentliche Bedingung und Gelegenheitsursache</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Unfall oder Vorschaden: was war wesentlich?</text>
+<!-- linke Waage -->
+<text x="200" y="92" text-anchor="middle" font-size="21" font-weight="700" fill="#0f766e">Unfall wesentlich</text>
+<line x1="200" y1="300" x2="200" y2="150" stroke="#334155" stroke-width="4"/>
+<polygon points="170,320 230,320 200,296" fill="#334155"/>
+<line x1="80" y1="190" x2="320" y2="150" stroke="#334155" stroke-width="4"/>
+<line x1="80" y1="190" x2="80" y2="215" stroke="#334155" stroke-width="3"/>
+<line x1="320" y1="150" x2="320" y2="175" stroke="#334155" stroke-width="3"/>
+<circle cx="80" cy="190" r="5" fill="#334155"/><circle cx="320" cy="150" r="5" fill="#334155"/>
+<rect x="35" y="215" width="90" height="60" rx="6" fill="#0f766e"/>
+<text x="80" y="252" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Unfall</text>
+<rect x="285" y="175" width="70" height="32" rx="6" fill="#e5e7eb" stroke="#334155"/>
+<text x="320" y="230" text-anchor="middle" font-size="18" fill="#1f2937">Vorschaden</text>
+<text x="200" y="360" text-anchor="middle" font-size="18" fill="#1f2937">Der Unfall hat wesentlich</text>
+<text x="200" y="384" text-anchor="middle" font-size="18" fill="#1f2937">mitgewirkt: Das reicht,</text>
+<text x="200" y="408" text-anchor="middle" font-size="18" fill="#1f2937">Folgen sind voll versichert</text>
+<!-- rechte Waage -->
+<text x="600" y="92" text-anchor="middle" font-size="21" font-weight="700" fill="#c2410c">Gelegenheitsursache</text>
+<line x1="600" y1="300" x2="600" y2="150" stroke="#334155" stroke-width="4"/>
+<polygon points="570,320 630,320 600,296" fill="#334155"/>
+<line x1="480" y1="150" x2="720" y2="190" stroke="#334155" stroke-width="4"/>
+<line x1="480" y1="150" x2="480" y2="175" stroke="#334155" stroke-width="3"/>
+<line x1="720" y1="190" x2="720" y2="215" stroke="#334155" stroke-width="3"/>
+<circle cx="480" cy="150" r="5" fill="#334155"/><circle cx="720" cy="190" r="5" fill="#334155"/>
+<rect x="450" y="175" width="60" height="28" rx="6" fill="#0f766e"/>
+<text x="480" y="228" text-anchor="middle" font-size="18" fill="#1f2937">Unfall</text>
+<rect x="665" y="215" width="110" height="60" rx="6" fill="#c2410c"/>
+<text x="720" y="252" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Vorschaden</text>
+<text x="600" y="360" text-anchor="middle" font-size="18" fill="#1f2937">Auch eine Alltagsbelastung</text>
+<text x="600" y="384" text-anchor="middle" font-size="18" fill="#1f2937">hätte etwa zur selben Zeit</text>
+<text x="600" y="408" text-anchor="middle" font-size="18" fill="#1f2937">denselben Schaden gemacht</text>
+<!-- Beweismaß -->
+<rect x="30" y="450" width="740" height="160" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="50" y="486" font-size="20" font-weight="700" fill="#1f2937">Beweismaß im Sozialrecht</text>
+<text x="50" y="520" font-size="18" fill="#1f2937">Versicherte Tätigkeit, Unfall, Erstschaden: Vollbeweis</text>
+<text x="50" y="550" font-size="18" fill="#1f2937">Zusammenhang dazwischen: hinreichende Wahrscheinlichkeit,</text>
+<text x="50" y="576" font-size="18" fill="#1f2937">mehr spricht dafür als dagegen. Keine Rechnung in Prozent.</text>
+</svg>

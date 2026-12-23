@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg beim hinkenden Kind: zuerst rote Flaggen, dann Alter</title>
+<rect x="0" y="0" width="800" height="940" fill="#ffffff"/>
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="400" y="34" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2937">Das hinkende Kind: Entscheidungsweg</text>
+<rect x="220" y="56" width="360" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="91" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2937">Kind hinkt oder belastet nicht</text>
+<line x1="400" y1="112" x2="400" y2="140" stroke="#334155" stroke-width="3"/>
+<rect x="40" y="140" width="720" height="230" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="60" y="172" font-size="20" font-weight="700" fill="#c2410c">Zuerst: Warnzeichen?</text>
+<text x="60" y="204" font-size="18" fill="#1f2937">• Fieber, wirkt krank, Sepsis-Zeichen</text>
+<text x="60" y="232" font-size="18" fill="#1f2937">• belastet gar nicht, bewegt Gelenk nicht (Pseudoparalyse)</text>
+<text x="60" y="260" font-size="18" fill="#1f2937">• Nachtschmerz, Blässe, blaue Flecken, Gewichtsverlust</text>
+<text x="60" y="288" font-size="18" fill="#1f2937">• Fehlstellung, Durchblutung oder Nerv gestört</text>
+<text x="60" y="316" font-size="18" fill="#1f2937">• Unfallhergang passt nicht zur Verletzung</text>
+<text x="60" y="352" font-size="18" font-weight="700" fill="#c2410c">Ja: sofort Hintergrund, Kinderklinik, bei Bedarf 112</text>
+<line x1="400" y1="370" x2="400" y2="420" stroke="#334155" stroke-width="3"/>
+<text x="412" y="402" font-size="18" fill="#1f2937">nein: nach Alter denken</text>
+<line x1="140" y1="420" x2="660" y2="420" stroke="#334155" stroke-width="3"/>
+<line x1="140" y1="420" x2="140" y2="446" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<line x1="400" y1="420" x2="400" y2="446" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<line x1="660" y1="420" x2="660" y2="446" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<rect x="20" y="450" width="240" height="250" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="140" y="480" font-size="20" font-weight="700" text-anchor="middle" fill="#0f766e">1 bis 3 Jahre</text>
+<text x="34" y="514" font-size="18" fill="#1f2937">Gelenk- oder</text>
+<text x="34" y="538" font-size="18" fill="#1f2937">Knocheninfekt,</text>
+<text x="34" y="562" font-size="18" fill="#1f2937">oft ohne Fieber</text>
+<text x="34" y="596" font-size="18" fill="#1f2937">Toddler-Fraktur</text>
+<text x="34" y="620" font-size="18" fill="#1f2937">(Schienbein)</text>
+<text x="34" y="654" font-size="18" fill="#1f2937">Misshandlung</text>
+<text x="34" y="678" font-size="18" fill="#1f2937">mitdenken</text>
+<rect x="280" y="450" width="240" height="250" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="400" y="480" font-size="20" font-weight="700" text-anchor="middle" fill="#0f766e">3 bis 10 Jahre</text>
+<text x="294" y="514" font-size="18" fill="#1f2937">Coxitis fugax:</text>
+<text x="294" y="538" font-size="18" fill="#1f2937">nur nach Ausschluss</text>
+<text x="294" y="562" font-size="18" fill="#1f2937">des Infekts</text>
+<text x="294" y="596" font-size="18" fill="#1f2937">Perthes: länger</text>
+<text x="294" y="620" font-size="18" fill="#1f2937">als 3 Wochen,</text>
+<text x="294" y="644" font-size="18" fill="#1f2937">Leiste oder Knie</text>
+<text x="294" y="678" font-size="18" fill="#1f2937">Infekt bleibt möglich</text>
+<rect x="540" y="450" width="240" height="250" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="660" y="480" font-size="20" font-weight="700" text-anchor="middle" fill="#c2410c">10 bis 14 Jahre</text>
+<text x="554" y="514" font-size="18" fill="#1f2937">Epiphyseolysis</text>
+<text x="554" y="538" font-size="18" fill="#1f2937">capitis femoris</text>
+<text x="554" y="572" font-size="18" fill="#1f2937">auch bei Knie-</text>
+<text x="554" y="596" font-size="18" fill="#1f2937">schmerz!</text>
+<text x="554" y="630" font-size="18" font-weight="700" fill="#c2410c">nicht belasten,</text>
+<text x="554" y="654" font-size="18" font-weight="700" fill="#c2410c">Becken + Lauenstein</text>
+<text x="554" y="678" font-size="18" fill="#1f2937">beidseits</text>
+<rect x="40" y="730" width="720" height="180" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="60" y="762" font-size="20" font-weight="700" fill="#1f2937">In jedem Alter</text>
+<text x="60" y="794" font-size="18" fill="#1f2937">• Knieschmerz: immer die Hüfte untersuchen</text>
+<text x="60" y="822" font-size="18" fill="#1f2937">• Bauch, Leiste, Wirbelsäule mit ansehen</text>
+<text x="60" y="850" font-size="18" fill="#1f2937">• Lokaler Knochenschmerz oder Nachtschmerz: an Tumor denken</text>
+<text x="60" y="878" font-size="18" fill="#1f2937">• Unklar und du bist allein: nicht nach Hause, Hintergrund fragen</text>
+</svg>

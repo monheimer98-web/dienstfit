@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 812" font-family="system-ui, sans-serif">
+<title>Schwer verletzter Patient im Haus: xABCDE mit Prüfen und Tun</title>
+<rect x="0" y="0" width="800" height="812" fill="#ffffff"/>
+<text x="400" y="38" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Schwer verletzt im Haus: xABCDE</text>
+<text x="400" y="66" font-size="18" fill="#334155" text-anchor="middle">Erst Hilfe rufen lassen, dann der Reihe nach</text>
+<text x="110" y="104" font-size="18" font-weight="700" fill="#0f766e">Prüfen</text>
+<text x="450" y="104" font-size="18" font-weight="700" fill="#0f766e">Tun</text>
+<line x1="20" y1="114" x2="780" y2="114" stroke="#334155" stroke-width="2"/>
+<!-- x -->
+<rect x="20" y="120" width="760" height="96" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<circle cx="58" cy="168" r="26" fill="#dc2626"/>
+<text x="58" y="177" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">x</text>
+<text x="110" y="152" font-size="18" fill="#1f2937">starke äußere Blutung?</text>
+<text x="110" y="176" font-size="18" fill="#1f2937">spritzt es, läuft es?</text>
+<text x="450" y="152" font-size="18" fill="#1f2937">fest drücken (Hand),</text>
+<text x="450" y="176" font-size="18" fill="#1f2937">dann Druckverband;</text>
+<text x="450" y="200" font-size="18" fill="#1f2937">Tourniquet nur im Notfall</text>
+<!-- A -->
+<rect x="20" y="222" width="760" height="96" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<circle cx="58" cy="270" r="26" fill="#0f766e"/>
+<text x="58" y="279" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+<text x="110" y="254" font-size="18" fill="#1f2937">spricht? Atemweg frei?</text>
+<text x="110" y="278" font-size="18" fill="#1f2937">Nacken: Schmerz, Stufe?</text>
+<text x="450" y="254" font-size="18" fill="#1f2937">Kopf mit beiden Händen</text>
+<text x="450" y="278" font-size="18" fill="#1f2937">in Neutralstellung halten;</text>
+<text x="450" y="302" font-size="18" fill="#1f2937">Atemweg in Not: Anästhesie</text>
+<!-- B -->
+<rect x="20" y="324" width="760" height="96" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<circle cx="58" cy="372" r="26" fill="#0f766e"/>
+<text x="58" y="381" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+<text x="110" y="356" font-size="18" fill="#1f2937">Atemfrequenz, SpO₂,</text>
+<text x="110" y="380" font-size="18" fill="#1f2937">beide Seiten abhören</text>
+<text x="450" y="356" font-size="18" fill="#1f2937">Sauerstoff hoch dosiert;</text>
+<text x="450" y="380" font-size="18" fill="#1f2937">einseitig leise und Schock:</text>
+<text x="450" y="404" font-size="18" fill="#c2410c">Spannungspneu? 112</text>
+<!-- C -->
+<rect x="20" y="426" width="760" height="120" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<circle cx="58" cy="486" r="26" fill="#0f766e"/>
+<text x="58" y="495" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+<text x="110" y="458" font-size="18" fill="#1f2937">Puls, Druck, Schockindex,</text>
+<text x="110" y="482" font-size="18" fill="#1f2937">Haut, Rekapillarisierung;</text>
+<text x="110" y="506" font-size="18" fill="#1f2937">Becken ansehen, nicht federn</text>
+<text x="450" y="458" font-size="18" fill="#1f2937">zwei Zugänge, Blut abnehmen,</text>
+<text x="450" y="482" font-size="18" fill="#1f2937">Volumen in Portionen;</text>
+<text x="450" y="506" font-size="18" fill="#1f2937">Becken instabil und Schock:</text>
+<text x="450" y="530" font-size="18" fill="#c2410c">Beckenschlinge</text>
+<!-- D -->
+<rect x="20" y="552" width="760" height="96" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<circle cx="58" cy="600" r="26" fill="#0f766e"/>
+<text x="58" y="609" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">D</text>
+<text x="110" y="584" font-size="18" fill="#1f2937">GCS, Pupillen, Blutzucker,</text>
+<text x="110" y="608" font-size="18" fill="#1f2937">bewegt Arme und Beine?</text>
+<text x="450" y="584" font-size="18" fill="#1f2937">Gerinnungshemmer erfragen;</text>
+<text x="450" y="608" font-size="18" fill="#1f2937">Kopf: CT nötig? (a10)</text>
+<!-- E -->
+<rect x="20" y="654" width="760" height="96" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<circle cx="58" cy="702" r="26" fill="#0f766e"/>
+<text x="58" y="711" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">E</text>
+<text x="110" y="686" font-size="18" fill="#1f2937">ganz ansehen, auch Rücken</text>
+<text x="110" y="710" font-size="18" fill="#1f2937">(mit Helfern); Temperatur</text>
+<text x="450" y="686" font-size="18" fill="#1f2937">zudecken, Raum warm,</text>
+<text x="450" y="710" font-size="18" fill="#1f2937">warme Infusionen, wenn möglich</text>
+<text x="400" y="776" font-size="18" fill="#1f2937" text-anchor="middle">Nach jeder Maßnahme neu von vorn.</text>
+<text x="400" y="800" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Früh rufen: Hintergrund, Anästhesie, 112.</text>
+</svg>

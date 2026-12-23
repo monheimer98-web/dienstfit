@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="system-ui, sans-serif">
+<title>Rechte Schulter in der true-a.p.-Aufnahme ohne Beschriftung, Schema</title>
+<defs><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c2410c"/></marker></defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<path d="M322 160 Q334 210 322 260 L344 272 L414 415 L460 400 L468 158 L382 144 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/><path d="M194 440 L190 280 Q172 220 184 184 Q196 164 214 160 A62 62 0 1 1 280 264 L254 296 L250 440 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/><path d="M374 152 Q366 122 336 132 Q322 144 338 152 Q352 148 356 162 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/><path d="M184 130 Q240 114 294 114 L294 92 Q240 90 178 108 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/><path d="M304 114 Q380 124 472 102 L468 80 Q380 100 304 90 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+</svg>

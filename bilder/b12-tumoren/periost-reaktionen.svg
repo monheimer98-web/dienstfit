@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="system-ui, sans-serif">
+<title>Schema: vier Formen der Periostreaktion am Röhrenknochen, eine ruhige (solide, glatt) und drei aggressive (lamellär, spikulär, Codman-Dreieck)</title>
+<rect x="0" y="0" width="800" height="480" fill="#ffffff"/>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Periostreaktion am Schaft (Schema, Seitenansicht)</text>
+
+<!-- 1 solide -->
+<rect x="40" y="60" width="70" height="280" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="98" y="60" width="12" height="280" fill="#e2d2ac"/>
+<path d="M110,120 C122,140 126,170 126,200 C126,230 122,260 110,280 Z" fill="#e2d2ac" stroke="#b79f6e" stroke-width="2"/>
+
+<!-- 2 lamellär -->
+<rect x="240" y="60" width="70" height="280" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="298" y="60" width="12" height="280" fill="#e2d2ac"/>
+<path d="M310,130 C318,160 318,240 310,270" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<path d="M310,124 C326,156 326,244 310,276" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<path d="M310,118 C334,152 334,248 310,282" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<path d="M310,112 C342,148 342,252 310,288" fill="none" stroke="#b79f6e" stroke-width="3"/>
+
+<!-- 3 spikulär -->
+<rect x="440" y="60" width="70" height="280" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="498" y="60" width="12" height="280" fill="#e2d2ac"/>
+<g stroke="#b79f6e" stroke-width="2.5">
+  <line x1="510" y1="130" x2="536" y2="112"/>
+  <line x1="510" y1="145" x2="542" y2="132"/>
+  <line x1="510" y1="160" x2="546" y2="152"/>
+  <line x1="510" y1="175" x2="548" y2="170"/>
+  <line x1="510" y1="190" x2="550" y2="188"/>
+  <line x1="510" y1="205" x2="550" y2="206"/>
+  <line x1="510" y1="220" x2="548" y2="224"/>
+  <line x1="510" y1="235" x2="546" y2="242"/>
+  <line x1="510" y1="250" x2="542" y2="262"/>
+  <line x1="510" y1="265" x2="536" y2="282"/>
+</g>
+
+<!-- 4 Codman -->
+<path d="M710,150 C752,160 766,190 766,210 C766,232 752,262 710,272 Z" fill="#fbe4df" stroke="#e7a6a0" stroke-width="2"/>
+<rect x="640" y="60" width="70" height="280" rx="8" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="698" y="60" width="12" height="90" fill="#e2d2ac"/>
+<rect x="698" y="272" width="12" height="68" fill="#e2d2ac"/>
+<rect x="698" y="150" width="12" height="122" fill="#fbf3e2"/>
+<path d="M710,112 L710,150 L732,150 Z" fill="#e2d2ac" stroke="#b79f6e" stroke-width="2"/>
+<path d="M710,310 L710,272 L732,272 Z" fill="#e2d2ac" stroke="#b79f6e" stroke-width="2"/>
+<circle cx="716" cy="140" r="22" fill="none" stroke="#c2410c" stroke-width="3"/>
+<circle cx="716" cy="282" r="22" fill="none" stroke="#c2410c" stroke-width="3"/>
+
+<!-- Beschriftung -->
+<text x="100" y="376" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">solide, glatt</text>
+<text x="100" y="400" text-anchor="middle" font-size="18" fill="#1f2937">dick, geschlossen</text>
+<text x="100" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#0f766e">eher ruhig</text>
+
+<text x="300" y="376" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">lamellär</text>
+<text x="300" y="400" text-anchor="middle" font-size="18" fill="#1f2937">„Zwiebelschale“</text>
+<text x="300" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">aggressiv</text>
+
+<text x="500" y="376" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">spikulär</text>
+<text x="500" y="400" text-anchor="middle" font-size="18" fill="#1f2937">„Sonnenstrahl“</text>
+<text x="500" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">aggressiv</text>
+
+<text x="700" y="376" text-anchor="middle" font-size="19" font-weight="700" fill="#1f2937">Codman-Dreieck</text>
+<text x="700" y="400" text-anchor="middle" font-size="18" fill="#1f2937">Periost abgehoben</text>
+<text x="700" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">aggressiv</text>
+
+<text x="400" y="470" text-anchor="middle" font-size="18" fill="#1f2937">Rosa: Weichteilanteil. Bei mehreren Formen zählt die aggressivste.</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" font-family="system-ui, sans-serif">
+<title>U-Naht, Ecknaht und fortlaufende Naht in der Aufsicht (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="510" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Drei Nähte in der Aufsicht</text>
+<text x="20" y="72" font-size="21" fill="#0f766e" font-weight="700">U-Naht</text>
+<rect x="20" y="88" width="240" height="250" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<text x="280" y="72" font-size="21" fill="#0f766e" font-weight="700">Ecknaht</text>
+<rect x="280" y="88" width="240" height="250" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<text x="540" y="72" font-size="21" fill="#0f766e" font-weight="700">Fortlaufend</text>
+<rect x="540" y="88" width="240" height="250" rx="10" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M35 213 H245" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 268 V158" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M165 158 V268" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 158 H165" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95 268 H165" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="268" r="8" fill="#0f766e"/>
+<path d="M130 268 l-12 26 M130 268 l12 26" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="95" cy="268" r="6" fill="#0f766e"/>
+<text x="72" y="274" font-size="18" fill="#1f2937" font-weight="700">1</text>
+<circle cx="95" cy="158" r="6" fill="#0f766e"/>
+<text x="72" y="164" font-size="18" fill="#1f2937" font-weight="700">2</text>
+<circle cx="165" cy="158" r="6" fill="#0f766e"/>
+<text x="178" y="164" font-size="18" fill="#1f2937" font-weight="700">3</text>
+<circle cx="165" cy="268" r="6" fill="#0f766e"/>
+<text x="178" y="274" font-size="18" fill="#1f2937" font-weight="700">4</text>
+<path d="M310 110 L400 230 L490 110" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="124" font-size="18" fill="#1f2937" text-anchor="middle">Lappen</text>
+<path d="M340 236 C365 205 380 190 400 190 C420 190 435 205 460 236" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="340" cy="236" r="6" fill="#0f766e"/>
+<circle cx="460" cy="236" r="6" fill="#0f766e"/>
+<path d="M340 236 C365 262 435 262 460 236" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="400" cy="256" r="8" fill="#0f766e"/>
+<path d="M400 256 l-12 26 M400 256 l12 26" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="318" y="242" font-size="18" fill="#1f2937" font-weight="700">1</text>
+<text x="472" y="242" font-size="18" fill="#1f2937" font-weight="700">2</text>
+<path d="M555 213 H765" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M580 250 V176" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="580" cy="250" r="5" fill="#0f766e"/>
+<circle cx="580" cy="176" r="5" fill="#0f766e"/>
+<path d="M580 176 L620 250" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 250 V176" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="620" cy="250" r="5" fill="#0f766e"/>
+<circle cx="620" cy="176" r="5" fill="#0f766e"/>
+<path d="M620 176 L660 250" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660 250 V176" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="660" cy="250" r="5" fill="#0f766e"/>
+<circle cx="660" cy="176" r="5" fill="#0f766e"/>
+<path d="M660 176 L700 250" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700 250 V176" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="700" cy="250" r="5" fill="#0f766e"/>
+<circle cx="700" cy="176" r="5" fill="#0f766e"/>
+<path d="M700 176 L740 250" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740 250 V176" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="740" cy="250" r="5" fill="#0f766e"/>
+<circle cx="740" cy="176" r="5" fill="#0f766e"/>
+<circle cx="580" cy="262" r="8" fill="#0f766e"/>
+<circle cx="740" cy="164" r="8" fill="#0f766e"/>
+<text x="20" y="366" font-size="18" fill="#1f2937">1 nach 2 quer unter der</text>
+<text x="20" y="390" font-size="18" fill="#1f2937">Wunde, 3 nach 4 parallel</text>
+<text x="20" y="414" font-size="18" fill="#1f2937">zurück. Stülpt auf, kann</text>
+<text x="20" y="438" font-size="18" fill="#1f2937">aber Haut abschnüren.</text>
+<text x="280" y="366" font-size="18" fill="#1f2937">Faden läuft in der Dermis</text>
+<text x="280" y="390" font-size="18" fill="#1f2937">durch die Lappenspitze.</text>
+<text x="280" y="414" font-size="18" fill="#1f2937">Knoten liegt auf der</text>
+<text x="280" y="438" font-size="18" fill="#1f2937">gesunden Seite.</text>
+<text x="540" y="366" font-size="18" fill="#1f2937">Unter der Haut quer,</text>
+<text x="540" y="390" font-size="18" fill="#1f2937">darüber schräg. Reißt er</text>
+<text x="540" y="414" font-size="18" fill="#1f2937">an einer Stelle, gibt</text>
+<text x="540" y="438" font-size="18" fill="#1f2937">alles nach.</text>
+<path d="M40 484 H80" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="490" font-size="18" fill="#1f2937">sichtbar</text>
+<path d="M220 484 H262" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="272" y="490" font-size="18" fill="#1f2937">unter der Oberfläche</text>
+<path d="M510 484 H550" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="490" font-size="18" fill="#1f2937">Wunde</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Ellenbogenluxation: pDMS und Röntgen, Warnzeichen für sofortigen Hintergrund, Bruch nein führt zur einfachen Luxation mit Reposition und Stabilitätsprüfung, Bruch ja führt zur komplexen Luxation mit Hintergrund vor der Reposition</title>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<defs>
+<marker id="pfeilL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#334155"/></marker>
+<marker id="pfeilA" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#0f766e"/></marker>
+<marker id="pfeilW" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c2410c"/></marker>
+</defs>
+<rect x="200" y="16" width="400" height="70" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="45.5" font-size="18" fill="#1f2937" text-anchor="middle">Ellenbogen luxiert:</text>
+<text x="400" y="68.5" font-size="18" fill="#1f2937" text-anchor="middle">pDMS mit Uhrzeit, Röntgen 2 Ebenen</text>
+<rect x="20" y="110" width="760" height="66" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="400" y="137.5" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="700">Puls weg, Hand blass oder kalt, neuer Nervenausfall, offen:</text>
+<text x="400" y="160.5" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="700">sofort Hintergrund</text>
+<line x1="400" y1="86" x2="400" y2="108" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<rect x="250" y="200" width="300" height="50" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="231" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Bruch im Röntgen?</text>
+<line x1="400" y1="176" x2="400" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<line x1="250" y1="225" x2="205" y2="225" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="225" x2="205" y2="286" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<text x="212" y="216" font-size="18" fill="#1f2937">nein</text>
+<line x1="550" y1="225" x2="595" y2="225" stroke="#334155" stroke-width="2"/>
+<line x1="595" y1="225" x2="595" y2="286" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<text x="556" y="216" font-size="18" fill="#1f2937">ja</text>
+<rect x="20" y="290" width="370" height="76" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="205" y="322.5" font-size="18" fill="#1f2937" text-anchor="middle">einfache Luxation:</text>
+<text x="205" y="345.5" font-size="18" fill="#1f2937" text-anchor="middle">reponieren (Kapitel Reposition)</text>
+<rect x="410" y="290" width="370" height="76" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="595" y="322.5" font-size="18" fill="#1f2937" text-anchor="middle">komplexe Luxation</text>
+<text x="595" y="345.5" font-size="18" fill="#1f2937" text-anchor="middle">(z. B. Terrible Triad)</text>
+<line x1="205" y1="366" x2="205" y2="388" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<line x1="595" y1="366" x2="595" y2="388" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<rect x="20" y="392" width="370" height="96" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="205" y="423" font-size="18" fill="#1f2937" text-anchor="middle">danach pDMS und Röntgen;</text>
+<text x="205" y="446" font-size="18" fill="#1f2937" text-anchor="middle">beugen, strecken, drehen:</text>
+<text x="205" y="469" font-size="18" fill="#1f2937" text-anchor="middle">bleibt es drin?</text>
+<rect x="410" y="392" width="370" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="595" y="434.5" font-size="18" fill="#1f2937" text-anchor="middle">Hintergrund vor der</text>
+<text x="595" y="457.5" font-size="18" fill="#1f2937" text-anchor="middle">Reposition rufen</text>
+<line x1="110" y1="488" x2="110" y2="512" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<line x1="300" y1="488" x2="300" y2="512" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<line x1="595" y1="488" x2="595" y2="512" stroke="#334155" stroke-width="2" marker-end="url(#pfeilL)"/>
+<text x="122" y="506" font-size="18" fill="#1f2937">ja</text>
+<text x="314" y="506" font-size="18" fill="#1f2937">nein</text>
+<rect x="20" y="516" width="180" height="120" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+<text x="110" y="559" font-size="18" fill="#1f2937" text-anchor="middle">kurz ruhig,</text>
+<text x="110" y="582" font-size="18" fill="#1f2937" text-anchor="middle">früh bewegen,</text>
+<text x="110" y="605" font-size="18" fill="#1f2937" text-anchor="middle">Kontrolle</text>
+<rect x="210" y="516" width="180" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="300" y="559" font-size="18" fill="#1f2937" text-anchor="middle">Hintergrund:</text>
+<text x="300" y="582" font-size="18" fill="#1f2937" text-anchor="middle">Schiene, CT,</text>
+<text x="300" y="605" font-size="18" fill="#1f2937" text-anchor="middle">OP prüfen</text>
+<rect x="410" y="516" width="370" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="595" y="570.5" font-size="18" fill="#1f2937" text-anchor="middle">Reposition, Schiene,</text>
+<text x="595" y="593.5" font-size="18" fill="#1f2937" text-anchor="middle">CT, meist OP</text>
+</svg>

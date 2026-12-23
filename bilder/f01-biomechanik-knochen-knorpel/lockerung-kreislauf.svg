@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Kreislauf der aseptischen Lockerung: Abrieb, Partikel, Fresszellen, Botenstoffe, Osteoklasten, Osteolyse, Mikrobewegung und wieder mehr Abrieb (Schema)</title>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="20" y="36" font-size="24" font-weight="bold" fill="#1f2937">Wie Abrieb eine Prothese lockert (Schema)</text>
+<rect x="280.0" y="78.0" width="240" height="64" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="400.0" y="104.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Abrieb</text>
+<text x="400.0" y="128.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">an der Gleitfläche</text>
+<rect x="510.0" y="168.0" width="240" height="64" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="630.0" y="194.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Partikel</text>
+<text x="630.0" y="218.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">meist unter 5 µm</text>
+<rect x="530.0" y="318.0" width="240" height="64" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="650.0" y="344.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Fresszellen</text>
+<text x="650.0" y="368.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">nehmen sie auf</text>
+<rect x="425.0" y="458.0" width="240" height="64" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<text x="545.0" y="484.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Botenstoffe</text>
+<text x="545.0" y="508.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">TNF, IL-1, IL-6, RANKL</text>
+<rect x="135.0" y="458.0" width="240" height="64" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="255.0" y="484.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Osteoklasten</text>
+<text x="255.0" y="508.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">werden aktiv</text>
+<rect x="30.0" y="318.0" width="240" height="64" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="150.0" y="344.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Osteolyse</text>
+<text x="150.0" y="368.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Knochen schwindet</text>
+<rect x="50.0" y="168.0" width="240" height="64" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+<text x="170.0" y="194.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Mikrobewegung</text>
+<text x="170.0" y="218.0" font-size="18" font-weight="normal" fill="#1f2937" text-anchor="middle">Implantat lockert</text>
+<line x1="475.9" y1="139.7" x2="554.1" y2="170.3" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="636.6" y1="249.5" x2="643.4" y2="300.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="615.4" y1="396.2" x2="579.6" y2="443.8" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="449.3" y1="490.0" x2="350.7" y2="490.0" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="220.3" y1="443.8" x2="184.7" y2="396.2" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="156.6" y1="300.5" x2="163.4" y2="249.5" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<line x1="245.9" y1="170.3" x2="324.1" y2="139.7" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="400" y="304" font-size="20" font-weight="bold" fill="#c2410c" text-anchor="middle">Teufelskreis</text>
+<text x="400" y="330" font-size="18" fill="#1f2937" text-anchor="middle">oft lange ohne Beschwerden</text>
+<text x="20" y="584" font-size="18" fill="#1f2937">Weniger Abrieb, weniger Partikel: ein Grund für Keramik und vernetztes PE.</text>
+</svg>

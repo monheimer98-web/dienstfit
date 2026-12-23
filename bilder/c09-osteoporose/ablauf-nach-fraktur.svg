@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 938" font-family="system-ui, sans-serif">
+<title>Ablauf nach einer Fragilitätsfraktur in sieben Schritten, von der Aufnahme bis zum Arztbrief</title>
+<rect x="0" y="0" width="800" height="938" fill="#ffffff"/>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Nach der Fraktur: was du veranlasst</text>
+<rect x="20" y="60" width="760" height="100" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<circle cx="56" cy="110" r="22" fill="#0f766e"/>
+<text x="56" y="118" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="96" y="90" font-size="21" font-weight="700" fill="#1f2937">Fraktur nach Sturz aus dem Stand, ab 50 Jahren</text>
+<text x="96" y="118" font-size="18" fill="#1f2937">Fragilitätsfraktur, bis das Gegenteil bewiesen ist</text>
+<path d="M400,162 L400,176" stroke="#334155" stroke-width="3"/>
+<path d="M392,174 L408,174 L400,183 Z" fill="#334155"/>
+<rect x="20" y="184" width="760" height="100" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<circle cx="56" cy="234" r="22" fill="#0f766e"/>
+<text x="56" y="242" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="96" y="214" font-size="21" font-weight="700" fill="#1f2937">Anamnese bei Aufnahme</text>
+<text x="96" y="242" font-size="18" fill="#1f2937">Vorfrakturen, Größenverlust, Stürze, Kortison,</text>
+<text x="96" y="268" font-size="18" fill="#1f2937">Aromatasehemmer, PPI, Opioide, Beruhigungsmittel</text>
+<path d="M400,286 L400,300" stroke="#334155" stroke-width="3"/>
+<path d="M392,298 L408,298 L400,307 Z" fill="#334155"/>
+<rect x="20" y="308" width="760" height="100" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<circle cx="56" cy="358" r="22" fill="#0f766e"/>
+<text x="56" y="366" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="96" y="338" font-size="21" font-weight="700" fill="#1f2937">Basislabor vor jeder Therapie</text>
+<text x="96" y="366" font-size="18" fill="#1f2937">Ca, Phosphat, Na, Kreatinin-Clearance, AP, γGT,</text>
+<text x="96" y="392" font-size="18" fill="#1f2937">Blutbild, BSG, CRP, Elektrophorese, TSH</text>
+<path d="M400,410 L400,424" stroke="#334155" stroke-width="3"/>
+<path d="M392,422 L408,422 L400,431 Z" fill="#334155"/>
+<rect x="20" y="432" width="760" height="100" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<circle cx="56" cy="482" r="22" fill="#0f766e"/>
+<text x="56" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="96" y="462" font-size="21" font-weight="700" fill="#1f2937">Basis für alle</text>
+<text x="96" y="490" font-size="18" fill="#1f2937">Calcium 1000 mg und Vitamin D3 800 I.E. täglich,</text>
+<text x="96" y="516" font-size="18" fill="#1f2937">früh mobilisieren, Sturzvorbeugung</text>
+<path d="M400,534 L400,548" stroke="#334155" stroke-width="3"/>
+<path d="M392,546 L408,546 L400,555 Z" fill="#334155"/>
+<rect x="20" y="556" width="760" height="100" rx="10" fill="#0f766e" fill-opacity="0.14" stroke="#0f766e" stroke-width="3"/>
+<circle cx="56" cy="606" r="22" fill="#0f766e"/>
+<text x="56" y="614" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">5</text>
+<text x="96" y="586" font-size="21" font-weight="700" fill="#1f2937">Oberarzt oder Osteologie entscheidet</text>
+<text x="96" y="614" font-size="18" fill="#1f2937">Hüftnahe Femurfraktur, Wirbelbruch Grad 2–3: Indikation</text>
+<text x="96" y="640" font-size="18" fill="#1f2937">steht; sonst 3-Jahres-Risiko nach DVO; Zahnarzt anregen</text>
+<path d="M400,658 L400,672" stroke="#334155" stroke-width="3"/>
+<path d="M392,670 L408,670 L400,679 Z" fill="#334155"/>
+<rect x="20" y="680" width="760" height="100" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<circle cx="56" cy="730" r="22" fill="#0f766e"/>
+<text x="56" y="738" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">6</text>
+<text x="96" y="710" font-size="21" font-weight="700" fill="#1f2937">DXA: LWS und beide Hüften</text>
+<text x="96" y="738" font-size="18" fill="#1f2937">Ausgangswert und Grundlage der Risikorechnung; nach</text>
+<text x="96" y="764" font-size="18" fill="#1f2937">Hüftfraktur wartet die Therapie nicht auf die DXA</text>
+<path d="M400,782 L400,796" stroke="#334155" stroke-width="3"/>
+<path d="M392,794 L408,794 L400,803 Z" fill="#334155"/>
+<rect x="20" y="804" width="760" height="100" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+<circle cx="56" cy="854" r="22" fill="#0f766e"/>
+<text x="56" y="862" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">7</text>
+<text x="96" y="834" font-size="21" font-weight="700" fill="#1f2937">Arztbrief und Übergabe</text>
+<text x="96" y="862" font-size="18" fill="#1f2937">Diagnose, Labor, Mittel mit Datum und Zuständigem,</text>
+<text x="96" y="888" font-size="18" fill="#1f2937">Kontrolle nach 3–6 Monaten an Hausarzt oder FLS</text>
+</svg>

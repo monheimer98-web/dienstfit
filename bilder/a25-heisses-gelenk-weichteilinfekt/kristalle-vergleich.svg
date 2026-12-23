@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 670" font-family="system-ui, sans-serif">
+<title>Harnsäurekristalle und Calciumpyrophosphatkristalle im kompensierten Polarisationsmikroskop, Schema</title>
+<rect x="0" y="0" width="800" height="670" fill="#ffffff"/>
+<defs>
+<marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0f766e"/></marker>
+</defs>
+<text x="400" y="36" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Kristalle im Punktat (Polarisationsmikroskop)</text>
+<!-- Achse -->
+<line x1="300" y1="70" x2="500" y2="70" stroke="#0f766e" stroke-width="4" marker-end="url(#pf)"/>
+<text x="400" y="98" font-size="18" fill="#0f766e" text-anchor="middle">Achse des Kompensators</text>
+<!-- linkes Feld: Urat -->
+<circle cx="200" cy="270" r="150" fill="#3f3f46" stroke="#334155" stroke-width="3"/>
+<g stroke-linecap="round">
+<line x1="120" y1="230" x2="210" y2="226" stroke="#facc15" stroke-width="5"/>
+<line x1="150" y1="300" x2="250" y2="306" stroke="#facc15" stroke-width="5"/>
+<line x1="210" y1="170" x2="280" y2="174" stroke="#facc15" stroke-width="4"/>
+<line x1="130" y1="350" x2="190" y2="347" stroke="#facc15" stroke-width="4"/>
+<line x1="270" y1="230" x2="268" y2="320" stroke="#60a5fa" stroke-width="5"/>
+<line x1="110" y1="260" x2="112" y2="320" stroke="#60a5fa" stroke-width="4"/>
+<line x1="220" y1="340" x2="222" y2="400" stroke="#60a5fa" stroke-width="4"/>
+</g>
+<text x="200" y="456" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Harnsäure (Gicht)</text>
+<text x="200" y="486" font-size="18" fill="#1f2937" text-anchor="middle">nadelförmig, 2 bis 15 µm</text>
+<text x="200" y="512" font-size="18" fill="#1f2937" text-anchor="middle">stark negativ doppelbrechend</text>
+<text x="200" y="538" font-size="18" fill="#1f2937" text-anchor="middle">parallel zur Achse gelb,</text>
+<text x="200" y="564" font-size="18" fill="#1f2937" text-anchor="middle">quer dazu blau</text>
+<!-- rechtes Feld: CPP -->
+<circle cx="600" cy="270" r="150" fill="#3f3f46" stroke="#334155" stroke-width="3"/>
+<g fill="none" stroke="#cbd5e1" stroke-width="3">
+<path d="M520 220 L560 214 L572 238 L532 244 Z"/>
+<path d="M600 180 L628 176 L634 196 L606 200 Z"/>
+<path d="M640 260 L690 254 L696 270 L646 276 Z"/>
+<path d="M540 310 L566 306 L580 336 L554 340 Z"/>
+<path d="M610 330 L650 326 L654 342 L614 346 Z"/>
+<rect x="580" y="250" width="14" height="40" transform="rotate(20 587 270)"/>
+<path d="M650 190 L672 188 L680 208 L658 210 Z"/>
+</g>
+<text x="600" y="456" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Calciumpyrophosphat (CPPD)</text>
+<text x="600" y="486" font-size="18" fill="#1f2937" text-anchor="middle">rhomboid oder stäbchenförmig</text>
+<text x="600" y="512" font-size="18" fill="#1f2937" text-anchor="middle">schwach positiv oder gar</text>
+<text x="600" y="538" font-size="18" fill="#1f2937" text-anchor="middle">nicht doppelbrechend</text>
+<text x="400" y="612" font-size="19" font-weight="bold" fill="#c2410c" text-anchor="middle">Beide schließen einen Infekt nicht aus: Gram und Kultur immer mit.</text>
+<text x="20" y="652" font-size="18" fill="#1f2937">Schema, nicht maßstäblich</text>
+</svg>

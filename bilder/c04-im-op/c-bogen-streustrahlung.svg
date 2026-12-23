@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Bildwandler im OP: Röhre unten, Streustrahlung am stärksten auf der Eintrittsseite, Abstand schützt (Schema)</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+  <text x="40" y="42" font-size="25" font-weight="700" fill="#1f2937">Bildwandler: woher die Strahlung kommt (Schema)</text>
+  <text x="40" y="72" font-size="19" fill="#1f2937">Blick entlang des OP-Tisches, Patient im Querschnitt</text>
+
+  <!-- C-Bogen -->
+  <path d="M250 150 Q120 150 120 340 Q120 530 250 530" fill="none" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+  <!-- Detektor oben -->
+  <rect x="230" y="118" width="170" height="46" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+  <!-- Röhre unten -->
+  <rect x="250" y="512" width="130" height="50" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Nutzstrahl -->
+  <polygon points="300,512 330,512 362,164 268,164" fill="#fde68a" fill-opacity="0.55" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- Tisch und Patient -->
+  <rect x="150" y="370" width="340" height="22" rx="4" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+  <ellipse cx="315" cy="330" rx="140" ry="40" fill="#f6d7c3" stroke="#b07a5a" stroke-width="2"/>
+
+  <!-- Streustrahlung: unten stark, oben schwach -->
+  <g fill="none" stroke="#c2410c" stroke-width="3">
+    <path d="M395 400 Q440 440 420 490"/>
+    <path d="M420 388 Q480 440 452 520"/>
+    <path d="M445 378 Q520 440 486 548"/>
+    <path d="M235 400 Q190 440 210 490"/>
+    <path d="M410 300 Q430 280 422 262"/>
+  </g>
+  <g fill="none" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="4 6">
+    <path d="M440 290 Q462 270 450 246"/>
+  </g>
+
+  <!-- Person in zwei Abständen -->
+  <g fill="#cbd5e1" stroke="#475569" stroke-width="2">
+    <circle cx="560" cy="250" r="18"/>
+    <rect x="544" y="272" width="32" height="110" rx="10"/>
+    <circle cx="700" cy="250" r="18"/>
+    <rect x="684" y="272" width="32" height="110" rx="10"/>
+  </g>
+  <g stroke="#0f766e" stroke-width="3" fill="#0f766e">
+    <line x1="560" y1="410" x2="690" y2="410"/>
+    <polygon points="690,402 706,410 690,418"/>
+  </g>
+
+  <g font-size="19" fill="#1f2937">
+    <text x="420" y="148">Detektor (Bildverstärker) oben</text>
+    <text x="230" y="588">Röhre unter dem Tisch</text>
+    <text x="40" y="612" font-weight="700" fill="#c2410c">Meiste Streuung dort, wo der Strahl eintritt:</text>
+    <text x="40" y="640">hier unten an der Röhre, neben und unter dem Tisch</text>
+    <text x="520" y="442" fill="#0f766e" font-weight="700">Schritt zurück:</text>
+    <text x="520" y="468">doppelter Abstand,</text>
+    <text x="520" y="494">etwa ein Viertel der Dosis</text>
+    <text x="40" y="676">Hände nie im Nutzstrahl (gelb). Schürze, Schilddrüsenschutz, Dosimeter.</text>
+  </g>
+</svg>

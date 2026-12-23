@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Eskalationsleiter, wenn kein venöser Zugang gelingt: fünf Stufen von peripher bis ZVK, daneben der Hinweis, parallel den Hintergrund zu rufen (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Kein Zugang, und es eilt: die Leiter (Schema)</text>
+<text x="30" y="96" font-size="20" fill="#1f2937">Jede Stufe höher:</text>
+<text x="30" y="124" font-size="20" fill="#1f2937">mehr Erfahrung nötig,</text>
+<text x="30" y="152" font-size="20" fill="#1f2937">mehr Risiko</text>
+<line x1="40" y1="440" x2="300" y2="200" stroke="#0f766e" stroke-width="4" marker-end="url(#pf)"/>
+<g font-size="19" fill="#1f2937">
+<rect x="30" y="500" width="320" height="76" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+<text x="44" y="530" font-weight="700">1  Peripher, 2 Versuche</text>
+<text x="44" y="558">anderer Ort, gute Stauung</text>
+<rect x="140" y="404" width="320" height="76" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+<text x="154" y="434" font-weight="700">2  Erfahrene Hilfe holen</text>
+<text x="154" y="462">Ultraschall peripher (e03)</text>
+<rect x="250" y="308" width="320" height="76" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+<text x="264" y="338" font-weight="700">3  V. jugularis externa</text>
+<text x="264" y="366">kopftief, Kopf zur Seite</text>
+<rect x="360" y="212" width="320" height="76" rx="10" fill="#fdecea" stroke="#c2410c" stroke-width="2"/>
+<text x="374" y="242" font-weight="700">4  Intraossär</text>
+<text x="374" y="270">nur bei vitaler Bedrohung</text>
+<rect x="470" y="116" width="320" height="76" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="484" y="146" font-weight="700">5  ZVK</text>
+<text x="484" y="174">durch die Anästhesie</text>
+</g>
+<rect x="480" y="404" width="310" height="172" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<g font-size="18" fill="#1f2937">
+<text x="494" y="434" font-weight="700">Parallel ab Stufe 2:</text>
+<text x="494" y="462">Hintergrund anrufen.</text>
+<text x="494" y="494" font-weight="700">Reanimation:</text>
+<text x="494" y="522">i.v. höchstens 2 Versuche,</text>
+<text x="494" y="550">dann intraossär</text>
+</g>
+</svg>

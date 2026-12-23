@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+  <title>Patient nach Knie-TEP rechts, Schema von vorn mit Verband am rechten Knie, Venenkanüle am linken Unterarm und Blasenkatheter: Wo suchst du den Fieberfokus?</title>
+  <rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+
+  <!-- Arme -->
+  <path d="M318,165 C292,175 282,200 280,240 L268,400 L300,404 L312,250 L322,200 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M482,165 C508,175 518,200 520,240 L532,400 L500,404 L488,250 L478,200 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Rumpf -->
+  <path d="M325,150 L475,150 C485,220 478,300 470,385 L330,385 C322,300 315,220 325,150 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Lungen angedeutet -->
+  <path d="M345,175 C335,200 336,250 345,285 L388,285 L388,180 Z" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M455,175 C465,200 464,250 455,285 L412,285 L412,180 Z" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <!-- Hals und Kopf -->
+  <rect x="385" y="125" width="30" height="30" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <circle cx="400" cy="85" r="45" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <circle cx="384" cy="76" r="4" fill="#334155"/>
+  <circle cx="416" cy="76" r="4" fill="#334155"/>
+  <path d="M388,104 Q400,112 412,104" fill="none" stroke="#334155" stroke-width="3"/>
+  <!-- Bauchnabel -->
+  <circle cx="400" cy="330" r="4" fill="#334155"/>
+  <!-- Hemd/Hose -->
+  <path d="M330,385 L470,385 L474,440 L404,440 L400,425 L396,440 L326,440 Z" fill="#dbeafe" stroke="#334155" stroke-width="3"/>
+  <!-- Beine -->
+  <path d="M326,440 L396,440 L392,570 L388,680 L346,680 L338,570 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M404,440 L474,440 L462,570 L454,680 L412,680 L408,570 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <path d="M416,572 Q434,582 452,572" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Verband rechtes Knie (Bildseite links) -->
+  <rect x="340" y="528" width="52" height="88" rx="6" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <line x1="366" y1="538" x2="366" y2="606" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Venenkanüle linker Unterarm (Bildseite rechts) -->
+  <rect x="505" y="340" width="26" height="16" rx="3" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <path d="M531,348 C570,340 600,300 620,250" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Blasenkatheter -->
+  <path d="M400,432 C420,470 470,500 560,520" fill="none" stroke="#334155" stroke-width="3"/>
+  <rect x="560" y="500" width="70" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+
+  <text x="250" y="560" text-anchor="end" font-size="18" fill="#1f2937">rechte Seite</text>
+  <text x="660" y="640" font-size="18" fill="#1f2937">linke Seite</text>
+  <text x="400" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">2. Tag nach Knie-TEP rechts</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Schema: Signal von Fett, Flüssigkeit, Knochenmarködem und Frakturlinie in T1 und in flüssigkeitssensitiven Sequenzen mit Fettunterdrückung (STIR, T2 oder PD fettgesättigt)</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">MRT lesen: hell oder dunkel?</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema der Grundmuster, keine echten Grauwerte</text>
+
+<text x="430" y="110" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">T1</text>
+<text x="650" y="104" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">STIR, T2 oder PD</text>
+<text x="650" y="128" font-size="18" fill="#0f766e" text-anchor="middle">mit Fettunterdrückung</text>
+
+<!-- Zeile Fett -->
+<text x="30" y="190" font-size="20" font-weight="700" fill="#1f2937">Fett</text>
+<text x="30" y="214" font-size="18" fill="#1f2937">(Fettmark, Unterhaut)</text>
+<rect x="370" y="160" width="120" height="70" rx="8" fill="#f2f2f2" stroke="#334155" stroke-width="2"/>
+<text x="430" y="252" font-size="18" fill="#1f2937" text-anchor="middle">hell</text>
+<rect x="590" y="160" width="120" height="70" rx="8" fill="#2b2b2b" stroke="#334155" stroke-width="2"/>
+<text x="650" y="252" font-size="18" fill="#1f2937" text-anchor="middle">dunkel</text>
+
+<!-- Zeile Flüssigkeit -->
+<text x="30" y="300" font-size="20" font-weight="700" fill="#1f2937">Flüssigkeit</text>
+<text x="30" y="324" font-size="18" fill="#1f2937">(Erguss, Zyste)</text>
+<rect x="370" y="270" width="120" height="70" rx="8" fill="#3a3a3a" stroke="#334155" stroke-width="2"/>
+<text x="430" y="362" font-size="18" fill="#1f2937" text-anchor="middle">dunkel</text>
+<rect x="590" y="270" width="120" height="70" rx="8" fill="#f7f7f7" stroke="#334155" stroke-width="2"/>
+<text x="650" y="362" font-size="18" fill="#1f2937" text-anchor="middle">hell</text>
+
+<!-- Zeile Knochenmarködem -->
+<text x="30" y="410" font-size="20" font-weight="700" fill="#1f2937">Ödemähnliches Signal</text>
+<text x="30" y="434" font-size="18" fill="#1f2937">im Knochenmark</text>
+<rect x="370" y="380" width="120" height="70" rx="8" fill="#d9d9d9" stroke="#334155" stroke-width="2"/>
+<ellipse cx="430" cy="415" rx="36" ry="22" fill="#5a5a5a"/>
+<text x="430" y="472" font-size="18" fill="#1f2937" text-anchor="middle">dunkler Fleck</text>
+<rect x="590" y="380" width="120" height="70" rx="8" fill="#3a3a3a" stroke="#334155" stroke-width="2"/>
+<ellipse cx="650" cy="415" rx="36" ry="22" fill="#eeeeee"/>
+<text x="650" y="472" font-size="18" fill="#1f2937" text-anchor="middle">heller Fleck</text>
+
+<!-- Zeile Frakturlinie -->
+<text x="30" y="520" font-size="20" font-weight="700" fill="#1f2937">Frakturlinie</text>
+<text x="30" y="544" font-size="18" fill="#1f2937">im Ödem</text>
+<rect x="370" y="490" width="120" height="70" rx="8" fill="#d9d9d9" stroke="#334155" stroke-width="2"/>
+<ellipse cx="430" cy="525" rx="40" ry="24" fill="#5a5a5a"/>
+<line x1="396" y1="536" x2="466" y2="512" stroke="#111111" stroke-width="5"/>
+<rect x="590" y="490" width="120" height="70" rx="8" fill="#3a3a3a" stroke="#334155" stroke-width="2"/>
+<ellipse cx="650" cy="525" rx="40" ry="24" fill="#eeeeee"/>
+<line x1="616" y1="536" x2="686" y2="512" stroke="#111111" stroke-width="5"/>
+<text x="540" y="590" font-size="18" fill="#c2410c" text-anchor="middle">Die Linie bleibt in allen Sequenzen dunkel.</text>
+</svg>

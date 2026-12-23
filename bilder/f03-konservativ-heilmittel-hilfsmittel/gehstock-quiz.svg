@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Bildquiz: Person von vorn mit Gehstock in der rechten Hand, das linke Knie ist verbunden; ohne Beschriftung an den Quizpunkten</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="30" y="42" font-size="24" font-weight="bold" fill="#1f2937">Gehstock richtig: wo stimmt was?</text>
+<text x="30" y="70" font-size="18" fill="#334155">Person von vorn, linkes Knie schmerzt</text>
+
+<circle cx="400" cy="150" r="50" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="205" width="120" height="250" rx="30" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<path d="M345 225 L305 330 L290 410" fill="none" stroke="#f6d7c3" stroke-width="26" stroke-linecap="round"/>
+<path d="M345 225 L305 330 L290 410" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+<path d="M455 225 L500 330 L515 440" fill="none" stroke="#f6d7c3" stroke-width="26" stroke-linecap="round"/>
+<path d="M455 225 L500 330 L515 440" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+<rect x="268" y="400" width="44" height="14" rx="6" fill="#475569"/>
+<line x1="290" y1="414" x2="282" y2="740" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+<rect x="268" y="735" width="26" height="14" rx="4" fill="#1f2937"/>
+
+<path d="M375 450 L365 600 L360 740" fill="none" stroke="#f6d7c3" stroke-width="34" stroke-linecap="round"/>
+<path d="M425 450 L435 600 L440 740" fill="none" stroke="#f6d7c3" stroke-width="34" stroke-linecap="round"/>
+<rect x="414" y="575" width="44" height="50" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<line x1="414" y1="590" x2="458" y2="590" stroke="#c2410c" stroke-width="2"/>
+<line x1="414" y1="608" x2="458" y2="608" stroke="#c2410c" stroke-width="2"/>
+<rect x="330" y="735" width="60" height="22" rx="8" fill="#334155"/>
+<rect x="410" y="735" width="60" height="22" rx="8" fill="#334155"/>
+
+<line x1="120" y1="410" x2="245" y2="410" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="335" y1="410" x2="700" y2="410" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="120" y="780" font-size="18" fill="#334155">rechts im Bild = linke Körperseite</text>
+</svg>

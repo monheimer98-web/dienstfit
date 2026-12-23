@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Dünndarmileus nach Verwachsungen: sofortige OP oder konservativer Versuch mit wasserlöslichem Kontrastmittel</title>
+<defs>
+  <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0,0 L10,5 L0,10 Z" fill="#334155"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+
+<rect x="150" y="16" width="500" height="76" rx="10" fill="#0f766e"/>
+<text x="400" y="48" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Verdacht auf Dünndarmileus</text>
+<text x="400" y="76" font-size="18" fill="#ffffff" text-anchor="middle">nach früherer Bauch-OP (Verwachsungen)</text>
+<line x1="400" y1="92" x2="400" y2="120" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<rect x="150" y="124" width="500" height="132" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<g font-size="18" fill="#1f2937" text-anchor="middle">
+  <text x="400" y="154" font-size="20" font-weight="700" fill="#c2410c">Zeichen für eine sofortige OP?</text>
+  <text x="400" y="184">Peritonitis, Strangulation, Ischämie;</text>
+  <text x="400" y="210">im CT: geschlossene Schlinge,</text>
+  <text x="400" y="236">Ischämiezeichen, freie Flüssigkeit</text>
+</g>
+
+<line x1="560" y1="256" x2="620" y2="292" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="628" y="282" font-size="18" font-weight="700" fill="#c2410c">ja</text>
+<rect x="470" y="296" width="310" height="90" rx="10" fill="#c2410c"/>
+<text x="625" y="332" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Chirurgie sofort</text>
+<text x="625" y="362" font-size="18" fill="#ffffff" text-anchor="middle">OP ohne Verzögerung</text>
+
+<line x1="240" y1="256" x2="200" y2="292" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="190" y="282" font-size="18" font-weight="700" fill="#0f766e" text-anchor="end">nein</text>
+<rect x="20" y="296" width="420" height="140" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="36" y="326" font-size="20" font-weight="700" fill="#0f766e">Konservativ beginnen</text>
+  <text x="36" y="356">nüchtern, Magensonde zur Entlastung</text>
+  <text x="36" y="382">Infusion, Elektrolyte ausgleichen</text>
+  <text x="36" y="408">Labor: Blutbild, Laktat, Elektrolyte,</text>
+  <text x="36" y="430">Kreatinin</text>
+</g>
+<line x1="230" y1="436" x2="300" y2="476" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<rect x="20" y="480" width="760" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="514" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">CT mit wasserlöslichem Kontrastmittel zum Trinken</text>
+<text x="400" y="546" font-size="18" fill="#1f2937" text-anchor="middle">danach Röntgen des Bauchs nach 24 Stunden</text>
+<line x1="400" y1="566" x2="400" y2="594" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+
+<rect x="150" y="598" width="500" height="60" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="400" y="636" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Kontrastmittel nach 24 h im Dickdarm?</text>
+
+<line x1="250" y1="658" x2="200" y2="694" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="192" y="684" font-size="18" font-weight="700" fill="#0f766e" text-anchor="end">ja</text>
+<rect x="20" y="698" width="370" height="110" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="36" y="730" font-size="20" font-weight="700" fill="#0f766e">Löst sich meist</text>
+  <text x="36" y="760">konservativ weiter,</text>
+  <text x="36" y="786">täglich neu beurteilen</text>
+</g>
+
+<line x1="550" y1="658" x2="600" y2="694" stroke="#334155" stroke-width="3" marker-end="url(#pfeil)"/>
+<text x="608" y="684" font-size="18" font-weight="700" fill="#c2410c">nein</text>
+<rect x="410" y="698" width="370" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+  <text x="426" y="730" font-size="20" font-weight="700" fill="#c2410c">Konservativ scheitert</text>
+  <text x="426" y="760">wahrscheinlich:</text>
+  <text x="426" y="786">Chirurgie entscheidet</text>
+</g>
+
+<text x="400" y="846" font-size="18" fill="#334155" text-anchor="middle">Ohne OP-Zeichen ist ein konservativer Versuch bis 72 Stunden sicher.</text>
+<text x="400" y="870" font-size="18" fill="#334155" text-anchor="middle">Jede neue Peritonitis oder Ischämie beendet ihn sofort.</text>
+</svg>

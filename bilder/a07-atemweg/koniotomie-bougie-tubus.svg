@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Koniotomie Schritt 3 und 4: Bougie an der Klinge entlang, dann Tubus 6,0 über den Bougie (Schema, Längsschnitt, vorn links)</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" font-weight="700" fill="#1f2937">Koniotomie: Bougie und Tubus (Längsschnitt)</text>
+  <text x="780" y="64" font-size="18" fill="#1f2937" text-anchor="end">links: vorn  ·  oben: Kopf</text>
+  <text x="200" y="88" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">3  Drehen, Bougie</text>
+  <rect x="70" y="95" width="210" height="375" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <rect x="160" y="95" width="70" height="375" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="250" y="262" width="25" height="208" fill="#e7a6a0" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M 160 95 L 128 95 L 112 125 L 134 205 L 160 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <line x1="157" y1="207" x2="157" y2="232" stroke="#e7a6a0" stroke-width="6"/>
+  <rect x="138" y="233" width="22" height="29" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <rect x="230" y="185" width="20" height="77" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <rect x="146" y="275" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="146" y="301" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="146" y="327" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="146" y="353" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="146" y="379" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="146" y="405" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="146" y="431" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="10" y="213" width="90" height="12" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <path d="M 100 211 L 180 219 L 100 227 Z" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <path d="M 20 165 L 150 227 Q 192 246 194 300 L 195 452" fill="none" stroke="#0f766e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 185 405 L 195 432 L 205 405" fill="none" stroke="#c2410c" stroke-width="4"/>
+  <line x1="400" y1="74" x2="400" y2="580" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="600" y="88" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">4  Tubus 6,0</text>
+  <rect x="470" y="95" width="210" height="375" fill="#f6d7c3" stroke="#334155" stroke-width="2"/>
+  <rect x="560" y="95" width="70" height="375" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="650" y="262" width="25" height="208" fill="#e7a6a0" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M 560 95 L 528 95 L 512 125 L 534 205 L 560 205 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <line x1="557" y1="207" x2="557" y2="232" stroke="#e7a6a0" stroke-width="6"/>
+  <rect x="538" y="233" width="22" height="29" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <rect x="630" y="185" width="20" height="77" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+  <rect x="546" y="275" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="546" y="301" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="546" y="327" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="546" y="353" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="546" y="379" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="546" y="405" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <rect x="546" y="431" width="14" height="12" rx="4" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+  <path d="M 422 175 L 550 227 Q 592 246 594 300 L 594 385" fill="none" stroke="#475569" stroke-width="20" stroke-linecap="butt"/>
+  <path d="M 422 175 L 550 227 Q 592 246 594 300 L 594 385" fill="none" stroke="#dbeafe" stroke-width="13" stroke-linecap="butt"/>
+  <ellipse cx="595" cy="355" rx="34" ry="22" fill="#93c5fd" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+  <rect x="404" y="163" width="22" height="24" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="2" transform="rotate(22 415 175)"/>
+  
+  <g font-size="18" fill="#1f2937">
+    <line x1="540" y1="150" x2="692" y2="138" stroke="#334155" stroke-width="1.5"/>
+    <text x="696" y="132">Schild-</text><text x="696" y="154">knorpel</text>
+    <line x1="650" y1="248" x2="692" y2="236" stroke="#334155" stroke-width="1.5"/>
+    <text x="696" y="230">Ring-</text><text x="696" y="252">knorpel</text>
+    <line x1="675" y1="330" x2="692" y2="318" stroke="#334155" stroke-width="1.5"/>
+    <text x="696" y="314">Speise-</text><text x="696" y="336">röhre</text>
+    <line x1="628" y1="420" x2="692" y2="412" stroke="#334155" stroke-width="1.5"/>
+    <text x="696" y="410">Luft-</text><text x="696" y="432">röhre</text>
+  </g>
+  <text x="20" y="510" font-size="18" fill="#1f2937">Klinge 90° drehen, Schneide nach unten,</text>
+  <text x="20" y="534" font-size="18" fill="#1f2937">zu dir ziehen. Bougie an der Klinge</text>
+  <text x="20" y="558" font-size="18" fill="#1f2937">vorbei nach unten in die Luftröhre.</text>
+  <text x="420" y="510" font-size="18" fill="#1f2937">Tubus über den Bougie einführen,</text>
+  <text x="420" y="534" font-size="18" fill="#1f2937">Bougie raus, Cuff blocken, beatmen,</text>
+  <text x="420" y="558" font-size="18" fill="#1f2937">Lage mit Kapnographie prüfen.</text>
+</svg>

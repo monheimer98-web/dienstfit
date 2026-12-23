@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="system-ui, sans-serif">
+<title>Drei schematische Ultraschall-Längsschnitte des distalen Radius beim Kind: A, B und C</title>
+<rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+<text x="400" y="40" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Distaler Radius beim Kind, Längsschnitt dorsal</text>
+<g transform="translate(20,70)">
+<rect x="0" y="0" width="240" height="300" fill="#4b5563" stroke="#334155" stroke-width="2"/>
+<rect x="0" y="0" width="240" height="14" fill="#9ca3af"/>
+<path d="M 10 172 Q 34 150 60 156 L 60 300 L 10 300 Z" fill="#000000"/>
+<path d="M 78 160 Q 150 150 232 132 L 232 300 L 78 300 Z" fill="#000000"/>
+<path d="M 10 172 Q 34 150 60 156" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+<path d="M 78 160 Q 150 150 232 132" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(280,70)">
+<rect x="0" y="0" width="240" height="300" fill="#4b5563" stroke="#334155" stroke-width="2"/>
+<rect x="0" y="0" width="240" height="14" fill="#9ca3af"/>
+<path d="M 10 172 Q 34 150 60 156 L 60 300 L 10 300 Z" fill="#000000"/>
+<path d="M 78 160 L 126 153 Q 146 112 166 147 L 232 134 L 232 300 L 78 300 Z" fill="#000000"/>
+<path d="M 10 172 Q 34 150 60 156" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+<path d="M 78 160 L 126 153 Q 146 112 166 147 L 232 134" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g transform="translate(540,70)">
+<rect x="0" y="0" width="240" height="300" fill="#4b5563" stroke="#334155" stroke-width="2"/>
+<rect x="0" y="0" width="240" height="14" fill="#9ca3af"/>
+<path d="M 120 150 Q 150 104 186 122 L 186 140 L 120 156 Z" fill="#111827"/>
+<path d="M 10 172 Q 34 150 60 156 L 60 300 L 10 300 Z" fill="#000000"/>
+<path d="M 78 160 L 140 150 L 140 300 L 78 300 Z" fill="#000000"/>
+<path d="M 152 128 L 232 112 L 232 300 L 152 300 Z" fill="#000000"/>
+<path d="M 10 172 Q 34 150 60 156" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+<path d="M 78 160 L 140 150" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+<path d="M 152 128 L 232 112" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">
+<text x="140" y="400">A</text><text x="400" y="400">B</text><text x="660" y="400">C</text></g>
+<text x="400" y="432" font-size="18" fill="#1f2937" text-anchor="middle">Links im Bild handgelenknah: Epiphyse, dann die Lücke der Wachstumsfuge.</text>
+<text x="400" y="458" font-size="18" fill="#1f2937" text-anchor="middle">Helle Linie: Knochenoberfläche, darunter Schallschatten (Schema).</text>
+</svg>

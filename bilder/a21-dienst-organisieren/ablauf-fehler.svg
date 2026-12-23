@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 898" font-family="system-ui, sans-serif">
+<title>Ablauf, wenn dir ein Fehler passiert ist</title>
+<rect x="0" y="0" width="800" height="898" fill="#ffffff"/>
+<text x="400" y="40" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Ein Fehler ist passiert: in dieser Reihenfolge</text>
+<text x="400" y="72" font-size="18" fill="#334155" text-anchor="middle">Erst der Patient, dann alles andere</text>
+<rect x="20" y="96" width="760" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<circle cx="62" cy="138" r="26" fill="#c2410c"/>
+<text x="62" y="147" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="104" y="130" font-size="21" font-weight="700" fill="#1f2937">Patient sichern</text>
+<text x="104" y="162" font-size="18" fill="#1f2937">Stoppen, was schadet. Ans Bett, ABCDE, Gegenmaßnahme.</text>
+<path d="M62 180 L62 200" stroke="#334155" stroke-width="3"/>
+<path d="M54 192 L62 200 L70 192" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="200" width="760" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<circle cx="62" cy="242" r="26" fill="#c2410c"/>
+<text x="62" y="251" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="104" y="234" font-size="21" font-weight="700" fill="#1f2937">Hilfe holen</text>
+<text x="104" y="266" font-size="18" fill="#1f2937">Hintergrund sofort informieren, mit SBAR und Uhrzeit.</text>
+<path d="M62 284 L62 304" stroke="#334155" stroke-width="3"/>
+<path d="M54 296 L62 304 L70 296" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="304" width="760" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="62" cy="346" r="26" fill="#0f766e"/>
+<text x="62" y="355" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="104" y="338" font-size="21" font-weight="700" fill="#1f2937">Dokumentieren</text>
+<text x="104" y="370" font-size="18" fill="#1f2937">Zeitnah, sachlich: was, wann, wer informiert, was getan.</text>
+<path d="M62 388 L62 408" stroke="#334155" stroke-width="3"/>
+<path d="M54 400 L62 408 L70 400" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="408" width="760" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="62" cy="450" r="26" fill="#0f766e"/>
+<text x="62" y="459" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="104" y="442" font-size="21" font-weight="700" fill="#1f2937">Patient informieren</text>
+<text x="104" y="474" font-size="18" fill="#1f2937">Mit dem Hintergrund: Tatsachen, Folgen, Plan, Bedauern.</text>
+<path d="M62 492 L62 512" stroke="#334155" stroke-width="3"/>
+<path d="M54 504 L62 512 L70 504" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="512" width="760" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="62" cy="554" r="26" fill="#0f766e"/>
+<text x="62" y="563" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="104" y="546" font-size="21" font-weight="700" fill="#1f2937">Melden</text>
+<text x="104" y="578" font-size="18" fill="#1f2937">CIRS anonym; Schaden nach Hausweg ans Risikomanagement.</text>
+<path d="M62 596 L62 616" stroke="#334155" stroke-width="3"/>
+<path d="M54 608 L62 616 L70 608" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="616" width="760" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="62" cy="658" r="26" fill="#0f766e"/>
+<text x="62" y="667" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="104" y="650" font-size="21" font-weight="700" fill="#1f2937">Versicherung</text>
+<text x="104" y="682" font-size="18" fill="#1f2937">Haftpflicht nach Hausweg; eigene Police binnen einer Woche.</text>
+<path d="M62 700 L62 720" stroke="#334155" stroke-width="3"/>
+<path d="M54 712 L62 720 L70 712" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="720" width="760" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<circle cx="62" cy="762" r="26" fill="#0f766e"/>
+<text x="62" y="771" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="104" y="754" font-size="21" font-weight="700" fill="#1f2937">Für dich sorgen</text>
+<text x="104" y="786" font-size="18" fill="#1f2937">Nicht allein bleiben: Nachbesprechung, Unterstützung.</text>
+<text x="400" y="844" font-size="18" fill="#334155" text-anchor="middle">Eigenes Schema nach BGB § 630c und § 630f, G-BA QM-RL, APS, VVG § 104.</text>
+</svg>

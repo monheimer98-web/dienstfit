@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Todesnachricht am Telefon in sechs Schritten</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Todesnachricht am Telefon</text>
+
+  <g font-size="18" fill="#1f2937">
+    <!-- 1 -->
+    <rect x="30" y="60" width="740" height="118" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="119" r="22" fill="#0f766e"/><text x="70" y="126" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+    <text x="108" y="92" font-size="20" font-weight="700">Vorbereiten</text>
+    <text x="108" y="120">Akte lesen: Wer ist die Kontaktperson? Ruhiger Raum,</text>
+    <text x="108" y="146">Telefon an Kollegin abgeben, kurz durchatmen.</text>
+    <text x="108" y="168" font-size="18" fill="#334155">Was du sagen wirst, einmal leise vorsprechen.</text>
+
+    <!-- 2 -->
+    <rect x="30" y="190" width="740" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="242" r="22" fill="#0f766e"/><text x="70" y="249" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+    <text x="108" y="222" font-size="20" font-weight="700">Vorstellen und klären, wer dran ist</text>
+    <text x="108" y="250">Name, Klinik, Station. Wer spricht, in welcher Beziehung?</text>
+    <text x="108" y="276">„Können Sie gerade ungestört sprechen?“</text>
+
+    <!-- 3 -->
+    <rect x="30" y="306" width="740" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <circle cx="70" cy="358" r="22" fill="#c2410c"/><text x="70" y="365" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+    <text x="108" y="338" font-size="20" font-weight="700">Vorwarnen</text>
+    <text x="108" y="366">„Ich rufe wegen Ihres Vaters an. Ich habe leider</text>
+    <text x="108" y="392">keine gute Nachricht.“ Pause.</text>
+
+    <!-- 4 -->
+    <rect x="30" y="422" width="740" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+    <circle cx="70" cy="474" r="22" fill="#c2410c"/><text x="70" y="481" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+    <text x="108" y="454" font-size="20" font-weight="700">Klar sagen, dann schweigen</text>
+    <text x="108" y="482">„Ihr Vater ist heute Nacht um 2:40 Uhr gestorben.“</text>
+    <text x="108" y="508">Kein „eingeschlafen“, kein „von uns gegangen“.</text>
+
+    <!-- 5 -->
+    <rect x="30" y="538" width="740" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="70" cy="590" r="22" fill="#0f766e"/><text x="70" y="597" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">5</text>
+    <text x="108" y="570" font-size="20" font-weight="700">Gefühle aushalten</text>
+    <text x="108" y="598">Stille fühlt sich am Telefon länger an, als sie ist.</text>
+    <text x="108" y="624">Füll sie nicht. „Lassen Sie sich Zeit. Ich bin noch dran.“</text>
+
+    <!-- 6 -->
+    <rect x="30" y="654" width="740" height="130" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+    <circle cx="70" cy="719" r="22" fill="#0f766e"/><text x="70" y="726" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">6</text>
+    <text x="108" y="686" font-size="20" font-weight="700">Nächste Schritte, Name wiederholen</text>
+    <text x="108" y="714">Abschied auf Station möglich? Wer kommt, wer fährt?</text>
+    <text x="108" y="740">Fragen beantworten, deinen Namen nochmals nennen.</text>
+    <text x="108" y="766">Danach: in der Akte vermerken, Team informieren.</text>
+  </g>
+
+  <rect x="30" y="802" width="740" height="80" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+  <text x="400" y="834" text-anchor="middle" font-size="18" font-weight="700" fill="#c2410c">Niemand nimmt ab: nichts auf die Mailbox sprechen.</text>
+  <text x="400" y="862" text-anchor="middle" font-size="18" fill="#1f2937">Später erneut anrufen, die Nachricht nur im Gespräch überbringen.</text>
+</svg>

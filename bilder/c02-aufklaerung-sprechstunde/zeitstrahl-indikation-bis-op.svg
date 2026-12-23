@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 980" font-family="system-ui, sans-serif">
+  <title>Zeitstrahl von der Indikation bis zur Hüft- oder Knie-TEP: was wann erledigt sein soll</title>
+  <rect x="0" y="0" width="800" height="980" fill="#ffffff"/>
+  <text x="400" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Von der Indikation bis zur OP</text>
+  <text x="400" y="72" text-anchor="middle" font-size="18" fill="#334155">Zeitangaben vor dem geplanten OP-Tag (Leitlinien, Richtlinie)</text>
+
+  <line x1="200" y1="105" x2="200" y2="905" stroke="#334155" stroke-width="4"/>
+
+  <!-- 1 -->
+  <circle cx="200" cy="125" r="13" fill="#0f766e"/>
+  <text x="178" y="120" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">davor</text>
+  <text x="178" y="144" text-anchor="end" font-size="18" fill="#334155">mind. 3 Monate</text>
+  <text x="228" y="120" font-size="21" font-weight="700" fill="#1f2937">Konservative Therapie</text>
+  <text x="228" y="146" font-size="18" fill="#1f2937">medikamentös und nicht medikamentös, erfolglos</text>
+
+  <!-- 2 -->
+  <circle cx="200" cy="215" r="13" fill="#0f766e"/>
+  <text x="178" y="210" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">Sprechstunde</text>
+  <text x="178" y="234" text-anchor="end" font-size="18" fill="#334155">Indikation</text>
+  <text x="228" y="210" font-size="21" font-weight="700" fill="#1f2937">Indikation nach Checkliste</text>
+  <text x="228" y="236" font-size="18" fill="#1f2937">Schmerz, Funktion, Röntgen (K-L 3 oder 4),</text>
+  <text x="228" y="260" font-size="18" fill="#1f2937">Kontraindikationen, Ziele des Patienten notieren</text>
+
+  <!-- 3 -->
+  <circle cx="200" cy="320" r="13" fill="#0f766e"/>
+  <text x="178" y="315" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">mind. 10 Tage</text>
+  <text x="228" y="315" font-size="21" font-weight="700" fill="#1f2937">Recht auf Zweitmeinung nennen</text>
+  <text x="228" y="341" font-size="18" fill="#1f2937">mündlich, Merkblatt und Entscheidungshilfe</text>
+
+  <!-- 4 -->
+  <circle cx="200" cy="410" r="13" fill="#c2410c"/>
+  <text x="178" y="405" text-anchor="end" font-size="19" font-weight="700" fill="#c2410c">besser 3 Monate</text>
+  <text x="178" y="429" text-anchor="end" font-size="18" fill="#334155">mind. 6 Wochen</text>
+  <text x="228" y="405" font-size="21" font-weight="700" fill="#1f2937">Letzte Kortisonspritze ins Gelenk</text>
+  <text x="228" y="431" font-size="18" fill="#1f2937">kürzer: OP verschieben</text>
+
+  <!-- 5 -->
+  <circle cx="200" cy="500" r="13" fill="#0f766e"/>
+  <text x="178" y="495" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">4 bis 6 Wochen</text>
+  <text x="228" y="495" font-size="21" font-weight="700" fill="#1f2937">Hb messen, Anämie abklären</text>
+  <text x="228" y="521" font-size="18" fill="#1f2937">Ferritin und Transferrinsättigung, dann behandeln</text>
+
+  <!-- 6 -->
+  <circle cx="200" cy="590" r="13" fill="#0f766e"/>
+  <text x="178" y="585" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">mind. 4 Wochen</text>
+  <text x="228" y="585" font-size="21" font-weight="700" fill="#1f2937">Rauchstopp</text>
+  <text x="228" y="611" font-size="18" fill="#1f2937">bis zur Wundheilung; HbA1c unter 8 % anstreben</text>
+
+  <!-- 7 -->
+  <circle cx="200" cy="680" r="13" fill="#0f766e"/>
+  <text x="178" y="675" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">präoperative</text>
+  <text x="178" y="699" text-anchor="end" font-size="19" font-weight="700" fill="#0f766e">Sprechstunde</text>
+  <text x="228" y="675" font-size="21" font-weight="700" fill="#1f2937">Aufklärung, Kopie, Dokumentation</text>
+  <text x="228" y="701" font-size="18" fill="#1f2937">Röntgen anmelden, MRSA-Abstrich bei Risiko,</text>
+  <text x="228" y="725" font-size="18" fill="#1f2937">Bestrahlung erwägen, Reha ansprechen</text>
+
+  <!-- 8 -->
+  <circle cx="200" cy="790" r="13" fill="#c2410c"/>
+  <text x="178" y="785" text-anchor="end" font-size="19" font-weight="700" fill="#c2410c">Aufnahme</text>
+  <text x="178" y="809" text-anchor="end" font-size="18" fill="#334155">Vortag</text>
+  <text x="228" y="785" font-size="21" font-weight="700" fill="#1f2937">Aufklärung noch gültig?</text>
+  <text x="228" y="811" font-size="18" fill="#1f2937">über 3 Monate kritisch prüfen, über 6 Monate neu;</text>
+  <text x="228" y="835" font-size="18" fill="#1f2937">neue Befunde oder Fragen: neu aufklären</text>
+
+  <!-- 9 -->
+  <rect x="180" y="880" width="40" height="40" rx="6" fill="#334155"/>
+  <text x="228" y="908" font-size="22" font-weight="700" fill="#1f2937">OP-Tag</text>
+  <text x="40" y="960" font-size="18" fill="#334155">Schema, Dienstfit. Hausabläufe gehen vor.</text>
+</svg>

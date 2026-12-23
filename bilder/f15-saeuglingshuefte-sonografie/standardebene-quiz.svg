@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Standardebene der Säuglingshüfte nach Graf als Schema ohne Beschriftung, für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<rect x="16" y="40" width="384" height="470" fill="#e7a6a0" opacity="0.25"/>
+<rect x="4" y="40" width="12" height="470" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<path d="M330 478 Q410 448 492 472 L500 510 L322 510 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M330 478 Q410 448 492 472" fill="none" stroke="#b79f6e" stroke-width="5"/>
+<path d="M340 400 Q410 470 480 400 L492 472 Q410 448 330 478 Z" fill="#dbeafe" stroke="none"/>
+<path d="M400.0 40 L400.0 230.0 Q470 236 535.9 293.4 L575 300 L575 40 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<rect x="575" y="40" width="70" height="262" fill="#e5e7eb"/>
+<path d="M400.0 230.0 Q470 236 535.9 293.4 L520 370 L405 300 Z" fill="#dbeafe" stroke="none"/>
+<path d="M400.0 40 L400.0 230.0 Q470 236 535.9 293.4" fill="none" stroke="#b79f6e" stroke-width="5"/>
+<path d="M400.0 185.0 Q345 200 333.0 282.3 L340.2 288.2 A90 90 0 0 1 402.2 255.3 L400.0 230.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<path d="M400.0 185.0 Q345 200 333.0 282.3" fill="none" stroke="#334155" stroke-width="3"/>
+<circle cx="410.0" cy="345.0" r="90" fill="#dbeafe" stroke="#334155" stroke-width="2.5"/>
+<circle cx="380.0" cy="325.0" r="3" fill="#93c5fd"/>
+<circle cx="420.0" cy="305.0" r="3" fill="#93c5fd"/>
+<circle cx="445.0" cy="355.0" r="3" fill="#93c5fd"/>
+<circle cx="395.0" cy="375.0" r="3" fill="#93c5fd"/>
+<circle cx="430.0" cy="390.0" r="3" fill="#93c5fd"/>
+<circle cx="365.0" cy="360.0" r="3" fill="#93c5fd"/>
+<circle cx="410.0" cy="350.0" r="3" fill="#93c5fd"/>
+<path d="M319.0 290.3 L343.0 270.3 L339.0 294.3 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<path d="M332.7 275.4 A104 104 0 0 0 354.9 433.2 L366 470 L388 455" fill="none" stroke="#334155" stroke-width="3"/>
+<text x="400.0" y="28.0" font-size="18" text-anchor="middle" font-weight="400" fill="#1f2937">kranial</text>
+<text x="20.0" y="535.0" font-size="18" text-anchor="start" font-weight="400" fill="#1f2937">lateral (Schallkopf)</text>
+<text x="780.0" y="535.0" font-size="18" text-anchor="end" font-weight="400" fill="#1f2937">medial (Tiefe)</text>
+</svg>

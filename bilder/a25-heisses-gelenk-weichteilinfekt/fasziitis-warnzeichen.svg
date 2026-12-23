@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+<title>Warnzeichen der nekrotisierenden Weichgewebeinfektion am Unterschenkel, Schema</title>
+<rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+<text x="400" y="36" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Nekrotisierende Fasziitis: Warnzeichen</text>
+<!-- Unterschenkel -->
+<path d="M110 70 L250 70 Q262 250 245 420 Q238 520 250 600 Q260 640 300 660 Q320 676 300 700 L130 700 Q118 680 125 640 Q132 560 120 430 Q100 250 110 70 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+<!-- Rötung -->
+<ellipse cx="183" cy="330" rx="58" ry="90" fill="#e7a6a0" opacity="0.8"/>
+<!-- Schmerzgrenze weiter als Rötung -->
+<ellipse cx="183" cy="330" rx="74" ry="150" fill="none" stroke="#c2410c" stroke-width="4" stroke-dasharray="12 8"/>
+<!-- Nekrose -->
+<ellipse cx="175" cy="345" rx="20" ry="26" fill="#6b7280"/>
+<!-- Blasen -->
+<circle cx="205" cy="290" r="11" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<circle cx="220" cy="315" r="8" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<!-- holzharte Schwellung (4) -->
+<g stroke="#7f1d1d" stroke-width="2" opacity="0.6"><line x1="132" y1="290" x2="146" y2="276"/><line x1="132" y1="304" x2="152" y2="284"/><line x1="134" y1="316" x2="156" y2="294"/><line x1="142" y1="320" x2="158" y2="304"/></g>
+<!-- Krepitation -->
+<g fill="#334155"><circle cx="150" cy="390" r="3"/><circle cx="160" cy="398" r="3"/><circle cx="145" cy="404" r="3"/><circle cx="168" cy="410" r="3"/><circle cx="155" cy="416" r="3"/></g>
+<!-- Nummern -->
+<g font-size="18" font-weight="bold" fill="#ffffff">
+<circle cx="275" cy="200" r="16" fill="#0f766e"/><text x="275" y="206" text-anchor="middle">1</text>
+<circle cx="275" cy="290" r="16" fill="#0f766e"/><text x="275" y="296" text-anchor="middle">2</text>
+<circle cx="90" cy="300" r="16" fill="#0f766e"/><text x="90" y="306" text-anchor="middle">4</text>
+<circle cx="90" cy="350" r="16" fill="#0f766e"/><text x="90" y="356" text-anchor="middle">3</text>
+<circle cx="90" cy="405" r="16" fill="#0f766e"/><text x="90" y="411" text-anchor="middle">5</text>
+</g>
+<line x1="259" y1="200" x2="232" y2="210" stroke="#0f766e" stroke-width="2"/>
+<line x1="259" y1="290" x2="218" y2="291" stroke="#0f766e" stroke-width="2"/>
+<line x1="106" y1="300" x2="140" y2="300" stroke="#0f766e" stroke-width="2"/>
+<line x1="106" y1="350" x2="154" y2="347" stroke="#0f766e" stroke-width="2"/>
+<line x1="106" y1="405" x2="142" y2="404" stroke="#0f766e" stroke-width="2"/>
+<!-- Liste -->
+<g font-size="18" fill="#1f2937">
+<text x="330" y="100" font-weight="bold" font-size="19">1  Schmerz stärker als der Befund,</text>
+<text x="356" y="124">reicht über die Rötung hinaus</text>
+<text x="330" y="166" font-weight="bold" font-size="19">2  Blasen, auch blutige</text>
+<text x="330" y="208" font-weight="bold" font-size="19">3  Haut grau oder dunkel (Nekrose)</text>
+<text x="330" y="250" font-weight="bold" font-size="19">4  Holzharte Schwellung unter</text>
+<text x="356" y="274">der Haut</text>
+<text x="330" y="316" font-weight="bold" font-size="19">5  Knistern beim Tasten</text>
+<text x="356" y="340">(Krepitation, Gas)</text>
+<text x="330" y="382" font-weight="bold" font-size="19">Dazu: rascher Verlauf, Schock,</text>
+<text x="356" y="406">Organversagen; Fieber fehlt oft</text>
+</g>
+<rect x="320" y="440" width="460" height="200" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<g font-size="18" fill="#1f2937">
+<text x="338" y="474" font-weight="bold" fill="#c2410c" font-size="19">Schon der Verdacht reicht:</text>
+<text x="338" y="504">Hintergrund und Chirurgie sofort,</text>
+<text x="338" y="530">Verlegung zur Operation organisieren</text>
+<text x="338" y="560">Blutkulturen, dann Antibiotikum (a09)</text>
+<text x="338" y="590">Nicht bis zum Morgen abwarten</text>
+<text x="338" y="620">Labor und Score schließen nichts aus</text>
+</g>
+<text x="20" y="740" font-size="18" fill="#1f2937">Schema; gestrichelt: Grenze des Schmerzes, rot: sichtbare Rötung</text>
+</svg>

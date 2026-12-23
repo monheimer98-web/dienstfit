@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Sechs Schemata der Säuglingshüfte nach Graf ohne Beschriftung, für das Bildquiz</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<rect x="14" y="14" width="252" height="232" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M160.0 26 L160.0 88.0 Q200.0 90.0 223.9 116.5 L245 120.5 L245 26 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M160.0 56.0 L115.6 125.3 L171.3 141.2 L160.0 94.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="171.3" cy="141.2" r="40" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<line x1="160.0" y1="56.0" x2="115.6" y2="125.3" stroke="#334155" stroke-width="3"/>
+<circle cx="115.6" cy="125.3" r="6" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<line x1="160.0" y1="24.0" x2="160.0" y2="196.0" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="114.3" y1="67.7" x2="233.1" y2="120.5" stroke="#0f766e" stroke-width="2.5"/>
+<rect x="276" y="14" width="252" height="232" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M422.0 26 L422.0 74.0 Q444.0 108.0 479.3 128.2 L507 132.2 L507 26 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M422.0 56.0 L370.8 115.2 L423.0 142.4 L422.0 94.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="423.0" cy="142.4" r="40" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<line x1="422.0" y1="56.0" x2="370.8" y2="115.2" stroke="#334155" stroke-width="3"/>
+<circle cx="370.8" cy="115.2" r="6" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<line x1="422.0" y1="24.0" x2="422.0" y2="196.0" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="381.0" y1="59.3" x2="487.5" y2="133.9" stroke="#0f766e" stroke-width="2.5"/>
+<rect x="538" y="14" width="252" height="232" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M684.0 26 L684.0 74.0 Q702.0 114.0 734.4 136.6 L769 140.6 L769 26 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M684.0 56.0 L628.8 105.9 L676.5 141.9 L684.0 94.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="676.5" cy="141.9" r="40" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<line x1="684.0" y1="56.0" x2="628.8" y2="105.9" stroke="#334155" stroke-width="3"/>
+<circle cx="628.8" cy="105.9" r="6" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<line x1="684.0" y1="24.0" x2="684.0" y2="196.0" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="648.0" y1="53.3" x2="741.5" y2="143.6" stroke="#0f766e" stroke-width="2.5"/>
+<rect x="14" y="276" width="252" height="232" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M160.0 288 L160.0 336.0 Q178.0 376.0 210.4 398.6 L245 402.6 L245 288 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M160.0 318.0 L102.3 338.0 L148.3 408.2 L160.0 356.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="148.3" cy="408.2" r="40" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<line x1="160.0" y1="318.0" x2="102.3" y2="338.0" stroke="#334155" stroke-width="3"/>
+<circle cx="102.3" cy="338.0" r="6" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<line x1="160.0" y1="286.0" x2="160.0" y2="458.0" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="124.0" y1="315.3" x2="217.5" y2="405.6" stroke="#0f766e" stroke-width="2.5"/>
+<rect x="276" y="276" width="252" height="232" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M422.0 288 L422.0 340.0 Q436.0 384.0 474.0 420.0 L507 424.0 L507 288 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M422.0 318.0 L340.0 292.0 L378.0 352.0 L422.0 350.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="378.0" cy="352.0" r="40" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<line x1="340.0" y1="292.0" x2="422.0" y2="318.0" stroke="#c2410c" stroke-width="3.5"/>
+<circle cx="340.0" cy="292.0" r="6" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<line x1="422.0" y1="286.0" x2="422.0" y2="458.0" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect x="538" y="276" width="252" height="232" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M684.0 288 L684.0 340.0 Q698.0 384.0 736.0 420.0 L769 424.0 L769 288 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<path d="M684.0 326.0 L618.0 380.0 L664.0 398.0 L714.0 402.0 L692.0 364.0 Z" fill="#dbeafe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="632.0" cy="320.0" r="40" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<line x1="684.0" y1="326.0" x2="618.0" y2="380.0" stroke="#c2410c" stroke-width="3.5"/>
+<circle cx="618.0" cy="380.0" r="6" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<line x1="684.0" y1="286.0" x2="684.0" y2="458.0" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="400.0" y="545.0" font-size="18" text-anchor="middle" font-weight="400" fill="#1f2937">Schema, nicht maßstäblich</text>
+</svg>

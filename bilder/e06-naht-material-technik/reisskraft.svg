@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 675" font-family="system-ui, sans-serif">
+<title>Reißkraftverlauf von vier resorbierbaren Fäden über elf Wochen (eigene Darstellung)</title>
+<rect x="0" y="0" width="800" height="675" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c2410c"/></marker><marker id="pa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker></defs>
+<text x="400" y="34" font-size="24" fill="#1f2937" font-weight="700" text-anchor="middle">Wie lange hält der Faden?</text>
+<text x="400" y="62" font-size="18" fill="#1f2937" text-anchor="middle">Restliche Reißkraft im Gewebe, Herstellerangaben</text>
+<path d="M80 430 H740" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="436" font-size="18" fill="#1f2937" text-anchor="end">0 %</text>
+<path d="M80 350 H740" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="356" font-size="18" fill="#1f2937" text-anchor="end">25 %</text>
+<path d="M80 270 H740" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="276" font-size="18" fill="#1f2937" text-anchor="end">50 %</text>
+<path d="M80 190 H740" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="196" font-size="18" fill="#1f2937" text-anchor="end">75 %</text>
+<path d="M80 110 H740" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="116" font-size="18" fill="#1f2937" text-anchor="end">100 %</text>
+<path d="M80 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="458" font-size="18" fill="#1f2937" text-anchor="middle">0</text>
+<path d="M140 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="458" font-size="18" fill="#1f2937" text-anchor="middle">1</text>
+<path d="M200 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="458" font-size="18" fill="#1f2937" text-anchor="middle">2</text>
+<path d="M260 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260" y="458" font-size="18" fill="#1f2937" text-anchor="middle">3</text>
+<path d="M320 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="458" font-size="18" fill="#1f2937" text-anchor="middle">4</text>
+<path d="M380 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="458" font-size="18" fill="#1f2937" text-anchor="middle">5</text>
+<path d="M440 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="458" font-size="18" fill="#1f2937" text-anchor="middle">6</text>
+<path d="M500 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="458" font-size="18" fill="#1f2937" text-anchor="middle">7</text>
+<path d="M560 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="458" font-size="18" fill="#1f2937" text-anchor="middle">8</text>
+<path d="M620 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="458" font-size="18" fill="#1f2937" text-anchor="middle">9</text>
+<path d="M680 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="680" y="458" font-size="18" fill="#1f2937" text-anchor="middle">10</text>
+<path d="M740 430 v7" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="740" y="458" font-size="18" fill="#1f2937" text-anchor="middle">11</text>
+<text x="410" y="486" font-size="18" fill="#1f2937" text-anchor="middle">Wochen nach der Naht</text>
+<path d="M80.0 110.0 L122.9 270.0 L182.9 430.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="122.9" cy="270.0" r="6" fill="#c2410c"/>
+<circle cx="182.9" cy="430.0" r="6" fill="#c2410c"/>
+<path d="M80.0 110.0 L140.0 270.0 L260.0 430.0" fill="none" stroke="#2563eb" stroke-width="4" stroke-dasharray="10 7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="140.0" cy="270.0" r="6" fill="#2563eb"/>
+<circle cx="260.0" cy="430.0" r="6" fill="#2563eb"/>
+<path d="M80.0 110.0 L260.0 270.0 L380.0 430.0" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="260.0" cy="270.0" r="6" fill="#0f766e"/>
+<circle cx="380.0" cy="430.0" r="6" fill="#0f766e"/>
+<path d="M80.0 110.0 L440.0 238.0 L680.0 430.0" fill="none" stroke="#6b21a8" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440.0" cy="238.0" r="6" fill="#6b21a8"/>
+<circle cx="680.0" cy="430.0" r="6" fill="#6b21a8"/>
+<path d="M60 518 H110" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85" cy="518" r="6" fill="#c2410c"/>
+<text x="126" y="524" font-size="18" fill="#1f2937" font-weight="700">Polyglactin 910 schnell</text>
+<text x="420" y="524" font-size="18" fill="#1f2937">5 Tage 50 %, 12 Tage 0 %</text>
+<path d="M60 548 H110" fill="none" stroke="#2563eb" stroke-width="4" stroke-dasharray="10 7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85" cy="548" r="6" fill="#2563eb"/>
+<text x="126" y="554" font-size="18" fill="#1f2937" font-weight="700">Poliglecapron, ungefärbt</text>
+<text x="420" y="554" font-size="18" fill="#1f2937">7 Tage 50 %, 21 Tage 0 %</text>
+<path d="M60 578 H110" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85" cy="578" r="6" fill="#0f766e"/>
+<text x="126" y="584" font-size="18" fill="#1f2937" font-weight="700">Polyglactin 910</text>
+<text x="420" y="584" font-size="18" fill="#1f2937">21 Tage 50 %, 35 Tage 0 %</text>
+<path d="M60 608 H110" fill="none" stroke="#6b21a8" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85" cy="608" r="6" fill="#6b21a8"/>
+<text x="126" y="614" font-size="18" fill="#1f2937" font-weight="700">Polydioxanon</text>
+<text x="420" y="614" font-size="18" fill="#1f2937">42 Tage 60 %, 70 Tage 0 %</text>
+<text x="60" y="652" font-size="18" fill="#1f2937">Punkte: angegebene Werte. Linien dazwischen nur zur Orientierung gerade gezogen.</text>
+</svg>

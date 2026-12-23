@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="system-ui, sans-serif">
+<title>Einzelknopfnaht im Querschnitt: Fadenverlauf vor dem Knoten und Ergebnis nach dem Knoten (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="660" fill="#ffffff"/>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Einzelknopfnaht im Querschnitt (Schema)</text>
+
+<!-- Schichten links und rechts der Wunde -->
+<path d="M20 150 L382 150 L392 230 L398 330 L20 330 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M418 150 L780 150 L780 330 L402 330 L408 230 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M20 150 L382 150 L392 222 L20 222 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M418 150 L780 150 L780 222 L408 222 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<rect x="20" y="330" width="760" height="10" fill="#e5e7eb" stroke="#94a3b8" stroke-width="1"/>
+<rect x="20" y="340" width="760" height="50" fill="#e7a6a0" stroke="#b45309" stroke-width="1"/>
+<text x="30" y="194" font-size="18" fill="#1f2937">Haut</text>
+<text x="30" y="318" font-size="18" fill="#1f2937">Subkutis</text>
+<text x="30" y="374" font-size="18" fill="#1f2937">Faszie, Muskel</text>
+
+<!-- Fadenverlauf -->
+<path d="M335 150 C318 250 340 330 400 330 C460 330 482 250 465 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M335 150 C335 120 310 104 290 100" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M465 150 C465 120 490 104 510 100" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/>
+<!-- 90 Grad Marke -->
+<path d="M335 150 L335 136 L349 136" fill="none" stroke="#0f766e" stroke-width="2"/>
+<!-- Abstandsmarken -->
+<line x1="335" y1="140" x2="382" y2="140" stroke="#334155" stroke-width="2"/>
+<line x1="418" y1="140" x2="465" y2="140" stroke="#334155" stroke-width="2"/>
+<text x="358" y="132" font-size="18" fill="#1f2937" text-anchor="middle">a</text>
+<text x="442" y="132" font-size="18" fill="#1f2937" text-anchor="middle">a</text>
+
+<!-- Beschriftungen -->
+<text x="20" y="72" font-size="18" fill="#1f2937">Einstich senkrecht (90°)</text>
+<line x1="230" y1="78" x2="330" y2="140" stroke="#334155" stroke-width="1.5"/>
+<text x="480" y="72" font-size="18" fill="#1f2937">Ausstich gleich weit (a)</text>
+<text x="480" y="94" font-size="18" fill="#1f2937">vom Rand, gleich tief</text>
+<text x="150" y="262" font-size="18" fill="#1f2937" text-anchor="middle">in der Tiefe breiter</text>
+<text x="150" y="284" font-size="18" fill="#1f2937" text-anchor="middle">fassen als oben</text>
+<line x1="240" y1="270" x2="322" y2="262" stroke="#334155" stroke-width="1.5"/>
+<text x="620" y="262" font-size="18" fill="#1f2937" text-anchor="middle">Wundgrund mitfassen:</text>
+<text x="620" y="284" font-size="18" fill="#1f2937" text-anchor="middle">kein Totraum</text>
+<line x1="530" y1="276" x2="432" y2="324" stroke="#334155" stroke-width="1.5"/>
+
+<!-- Ergebnis -->
+<line x1="20" y1="420" x2="780" y2="420" stroke="#cbd5e1" stroke-width="2"/>
+<text x="400" y="452" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Nach dem Knoten</text>
+<path d="M120 520 L370 520 Q392 520 396 500 L404 500 Q408 520 430 520 L680 520 L680 600 L120 600 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="400" y1="502" x2="400" y2="596" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M345 520 C335 580 370 596 400 596 C430 596 465 580 455 520" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M345 520 C350 500 365 494 378 496" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M455 520 C440 494 395 490 378 496" fill="none" stroke="#0f766e" stroke-width="4"/>
+<circle cx="372" cy="494" r="7" fill="#0f766e"/>
+<line x1="372" y1="494" x2="352" y2="478" stroke="#0f766e" stroke-width="3"/>
+<line x1="372" y1="494" x2="360" y2="474" stroke="#0f766e" stroke-width="3"/>
+<text x="20" y="484" font-size="18" fill="#1f2937">Knoten seitlich,</text>
+<text x="20" y="506" font-size="18" fill="#1f2937">nicht auf dem Spalt</text>
+<text x="560" y="484" font-size="18" fill="#1f2937">Ränder leicht nach</text>
+<text x="560" y="506" font-size="18" fill="#1f2937">außen gestülpt</text>
+<line x1="558" y1="500" x2="410" y2="502" stroke="#334155" stroke-width="1.5"/>
+<text x="400" y="640" font-size="18" fill="#1f2937" text-anchor="middle">Nur adaptieren, nicht zuschnüren: die Wunde schwillt noch an.</text>
+</svg>

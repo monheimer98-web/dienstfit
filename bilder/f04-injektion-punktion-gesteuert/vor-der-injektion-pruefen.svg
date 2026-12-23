@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg vor einer Injektion: fünf Fragen nacheinander (Infekt, Kunstgelenk oder geplante Endoprothese, Gerinnungshemmer, Diabetes, Ziel Sehne, Wirbelsäule oder Hüfte); bei Ja die jeweilige Konsequenz rechts, bei allen Nein Aufklärung, sterile Injektion und Dokumentation</title>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334155"/></marker></defs>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#1f2937">Vor der Injektion: fünf Fragen</text>
+<rect x="30" y="70" width="400" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="119" font-size="20" fill="#1f2937">1  Infekt an Haut, Gelenk</text>
+<text x="48" y="145" font-size="20" fill="#1f2937">oder im Blut?</text>
+<rect x="490" y="70" width="290" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="504" y="107" font-size="18" fill="#1f2937">Keine Kortisoninjektion.</text>
+<text x="504" y="131" font-size="18" fill="#1f2937">Punktion zur Diagnostik</text>
+<text x="504" y="155" font-size="18" fill="#1f2937">ist etwas anderes.</text>
+<line x1="430" y1="125" x2="486" y2="125" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="446" y="117" font-size="18" fill="#c2410c" font-weight="bold">ja</text>
+<line x1="230" y1="180" x2="230" y2="206" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="240" y="200" font-size="18" fill="#0f766e" font-weight="bold">nein</text>
+<rect x="30" y="210" width="400" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="246" font-size="20" fill="#1f2937">2  Kunstgelenk dort oder</text>
+<text x="48" y="272" font-size="20" fill="#1f2937">Endoprothese in unter</text>
+<text x="48" y="298" font-size="20" fill="#1f2937">3 Monaten geplant?</text>
+<rect x="490" y="210" width="290" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="504" y="259" font-size="18" fill="#1f2937">Nur der Operateur</text>
+<text x="504" y="283" font-size="18" fill="#1f2937">entscheidet.</text>
+<line x1="430" y1="265" x2="486" y2="265" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="446" y="257" font-size="18" fill="#c2410c" font-weight="bold">ja</text>
+<line x1="230" y1="320" x2="230" y2="346" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="240" y="340" font-size="18" fill="#0f766e" font-weight="bold">nein</text>
+<rect x="30" y="350" width="400" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="399" font-size="20" fill="#1f2937">3  Gerinnungshemmer oder</text>
+<text x="48" y="425" font-size="20" fill="#1f2937">Blutungsneigung?</text>
+<rect x="490" y="350" width="290" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="504" y="387" font-size="18" fill="#1f2937">Hintergrund fragen:</text>
+<text x="504" y="411" font-size="18" fill="#1f2937">Fachinfo: Gegenanzeige,</text>
+<text x="504" y="435" font-size="18" fill="#1f2937">EULAR: meist vertretbar.</text>
+<line x1="430" y1="405" x2="486" y2="405" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="446" y="397" font-size="18" fill="#c2410c" font-weight="bold">ja</text>
+<line x1="230" y1="460" x2="230" y2="486" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="240" y="480" font-size="18" fill="#0f766e" font-weight="bold">nein</text>
+<rect x="30" y="490" width="400" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="552" font-size="20" fill="#1f2937">4  Diabetes?</text>
+<rect x="490" y="490" width="290" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="504" y="539" font-size="18" fill="#1f2937">Aufklären: Blutzucker</text>
+<text x="504" y="563" font-size="18" fill="#1f2937">an Tag 1 bis 3 messen.</text>
+<line x1="430" y1="545" x2="486" y2="545" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="446" y="537" font-size="18" fill="#c2410c" font-weight="bold">ja</text>
+<line x1="230" y1="600" x2="230" y2="626" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="240" y="620" font-size="18" fill="#0f766e" font-weight="bold">nein</text>
+<rect x="30" y="630" width="400" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="48" y="679" font-size="20" fill="#1f2937">5  Ziel in der Sehne, an der</text>
+<text x="48" y="705" font-size="20" fill="#1f2937">Wirbelsäule, im Hüftgelenk?</text>
+<rect x="490" y="630" width="290" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="504" y="667" font-size="18" fill="#1f2937">Nie in die Sehne.</text>
+<text x="504" y="691" font-size="18" fill="#1f2937">Wirbelsäule, Hüfte nur</text>
+<text x="504" y="715" font-size="18" fill="#1f2937">bildgesteuert, Erfahrene.</text>
+<line x1="430" y1="685" x2="486" y2="685" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="446" y="677" font-size="18" fill="#c2410c" font-weight="bold">ja</text>
+<line x1="230" y1="740" x2="230" y2="766" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<text x="240" y="760" font-size="18" fill="#0f766e" font-weight="bold">nein</text>
+<rect x="30" y="770" width="750" height="90" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+<text x="48" y="806" font-size="20" fill="#1f2937">Alles nein: Aufklärung und Einwilligung,</text>
+<text x="48" y="836" font-size="20" fill="#1f2937">steril injizieren, dokumentieren, Erreichbarkeit nennen.</text>
+</svg>

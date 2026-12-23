@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+<title>Vier Versorgungen der hüftnahen Femurfraktur im Schema: kanülierte Schrauben, dynamische Hüftschraube mit Platte, kurzer Nagel mit Schenkelhalsschraube, zementierte Duokopfprothese</title>
+<rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Implantate im Vergleich (Schema)</text>
+<g transform="translate(-128.8 9.2) scale(0.52)">
+<clipPath id="k0"><rect x="240" y="60" width="440" height="640"/></clipPath>
+<g clip-path="url(#k0)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<line x1="321" y1="297" x2="520" y2="172" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+<line x1="321" y1="297" x2="520" y2="172" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+<line x1="335" y1="319" x2="533" y2="194" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+<line x1="335" y1="319" x2="533" y2="194" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+<line x1="349" y1="341" x2="547" y2="216" stroke="#475569" stroke-width="16" stroke-linecap="round"/>
+<line x1="349" y1="341" x2="547" y2="216" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
+</g></g>
+<text x="100" y="470" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Schrauben</text>
+<text x="100" y="498" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">kanüliert</text>
+<text x="100" y="522" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">parallel</text>
+<text x="100" y="556" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">Schenkelhals</text>
+<text x="100" y="580" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">nicht verschoben</text>
+<g transform="translate(71.2 9.2) scale(0.52)">
+<clipPath id="k1"><rect x="240" y="60" width="440" height="640"/></clipPath>
+<g clip-path="url(#k1)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<line x1="300" y1="341" x2="529" y2="196" stroke="#475569" stroke-width="26" stroke-linecap="round"/>
+<line x1="300" y1="341" x2="529" y2="196" stroke="#94a3b8" stroke-width="18" stroke-linecap="round"/>
+<rect x="298" y="330" width="22" height="300" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="4"/>
+<line x1="300" y1="400" x2="410" y2="400" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+<line x1="300" y1="460" x2="410" y2="460" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+<line x1="300" y1="520" x2="410" y2="520" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+<line x1="300" y1="580" x2="410" y2="580" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+</g></g>
+<text x="300" y="470" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Gleitschraube (DHS)</text>
+<text x="300" y="498" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Schraube plus Platte</text>
+<text x="300" y="556" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">stabile 31A1</text>
+<g transform="translate(271.2 9.2) scale(0.52)">
+<clipPath id="k2"><rect x="240" y="60" width="440" height="640"/></clipPath>
+<g clip-path="url(#k2)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 C 420 186 462 160 500 142 L 525 241 C 490 262 455 285 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="555" cy="180" r="68" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M 338 150 L 372 150 L 380 300 L 378 620 L 360 632 L 352 620 L 350 300 Z" fill="#94a3b8" stroke="#475569" stroke-width="4"/>
+<line x1="296" y1="342" x2="529" y2="196" stroke="#475569" stroke-width="26" stroke-linecap="round"/>
+<line x1="296" y1="342" x2="529" y2="196" stroke="#94a3b8" stroke-width="18" stroke-linecap="round"/>
+<line x1="305" y1="585" x2="425" y2="585" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+</g></g>
+<text x="500" y="470" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Nagel</text>
+<text x="500" y="498" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">im Markraum</text>
+<text x="500" y="522" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">mit Kopfschraube</text>
+<text x="500" y="556" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">31A2/A3</text>
+<text x="500" y="580" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">A3 lang</text>
+<g transform="translate(471.2 9.2) scale(0.52)">
+<clipPath id="k3"><rect x="240" y="60" width="440" height="640"/></clipPath>
+<g clip-path="url(#k3)">
+<path d="M 320 740 L 320 380 C 318 330 290 290 288 240 C 286 190 300 155 335 150 C 365 146 380 170 392 200 L 432 184 L 468 300 C 456 308 449 314 445 320 C 470 330 478 360 462 372 C 445 382 425 385 415 400 L 410 740 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M 340 222 L 420 196 L 462 236 L 406 306 L 394 600 L 344 600 L 338 300 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="3"/>
+<path d="M 350 232 L 414 212 L 446 238 L 398 300 L 384 586 L 356 586 L 350 300 Z" fill="#94a3b8" stroke="#475569" stroke-width="4"/>
+<line x1="430" y1="232" x2="545" y2="182" stroke="#475569" stroke-width="26" stroke-linecap="round"/>
+<line x1="430" y1="232" x2="545" y2="182" stroke="#94a3b8" stroke-width="18" stroke-linecap="round"/>
+<circle cx="555" cy="178" r="70" fill="#94a3b8" stroke="#475569" stroke-width="4"/>
+<circle cx="555" cy="178" r="50" fill="#dbeafe" stroke="#475569" stroke-width="3"/>
+<circle cx="555" cy="178" r="28" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+</g></g>
+<text x="700" y="470" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Hemiprothese</text>
+<text x="700" y="498" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">zementiert</text>
+<text x="700" y="522" font-size="18" font-weight="400" fill="#1f2937" text-anchor="middle">Duokopf</text>
+<text x="700" y="556" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">Schenkelhals</text>
+<text x="700" y="580" font-size="18" font-weight="400" fill="#0f766e" text-anchor="middle">verschoben, alt</text>
+</svg>

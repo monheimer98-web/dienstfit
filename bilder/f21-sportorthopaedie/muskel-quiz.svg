@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="system-ui, sans-serif">
+<title>Quizbild: Längsschnitt durch einen Muskel mit Riss, Schema</title>
+<rect x="0" y="0" width="800" height="420" fill="#ffffff"/>
+<text x="400" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Längsschnitt durch einen Muskel (Schema)</text>
+<rect x="70" y="70" width="660" height="270" rx="30" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="100" y="95" width="600" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="100" y="133" width="600" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="100" y="171" width="287.0" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="413.0" y="171" width="287.0" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="100" y="209" width="287.0" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="413.0" y="209" width="287.0" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="100" y="247" width="600" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<rect x="100" y="285" width="600" height="26" rx="7" fill="#e7a6a0" stroke="#b9605a" stroke-width="1.5"/>
+<ellipse cx="400" cy="205" rx="34" ry="44" fill="#7f1d1d" fill-opacity="0.35"/>
+<text x="400" y="380" text-anchor="middle" font-size="19" fill="#1f2937">6 Faserbündel, Faszie gestrichelt, dunkel: Bluterguss</text>
+</svg>

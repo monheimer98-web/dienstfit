@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+  <title>Ablauf der ärztlichen Leichenschau auf Station</title>
+  <defs>
+    <marker id="pf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+  <text x="400" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Leichenschau auf Station: der Ablauf</text>
+
+  <!-- 1 -->
+  <rect x="30" y="62" width="740" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <circle cx="72" cy="114" r="24" fill="#0f766e"/><text x="72" y="121" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+  <text x="112" y="96" font-size="20" font-weight="700" fill="#1f2937">Tod feststellen</text>
+  <text x="112" y="124" font-size="18" fill="#1f2937">Kein Puls, keine Atmung; Reanimation nicht gewollt,</text>
+  <text x="112" y="150" font-size="18" fill="#1f2937">nicht angezeigt oder erfolglos. Uhrzeit notieren.</text>
+  <line x1="400" y1="166" x2="400" y2="186" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- 2 -->
+  <rect x="30" y="190" width="740" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <circle cx="72" cy="242" r="24" fill="#0f766e"/><text x="72" y="249" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+  <text x="112" y="224" font-size="20" font-weight="700" fill="#1f2937">Sicheres Todeszeichen nachweisen</text>
+  <text x="112" y="252" font-size="18" fill="#1f2937">Totenflecke meist nach 15 bis 30 Minuten.</text>
+  <text x="112" y="278" font-size="18" fill="#1f2937">Dann zügig zur Leichenschau, nicht bis zum Morgen.</text>
+  <line x1="400" y1="294" x2="400" y2="314" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- 3 -->
+  <rect x="30" y="318" width="740" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <circle cx="72" cy="370" r="24" fill="#0f766e"/><text x="72" y="377" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+  <text x="112" y="352" font-size="20" font-weight="700" fill="#1f2937">Vollständig entkleiden, gutes Licht</text>
+  <text x="112" y="380" font-size="18" fill="#1f2937">Verbände und Pflaster ab. Vorder- und Rückseite,</text>
+  <text x="112" y="406" font-size="18" fill="#1f2937">behaarte Kopfhaut, alle Körperöffnungen.</text>
+  <line x1="400" y1="422" x2="400" y2="442" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- 4 -->
+  <rect x="30" y="446" width="740" height="104" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <circle cx="72" cy="498" r="24" fill="#0f766e"/><text x="72" y="505" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+  <text x="112" y="480" font-size="20" font-weight="700" fill="#1f2937">Von Kopf bis Fuß, nach einem festen Plan</text>
+  <text x="112" y="508" font-size="18" fill="#1f2937">Bindehäute, Mund, hinter den Ohren, Hals, Brust,</text>
+  <text x="112" y="534" font-size="18" fill="#1f2937">Bauch, Rücken, Hände, After und Genitale, Beine.</text>
+  <line x1="400" y1="550" x2="400" y2="570" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- 5 -->
+  <rect x="30" y="574" width="740" height="130" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <circle cx="72" cy="639" r="24" fill="#c2410c"/><text x="72" y="646" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">5</text>
+  <text x="112" y="608" font-size="20" font-weight="700" fill="#c2410c">Todesart einordnen</text>
+  <text x="112" y="636" font-size="18" fill="#1f2937">Natürlich nur bei bekannter, tödlicher Krankheit,</text>
+  <text x="112" y="662" font-size="18" fill="#1f2937">deren Verlauf den Tod jetzt erwarten ließ, und ohne</text>
+  <text x="112" y="688" font-size="18" fill="#1f2937">jeden Hinweis auf äußere Einwirkung.</text>
+  <line x1="400" y1="704" x2="400" y2="724" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+
+  <!-- 6 zwei Wege -->
+  <rect x="30" y="728" width="355" height="160" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="207" y="760" text-anchor="middle" font-size="20" font-weight="700" fill="#0f766e">natürlich</text>
+  <text x="207" y="790" text-anchor="middle" font-size="18" fill="#1f2937">Todesbescheinigung</text>
+  <text x="207" y="816" text-anchor="middle" font-size="18" fill="#1f2937">ausfüllen, Kausalkette</text>
+  <text x="207" y="842" text-anchor="middle" font-size="18" fill="#1f2937">eintragen, Angehörige</text>
+  <text x="207" y="868" text-anchor="middle" font-size="18" fill="#1f2937">informieren</text>
+
+  <rect x="415" y="728" width="355" height="160" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="592" y="760" text-anchor="middle" font-size="20" font-weight="700" fill="#c2410c">nicht natürlich, ungeklärt</text>
+  <text x="592" y="790" text-anchor="middle" font-size="18" fill="#1f2937">Leichenschau abbrechen,</text>
+  <text x="592" y="816" text-anchor="middle" font-size="18" fill="#1f2937">nichts verändern,</text>
+  <text x="592" y="842" text-anchor="middle" font-size="18" fill="#1f2937">Polizei unverzüglich,</text>
+  <text x="592" y="868" text-anchor="middle" font-size="18" fill="#1f2937">Hintergrund informieren</text>
+
+  <text x="400" y="930" text-anchor="middle" font-size="18" fill="#334155">Im Zweifel nie „natürlich“ ankreuzen. Keine Polizei und keine Familie</text>
+  <text x="400" y="958" text-anchor="middle" font-size="18" fill="#334155">darf dich zu einer Einordnung drängen.</text>
+</svg>

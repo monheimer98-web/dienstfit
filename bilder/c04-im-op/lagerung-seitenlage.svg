@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="system-ui, sans-serif">
+  <title>Seitenlage zur Hüft-TEP von oben gesehen, ohne Beschriftung der gefährdeten Stellen (Schema für das Bildquiz)</title>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="40" y="42" font-size="25" font-weight="700" fill="#1f2937">Seitenlage zur Hüft-TEP (Schema)</text>
+  <text x="40" y="72" font-size="19" fill="#1f2937">Blick von oben: Patient liegt auf der linken Seite, rechte Hüfte oben</text>
+
+  <!-- OP-Tisch -->
+  <rect x="60" y="150" width="700" height="210" rx="10" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Armstützen (doppelt, nach vorn) -->
+  <rect x="170" y="360" width="190" height="40" rx="8" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="180" y="420" width="200" height="40" rx="8" fill="#e5e7eb" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="240" y1="360" x2="240" y2="356" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- Beckenstützen -->
+  <rect x="455" y="128" width="80" height="22" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="470" y="360" width="80" height="22" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+
+  <!-- untenliegendes linkes Bein, leicht gebeugt nach vorn -->
+  <g fill="#ecc7ae" stroke="#b07a5a" stroke-width="2">
+    <path d="M520 300 Q580 320 640 336 L700 330 Q730 326 742 338 L742 352 Q712 356 690 356 L632 360 Q570 346 512 330 Z"/>
+  </g>
+  <!-- Polster unter dem untenliegenden Knie und Knöchel -->
+  <rect x="612" y="326" width="58" height="40" rx="10" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+  <!-- Rumpf (rechte Flanke oben sichtbar) -->
+  <g fill="#f6d7c3" stroke="#b07a5a" stroke-width="2">
+    <rect x="160" y="186" width="300" height="134" rx="50"/>
+    <!-- Becken -->
+    <ellipse cx="500" cy="250" rx="70" ry="68"/>
+    <!-- oberes rechtes Bein, gestreckt -->
+    <path d="M540 214 L690 232 Q740 238 744 252 Q744 268 700 272 L545 292 Z"/>
+    <!-- Kopf -->
+    <circle cx="120" cy="250" r="44"/>
+    <!-- Arme nach vorn auf den Armstützen -->
+    <path d="M205 300 Q215 340 222 372 L330 378 Q344 380 344 390 Q342 398 330 398 L212 396 Q194 392 192 370 L186 308 Z"/>
+    <path d="M232 312 Q246 380 250 432 L352 438 Q366 440 366 450 Q364 458 352 458 L240 456 Q222 452 220 430 L214 318 Z"/>
+  </g>
+
+  <!-- Thoraxrolle (unter dem Brustkorb, gestrichelt, verdeckt) -->
+  <rect x="236" y="196" width="46" height="120" rx="14" fill="none" stroke="#475569" stroke-width="2.5" stroke-dasharray="8 6"/>
+
+  <!-- Legende -->
+  <g font-size="19" fill="#1f2937">
+    <text x="40" y="510">Gestrichelt: Rolle unter dem Brustkorb (von oben verdeckt)</text>
+    <text x="40" y="540">Graue Stützen: Beckenstützen hinten und vorn, Armstützen</text>
+    <text x="40" y="570">Blau gestrichelt: Polster unter dem untenliegenden Knie</text>
+  </g>
+</svg>

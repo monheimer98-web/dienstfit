@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" font-family="system-ui, sans-serif">
+<title>Wo Patienten mit Hüftarthrose den Schmerz einzeichnen: Trochanter 77, Leiste 53, Oberschenkel vorn und außen 42, Gesäß 38, Knie 17, Unterschenkel 15 Prozent</title>
+<rect x="0" y="0" width="800" height="690" fill="#ffffff"/>
+<text x="400.0" y="34.0" font-size="24" text-anchor="middle" fill="#1f2937" font-weight="700">Hüftarthrose: Wo tut es weh?</text>
+<text x="400.0" y="62.0" font-size="18" text-anchor="middle" fill="#334155">108 Schmerzzeichnungen aus der Hausarztpraxis, rechte Seite als Schema</text>
+<path d="M420,100 L288,100 Q258,170 266,260 Q276,360 292,410 Q284,480 300,560 L304,612 L338,612 L342,560 Q356,480 350,410 Q362,330 366,250 L420,240 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475,100 L607,100 Q637,170 629,260 Q619,360 603,410 Q611,480 595,560 L591,612 L557,612 L553,560 Q539,480 545,410 Q533,330 529,250 L475,240 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330.0" y="650.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">von vorn</text>
+<text x="560.0" y="650.0" font-size="20" text-anchor="middle" fill="#1f2937" font-weight="700">von hinten</text>
+<ellipse cx="274" cy="205" rx="17" ry="30" fill="#c2410c" fill-opacity="0.75" stroke="#c2410c" stroke-width="2" transform="rotate(0 274 205)"/>
+<ellipse cx="338" cy="205" rx="32" ry="17" fill="#c2410c" fill-opacity="0.55" stroke="#c2410c" stroke-width="2" transform="rotate(35 338 205)"/>
+<ellipse cx="304" cy="310" rx="32" ry="62" fill="#c2410c" fill-opacity="0.42" stroke="#c2410c" stroke-width="2" transform="rotate(0 304 310)"/>
+<ellipse cx="322" cy="412" rx="30" ry="24" fill="#c2410c" fill-opacity="0.18" stroke="#c2410c" stroke-width="2" transform="rotate(0 322 412)"/>
+<ellipse cx="320" cy="510" rx="26" ry="56" fill="#c2410c" fill-opacity="0.14" stroke="#c2410c" stroke-width="2" transform="rotate(0 320 510)"/>
+<ellipse cx="557" cy="185" rx="48" ry="46" fill="#c2410c" fill-opacity="0.38" stroke="#c2410c" stroke-width="2" transform="rotate(0 557 185)"/>
+<text x="212.0" y="190.0" font-size="19" text-anchor="end" fill="#1f2937" font-weight="700">Trochanter 77 %</text>
+<line x1="218.0" y1="184.0" x2="257.0" y2="202.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="212.0" y="300.0" font-size="19" text-anchor="end" fill="#1f2937" font-weight="700">Oberschenkel 42 %</text>
+<line x1="218.0" y1="294.0" x2="272.0" y2="305.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="212.0" y="324.0" font-size="18" text-anchor="end" fill="#1f2937">vorn und außen</text>
+<text x="212.0" y="416.0" font-size="19" text-anchor="end" fill="#1f2937" font-weight="700">Knie 17 %</text>
+<line x1="218.0" y1="410.0" x2="292.0" y2="412.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="212.0" y="512.0" font-size="19" text-anchor="end" fill="#1f2937" font-weight="700">Unterschenkel 15 %</text>
+<line x1="218.0" y1="506.0" x2="294.0" y2="510.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="650.0" y="190.0" font-size="19" text-anchor="start" fill="#1f2937" font-weight="700">Gesäß 38 %</text>
+<line x1="644.0" y1="184.0" x2="605.0" y2="185.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="350.0" y="92.0" font-size="19" text-anchor="middle" fill="#1f2937" font-weight="700">Leiste 53 %</text>
+<line x1="346.0" y1="98.0" x2="340.0" y2="190.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="650.0" y="300.0" font-size="19" text-anchor="start" fill="#0f766e" font-weight="700">Nur am Knie:</text>
+<text x="650.0" y="326.0" font-size="18" text-anchor="start" fill="#1f2937">kein einziger</text>
+<text x="650.0" y="350.0" font-size="18" text-anchor="start" fill="#1f2937">Patient</text>
+<text x="400.0" y="680.0" font-size="18" text-anchor="middle" fill="#334155">Mehrere Orte pro Patient möglich. Poulsen 2016, nur einseitige Hüftarthrose.</text>
+</svg>

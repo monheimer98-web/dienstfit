@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 468" font-family="system-ui, sans-serif">
+<title>Silfverskiöld-Test mit gestrecktem und gebeugtem Knie</title>
+<rect width="800" height="468" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<text x="400" y="34" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="700">Silfverskiöld-Test: Hebt sich der Fuß?</text>
+<text x="205" y="74" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="700">Knie gestreckt</text>
+<text x="600" y="74" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="700">Knie 90° gebeugt</text>
+<rect x="20" y="222" width="290" height="14" rx="4" fill="#cbd5e1"/><g transform="translate(330 190) rotate(-72) scale(1 1)"><path d="M-22 -8 Q-34 18 -24 34 L78 34 Q92 32 88 20 Q60 10 22 -14" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><path d="M40 190L180 190L322 190" fill="none" stroke="#334155" stroke-width="48" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 190L180 190L322 190" fill="none" stroke="#f6d7c3" stroke-width="42" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M160 198 Q215 216 262 203 L338 214" fill="none" stroke="#b91c1c" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="330.0" y1="190.0" x2="330.0" y2="88.0" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="180" cy="186" r="15" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><text x="322" y="112" font-size="19" fill="#0f766e" text-anchor="end">90°</text>
+<text x="200" y="284" font-size="20" fill="#c2410c" text-anchor="middle" font-weight="700">Fuß bleibt unter Neutral</text>
+<text x="200" y="312" font-size="19" fill="#1f2937" text-anchor="middle">Gastrocnemius gespannt</text>
+<rect x="440" y="176" width="140" height="14" rx="4" fill="#cbd5e1"/><g transform="translate(610 280) rotate(-14) scale(1 1)"><path d="M-22 -8 Q-34 18 -24 34 L78 34 Q92 32 88 20 Q60 10 22 -14" fill="#f6d7c3" stroke="#334155" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g><path d="M456 145L610 145L610 268" fill="none" stroke="#334155" stroke-width="48" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M456 145L610 145L610 268" fill="none" stroke="#f6d7c3" stroke-width="42" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M588 166 Q580 205 596 235 L594 306" fill="none" stroke="#b91c1c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 9"/>
+<line x1="610.0" y1="314.0" x2="735.0" y2="314.0" stroke="#0f766e" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="610" cy="147" r="15" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/><path d="M724 312 A116 116 0 0 0 716 268" fill="none" stroke="#0f766e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#pa)"/>
+<text x="600" y="352" font-size="20" fill="#0f766e" text-anchor="middle" font-weight="700">Fuß geht über Neutral</text>
+<text x="600" y="380" font-size="19" fill="#1f2937" text-anchor="middle">Gastrocnemius entspannt</text>
+<text x="400" y="422" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="700">Unterschied zwischen beiden: Der Gastrocnemius ist verkürzt.</text>
+<text x="400" y="450" font-size="19" fill="#1f2937" text-anchor="middle">In beiden Stellungen gleich wenig: auch Soleus, Achillessehne oder Gelenk.</text>
+
+</svg>

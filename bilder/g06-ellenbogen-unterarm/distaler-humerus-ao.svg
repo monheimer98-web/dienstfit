@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="system-ui, sans-serif">
+<title>Distale Humerusfraktur nach AO/OTA als drei Schemata eines rechten distalen Oberarms von vorn: 13A extraartikulär, 13B teilartikulär, 13C vollständig artikulär</title>
+<rect x="0" y="0" width="800" height="440" fill="#ffffff"/>
+<path d="M105,20 L155,20 L157,140 C170,162 200,172 214,192 Q218,212 198,214 L192,230 Q172,250 152,238 Q140,226 128,238 Q120,246 112,240 Q96,256 78,240 Q64,224 68,206 Q58,188 70,170 C88,152 102,146 105,134 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="135" cy="186" rx="16" ry="13" fill="#e6d5ad" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M372,20 L422,20 L424,140 C437,162 467,172 481,192 Q485,212 465,214 L459,230 Q439,250 419,238 Q407,226 395,238 Q387,246 379,240 Q363,256 345,240 Q331,224 335,206 Q325,188 337,170 C355,152 369,146 372,134 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="402" cy="186" rx="16" ry="13" fill="#e6d5ad" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M639,20 L689,20 L691,140 C704,162 734,172 748,192 Q752,212 732,214 L726,230 Q706,250 686,238 Q674,226 662,238 Q654,246 646,240 Q630,256 612,240 Q598,224 602,206 Q592,188 604,170 C622,152 636,146 639,134 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="669" cy="186" rx="16" ry="13" fill="#e6d5ad" stroke="#b79f6e" stroke-width="1.5"/>
+<line x1="66" y1="172" x2="210" y2="186" stroke="#c2410c" stroke-width="3.5"/>
+<line x1="391" y1="242" x2="341" y2="156" stroke="#c2410c" stroke-width="3.5"/>
+<line x1="600" y1="168" x2="744" y2="184" stroke="#c2410c" stroke-width="3.5"/>
+<line x1="656" y1="242" x2="666" y2="176" stroke="#c2410c" stroke-width="3.5"/>
+<text x="30" y="280" font-size="18" fill="#334155">außen</text>
+<text x="250" y="280" font-size="18" fill="#334155" text-anchor="end">innen</text>
+<text x="135" y="315" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">13A</text>
+<text x="135" y="340" font-size="18" fill="#1f2937" text-anchor="middle">extraartikulär:</text>
+<text x="135" y="363" font-size="18" fill="#1f2937" text-anchor="middle">Gelenk heil</text>
+<text x="402" y="315" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">13B</text>
+<text x="402" y="340" font-size="18" fill="#1f2937" text-anchor="middle">teilartikulär: ein</text>
+<text x="402" y="363" font-size="18" fill="#1f2937" text-anchor="middle">Teil bleibt am Schaft</text>
+<text x="669" y="315" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">13C</text>
+<text x="669" y="340" font-size="18" fill="#1f2937" text-anchor="middle">vollständig artikulär:</text>
+<text x="669" y="363" font-size="18" fill="#1f2937" text-anchor="middle">Gelenk ganz ab</text>
+<text x="400" y="420" font-size="18" fill="#1f2937" text-anchor="middle">Rechts, von vorn: außen (Capitulum) links, innen rechts</text>
+</svg>

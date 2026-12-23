@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="system-ui, sans-serif">
+  <title>Entscheidungsweg: Was folgt aus einer positiven oder negativen eFAST</title>
+  <rect x="0" y="0" width="800" height="760" fill="#ffffff"/>
+  <defs>
+    <marker id="pfeil" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g font-size="18" fill="#1f2937" text-anchor="middle">
+    <!-- Start -->
+    <rect x="200" y="20" width="400" height="64" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+    <text x="400" y="47" font-weight="bold">eFAST im ersten Untersuchungsgang</text>
+    <text x="400" y="72">sechs Schnitte, feste Reihenfolge</text>
+    <line x1="330" y1="84" x2="200" y2="128" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <line x1="470" y1="84" x2="600" y2="128" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <!-- positiv -->
+    <rect x="20" y="132" width="360" height="84" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="200" y="160" font-weight="bold" fill="#c2410c">Positiv</text>
+    <text x="200" y="184">freie Flüssigkeit, Perikarderguss,</text>
+    <text x="200" y="206">Hämato- oder Pneumothorax</text>
+    <line x1="200" y1="216" x2="200" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <rect x="20" y="254" width="360" height="84" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="200" y="282">Kreislauf trotz Volumen und</text>
+    <text x="200" y="304">Gerinnungstherapie instabil?</text>
+    <text x="200" y="326" font-style="italic">ja oder nein</text>
+    <line x1="120" y1="338" x2="110" y2="376" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <line x1="280" y1="338" x2="290" y2="376" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <rect x="20" y="380" width="176" height="210" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="108" y="408" font-weight="bold" fill="#c2410c">ja</text>
+    <text x="108" y="432">sofort</text>
+    <text x="108" y="456">Teamleader,</text>
+    <text x="108" y="480">Oberarzt:</text>
+    <text x="108" y="504">Blutung stillen</text>
+    <text x="108" y="528">oder entlasten,</text>
+    <text x="108" y="552">vor dem CT</text>
+    <text x="108" y="578">(h02, a23)</text>
+    <rect x="204" y="380" width="176" height="210" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="292" y="408" font-weight="bold">nein</text>
+    <text x="292" y="434">CT zur genauen</text>
+    <text x="292" y="458">Einordnung;</text>
+    <text x="292" y="482">bis dahin</text>
+    <text x="292" y="506">wiederholen,</text>
+    <text x="292" y="530">wenn es</text>
+    <text x="292" y="554">schlechter wird</text>
+    <!-- negativ -->
+    <rect x="420" y="132" width="360" height="84" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="160" font-weight="bold">Negativ</text>
+    <text x="600" y="184">nichts gefunden:</text>
+    <text x="600" y="206" font-weight="bold" fill="#c2410c">nichts ausgeschlossen</text>
+    <line x1="600" y1="216" x2="600" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <rect x="420" y="254" width="360" height="150" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="282" font-weight="bold">Wiederholen</text>
+    <text x="600" y="308">wenn der Kreislauf schlechter wird,</text>
+    <text x="600" y="332">wenn der Befund unklar ist,</text>
+    <text x="600" y="356">vor dem Verlassen</text>
+    <text x="600" y="380">des Schockraums</text>
+    <line x1="600" y1="404" x2="600" y2="436" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+    <rect x="420" y="440" width="360" height="150" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+    <text x="600" y="468" font-weight="bold">CT nach Verletzungsmuster</text>
+    <text x="600" y="494">vor allem bei schwerer Verletzung,</text>
+    <text x="600" y="518">Beckenbruch, unteren Rippen,</text>
+    <text x="600" y="542">Lendenwirbelsäule, Blut im Urin,</text>
+    <text x="600" y="566">penetrierender Verletzung</text>
+    <!-- Fuß -->
+    <rect x="20" y="612" width="760" height="136" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="400" y="642" font-weight="bold" fill="#c2410c">Was die eFAST nicht sieht</text>
+    <text x="400" y="670">Retroperitoneum und Mediastinum, kleine Mengen (sicher erst ab etwa 200 ml),</text>
+    <text x="400" y="696">Organverletzungen ohne freie Flüssigkeit, Herzverletzung ohne Erguss.</text>
+    <text x="400" y="724">Die eFAST darf das Ganzkörper-CT nicht verzögern.</text>
+  </g>
+</svg>

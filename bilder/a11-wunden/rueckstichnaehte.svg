@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="system-ui, sans-serif">
+<title>Rückstichnähte im Querschnitt: Donati links, Allgöwer rechts (eigenes Schema)</title>
+<rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+<text x="400" y="32" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Rückstichnähte (Schema)</text>
+
+<!-- Panel Donati: ox = 10 -->
+<text x="205" y="74" font-size="21" font-weight="700" fill="#0f766e" text-anchor="middle">Donati</text>
+<path d="M15 150 L195 150 L199 300 L15 300 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M215 150 L395 150 L395 300 L211 300 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M15 150 L195 150 L197 205 L15 205 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M215 150 L395 150 L395 205 L213 205 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<!-- fern-tief -->
+<path d="M95 150 C85 270 150 292 205 292 C260 292 325 270 315 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<!-- Schlaufe oben B -->
+<path d="M315 150 C315 118 270 118 270 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<!-- nah-flach -->
+<path d="M270 150 C272 182 240 184 205 184 C170 184 138 182 140 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<!-- Knoten auf Seite A -->
+<path d="M95 150 C95 118 140 118 140 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<circle cx="117" cy="126" r="7" fill="#0f766e"/>
+<text x="86" y="146" font-size="18" fill="#1f2937" text-anchor="end">1</text>
+<text x="324" y="146" font-size="18" fill="#1f2937" text-anchor="start">2</text>
+<text x="262" y="146" font-size="18" fill="#1f2937" text-anchor="end">3</text>
+<text x="148" y="146" font-size="18" fill="#1f2937" text-anchor="start">4</text>
+
+<!-- Panel Allgöwer: ox = 405 -->
+<text x="600" y="74" font-size="21" font-weight="700" fill="#0f766e" text-anchor="middle">Allgöwer</text>
+<path d="M410 150 L590 150 L594 300 L410 300 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M610 150 L790 150 L790 300 L606 300 Z" fill="#fef3c7" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M410 150 L590 150 L592 205 L410 205 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<path d="M610 150 L790 150 L790 205 L608 205 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="1.5"/>
+<!-- fern-tief auf A, Gegenseite nur intrakutan -->
+<path d="M490 150 C480 270 545 292 600 292 C655 292 705 262 690 184 C684 166 660 168 640 172 L600 176 L535 176 C535 168 535 158 535 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<path d="M490 150 C490 118 535 118 535 150" fill="none" stroke="#0f766e" stroke-width="4"/>
+<circle cx="512" cy="126" r="7" fill="#0f766e"/>
+<text x="481" y="146" font-size="18" fill="#1f2937" text-anchor="end">1</text>
+<text x="543" y="146" font-size="18" fill="#1f2937" text-anchor="start">2</text>
+<text x="650" y="120" font-size="18" fill="#c2410c">kein Ausstich</text>
+<line x1="690" y1="126" x2="686" y2="170" stroke="#c2410c" stroke-width="1.5"/>
+
+<!-- Texte -->
+<text x="205" y="340" font-size="18" fill="#1f2937" text-anchor="middle">1 → 2 weit vom Rand und tief,</text>
+<text x="205" y="364" font-size="18" fill="#1f2937" text-anchor="middle">3 → 4 nah am Rand und flach.</text>
+<text x="205" y="398" font-size="18" fill="#1f2937" text-anchor="middle">Faden tritt viermal durch die</text>
+<text x="205" y="422" font-size="18" fill="#1f2937" text-anchor="middle">Haut. Entlastet Spannung,</text>
+<text x="205" y="446" font-size="18" fill="#1f2937" text-anchor="middle">stülpt die Ränder aus.</text>
+
+<text x="600" y="340" font-size="18" fill="#1f2937" text-anchor="middle">Wie Donati, aber auf der</text>
+<text x="600" y="364" font-size="18" fill="#1f2937" text-anchor="middle">Gegenseite bleibt der Faden</text>
+<text x="600" y="388" font-size="18" fill="#1f2937" text-anchor="middle">in der Haut (intrakutan) und</text>
+<text x="600" y="412" font-size="18" fill="#1f2937" text-anchor="middle">durchsticht die Oberhaut nicht.</text>
+<text x="400" y="496" font-size="18" fill="#1f2937" text-anchor="middle">Beide: für Wunden unter Spannung, zum Beispiel über Gelenken.</text>
+</svg>

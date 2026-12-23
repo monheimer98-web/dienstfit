@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="system-ui, sans-serif">
+<title>Rechter Oberarm von hinten mit Nervenverlauf, ohne Beschriftung (Bildquiz), Schema</title>
+<rect x="0" y="0" width="800" height="800" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Oberarmschaft: Wo ist was?</text>
+<text x="400" y="60" font-size="18" fill="#334155" text-anchor="middle">Rechter Oberarm von hinten, Schema</text>
+<text x="30" y="92" font-size="18" fill="#334155">← medial</text>
+<text x="770" y="92" font-size="18" fill="#334155" text-anchor="end">lateral →</text>
+
+<path d="M 300,600 L 300,262 C 296,232 270,214 236,206 A 60 60 0 0 1 270,92 C 310,92 350,100 364,126 C 376,152 362,205 352,250 L 352,600 C 356,640 392,660 398,688 C 402,710 384,724 362,724 L 300,726 C 270,726 250,712 236,700 C 214,690 216,676 232,668 C 270,650 298,630 300,600 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<ellipse cx="326" cy="680" rx="22" ry="26" fill="#eadbb8" stroke="#b79f6e" stroke-width="2"/>
+
+<line x1="215" y1="262" x2="215" y2="620" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="262" x2="225" y2="262" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="381" x2="225" y2="381" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="500" x2="225" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="205" y1="620" x2="225" y2="620" stroke="#334155" stroke-width="2"/>
+<text x="195" y="328" font-size="18" fill="#1f2937" text-anchor="end">oberes Drittel</text>
+<text x="195" y="447" font-size="18" fill="#1f2937" text-anchor="end">mittleres Drittel</text>
+<text x="195" y="566" font-size="18" fill="#1f2937" text-anchor="end">unteres Drittel</text>
+
+<rect x="288" y="462" width="84" height="96" rx="6" fill="#c2410c" fill-opacity="0.15" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 4"/>
+
+<line x1="360" y1="390" x2="392" y2="690" stroke="#64748b" stroke-width="2" stroke-dasharray="3 4"/>
+
+<path d="M 160,240 C 220,260 270,300 300,330 C 320,370 340,420 356,460 C 364,478 370,492 374,505" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round"/>
+<path d="M 374,505 C 380,560 386,610 392,650 C 396,680 400,700 404,730" fill="none" stroke="#eab308" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 9"/>
+
+
+</svg>

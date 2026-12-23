@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 764" font-family="system-ui, sans-serif">
+<title>Karte der Warnzeichen mit Kunstgelenk in drei Stufen: sofort, heute noch, bald</title>
+<rect x="0" y="0" width="800" height="764" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="start">Warnzeichen mit Kunstgelenk</text>
+<text x="20" y="66" font-size="18" fill="#1f2937" text-anchor="start">Zum Erklären am Bett und in der Sprechstunde</text>
+<rect x="20" y="86" width="760" height="298" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+<text x="40" y="118" font-size="20" fill="#b91c1c" font-weight="bold" text-anchor="start">Sofort den Notruf 112 oder in die Notaufnahme</text>
+<circle cx="52" cy="144" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="150" font-size="18" fill="#1f2937" text-anchor="start">Plötzliche Luftnot oder Brustschmerz</text>
+<circle cx="52" cy="174" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="180" font-size="18" fill="#1f2937" text-anchor="start">Bein nach Sturz oder Ruck verdreht, verkürzt oder nicht belastbar</text>
+<circle cx="52" cy="204" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="210" font-size="18" fill="#1f2937" text-anchor="start">Fieber mit Schüttelfrost, Verwirrtheit oder Kreislaufschwäche</text>
+<circle cx="52" cy="234" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="240" font-size="18" fill="#1f2937" text-anchor="start">Fuß kalt, taub oder nicht mehr zu bewegen</text>
+<circle cx="52" cy="264" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="270" font-size="18" fill="#1f2937" text-anchor="start">Schmerz viel stärker als erwartet, Bein prall und hart</text>
+<circle cx="52" cy="294" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="300" font-size="18" fill="#1f2937" text-anchor="start">Knie lässt sich nicht mehr aus eigener Kraft strecken</text>
+<circle cx="52" cy="324" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="330" font-size="18" fill="#1f2937" text-anchor="start">Gelenk neu heiß, rot, dick, oder Fieber mit Schmerz im Gelenk</text>
+<circle cx="52" cy="354" r="6" fill="#b91c1c" stroke="none" stroke-width="2"/>
+<text x="72" y="360" font-size="18" fill="#1f2937" text-anchor="start">Wunde nässt mit Rötung, Wärme oder Fieber; Eiter oder neue Fistel</text>
+<rect x="20" y="400" width="760" height="178" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="40" y="432" font-size="20" fill="#c2410c" font-weight="bold" text-anchor="start">Heute noch in der Klinik melden</text>
+<circle cx="52" cy="458" r="6" fill="#c2410c" stroke="none" stroke-width="2"/>
+<text x="72" y="464" font-size="18" fill="#1f2937" text-anchor="start">Wunde nässt ohne Rötung und ohne Fieber</text>
+<circle cx="52" cy="488" r="6" fill="#c2410c" stroke="none" stroke-width="2"/>
+<text x="72" y="494" font-size="18" fill="#1f2937" text-anchor="start">Wade oder Bein neu geschwollen und schmerzhaft</text>
+<circle cx="52" cy="518" r="6" fill="#c2410c" stroke="none" stroke-width="2"/>
+<text x="72" y="524" font-size="18" fill="#1f2937" text-anchor="start">Schmerz nimmt nach guter Phase wieder deutlich zu</text>
+<circle cx="52" cy="548" r="6" fill="#c2410c" stroke="none" stroke-width="2"/>
+<text x="72" y="554" font-size="18" fill="#1f2937" text-anchor="start">Gelenk gibt nach oder knickt weg</text>
+<rect x="20" y="594" width="760" height="118" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="40" y="626" font-size="20" fill="#0f766e" font-weight="bold" text-anchor="start">Bald einen Termin machen</text>
+<circle cx="52" cy="652" r="6" fill="#0f766e" stroke="none" stroke-width="2"/>
+<text x="72" y="658" font-size="18" fill="#1f2937" text-anchor="start">Neuer Anlauf- oder Belastungsschmerz (Leiste, Oberschenkel, Knie)</text>
+<circle cx="52" cy="682" r="6" fill="#0f766e" stroke="none" stroke-width="2"/>
+<text x="72" y="688" font-size="18" fill="#1f2937" text-anchor="start">Knie wird steifer statt beweglicher</text>
+<text x="20" y="742" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">Kein Antibiotikum auf Verdacht vor der Abklärung, außer bei Sepsis.</text>
+</svg>

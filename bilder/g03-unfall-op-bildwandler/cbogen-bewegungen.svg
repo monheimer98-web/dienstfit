@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="system-ui, sans-serif">
+<title>Schema: C-Bogen vom Fußende des Tisches gesehen. Röhre unten, Bildverstärker oben, Patient auf dem Tisch im Bogen. Eingezeichnet sind die Bewegungen: heben und senken, zum Tisch hin und weg, rollen über und unter für die seitliche Aufnahme, kippen kopfwärts und fußwärts um den Arm, schwenken um die Säule. Unten die Regel für die Ansage: Bewegung, Richtung, Ausmaß, eine Bewegung zur Zeit</title>
+<rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+<defs>
+<marker id="ak" markerWidth="16" markerHeight="16" refX="13" refY="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L16,8 L0,16 z" fill="#0f766e"/></marker>
+</defs>
+<text x="400" y="32" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">C-Bogen vom Fußende gesehen (Schema)</text>
+<!-- Boden -->
+<line x1="20" y1="600" x2="780" y2="600" stroke="#94a3b8" stroke-width="2"/>
+<!-- Tisch mit Säule -->
+<rect x="130" y="372" width="320" height="16" rx="4" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="388" width="34" height="212" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<!-- Patient Querschnitt -->
+<ellipse cx="300" cy="340" rx="110" ry="32" fill="#f6d7c3" stroke="#b07a5c" stroke-width="2"/>
+<!-- Bogen -->
+<path d="M300 110 A230 230 0 0 1 300 570" fill="none" stroke="#94a3b8" stroke-width="26"/>
+<path d="M300 110 A230 230 0 0 1 300 570" fill="none" stroke="#475569" stroke-width="2"/>
+<!-- Bildverstärker oben, Röhre unten -->
+<rect x="240" y="92" width="120" height="34" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<text x="230" y="116" font-size="18" fill="#1f2937" text-anchor="end">Bildverstärker</text>
+<rect x="270" y="550" width="60" height="40" rx="6" fill="#475569" stroke="#1f2937" stroke-width="2"/>
+<text x="260" y="577" font-size="18" fill="#1f2937" text-anchor="end">Röhre</text>
+<line x1="300" y1="550" x2="300" y2="126" stroke="#0f766e" stroke-width="3" stroke-dasharray="9 6"/>
+<!-- Halterung und Arm -->
+<rect x="512" y="318" width="56" height="64" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<rect x="568" y="334" width="104" height="30" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<!-- Säule und Fuß -->
+<rect x="672" y="300" width="46" height="250" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<rect x="600" y="540" width="180" height="44" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<circle cx="622" cy="590" r="10" fill="#475569"/><circle cx="758" cy="590" r="10" fill="#475569"/>
+<!-- 1 heben/senken -->
+<line x1="748" y1="300" x2="748" y2="420" stroke="#0f766e" stroke-width="4" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text x="790" y="450" font-size="18" fill="#0f766e" font-weight="700" text-anchor="end">heben,</text>
+<text x="790" y="474" font-size="18" fill="#0f766e" font-weight="700" text-anchor="end">senken</text>
+<!-- 2 rein/raus -->
+<line x1="560" y1="300" x2="668" y2="300" stroke="#0f766e" stroke-width="4" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text x="560" y="250" font-size="18" fill="#0f766e" font-weight="700">zum Tisch hin,</text>
+<text x="560" y="274" font-size="18" fill="#0f766e" font-weight="700">vom Tisch weg</text>
+<!-- 3 rollen -->
+<path d="M440 150 A200 200 0 0 1 494 210" fill="none" stroke="#0f766e" stroke-width="4" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text x="470" y="112" font-size="18" fill="#0f766e" font-weight="700">rollen über, unter:</text>
+<text x="470" y="136" font-size="18" fill="#0f766e" font-weight="700">a.p. bis seitlich</text>
+<!-- 4 kippen -->
+<circle cx="540" cy="350" r="13" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="540" cy="350" r="4" fill="#0f766e"/>
+<text x="534" y="420" font-size="18" fill="#0f766e" font-weight="700">kippen</text>
+<text x="534" y="442" font-size="18" fill="#0f766e" font-weight="700">kopfwärts,</text>
+<text x="534" y="464" font-size="18" fill="#0f766e" font-weight="700">fußwärts</text>
+<text x="534" y="486" font-size="18" fill="#0f766e" font-weight="700">(um den Arm)</text>
+<line x1="540" y1="402" x2="540" y2="366" stroke="#0f766e" stroke-width="2"/>
+<!-- 5 schwenken -->
+<text x="474" y="510" font-size="18" fill="#0f766e" font-weight="700">schwenken</text>
+<text x="474" y="532" font-size="18" fill="#0f766e" font-weight="700">(um die Säule)</text>
+<!-- Regel -->
+<rect x="20" y="618" width="760" height="88" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="40" y="650" font-size="18" fill="#1f2937">Ansage: <tspan font-weight="700">Bewegung, Richtung, Ausmaß.</tspan> Eine Bewegung zur Zeit,</text>
+<text x="40" y="680" font-size="18" fill="#1f2937">zum Beispiel: „Kippen kopfwärts 20 Grad.“ Dann: „Rollen über 30 Grad.“</text>
+</svg>

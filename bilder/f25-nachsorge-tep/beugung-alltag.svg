@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="system-ui, sans-serif">
+<title>Balkenschema: benötigte Kniebeugung für Gehen, Ergometer, Treppe, Stuhl und Badewanne mit Linie bei 110 Grad</title>
+<rect x="0" y="0" width="800" height="580" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="start">Wie viel Kniebeugung braucht der Alltag?</text>
+<text x="20" y="66" font-size="18" fill="#1f2937" text-anchor="start">Messwerte gesunder Menschen, gerundet, Kniebeugung in Grad</text>
+<line x1="250.0" y1="112" x2="250.0" y2="440" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="250.0" y="102" font-size="18" fill="#1f2937" text-anchor="middle">0°</text>
+<line x1="352.0" y1="112" x2="352.0" y2="440" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="352.0" y="102" font-size="18" fill="#1f2937" text-anchor="middle">30°</text>
+<line x1="454.0" y1="112" x2="454.0" y2="440" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="454.0" y="102" font-size="18" fill="#1f2937" text-anchor="middle">60°</text>
+<line x1="556.0" y1="112" x2="556.0" y2="440" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="556.0" y="102" font-size="18" fill="#1f2937" text-anchor="middle">90°</text>
+<line x1="760.0" y1="112" x2="760.0" y2="440" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="760.0" y="102" font-size="18" fill="#1f2937" text-anchor="middle">150°</text>
+<text x="20" y="154" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">Gehen, Schräge</text>
+<rect x="250.0" y="128" width="306.0" height="40" rx="0" fill="#0f766e" stroke="none" stroke-width="2"/>
+<text x="403.0" y="154" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">unter 90°</text>
+<text x="20" y="214" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">Ergometer</text>
+<rect x="406.4" y="188" width="224.39999999999998" height="40" rx="0" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="518.5999999999999" y="214" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">46 bis 112°</text>
+<text x="20" y="274" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">Treppe</text>
+<rect x="250.0" y="248" width="306.0" height="40" rx="0" fill="#99d5cf" stroke="none" stroke-width="2"/>
+<rect x="556.0" y="248" width="102.0" height="40" rx="0" fill="#0f766e" stroke="none" stroke-width="2"/>
+<text x="403.0" y="274" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">90 bis 120°</text>
+<text x="20" y="334" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">Stuhl, Aufstehen</text>
+<rect x="250.0" y="308" width="306.0" height="40" rx="0" fill="#99d5cf" stroke="none" stroke-width="2"/>
+<rect x="556.0" y="308" width="102.0" height="40" rx="0" fill="#0f766e" stroke="none" stroke-width="2"/>
+<text x="403.0" y="334" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">90 bis 120°</text>
+<text x="20" y="394" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="start">Badewanne</text>
+<rect x="250.0" y="368" width="459.0" height="40" rx="0" fill="#c2410c" stroke="none" stroke-width="2"/>
+<text x="479.5" y="394" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">etwa 135°</text>
+<line x1="624.0" y1="112" x2="624.0" y2="440" stroke="#1f2937" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="624.0" y="464" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">110°: Reha-Ziel nach Rowe 2000</text>
+<text x="20" y="502" font-size="18" fill="#1f2937" text-anchor="start">Knien ist hier nicht gemessen; es braucht sehr viel Beugung und</text>
+<text x="20" y="528" font-size="18" fill="#1f2937" text-anchor="start">gelingt nach Knie-TEP nur einem Teil der Patienten.</text>
+<text x="20" y="560" font-size="18" fill="#1f2937" text-anchor="start">Beim Rad ändert die Sattelhöhe den Bedarf.</text>
+</svg>

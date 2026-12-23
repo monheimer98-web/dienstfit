@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1180">
+<title>Ablauf der erweiterten Reanimation (ALS) beim Erwachsenen, eigenes Schema nach ERC/GRC 2025</title>
+<rect x="0" y="0" width="800" height="1180" fill="#ffffff"/>
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<text x="400" y="36" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">Reanimation: der Ablauf (ALS)</text>
+<rect x="170" y="56" width="460" height="66" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400.0" y="83.3" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="700">Reagiert nicht,</text>
+<text x="400.0" y="108.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">keine normale Atmung</text>
+<line x1="400" y1="122" x2="400" y2="146" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="120" y="148" width="560" height="92" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="400.0" y="176.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">Hilfe rufen: Reanimationsteam bzw. 112</text>
+<text x="400.0" y="200.7" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">sofort CPR 30:2</text>
+<text x="400.0" y="225.4" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">Defibrillator/Monitor anschließen</text>
+<line x1="400" y1="240" x2="400" y2="266" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="250" y="268" width="300" height="56" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400.0" y="303.4" font-family="system-ui, sans-serif" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="700">Rhythmus beurteilen</text>
+<line x1="330" y1="324" x2="210" y2="366" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<line x1="470" y1="324" x2="590" y2="366" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="40" y="368" width="340" height="72" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="210.0" y="398.3" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="700">defibrillierbar</text>
+<text x="210.0" y="423.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">VF / pulslose VT</text>
+<line x1="210" y1="440" x2="210" y2="464" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="60" y="466" width="300" height="52" rx="10" fill="#c2410c" stroke="#c2410c" stroke-width="2"/>
+<text x="210.0" y="499.4" font-family="system-ui, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">1 Schock</text>
+<line x1="210" y1="518" x2="210" y2="542" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="40" y="544" width="340" height="66" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="210.0" y="571.3" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">sofort weiter CPR</text>
+<text x="210.0" y="596.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">für 2 Minuten</text>
+<rect x="40" y="624" width="340" height="122" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="210.0" y="656.2" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Nach dem 3. Schock:</text>
+<text x="210.0" y="679.6" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Adrenalin 1 mg i.v.</text>
+<text x="210.0" y="703.0" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Amiodaron 300 mg i.v.</text>
+<text x="210.0" y="726.4" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">dann Adrenalin alle 3–5 min</text>
+<rect x="420" y="368" width="340" height="72" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="590.0" y="398.3" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="700">nicht defibrillierbar</text>
+<text x="590.0" y="423.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">PEA / Asystolie</text>
+<line x1="590" y1="440" x2="590" y2="464" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="440" y="466" width="300" height="52" rx="10" fill="#0f766e" stroke="#0f766e" stroke-width="2"/>
+<text x="590.0" y="499.4" font-family="system-ui, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">kein Schock</text>
+<line x1="590" y1="518" x2="590" y2="542" stroke="#334155" stroke-width="3" marker-end="url(#pf)"/>
+<rect x="420" y="544" width="340" height="66" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="590.0" y="571.3" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">sofort weiter CPR</text>
+<text x="590.0" y="596.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">für 2 Minuten</text>
+<rect x="420" y="624" width="340" height="122" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<text x="590.0" y="667.9" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">So früh wie möglich:</text>
+<text x="590.0" y="691.3" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Adrenalin 1 mg i.v.</text>
+<text x="590.0" y="714.7" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">dann alle 3 bis 5 min</text>
+<path d="M 30 577 L 14 577 L 14 296 L 248 296" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#pf)"/>
+<path d="M 770 577 L 786 577 L 786 296 L 552 296" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#pf)"/>
+<text x="400" y="782" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">gestrichelt: nach 2 Minuten erneut Rhythmus beurteilen</text>
+<rect x="40" y="804" width="340" height="240" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="210.0" y="860.1" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Während der CPR</text>
+<text x="210.0" y="883.5" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">kaum Pausen (Schock &lt; 5 s)</text>
+<text x="210.0" y="906.9" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Drücker alle 2 min wechseln</text>
+<text x="210.0" y="930.3" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Sauerstoff, höchster Fluss</text>
+<text x="210.0" y="953.7" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">i.v.-Zugang (sonst i.o.)</text>
+<text x="210.0" y="977.1" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Kapnographie, wenn da</text>
+<text x="210.0" y="1000.5" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Defi beim Drücken laden</text>
+<rect x="420" y="804" width="340" height="240" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="590.0" y="836.7" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="700">Ursachen suchen</text>
+<text x="590.0" y="860.1" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Hypoxie</text>
+<text x="590.0" y="883.5" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Hypovolämie (Blutung)</text>
+<text x="590.0" y="906.9" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Hyper-/Hypokaliämie</text>
+<text x="590.0" y="930.3" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Hypo-/Hyperthermie</text>
+<text x="590.0" y="953.7" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Herzbeuteltamponade</text>
+<text x="590.0" y="977.1" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Intoxikation (Opioid)</text>
+<text x="590.0" y="1000.5" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Thrombose (Embolie)</text>
+<text x="590.0" y="1023.9" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">Spannungspneumothorax</text>
+<rect x="40" y="1060" width="720" height="100" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="3"/>
+<text x="400.0" y="1104.3" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">Kreislauf zurück (ROSC): ABCDE, SpO₂ 94–98 %,</text>
+<text x="400.0" y="1129.0" font-family="system-ui, sans-serif" font-size="19" fill="#1f2937" text-anchor="middle">systolisch über 100 mmHg, 12-Kanal-EKG, Intensivstation</text>
+</svg>

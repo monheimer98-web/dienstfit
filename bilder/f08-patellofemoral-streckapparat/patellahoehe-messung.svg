@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Schema einer seitlichen Knieaufnahme rechts, Knie etwa 30 Grad gebeugt, vorn ist rechts. Eingezeichnet sind die Länge der Kniescheibe P von Pol zu Pol und die Länge der Patellasehne T vom unteren Pol bis zur Tuberositas. Darunter die Formeln für den Insall-Salvati- und den Caton-Deschamps-Index mit Normalwerten.</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Patellahöhe messen (Schema)</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Rechtes Knie seitlich, etwa 30° gebeugt</text>
+<text x="40" y="100" font-size="20" fill="#334155">hinten</text>
+<text x="760" y="100" font-size="20" fill="#334155" text-anchor="end">vorn</text>
+<g transform="translate(0,40)">
+<!-- Femur mit Kondylen, Schaft zieht nach hinten oben -->
+<path d="M263,45 L413,305 A76,76 0 1,1 299,344 L177,95 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Tibia -->
+<path d="M290,458 L465,458 Q482,460 486,476 L488,498 Q470,530 458,565 L450,680 L330,680 L326,580 Q322,530 296,500 Q282,480 290,458 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4" stroke-linejoin="round"/>
+<!-- Quadrizepssehne -->
+<path d="M439,300 L458,289 L363,124 L344,135 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Patellasehne -->
+<path d="M494,386 L512,393 L492,498 L475,496 Z" fill="#f1e4d8" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+<!-- Patella -->
+<ellipse cx="476" cy="342" rx="26" ry="55" transform="rotate(-30 476 342)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="4"/>
+<!-- Messlinie P -->
+<line x1="487.5" y1="271.9" x2="542.5" y2="367.1" stroke="#0f766e" stroke-width="4"/>
+<line x1="448.5" y1="294.4" x2="492" y2="269.4" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="503.5" y1="389.6" x2="547" y2="364.6" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="556" y="316" font-size="26" font-weight="700" fill="#0f766e">P</text>
+<!-- Messlinie T -->
+<line x1="547.8" y1="397.6" x2="528.3" y2="506" stroke="#0f766e" stroke-width="4"/>
+<line x1="503.5" y1="389.6" x2="550" y2="398" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="484" y1="498" x2="531" y2="506.5" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="556" y="466" font-size="26" font-weight="700" fill="#0f766e">T</text>
+</g>
+<!-- Formeln -->
+<rect x="30" y="738" width="740" height="112" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="50" y="770" font-size="19" fill="#1f2937"><tspan font-weight="700">Insall-Salvati = T : P</tspan>   normal 0,8 bis 1,2</text>
+<text x="50" y="798" font-size="19" fill="#1f2937">über 1,2: Patella alta · unter 0,8: Patella baja</text>
+<text x="50" y="832" font-size="19" fill="#1f2937"><tspan font-weight="700">Caton-Deschamps</tspan> (Gelenkfläche): über 1,2 alta · unter 0,6 baja</text>
+</svg>

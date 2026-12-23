@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+<title>Stichverletzung am Rumpf: Wo Herz und große Gefäße bedroht sind und wo der Bauch mitbetroffen sein kann (Schema)</title>
+<rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+<text x="400" y="36" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Stich in den Rumpf: woran du denkst (Schema)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Rumpf von vorn; am Rücken gilt dasselbe mit den Schulterblättern</text>
+<text x="90" y="110" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">rechts</text>
+<text x="710" y="110" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">links</text>
+<text x="90" y="134" font-size="18" fill="#334155" text-anchor="middle">(Patient)</text>
+<text x="710" y="134" font-size="18" fill="#334155" text-anchor="middle">(Patient)</text>
+
+<path d="M352,84 L448,84 L452,140 L348,140 Z" fill="#f6d7c3" stroke="#c9a189" stroke-width="2"/>
+<path d="M348,140 C300,146 214,160 190,196 C176,250 182,330 196,400 C206,470 214,540 218,620 C220,650 222,680 226,706 L574,706 C578,680 580,650 582,620 C586,540 594,470 604,400 C618,330 624,250 610,196 C586,160 500,146 452,140 Z" fill="#f6d7c3" stroke="#c9a189" stroke-width="2.5"/>
+
+<!-- Zone unterhalb Brustwarzenhöhe bis Rippenbogen: Thorax und Bauch -->
+<path d="M190,316 L610,316 C606,360 602,390 600,420 C560,470 520,520 500,560 L300,560 C280,520 240,470 200,420 C196,390 192,360 190,316 Z" fill="#fde68a" fill-opacity="0.6" stroke="#c2410c" stroke-width="3" stroke-dasharray="10 6"/>
+<!-- Zone zwischen den Brustwarzen: Herz, große Gefäße -->
+<rect x="300" y="150" width="200" height="280" fill="#fecaca" fill-opacity="0.55" stroke="#dc2626" stroke-width="3"/>
+
+<!-- Brustwarzen -->
+<circle cx="300" cy="316" r="9" fill="#c9a189"/>
+<circle cx="500" cy="316" r="9" fill="#c9a189"/>
+<!-- Rippenbogen -->
+<path d="M398,408 C350,440 280,500 236,546" stroke="#b79f6e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M402,408 C450,440 520,500 564,546" stroke="#b79f6e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- Nabel -->
+<circle cx="400" cy="640" r="6" fill="#c9a189"/>
+
+<!-- Beschriftungen -->
+<text x="400" y="226" font-size="20" font-weight="700" fill="#991b1b" text-anchor="middle">Herz und</text>
+<text x="400" y="252" font-size="20" font-weight="700" fill="#991b1b" text-anchor="middle">große Gefäße</text>
+<text x="250" y="372" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">Brust</text>
+<text x="250" y="396" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">und</text>
+<text x="250" y="420" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">Bauch</text>
+<text x="550" y="372" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">Brust</text>
+<text x="550" y="396" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">und</text>
+<text x="550" y="420" font-size="18" font-weight="700" fill="#9a3412" text-anchor="middle">Bauch</text>
+
+<text x="400" y="742" font-size="18" fill="#1f2937" text-anchor="middle">Rot: zwischen den Brustwarzen (hinten: zwischen den Schulterblättern)</text>
+<text x="400" y="766" font-size="18" fill="#1f2937" text-anchor="middle">droht eine Verletzung von Herz und großen Gefäßen.</text>
+<text x="400" y="798" font-size="18" fill="#1f2937" text-anchor="middle">Gelb: ab Brustwarzenhöhe abwärts kann das Zwerchfell beim Ausatmen</text>
+<text x="400" y="822" font-size="18" fill="#1f2937" text-anchor="middle">so hoch stehen, dass auch Leber, Milz oder Magen getroffen sind.</text>
+<text x="400" y="864" font-size="18" fill="#334155" text-anchor="middle">Schema, nicht maßstäblich. Wunden nicht sondieren.</text>
+</svg>

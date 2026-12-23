@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 416" font-family="system-ui, sans-serif">
+<title>Meary-Linie bei normalem Fuß, Plattfuß und Hohlfuß</title>
+<rect width="800" height="416" fill="#ffffff"/>
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker><marker id="pw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<text x="400" y="34" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="700">Seitbild im Stand: die Meary-Linie</text>
+<g transform="translate(148 300) scale(.9) translate(-148 -300)"><path d="M184 247 L242 243 Q274 251 278 273 Q276 297 256 297 Q234 296 218 281 L178 273Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-24 0 Q-24 -11.0 -14 -25.8 L-14 -66.2 Q-24 -78.2 -24 -77.6 Q-19.2 -92.0 0 -92 Q19.2 -92 24 -77.6 Q24 -78.2 14 -66.2 L14 -25.8 Q24 -11.0 24 0 Q0 8.4 -24 0Z" transform="translate(216.5 196.6) rotate(0)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<g transform="rotate(-22 212.5 222.6)"><path d="M166 210 Q184 214 190 207 Q212 193 238 209 L240 235 Q212 243 186 235 L166 237 Q156 223 166 210Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g><rect x="151" y="230" width="18" height="28" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" transform="rotate(-22.0 160 244)"/><rect x="125" y="237" width="24" height="28" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" transform="rotate(-22.0 137 251)"/><path d="M-13 0 Q-13 -10.1 -8 -23.5 L-8 -60.5 Q-13 -71.4 -13 -76.2 Q-10.4 -84.0 0 -84 Q10.4 -84 13 -76.2 Q13 -71.4 8 -60.5 L8 -23.5 Q13 -10.1 13 0 Q0 4.5 -13 0Z" transform="translate(125.0 257.3) rotate(-112)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M-9 0 Q-9 -3.4 -6 -7.8 L-6 -20.2 Q-9 -23.8 -9 -22.6 Q-7.2 -28.0 0 -28 Q7.2 -28 9 -22.6 Q9 -23.8 6 -20.2 L6 -7.8 Q9 -3.4 9 0 Q0 3.1 -9 0Z" transform="translate(41.0 288.0) rotate(-90)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="279.2" y1="195.6" x2="110.5" y2="263.8" stroke="#c2410c" stroke-width="4" />
+<line x1="184.7" y1="233.8" x2="40.0" y2="292.2" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="13.0" y1="300.0" x2="283.0" y2="300.0" stroke="#334155" stroke-width="3" />
+</g><g transform="translate(405 300) scale(.9) translate(-405 -300)"><path d="M441 253 L499 249 Q531 257 535 276 Q533 297 513 297 Q491 296 475 287 L435 279Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-24 0 Q-24 -11.0 -14 -25.8 L-14 -66.2 Q-24 -78.2 -24 -77.6 Q-19.2 -92.0 0 -92 Q19.2 -92 24 -77.6 Q24 -78.2 14 -66.2 L14 -25.8 Q24 -11.0 24 0 Q0 8.4 -24 0Z" transform="translate(472.7 202.9) rotate(0)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<g transform="rotate(-36 468.7 228.9)"><path d="M423 216 Q441 220 447 213 Q469 199 495 215 L497 241 Q469 249 443 241 L423 243 Q413 229 423 216Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g><rect x="412" y="246" width="18" height="28" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" transform="rotate(-23.0 421 260)"/><rect x="387" y="254" width="24" height="28" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" transform="rotate(-23.0 399 268)"/><path d="M-13 0 Q-13 -10.1 -8 -23.5 L-8 -60.5 Q-13 -71.4 -13 -76.2 Q-10.4 -84.0 0 -84 Q10.4 -84 13 -76.2 Q13 -71.4 8 -60.5 L8 -23.5 Q13 -10.1 13 0 Q0 4.5 -13 0Z" transform="translate(386.8 273.8) rotate(-100)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M-9 0 Q-9 -3.4 -6 -7.8 L-6 -20.2 Q-9 -23.8 -9 -22.6 Q-7.2 -28.0 0 -28 Q7.2 -28 9 -22.6 Q9 -23.8 6 -20.2 L6 -7.8 Q9 -3.4 9 0 Q0 3.1 -9 0Z" transform="translate(298.0 288.0) rotate(-90)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="526.9" y1="186.6" x2="379.7" y2="293.6" stroke="#c2410c" stroke-width="4" />
+<line x1="449.8" y1="262.3" x2="296.2" y2="289.4" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="270.0" y1="300.0" x2="540.0" y2="300.0" stroke="#334155" stroke-width="3" />
+</g><g transform="translate(662 300) scale(.9) translate(-662 -300)"><path d="M696 244 L754 240 Q786 248 790 272 Q788 297 768 297 Q746 296 730 278 L690 270Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-24 0 Q-24 -11.0 -14 -25.8 L-14 -66.2 Q-24 -78.2 -24 -77.6 Q-19.2 -92.0 0 -92 Q19.2 -92 24 -77.6 Q24 -78.2 14 -66.2 L14 -25.8 Q24 -11.0 24 0 Q0 8.4 -24 0Z" transform="translate(728.0 194.4) rotate(0)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<g transform="rotate(-12 724.0 220.4)"><path d="M678 207 Q696 211 702 204 Q724 190 750 206 L752 232 Q724 240 698 232 L678 234 Q668 220 678 207Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+</g><rect x="660" y="220" width="18" height="28" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" transform="rotate(-21.0 669 234)"/><rect x="634" y="227" width="24" height="28" rx="5" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" transform="rotate(-21.0 646 241)"/><path d="M-13 0 Q-13 -10.1 -8 -23.5 L-8 -60.5 Q-13 -71.4 -13 -76.2 Q-10.4 -84.0 0 -84 Q10.4 -84 13 -76.2 Q13 -71.4 8 -60.5 L8 -23.5 Q13 -10.1 13 0 Q0 4.5 -13 0Z" transform="translate(634.0 247.0) rotate(-120)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M-9 0 Q-9 -3.4 -6 -7.8 L-6 -20.2 Q-9 -23.8 -9 -22.6 Q-7.2 -28.0 0 -28 Q7.2 -28 9 -22.6 Q9 -23.8 6 -20.2 L6 -7.8 Q9 -3.4 9 0 Q0 3.1 -9 0Z" transform="translate(555.0 288.0) rotate(-90)" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<line x1="794.4" y1="205.4" x2="616.4" y2="243.2" stroke="#c2410c" stroke-width="4" />
+<line x1="690.0" y1="216.0" x2="554.9" y2="294.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<line x1="527.0" y1="300.0" x2="797.0" y2="300.0" stroke="#334155" stroke-width="3" />
+</g><text x="135" y="78" font-size="22" fill="#0f766e" text-anchor="middle" font-weight="700">Normal</text>
+<text x="135" y="336" font-size="19" fill="#1f2937" text-anchor="middle">Achsen liegen</text>
+<text x="135" y="360" font-size="19" fill="#1f2937" text-anchor="middle">auf einer Linie</text>
+<text x="400" y="78" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="700">Plattfuß</text>
+<text x="400" y="336" font-size="19" fill="#1f2937" text-anchor="middle">Knick nach unten</text>
+<text x="400" y="360" font-size="19" fill="#1f2937" text-anchor="middle">(Scheitel zur Sohle)</text>
+<text x="665" y="78" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="700">Hohlfuß</text>
+<text x="665" y="336" font-size="19" fill="#1f2937" text-anchor="middle">Knick nach oben</text>
+<text x="665" y="360" font-size="19" fill="#1f2937" text-anchor="middle">(Scheitel zum Fußrücken)</text>
+<line x1="30.0" y1="392.0" x2="80.0" y2="392.0" stroke="#c2410c" stroke-width="4" />
+<text x="92" y="399" font-size="19" fill="#1f2937" text-anchor="start">Achse des Sprungbeins (Talus)</text>
+<line x1="400.0" y1="392.0" x2="450.0" y2="392.0" stroke="#0f766e" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="462" y="399" font-size="19" fill="#1f2937" text-anchor="start">Achse Mittelfußknochen 1</text>
+
+</svg>

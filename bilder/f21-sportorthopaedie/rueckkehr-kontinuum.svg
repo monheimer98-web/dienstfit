@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Rückkehr zum Sport als Kontinuum: Teilnahme, Sport, Leistung, Schema</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">Rückkehr zum Sport: drei Stufen (Schema)</text>
+<rect x="20" y="70" width="760" height="54" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="105" text-anchor="middle" font-size="19" fill="#1f2937">Reha und Training laufen die ganze Zeit mit</text>
+<g>
+<rect x="20" y="160" width="220" height="150" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="130" y="198" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">1 Teilnahme</text>
+<text x="130" y="234" text-anchor="middle" font-size="18" fill="#1f2937">wieder aktiv,</text>
+<text x="130" y="260" text-anchor="middle" font-size="18" fill="#1f2937">aber unter dem</text>
+<text x="130" y="286" text-anchor="middle" font-size="18" fill="#1f2937">eigenen Ziel</text>
+</g>
+<path d="M248 235 L282 235" stroke="#0f766e" stroke-width="4"/><path d="M292 235 L278 225 L278 245 Z" fill="#0f766e"/>
+<g>
+<rect x="290" y="160" width="220" height="150" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="400" y="198" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">2 Sport</text>
+<text x="400" y="234" text-anchor="middle" font-size="18" fill="#1f2937">zurück in der</text>
+<text x="400" y="260" text-anchor="middle" font-size="18" fill="#1f2937">eigenen Sportart,</text>
+<text x="400" y="286" text-anchor="middle" font-size="18" fill="#1f2937">Niveau noch offen</text>
+</g>
+<path d="M518 235 L552 235" stroke="#0f766e" stroke-width="4"/><path d="M562 235 L548 225 L548 245 Z" fill="#0f766e"/>
+<g>
+<rect x="560" y="160" width="220" height="150" rx="12" fill="#ecfdf5" stroke="#0f766e" stroke-width="2.5"/>
+<text x="670" y="198" text-anchor="middle" font-size="22" font-weight="700" fill="#0f766e">3 Leistung</text>
+<text x="670" y="234" text-anchor="middle" font-size="18" fill="#1f2937">früheres Niveau</text>
+<text x="670" y="260" text-anchor="middle" font-size="18" fill="#1f2937">oder besser</text>
+</g>
+<rect x="20" y="340" width="760" height="130" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="40" y="374" font-size="20" font-weight="700" fill="#1f2937">Weiter nach Kriterien, nicht nach Kalender:</text>
+<text x="40" y="404" font-size="18" fill="#1f2937">schmerzfrei bei der Belastung der nächsten Stufe, Kraft im</text>
+<text x="40" y="430" font-size="18" fill="#1f2937">Seitenvergleich, Lauf- und Sprungtests, volles Training,</text>
+<text x="40" y="456" font-size="18" fill="#1f2937">Zutrauen des Sportlers; bei Knochen: Heilung im Bild</text>
+<text x="400" y="510" text-anchor="middle" font-size="19" fill="#1f2937">Entscheidung gemeinsam: Sportler, Ärztin oder Arzt,</text>
+<text x="400" y="538" text-anchor="middle" font-size="19" fill="#1f2937">Physiotherapie, Trainer</text>
+</svg>

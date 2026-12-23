@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+  <title>Dermatome C5 bis C8 und T1 am rechten Arm von vorn, Handfläche nach vorn, Schema</title>
+  <rect x="0" y="0" width="800" height="720" fill="#ffffff"/>
+  <text x="400" y="30" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Rechter Arm von vorn, Handfläche nach vorn</text>
+  <!-- Grundform Arm -->
+  <path d="M300 60 Q360 58 380 100 L376 300 Q378 330 374 360 L362 500 L262 500 L252 360 Q248 330 252 300 L256 100 Q262 64 300 60 Z" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Hand: Handfläche -->
+  <rect x="258" y="498" width="108" height="86" rx="16" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Daumen (außen = links im Bild) -->
+  <rect x="246" y="508" width="26" height="86" rx="12" transform="rotate(24 259 508)" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- Finger -->
+  <rect x="262" y="572" width="22" height="86" rx="10" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="287" y="572" width="23" height="98" rx="10" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="313" y="572" width="22" height="88" rx="10" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <rect x="338" y="572" width="22" height="70" rx="10" fill="#f6d7c3" stroke="#334155" stroke-width="3"/>
+  <!-- C5: Oberarm außen -->
+  <path d="M262 104 Q270 72 300 64 L300 300 L253 304 L256 110 Z" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+  <!-- C6: Unterarm außen, Daumen, Zeigefinger -->
+  <polygon points="253,306 300,302 300,498 262,498 252,360" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <rect x="260" y="500" width="30" height="80" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <rect x="246" y="508" width="26" height="86" rx="12" transform="rotate(24 259 508)" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <rect x="262" y="572" width="22" height="86" rx="10" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+  <!-- C7: Mitte der Hand, Mittelfinger -->
+  <rect x="290" y="500" width="22" height="80" fill="#a7f3d0" stroke="#334155" stroke-width="1.5"/>
+  <rect x="287" y="572" width="23" height="98" rx="10" fill="#a7f3d0" stroke="#334155" stroke-width="1.5"/>
+  <!-- C8: Handkante, Ring- und Kleinfinger, Unterarm innen unten -->
+  <polygon points="336,400 372,400 362,498 336,498" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <rect x="312" y="500" width="52" height="80" rx="6" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <rect x="313" y="572" width="22" height="88" rx="10" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <rect x="338" y="572" width="22" height="70" rx="10" fill="#fca5a5" stroke="#334155" stroke-width="1.5"/>
+  <!-- T1: Unterarm innen oben -->
+  <polygon points="336,300 377,300 378,330 373,398 336,398" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+  <!-- Orientierung -->
+  <text x="236" y="250" font-family="system-ui, sans-serif" font-size="18" fill="#475569" text-anchor="end">außen</text>
+  <text x="392" y="250" font-family="system-ui, sans-serif" font-size="18" fill="#475569">innen</text>
+  <!-- Beschriftungen -->
+  <line x1="200" y1="160" x2="278" y2="180" stroke="#0f766e" stroke-width="2"/><circle cx="278" cy="180" r="4" fill="#0f766e"/>
+  <text x="30" y="150" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2937">C5</text>
+  <text x="30" y="174" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Oberarm außen</text>
+  <line x1="200" y1="420" x2="276" y2="420" stroke="#0f766e" stroke-width="2"/><circle cx="276" cy="420" r="4" fill="#0f766e"/>
+  <text x="30" y="410" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2937">C6</text>
+  <text x="30" y="434" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Unterarm außen,</text>
+  <text x="30" y="456" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Daumen und</text>
+  <text x="30" y="478" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Zeigefinger</text>
+  <line x1="450" y1="350" x2="358" y2="350" stroke="#0f766e" stroke-width="2"/><circle cx="358" cy="350" r="4" fill="#0f766e"/>
+  <text x="460" y="344" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2937">T1</text>
+  <text x="460" y="368" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Unterarm innen, oben</text>
+  <line x1="450" y1="540" x2="345" y2="540" stroke="#0f766e" stroke-width="2"/><circle cx="345" cy="540" r="4" fill="#0f766e"/>
+  <text x="460" y="530" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2937">C8</text>
+  <text x="460" y="554" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Kleinfinger, Handkante,</text>
+  <text x="460" y="576" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Unterarm innen unten</text>
+  <line x1="450" y1="664" x2="298" y2="664" stroke="#0f766e" stroke-width="2"/><circle cx="298" cy="664" r="4" fill="#0f766e"/>
+  <text x="460" y="660" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1f2937">C7</text>
+  <text x="460" y="684" font-family="system-ui, sans-serif" font-size="18" fill="#1f2937">Mittelfinger</text>
+  <text x="400" y="708" font-family="system-ui, sans-serif" font-size="18" fill="#475569" text-anchor="middle">Schema. Ringfinger je nach Quelle C7 oder C8; Grenzen überlappen.</text>
+</svg>

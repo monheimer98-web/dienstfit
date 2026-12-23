@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="system-ui, sans-serif">
+  <title>Röntgenkontrolle nach Hüft-TEP rechts (im Bild links): Bezugslinie durch die Tränenfiguren, Pfannenöffnung und Inklinationswinkel, Schaftachse, Abstand zum Trochanter minor für die Beinlänge (Schema)</title>
+  <rect x="0" y="0" width="800" height="900" fill="#ffffff"/>
+  <text x="20" y="38" font-size="24" font-weight="bold" fill="#1f2937">Röntgen nach der OP: was du misst (Schema)</text>
+  <text x="20" y="66" font-size="18" fill="#1f2937">Hüft-TEP rechts, im Bild links</text>
+
+  <!-- Becken rechts (Bildseite links) -->
+  <path d="M 60 120 C 120 100 260 110 330 150 C 380 180 400 240 420 300 L 470 420 C 480 450 470 480 440 490 L 360 500 C 330 470 320 440 300 420 C 270 470 220 470 190 440 C 140 400 110 360 100 300 C 90 230 70 170 60 120 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Becken links (Bildseite rechts), nur Unterrand -->
+  <path d="M 520 420 L 560 470 C 580 500 640 500 680 470 C 720 430 740 360 760 300 L 780 300 L 780 520 L 520 520 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Tränenfiguren -->
+  <path d="M 380 400 C 360 430 365 470 385 478 C 400 470 400 430 380 400 Z" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M 560 400 C 540 430 545 470 565 478 C 580 470 580 430 560 400 Z" fill="#ffffff" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Bezugslinie -->
+  <line x1="40" y1="478" x2="780" y2="478" stroke="#0f766e" stroke-width="3" stroke-dasharray="12 8"/>
+  <text x="600" y="512" font-size="18" fill="#0f766e">Tränenfigurenlinie</text>
+
+  <!-- Femur -->
+  <path d="M 120 330 C 100 380 100 440 125 520 L 130 600 L 132 860 L 222 860 L 220 620 C 222 560 235 470 262 400 C 272 372 262 350 240 345 C 200 335 160 320 120 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <!-- Trochanter minor -->
+  <path d="M 218 590 C 246 590 262 605 257 622 C 247 635 227 630 218 622 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+
+  <!-- Pfanne: Halbkugel, Öffnung nach unten außen -->
+  <g transform="rotate(42 235 330)">
+    <path d="M 160 330 A 75 75 0 0 1 310 330 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+    <path d="M 172 330 A 63 63 0 0 1 298 330 Z" fill="#dbeafe" stroke="#475569" stroke-width="2"/>
+    <line x1="130" y1="330" x2="345" y2="330" stroke="#c2410c" stroke-width="3"/>
+  </g>
+  <!-- Schaft mit Hals (Hals schräg nach medial oben zum Kopf, Schaft im Markraum) -->
+  <path d="M 150 385 L 178 372 L 225 322 L 245 340 L 205 395 C 195 430 192 470 190 520 L 182 760 Q 176 775 170 760 L 160 520 C 158 470 154 430 150 385 Z" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <!-- Kopf -->
+  <circle cx="235" cy="330" r="42" fill="#e5e7eb" stroke="#475569" stroke-width="3"/>
+  <line x1="176" y1="420" x2="176" y2="840" stroke="#1f2937" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- Inklinationswinkel: Linie der Öffnung trifft Bezugslinie -->
+  <line x1="335" y1="420" x2="398" y2="478" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M 328 478 A 70 70 0 0 1 346 430" fill="none" stroke="#c2410c" stroke-width="4"/>
+
+  <!-- Abstand Trochanter minor zur Bezugslinie -->
+  <line x1="285" y1="478" x2="285" y2="612" stroke="#0f766e" stroke-width="3"/>
+  <line x1="262" y1="612" x2="300" y2="612" stroke="#0f766e" stroke-width="3"/>
+
+  <!-- Beschriftungen -->
+  <g font-size="18" fill="#1f2937">
+    <text x="420" y="170">Pfanne: Sitz, Öffnung</text>
+    <line x1="415" y1="165" x2="290" y2="260" stroke="#334155" stroke-width="1.5"/>
+    <text x="470" y="250" fill="#c2410c" font-weight="bold">Inklination</text>
+    <text x="470" y="272" fill="#c2410c">EPZ: über 50° auffällig</text>
+    <line x1="465" y1="262" x2="345" y2="450" stroke="#c2410c" stroke-width="1.5"/>
+    <text x="345" y="575">a: Beinlänge,</text>
+    <text x="345" y="597">mit Gegenseite vergleichen</text>
+    <text x="300" y="700">Schaftachse: Varus? Valgus?</text>
+    <line x1="295" y1="694" x2="186" y2="694" stroke="#334155" stroke-width="1.5"/>
+    <text x="300" y="760">Calcar und Trochanter:</text>
+    <text x="300" y="782">Fissur? Fraktur?</text>
+    <line x1="295" y1="755" x2="228" y2="540" stroke="#334155" stroke-width="1.5"/>
+    <text x="300" y="840">Kopf mittig in der Pfanne?</text>
+  </g>
+</svg>

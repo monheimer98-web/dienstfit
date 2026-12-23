@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="system-ui, sans-serif">
+<title>Schema eines Marknagels in einem langen Röhrenknochen mit Verriegelungsschrauben oben und unten und einer Trümmerzone in der Mitte; rechts zwei Ausschnitte: Schraube im runden Loch hält Länge und Rotation (statisch), Schraube im Langloch erlaubt Gleiten und Druck auf den Bruch (dynamisch)</title>
+<rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Marknagel: Verriegelung</text>
+<!-- Knochen -->
+<path d="M108 60 L192 60 L182 90 L182 290 L118 290 L118 90 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<path d="M118 370 L182 370 L182 560 L196 600 L104 600 L118 560 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<polygon points="118,296 146,294 142,326 118,322" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="152,296 182,296 182,318 148,328" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="118,330 140,334 144,364 118,364" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<polygon points="150,336 182,326 182,364 148,364" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Nagel -->
+<rect x="142" y="52" width="16" height="530" rx="7" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<g stroke="#475569" stroke-width="6" stroke-linecap="round">
+<line x1="104" y1="110" x2="196" y2="110"/><line x1="104" y1="150" x2="196" y2="150"/>
+<line x1="104" y1="510" x2="196" y2="510"/><line x1="104" y1="545" x2="196" y2="545"/>
+</g>
+<line x1="200" y1="130" x2="212" y2="130" stroke="#334155" stroke-width="2"/>
+<text x="216" y="136" font-size="18" fill="#1f2937">Verriegelung</text>
+<line x1="186" y1="330" x2="212" y2="330" stroke="#334155" stroke-width="2"/>
+<text x="216" y="336" font-size="18" fill="#1f2937">Bruchzone</text>
+<line x1="200" y1="528" x2="212" y2="528" stroke="#334155" stroke-width="2"/>
+<text x="216" y="534" font-size="18" fill="#1f2937">Verriegelung</text>
+<!-- Ausschnitt A statisch -->
+<rect x="360" y="60" width="210" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="465" y="92" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">rundes Loch</text>
+<rect x="450" y="110" width="30" height="200" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<circle cx="465" cy="210" r="11" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="385" y="200" width="160" height="20" rx="4" fill="#64748b" stroke="#334155" stroke-width="2" fill-opacity="0.85"/>
+<text x="465" y="342" font-size="18" fill="#0f766e" text-anchor="middle">kein Gleiten</text>
+<!-- Ausschnitt B dynamisch -->
+<rect x="580" y="60" width="210" height="300" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="685" y="92" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Langloch</text>
+<rect x="670" y="110" width="30" height="200" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="674" y="170" width="22" height="70" rx="11" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="605" y="172" width="160" height="20" rx="4" fill="#64748b" stroke="#334155" stroke-width="2" fill-opacity="0.85"/>
+<g fill="#0f766e"><rect x="752" y="214" width="5" height="40"/><polygon points="746,214 763,214 754.5,200"/><polygon points="746,254 763,254 754.5,268"/></g>
+<text x="685" y="342" font-size="18" fill="#0f766e" text-anchor="middle">Nagel kann gleiten</text>
+<!-- Text unten -->
+<text x="370" y="400" font-size="20" font-weight="700" fill="#1f2937">statisch</text>
+<text x="370" y="428" font-size="18" fill="#1f2937">hält Länge</text>
+<text x="370" y="454" font-size="18" fill="#1f2937">und Rotation</text>
+<text x="370" y="480" font-size="18" fill="#1f2937">für Trümmerbrüche</text>
+<text x="590" y="400" font-size="20" font-weight="700" fill="#1f2937">dynamisch</text>
+<text x="590" y="428" font-size="18" fill="#1f2937">Druck auf den</text>
+<text x="590" y="454" font-size="18" fill="#1f2937">Bruch erlaubt</text>
+<text x="590" y="480" font-size="18" fill="#1f2937">einfacher Querbruch</text>
+<text x="575" y="560" font-size="18" fill="#1f2937" text-anchor="middle">Ob statisch oder dynamisch:</text>
+<text x="575" y="586" font-size="18" fill="#1f2937" text-anchor="middle">steht im OP-Bericht.</text>
+<text x="575" y="624" font-size="18" fill="#64748b" text-anchor="middle">Schema, nicht maßstäblich</text>
+</svg>

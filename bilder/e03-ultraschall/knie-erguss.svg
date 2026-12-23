@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Schema: Längsschnitt oberhalb der Kniescheibe, oben ohne Erguss, unten mit Erguss im Recessus suprapatellaris, Strukturen für ein Bildquiz unbeschriftet</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="32" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">Längsschnitt über dem oberen Kniescheibenrand (Schema)</text>
+
+<!-- Feld oben: normal -->
+<text x="40" y="66" font-size="20" font-weight="bold" fill="#1f2937">A: ohne Erguss</text>
+<rect x="40" y="78" width="720" height="190" fill="#4b5563"/>
+<rect x="40" y="78" width="720" height="16" fill="#6b7280"/>
+<path d="M40 104 L600 104 Q640 104 660 112 L660 126 Q640 120 600 120 L40 120 Z" fill="#e5e7eb"/>
+<line x1="40" y1="109" x2="600" y2="109" stroke="#9ca3af" stroke-width="2"/>
+<line x1="40" y1="115" x2="600" y2="115" stroke="#9ca3af" stroke-width="2"/>
+<path d="M300 122 Q420 128 560 124 Q610 126 640 150 L520 150 Q420 140 300 136 Z" fill="#9ca3af"/>
+<path d="M60 156 Q200 148 330 158 Q450 168 640 160" fill="none" stroke="#0b0f14" stroke-width="5"/>
+<rect x="40" y="166" width="620" height="38" fill="#cbd5e1"/>
+<path d="M40 214 L660 214" stroke="#f9fafb" stroke-width="9"/>
+<rect x="40" y="219" width="620" height="49" fill="#111827"/>
+<path d="M650 108 Q720 100 760 120 L760 150 Q720 136 660 150 Z" fill="#f9fafb"/>
+<rect x="660" y="150" width="100" height="118" fill="#111827"/>
+
+<!-- Feld unten: Erguss -->
+<text x="40" y="306" font-size="20" font-weight="bold" fill="#1f2937">B: mit Erguss</text>
+<rect x="40" y="318" width="720" height="210" fill="#4b5563"/>
+<rect x="40" y="318" width="720" height="16" fill="#6b7280"/>
+<path d="M40 344 L600 344 Q640 344 660 352 L660 366 Q640 360 600 360 L40 360 Z" fill="#e5e7eb"/>
+<line x1="40" y1="349" x2="600" y2="349" stroke="#9ca3af" stroke-width="2"/>
+<line x1="40" y1="355" x2="600" y2="355" stroke="#9ca3af" stroke-width="2"/>
+<path d="M300 362 Q420 368 560 364 Q610 366 640 386 L520 384 Q420 376 300 374 Z" fill="#9ca3af"/>
+<path d="M60 394 Q200 380 330 388 Q450 380 640 392 L640 440 Q450 446 330 444 Q200 446 60 434 Z" fill="#0b0f14"/>
+<rect x="40" y="446" width="620" height="22" fill="#cbd5e1"/>
+<path d="M40 474 L660 474" stroke="#f9fafb" stroke-width="9"/>
+<rect x="40" y="479" width="620" height="49" fill="#111827"/>
+<path d="M650 348 Q720 340 760 360 L760 390 Q720 376 660 390 Z" fill="#f9fafb"/>
+<rect x="660" y="390" width="100" height="138" fill="#111827"/>
+
+<text x="40" y="552" font-size="18" fill="#1f2937">kopfwärts links im Bild, Kniescheibe rechts</text>
+</svg>

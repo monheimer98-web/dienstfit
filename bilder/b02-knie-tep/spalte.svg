@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" font-family="system-ui, sans-serif">
+  <title>Streckspalt und Beugespalt: gleich groß und rechteckig, Trapez bei Varus (Schema)</title>
+  <rect x="0" y="0" width="800" height="960" fill="#ffffff"/>
+  <text x="40" y="44" font-size="26" font-weight="700" fill="#1f2937">Streckspalt und Beugespalt</text>
+  <text x="40" y="76" font-size="19" fill="#1f2937">Schema von vorn, rechtes Knie (lateral links), Spacer eingesetzt</text>
+
+  <!-- Panel 1 Streckung -->
+  <text x="60" y="130" font-size="21" font-weight="700" fill="#1f2937">0° Streckung</text>
+  <path d="M120 150 L300 150 L304 250 Q360 262 370 300 L370 330 L60 330 L60 300 Q70 262 116 250 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <text x="140" y="300" font-size="18" fill="#1f2937">Femur, distal</text>
+  <rect x="60" y="330" width="310" height="70" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <text x="168" y="372" font-size="20" font-weight="700" fill="#1f2937">Spacer</text>
+  <path d="M60 400 L370 400 L370 430 Q360 470 300 490 L290 560 L140 560 L130 490 Q70 470 60 430 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <text x="170" y="460" font-size="18" fill="#1f2937">Tibia</text>
+
+  <!-- Panel 2 Beugung -->
+  <text x="440" y="130" font-size="21" font-weight="700" fill="#1f2937">90° Beugung</text>
+  <path d="M440 250 Q450 160 520 160 Q560 160 575 200 Q590 160 630 160 Q700 160 750 250 L750 330 L440 330 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <text x="470" y="300" font-size="18" fill="#1f2937">Femur, hinten</text>
+  <rect x="440" y="330" width="310" height="70" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <text x="548" y="372" font-size="20" font-weight="700" fill="#1f2937">Spacer</text>
+  <path d="M440 400 L750 400 L750 430 Q740 470 680 490 L670 560 L520 560 L510 490 Q450 470 440 430 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3" stroke-linejoin="round"/>
+  <text x="550" y="460" font-size="18" fill="#1f2937">Tibia</text>
+
+  <!-- Gleichheitszeichen -->
+  <text x="394" y="382" font-size="40" font-weight="700" fill="#0f766e">=</text>
+  <text x="40" y="604" font-size="19" font-weight="700" fill="#0f766e">Ziel: beide Spalte gleich hoch und rechteckig.</text>
+  <text x="40" y="630" font-size="18" fill="#1f2937">Der Tibiaschnitt zählt für beide, der distale Femurschnitt nur für</text>
+  <text x="40" y="654" font-size="18" fill="#1f2937">die Streckung, hinterer Schnitt und Femurgröße nur für die Beugung.</text>
+
+  <!-- Panel 3 Trapez -->
+  <line x1="40" y1="684" x2="760" y2="684" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="60" y="724" font-size="21" font-weight="700" fill="#c2410c">Varusknie vor dem Release</text>
+  <path d="M60 750 L370 750 L370 800 L60 800 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <path d="M60 800 L370 800 L370 830 L60 860 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/>
+  <path d="M60 860 L370 830 L370 900 L60 900 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+  <text x="66" y="836" font-size="18" font-weight="700" fill="#1f2937">lateral weit</text>
+  <text x="252" y="822" font-size="18" font-weight="700" fill="#1f2937">medial eng</text>
+  <text x="400" y="766" font-size="18" fill="#1f2937">Spalt ist ein Trapez: innen straff</text>
+  <text x="400" y="792" font-size="18" fill="#1f2937">(Osteophyten, Kapsel, Innenband).</text>
+  <text x="400" y="830" font-size="18" fill="#1f2937">Erst Osteophyten weg, dann</text>
+  <text x="400" y="856" font-size="18" fill="#1f2937">schrittweise innen lösen, bis der</text>
+  <text x="400" y="882" font-size="18" fill="#1f2937">Spalt rechteckig ist.</text>
+  <text x="40" y="940" font-size="16" fill="#1f2937">eigene Zeichnung</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Polsterstellen unter Gips und Schiene: Unterschenkel und Fuß von außen, Unterarm und Hand von oben (Schema)</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Wo drückt der Gips? Polsterstellen</text>
+
+<!-- ============ Linkes Feld: linker Unterschenkel und Fuß von außen ============ -->
+<text x="200" y="70" font-size="18" fill="#334155" text-anchor="middle">Linkes Bein, von außen</text>
+<!-- Oberschenkel-Stumpf und Knie -->
+<path d="M150,86 L262,86 L266,150 L150,150 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Unterschenkel: vorn Schienbeinkante (links), hinten Wade (rechts) -->
+<path d="M150,150 L266,150 C282,190 290,240 276,300 C266,350 246,380 240,410
+         L246,448 C252,468 246,482 228,484 L70,484 C48,484 40,474 44,462
+         C48,452 66,446 96,442 L150,430 C162,420 170,400 172,380 L166,300 C160,240 150,200 150,150 Z"
+      fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Fibula schematisch -->
+<path d="M246,164 C250,240 236,330 222,392" fill="none" stroke="#b79f6e" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+<!-- Fibulaköpfchen -->
+<ellipse cx="246" cy="166" rx="14" ry="12" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- N. peroneus communis um das Fibulaköpfchen -->
+<path d="M282,128 C270,150 258,176 238,188 C226,196 214,204 200,214" fill="none" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+<!-- Außenknöchel -->
+<ellipse cx="220" cy="410" rx="16" ry="14" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Ferse (Fersenbein angedeutet) -->
+<path d="M214,450 C226,446 244,452 246,466 C248,478 236,484 222,482" fill="none" stroke="#b79f6e" stroke-width="2"/>
+
+<!-- ============ Rechtes Feld: rechter Unterarm und Hand von oben ============ -->
+<line x1="400" y1="60" x2="400" y2="500" stroke="#e2e8f0" stroke-width="2"/>
+<text x="600" y="70" font-size="18" fill="#334155" text-anchor="middle">Rechter Arm, Handrücken oben</text>
+<!-- Finger -->
+<g fill="#f6d7c3" stroke="#b79f6e" stroke-width="2">
+  <rect x="420" y="222" width="70" height="20" rx="10"/>
+  <rect x="410" y="246" width="80" height="20" rx="10"/>
+  <rect x="414" y="270" width="76" height="20" rx="10"/>
+  <rect x="428" y="294" width="62" height="18" rx="9"/>
+</g>
+<!-- Mittelhand und Unterarm -->
+<path d="M486,218 L556,214 C570,214 580,218 590,220 L740,206 L790,206 L790,300 L740,300 L590,288 C580,290 570,316 556,318 L486,316 Z"
+      fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Daumen nach unten -->
+<path d="M528,312 L556,316 C552,340 536,366 512,384 C502,392 490,384 496,372 C508,354 520,334 528,312 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<!-- Griffelfortsätze -->
+<ellipse cx="588" cy="222" rx="11" ry="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="584" cy="290" rx="11" ry="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- Ellenbogen: Olekranon und innerer Epicondylus -->
+<ellipse cx="752" cy="254" rx="18" ry="16" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<ellipse cx="742" cy="212" rx="12" ry="9" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2"/>
+<!-- N. ulnaris hinter dem inneren Epicondylus -->
+<path d="M790,222 C770,220 760,222 752,226 C736,232 700,232 640,226" fill="none" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+<!-- R. superficialis n. radialis an der Daumenseite -->
+<path d="M680,292 C640,292 610,296 590,300 C572,304 560,308 548,312" fill="none" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+<text x="440" y="420" font-size="18" fill="#334155">oben: Kleinfingerseite</text>
+<text x="440" y="446" font-size="18" fill="#334155">unten: Daumenseite</text>
+
+<line x1="40" y1="534" x2="76" y2="534" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+<text x="86" y="540" font-size="18" fill="#334155">Nerven dicht unter der Haut (Schema)</text>
+</svg>

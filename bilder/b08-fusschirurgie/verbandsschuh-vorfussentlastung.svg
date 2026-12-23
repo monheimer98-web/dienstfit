@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui, sans-serif">
+<title>Verbandsschuh und Vorfußentlastungsschuh im Vergleich, Schema von der Seite</title>
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Zwei Schuhe nach Fuß-OP (Schema, von der Seite)</text>
+<line x1="400" y1="56" x2="400" y2="420" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- Links: Verbandsschuh -->
+<text x="205" y="76" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Verbandsschuh</text>
+<line x1="30" y1="352" x2="380" y2="352" stroke="#334155" stroke-width="3"/>
+<path d="M96,98 L160,98 L166,214 C186,232 212,246 240,256 L342,282 C356,288 356,302 342,304 L80,304 C64,296 62,260 82,226 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<rect x="56" y="304" width="314" height="46" rx="10" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<!-- Riemen des Schuhs: von der Sohle über den Fußrücken -->
+<g fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round">
+  <polygon points="146,304 178,304 206,241 178,226"/>
+  <polygon points="250,304 280,304 298,271 270,263"/>
+</g>
+<text x="205" y="392" font-size="18" fill="#1f2937" text-anchor="middle">flache, steife Sohle,</text>
+<text x="205" y="414" font-size="18" fill="#1f2937" text-anchor="middle">Fuß liegt ganz auf</text>
+
+<!-- Rechts: Vorfußentlastungsschuh -->
+<text x="596" y="76" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Vorfußentlastungsschuh</text>
+<line x1="420" y1="352" x2="780" y2="352" stroke="#334155" stroke-width="3"/>
+<path d="M480,98 L544,98 L550,190 C570,208 596,222 624,232 L726,258 C740,264 740,278 726,280 L464,280 C448,272 446,236 466,202 Z" fill="#f6d7c3" stroke="#b79f6e" stroke-width="2"/>
+<path d="M446,280 L640,280 L640,302 L618,350 L456,350 C446,350 440,342 440,332 L440,288 Z" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<rect x="636" y="280" width="128" height="12" rx="4" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<g fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round">
+  <polygon points="530,280 562,280 590,217 563,203"/>
+  <polygon points="634,280 662,280 676,246 649,239"/>
+</g>
+<!-- Last auf der Ferse -->
+<line x1="500" y1="118" x2="500" y2="172" stroke="#0f766e" stroke-width="6"/>
+<polygon points="486,170 514,170 500,194" fill="#0f766e"/>
+<text x="520" y="130" font-size="18" fill="#0f766e">Last auf</text>
+<text x="520" y="152" font-size="18" fill="#0f766e">Ferse</text>
+<!-- Abstand Vorfuß zum Boden -->
+<line x1="720" y1="296" x2="720" y2="348" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="690" y="330" font-size="18" fill="#0f766e" text-anchor="end">frei</text>
+<text x="596" y="392" font-size="18" fill="#1f2937" text-anchor="middle">Sohle unter Ferse und Fußwurzel</text>
+<text x="596" y="414" font-size="18" fill="#1f2937" text-anchor="middle">erhöht, Vorfuß rollt nicht ab</text>
+
+<rect x="30" y="444" width="740" height="96" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="400" y="476" font-size="18" fill="#c2410c" text-anchor="middle" font-weight="700">Achtung beim Vorfußentlastungsschuh</text>
+<text x="400" y="502" font-size="18" fill="#1f2937" text-anchor="middle">Bein wird länger: bei Rückenbeschwerden Gegenseite ausgleichen.</text>
+<text x="400" y="526" font-size="18" fill="#1f2937" text-anchor="middle">Nicht bei Gangunsicherheit, nicht nach Lapidus (TMT-Übergang).</text>
+</svg>

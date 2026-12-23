@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" font-family="system-ui, sans-serif">
+<title>Konservative Therapie von Knie- und Hüftarthrose als Stufenschema mit Liste der nicht empfohlenen Maßnahmen, Schema</title>
+<rect x="0" y="0" width="800" height="880" fill="#ffffff"/>
+<text x="30" y="40" font-size="24" font-weight="bold" fill="#1f2937">Arthrose konservativ: von unten nach oben</text>
+<text x="30" y="68" font-size="18" fill="#1f2937">Die unteren Stufen bleiben, wenn obere dazukommen.</text>
+<!-- Pfeil -->
+<path d="M44 820 L44 120" stroke="#0f766e" stroke-width="6"/>
+<path d="M44 100 L30 128 L58 128 Z" fill="#0f766e"/>
+
+<!-- Stufe 7 -->
+<rect x="70" y="96" width="460" height="86" rx="10" fill="#fde8d8" stroke="#c2410c" stroke-width="3"/>
+<text x="86" y="128" font-size="19" font-weight="bold" fill="#1f2937">3 Monate erfolglos, KL 3 oder 4:</text>
+<text x="86" y="158" font-size="19" fill="#1f2937">Indikation zur Endoprothese prüfen</text>
+<!-- Stufe 6 -->
+<rect x="70" y="194" width="460" height="86" rx="10" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="86" y="226" font-size="19" font-weight="bold" fill="#1f2937">Schub, Knie: Kortison ins Gelenk</text>
+<text x="86" y="256" font-size="19" fill="#1f2937">wirkt kurz, etwa 2 bis 10 Wochen</text>
+<!-- Stufe 5 -->
+<rect x="70" y="292" width="460" height="86" rx="10" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="86" y="324" font-size="19" font-weight="bold" fill="#1f2937">Ausnahme: Metamizol bei starken</text>
+<text x="86" y="354" font-size="19" fill="#1f2937">Schmerzen, Paracetamol nur selten</text>
+<!-- Stufe 4 -->
+<rect x="70" y="390" width="460" height="86" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="86" y="422" font-size="19" font-weight="bold" fill="#1f2937">NSAR oder Coxib als Tablette</text>
+<text x="86" y="452" font-size="19" fill="#1f2937">kurz, niedrig, Magenschutz bei Risiko</text>
+<!-- Stufe 3 -->
+<rect x="70" y="488" width="460" height="86" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="86" y="520" font-size="19" font-weight="bold" fill="#1f2937">Knie: NSAR als Gel</text>
+<text x="86" y="550" font-size="19" fill="#1f2937">erstes Schmerzmittel der Leitlinie</text>
+<!-- Stufe 2 -->
+<rect x="70" y="586" width="460" height="86" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="86" y="618" font-size="19" font-weight="bold" fill="#1f2937">Physiotherapie unter Anleitung,</text>
+<text x="86" y="648" font-size="19" fill="#1f2937">Gehstütze zur Entlastung</text>
+<!-- Stufe 1 -->
+<rect x="70" y="684" width="460" height="136" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="4"/>
+<text x="86" y="716" font-size="19" font-weight="bold" fill="#1f2937">Basis für alle, auf Dauer:</text>
+<text x="86" y="746" font-size="19" fill="#1f2937">Schulung und Beratung,</text>
+<text x="86" y="776" font-size="19" fill="#1f2937">Bewegung und Kraft, eigene Übungen,</text>
+<text x="86" y="806" font-size="19" fill="#1f2937">Abnehmen bei Übergewicht</text>
+<!-- Nicht empfohlen -->
+<rect x="550" y="96" width="225" height="420" rx="10" fill="#ffffff" stroke="#c2410c" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="566" y="130" font-size="20" font-weight="bold" fill="#c2410c">Nicht empfohlen</text>
+<text x="566" y="166" font-size="18" fill="#1f2937">starke Opioide</text>
+<text x="566" y="200" font-size="18" fill="#1f2937">schwache Opioide</text>
+<text x="566" y="224" font-size="18" fill="#1f2937">als Routine</text>
+<text x="566" y="258" font-size="18" fill="#1f2937">Glucosamin</text>
+<text x="566" y="292" font-size="18" fill="#1f2937">TENS, Ultraschall,</text>
+<text x="566" y="316" font-size="18" fill="#1f2937">Laser, Kurzwelle</text>
+<text x="566" y="350" font-size="18" fill="#1f2937">Arthroskopie mit</text>
+<text x="566" y="374" font-size="18" fill="#1f2937">Spülung oder</text>
+<text x="566" y="398" font-size="18" fill="#1f2937">Glättung</text>
+<text x="566" y="432" font-size="18" fill="#1f2937">Orthese, Tape oder</text>
+<text x="566" y="456" font-size="18" fill="#1f2937">Schuhzurichtung</text>
+<text x="566" y="480" font-size="18" fill="#1f2937">als Routine</text>
+<rect x="550" y="536" width="225" height="186" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="566" y="570" font-size="20" font-weight="bold" fill="#1f2937">Offen</text>
+<text x="566" y="604" font-size="18" fill="#1f2937">Hyaluronsäure:</text>
+<text x="566" y="628" font-size="18" fill="#1f2937">keine Empfehlung</text>
+<text x="566" y="662" font-size="18" fill="#1f2937">PRP: kann erwogen</text>
+<text x="566" y="686" font-size="18" fill="#1f2937">werden, wenn sonst</text>
+<text x="566" y="710" font-size="18" fill="#1f2937">nichts hilft</text>
+<text x="550" y="760" font-size="18" fill="#1f2937">Nach S3 Gonarthrose</text>
+<text x="550" y="784" font-size="18" fill="#1f2937">2024; Hüfte ähnlich.</text>
+<text x="550" y="808" font-size="18" fill="#1f2937">KL: Kellgren-Lawrence</text>
+<text x="550" y="850" font-size="18" fill="#1f2937">Schema</text>
+</svg>

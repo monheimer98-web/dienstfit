@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 860" font-family="system-ui, sans-serif">
+<title>Schockraum von oben: Beispiel, wer am Patienten wo steht und was er tut</title>
+<rect x="0" y="0" width="800" height="860" fill="#ffffff"/>
+<text x="400" y="36" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">Das Basisteam am Patienten (Beispiel)</text>
+<text x="400" y="64" font-size="18" fill="#334155" text-anchor="middle">Von oben gesehen. Wer wo steht, legt der Alarmplan des Hauses fest.</text>
+
+<!-- Kopf-Position: Anästhesie -->
+<rect x="220" y="84" width="360" height="100" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="400" y="114" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Anästhesie + Anästhesiepflege</text>
+<text x="400" y="142" font-size="18" fill="#1f2937" text-anchor="middle">Atemweg, HWS halten, Beatmung,</text>
+<text x="400" y="166" font-size="18" fill="#1f2937" text-anchor="middle">Narkose, Gerinnung, Blut</text>
+
+<!-- Trage mit Patient -->
+<rect x="320" y="200" width="160" height="420" rx="18" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+<circle cx="400" cy="250" r="30" fill="#f6d7c3" stroke="#c9a189" stroke-width="2"/>
+<path d="M352,290 Q400,276 448,290 L452,440 Q400,452 348,440 Z" fill="#f6d7c3" stroke="#c9a189" stroke-width="2"/>
+<path d="M352,296 L330,430" stroke="#c9a189" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M448,296 L470,430" stroke="#c9a189" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M378,444 L370,600" stroke="#c9a189" stroke-width="20" stroke-linecap="round" fill="none"/>
+<path d="M422,444 L430,600" stroke="#c9a189" stroke-width="20" stroke-linecap="round" fill="none"/>
+<text x="400" y="380" font-size="18" fill="#334155" text-anchor="middle">Patient</text>
+
+<!-- links: Pflege Notaufnahme -->
+<rect x="20" y="250" width="280" height="150" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="160" y="280" font-size="20" font-weight="700" fill="#1f2937" text-anchor="middle">Pflege Notaufnahme</text>
+<text x="160" y="308" font-size="18" fill="#1f2937" text-anchor="middle">Monitor, Zugänge,</text>
+<text x="160" y="332" font-size="18" fill="#1f2937" text-anchor="middle">Blutabnahme, Wärme,</text>
+<text x="160" y="356" font-size="18" fill="#1f2937" text-anchor="middle">Material reichen</text>
+
+<!-- rechts: chirurgische Assistenz -->
+<rect x="500" y="230" width="280" height="250" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="3"/>
+<text x="640" y="262" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">Assistenz O&amp;U</text>
+<text x="640" y="286" font-size="18" fill="#0f766e" text-anchor="middle">(oder Chirurgie)</text>
+<text x="640" y="316" font-size="18" fill="#1f2937" text-anchor="middle">untersucht nach xABCDE,</text>
+<text x="640" y="340" font-size="18" fill="#1f2937" text-anchor="middle">meldet Befunde laut,</text>
+<text x="640" y="364" font-size="18" fill="#1f2937" text-anchor="middle">Becken, Extremitäten,</text>
+<text x="640" y="388" font-size="18" fill="#1f2937" text-anchor="middle">Hände, pDMS, Wunden,</text>
+<text x="640" y="412" font-size="18" fill="#1f2937" text-anchor="middle">Beckenschlinge, Schienen,</text>
+<text x="640" y="436" font-size="18" fill="#1f2937" text-anchor="middle">Eingriffe auf Anweisung</text>
+
+<!-- Fußende: Teamleader -->
+<rect x="230" y="640" width="340" height="104" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="400" y="672" font-size="20" font-weight="700" fill="#c2410c" text-anchor="middle">Teamleader</text>
+<text x="400" y="700" font-size="18" fill="#1f2937" text-anchor="middle">hat den Überblick, fasst</text>
+<text x="400" y="724" font-size="18" fill="#1f2937" text-anchor="middle">zusammen, entscheidet</text>
+
+<!-- weitere -->
+<rect x="20" y="660" width="190" height="84" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="115" y="692" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">MTRA</text>
+<text x="115" y="720" font-size="18" fill="#1f2937" text-anchor="middle">Röntgen, CT</text>
+<rect x="590" y="660" width="190" height="84" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text x="685" y="692" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Protokoll</text>
+<text x="685" y="720" font-size="18" fill="#1f2937" text-anchor="middle">Zeiten, Befunde</text>
+
+<text x="400" y="790" font-size="18" fill="#334155" text-anchor="middle">Mindestens 2 Ärzte und 2 Pflegekräfte (S3, Empf. 2.2.2).</text>
+<text x="400" y="816" font-size="18" fill="#334155" text-anchor="middle">Im regionalen und überregionalen Traumazentrum gehört</text>
+<text x="400" y="842" font-size="18" fill="#334155" text-anchor="middle">ein Weiterbildungsassistent zum Basisteam (Weißbuch 2019).</text>
+</svg>

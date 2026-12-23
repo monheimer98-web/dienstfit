@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="system-ui, sans-serif">
+<title>Entscheidungsweg Reposition: vor dem Abwaschen beide Ebenen prüfen, dann geschlossen reponieren, in zwei Ebenen kontrollieren; wenn nicht gut, perkutan mit Hilfsmitteln, erneut kontrollieren; wenn immer noch nicht gut, offen. Wenn gut: vorläufig halten und nach jedem Schritt erneut in zwei Ebenen prüfen, dann Osteosynthese</title>
+<rect x="0" y="0" width="800" height="820" fill="#ffffff"/>
+<defs>
+<marker id="pf" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<text x="400" y="34" font-size="22" font-weight="700" fill="#1f2937" text-anchor="middle">Reposition: vom wenig Invasiven zum Offenen</text>
+<!-- 1 -->
+<rect x="200" y="56" width="400" height="66" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="84" font-size="18" fill="#1f2937" text-anchor="middle">Vor dem Abwaschen: Ebenen im</text>
+<text x="400" y="108" font-size="18" fill="#1f2937" text-anchor="middle">Bildwandler frei darstellbar?</text>
+<line x1="400" y1="122" x2="400" y2="150" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<!-- 2 -->
+<rect x="200" y="154" width="400" height="66" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="400" y="182" font-size="18" fill="#1f2937" text-anchor="middle">Geschlossen: Zug in der Längsachse,</text>
+<text x="400" y="206" font-size="18" fill="#1f2937" text-anchor="middle">dann Drehung, Tisch oder Hand</text>
+<line x1="400" y1="220" x2="400" y2="248" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<!-- 3 -->
+<rect x="200" y="252" width="400" height="56" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+<text x="400" y="287" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">Kontrolle in zwei Ebenen</text>
+<line x1="400" y1="308" x2="400" y2="336" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<!-- Raute -->
+<polygon points="400,340 520,395 400,450 280,395" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+<text x="400" y="390" font-size="18" fill="#1f2937" text-anchor="middle">Stellung</text>
+<text x="400" y="412" font-size="18" fill="#1f2937" text-anchor="middle">gut?</text>
+<!-- ja nach rechts unten -->
+<line x1="520" y1="395" x2="640" y2="395" stroke="#334155" stroke-width="2.5"/>
+<line x1="640" y1="395" x2="640" y2="478" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="580" y="384" font-size="18" fill="#0f766e" font-weight="700" text-anchor="middle">ja</text>
+<rect x="500" y="482" width="280" height="130" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+<text x="640" y="510" font-size="18" fill="#1f2937" text-anchor="middle">Vorläufig halten</text>
+<text x="640" y="534" font-size="18" fill="#1f2937" text-anchor="middle">(Draht, Zange, Haken),</text>
+<text x="640" y="558" font-size="18" fill="#1f2937" text-anchor="middle">nach jedem Schritt erneut</text>
+<text x="640" y="582" font-size="18" fill="#1f2937" text-anchor="middle">in zwei Ebenen prüfen,</text>
+<text x="640" y="604" font-size="18" fill="#1f2937" text-anchor="middle">dann Osteosynthese</text>
+<!-- nein nach links unten -->
+<line x1="280" y1="395" x2="160" y2="395" stroke="#334155" stroke-width="2.5"/>
+<line x1="160" y1="395" x2="160" y2="478" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="220" y="384" font-size="18" fill="#c2410c" font-weight="700" text-anchor="middle">nein</text>
+<rect x="20" y="482" width="280" height="130" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="160" y="510" font-size="18" fill="#1f2937" text-anchor="middle">Perkutan nachhelfen:</text>
+<text x="160" y="534" font-size="18" fill="#1f2937" text-anchor="middle">Schanz-Schraube als</text>
+<text x="160" y="558" font-size="18" fill="#1f2937" text-anchor="middle">Joystick, Knochenhaken,</text>
+<text x="160" y="582" font-size="18" fill="#1f2937" text-anchor="middle">Kugelspieß, Zange,</text>
+<text x="160" y="604" font-size="18" fill="#1f2937" text-anchor="middle">Distraktor</text>
+<!-- Rückweg zur Kontrolle -->
+<path d="M20 548 L8 548 L8 280 L196 280" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pf)"/>
+<text x="16" y="266" font-size="18" fill="#334155">erneut prüfen</text>
+<line x1="160" y1="612" x2="160" y2="660" stroke="#334155" stroke-width="2.5" marker-end="url(#pf)"/>
+<text x="172" y="645" font-size="18" fill="#c2410c">weiter nicht gut</text>
+<rect x="20" y="664" width="280" height="80" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="160" y="690" font-size="18" fill="#1f2937" text-anchor="middle">Offen reponieren:</text>
+<text x="160" y="713" font-size="18" fill="#1f2937" text-anchor="middle">Schnitt planen,</text>
+<text x="160" y="736" font-size="18" fill="#1f2937" text-anchor="middle">Weichteile schonen</text>
+<!-- Merke unten -->
+<rect x="330" y="664" width="450" height="130" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="350" y="694" font-size="18" fill="#1f2937">Gelenkfläche: genau einrichten.</text>
+<text x="350" y="720" font-size="18" fill="#1f2937">Schaft: Länge, Achse, Rotation.</text>
+<text x="350" y="746" font-size="18" fill="#1f2937">Was im Bild nicht passt, macht</text>
+<text x="350" y="772" font-size="18" fill="#1f2937">das Implantat nicht besser.</text>
+</svg>

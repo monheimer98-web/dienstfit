@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="system-ui, sans-serif">
+<title>Rechter Unterarm von vorn als Schema mit einer Verletzung, ohne Beschriftung (Quiz)</title>
+<rect x="0" y="0" width="800" height="700" fill="#ffffff"/>
+<g transform="translate(200,0)">
+<path d="M170,20 L230,20 L232,70 Q262,84 268,100 L248,116 Q232,106 220,116 Q205,106 196,112 Q180,126 160,118 Q140,110 140,96 Q150,80 168,70 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="222" y1="122" x2="214" y2="196" stroke="#b79f6e" stroke-width="27" stroke-linecap="round"/>
+<line x1="222" y1="122" x2="214" y2="196" stroke="#f3e9d2" stroke-width="22" stroke-linecap="round"/>
+<line x1="206" y1="210" x2="234" y2="430" stroke="#b79f6e" stroke-width="25" stroke-linecap="round"/>
+<line x1="206" y1="210" x2="234" y2="430" stroke="#f3e9d2" stroke-width="20" stroke-linecap="round"/>
+<line x1="124" y1="112" x2="150" y2="400" stroke="#b79f6e" stroke-width="27" stroke-linecap="round"/>
+<line x1="124" y1="112" x2="150" y2="400" stroke="#f3e9d2" stroke-width="22" stroke-linecap="round"/>
+<rect x="104" y="92" width="40" height="22" rx="6" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M130,392 L176,392 L196,440 L120,446 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="190" cy="472" rx="62" ry="22" fill="#f3e9d2" stroke="#b79f6e" stroke-width="2.5"/>
+<path d="M135,492 L250,492 L254,600 L140,600 Z" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M136,500 Q100,520 82,560 Q78,574 92,574 Q116,548 140,540" fill="none" stroke="#334155" stroke-width="2"/>
+</g>
+<text x="400" y="670" font-size="18" fill="#1f2937" text-anchor="middle">Schema: rechter Unterarm von vorn, Daumen links</text>
+</svg>

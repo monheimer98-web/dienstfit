@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 776" font-family="system-ui, sans-serif">
+<title>Stationsliste mit fünf Meldungen in zehn Minuten</title>
+<rect x="0" y="0" width="800" height="776" fill="#ffffff"/>
+<text x="400" y="40" font-size="25" font-weight="700" fill="#1f2937" text-anchor="middle">23:40 Uhr: fünf Meldungen in zehn Minuten</text>
+<text x="400" y="74" font-size="18" fill="#334155" text-anchor="middle">Die Pflege hat dir alles auf einen Zettel geschrieben</text>
+<rect x="20" y="100" width="760" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="154" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="144" font-size="21" font-weight="700" fill="#1f2937">Bett 2 · 84 Jahre · Hüft-TEP rechts, Tag 1</text>
+<text x="104" y="180" font-size="19" fill="#1f2937">Seit 20 Minuten neu verwirrt, AF 26, SpO2 90 % bei Luft</text>
+<rect x="20" y="224" width="760" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="278" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="268" font-size="21" font-weight="700" fill="#1f2937">Bett 9 · 66 Jahre · Knie-TEP links, Tag 3</text>
+<text x="104" y="304" font-size="19" fill="#1f2937">Möchte eine Schlaftablette, sonst wie immer</text>
+<rect x="20" y="348" width="760" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="402" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="392" font-size="21" font-weight="700" fill="#1f2937">Bett 11 · 79 Jahre · Hüft-TEP links, Tag 2</text>
+<text x="104" y="428" font-size="19" fill="#1f2937">Puls 118, RR 102/60, AF 22, Drainage fördert viel</text>
+<rect x="20" y="472" width="760" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="526" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="516" font-size="21" font-weight="700" fill="#1f2937">Bett 13 · 73 Jahre · Knie-TEP rechts, Tag 1</text>
+<text x="104" y="552" font-size="19" fill="#1f2937">Kalium im Abendlabor 3,2 mmol/l, sonst stabil</text>
+<rect x="20" y="596" width="760" height="108" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<circle cx="62" cy="650" r="22" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="104" y="640" font-size="21" font-weight="700" fill="#1f2937">Bett 5 · 70 Jahre · Knie-TEP rechts, Tag 2</text>
+<text x="104" y="676" font-size="19" fill="#1f2937">Schmerz 7 von 10, Vitalzeichen unauffällig, wach</text>
+<text x="400" y="754" font-size="18" fill="#334155" text-anchor="middle">Erfundene Station. Werte, wie die Pflege sie am Telefon nennt.</text>
+</svg>

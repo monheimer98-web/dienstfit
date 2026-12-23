@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="system-ui, sans-serif">
+<title>Rechte Schulter von vorn, Schema: Schallkopfpositionen der Schultersonografie in der Reihenfolge der europäischen technischen Leitlinie (ESSR) mit Armhaltung</title>
+<rect x="0" y="0" width="800" height="1000" fill="#ffffff"/>
+<text x="400" y="34" font-size="24" font-weight="700" fill="#1f2937" text-anchor="middle">Rechte Schulter von vorn: wo der Schallkopf liegt</text>
+<text x="400" y="62" font-size="18" fill="#334155" text-anchor="middle">Schema; Patient sitzt auf einem Drehhocker</text>
+<text x="30" y="104" font-size="20" font-weight="700" fill="#0f766e">← außen (lateral)</text>
+<text x="770" y="104" font-size="20" font-weight="700" fill="#0f766e" text-anchor="end">innen, zum Brustbein →</text>
+
+<!-- Schlüsselbein -->
+<path d="M306,138 Q420,120 520,150 Q580,168 640,160 L644,186 Q582,196 518,176 Q420,150 308,166 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Schulterdach (Akromion) -->
+<path d="M160,166 Q210,132 296,136 L298,168 Q220,170 176,196 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Schulterblatt und Pfanne (hinter dem Kopf) -->
+<path d="M352,230 Q370,300 352,400 L460,470 Q520,330 470,210 Z" fill="#efe3c6" stroke="#b79f6e" stroke-width="2"/>
+<!-- Rabenschnabelfortsatz -->
+<path d="M452,176 Q462,215 412,246 Q382,264 364,252 Q376,232 402,220 Q430,204 426,176 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Oberarmkopf und Schaft -->
+<path d="M175,300 Q168,215 250,205 Q338,200 345,300 Q345,360 300,392 L292,540 L214,540 L206,392 Q178,360 175,300 Z" fill="#f3e9d2" stroke="#b79f6e" stroke-width="3"/>
+<!-- Tuberculum majus, Sulcus, Tuberculum minus -->
+<path d="M226,312 Q232,360 236,392" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<path d="M262,312 Q262,360 260,392" fill="none" stroke="#b79f6e" stroke-width="3"/>
+<!-- lange Bizepssehne im Sulcus -->
+<path d="M246,250 Q244,320 248,400 L248,520" fill="none" stroke="#94a3b8" stroke-width="7"/>
+
+<!-- Schallköpfe -->
+<g>
+<rect x="188" y="342" width="116" height="26" rx="6" fill="#0f766e" fill-opacity="0.35" stroke="#0f766e" stroke-width="3"/>
+<circle cx="172" cy="355" r="15" fill="#0f766e"/><text x="172" y="362" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+</g>
+<g>
+<rect x="272" y="282" width="116" height="26" rx="6" fill="#0f766e" fill-opacity="0.35" stroke="#0f766e" stroke-width="3"/>
+<circle cx="404" cy="295" r="15" fill="#0f766e"/><text x="404" y="302" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+</g>
+<g transform="rotate(-62 196 236)">
+<rect x="138" y="223" width="116" height="26" rx="6" fill="#0f766e" fill-opacity="0.35" stroke="#0f766e" stroke-width="3"/>
+</g>
+<circle cx="132" cy="236" r="15" fill="#0f766e"/><text x="132" y="243" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<g transform="rotate(-4 300 150)">
+<rect x="250" y="137" width="100" height="26" rx="6" fill="#0f766e" fill-opacity="0.35" stroke="#0f766e" stroke-width="3"/>
+</g>
+<circle cx="300" cy="112" r="15" fill="#0f766e"/><text x="300" y="119" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+
+<!-- Strukturnamen -->
+<line x1="222" y1="270" x2="80" y2="300" stroke="#334155" stroke-width="1.5"/>
+<text x="30" y="324" font-size="18" fill="#1f2937">Tuberculum majus</text>
+<line x1="276" y1="330" x2="500" y2="372" stroke="#334155" stroke-width="1.5"/>
+<text x="506" y="378" font-size="18" fill="#1f2937">Tuberculum minus</text>
+<line x1="248" y1="470" x2="420" y2="500" stroke="#334155" stroke-width="1.5"/>
+<text x="426" y="506" font-size="18" fill="#1f2937">lange Bizepssehne im Sulcus</text>
+<line x1="440" y1="214" x2="560" y2="230" stroke="#334155" stroke-width="1.5"/>
+<text x="566" y="236" font-size="18" fill="#1f2937">Rabenschnabelfortsatz</text>
+<line x1="520" y1="160" x2="560" y2="200" stroke="#334155" stroke-width="1.5"/>
+<text x="566" y="206" font-size="18" fill="#1f2937">Schlüsselbein</text>
+<line x1="190" y1="160" x2="80" y2="150" stroke="#334155" stroke-width="1.5"/>
+<text x="30" y="146" font-size="18" fill="#1f2937">Akromion</text>
+
+<!-- Legende -->
+<line x1="30" y1="570" x2="770" y2="570" stroke="#334155" stroke-width="1.5"/>
+<text x="30" y="604" font-size="20" font-weight="700" fill="#0f766e">1 Lange Bizepssehne</text>
+<text x="30" y="630" font-size="18" fill="#1f2937">Arm leicht innen gedreht, Ellenbogen 90° gebeugt, Handfläche nach oben;</text>
+<text x="30" y="652" font-size="18" fill="#1f2937">quer zwischen den Höckern, dann nach oben und unten verfolgen.</text>
+<text x="30" y="690" font-size="20" font-weight="700" fill="#0f766e">2 Subscapularis</text>
+<text x="30" y="716" font-size="18" fill="#1f2937">Arm außen drehen, Ellenbogen am Beckenkamm; Sehne bis zum</text>
+<text x="30" y="738" font-size="18" fill="#1f2937">Tuberculum minus, beim Drehen in beiden Ebenen ansehen.</text>
+<text x="30" y="776" font-size="20" font-weight="700" fill="#0f766e">3 Supraspinatus</text>
+<text x="30" y="802" font-size="18" fill="#1f2937">Hand hinten auf den Beckenkamm, Ellenbogen zeigt nach hinten; längs, quer.</text>
+<text x="30" y="824" font-size="18" fill="#1f2937">Darüber die Bursa als dünnes dunkles Band; Impingement dynamisch prüfen.</text>
+<text x="30" y="862" font-size="20" font-weight="700" fill="#0f766e">4 Von hinten (Schallkopf hinten, ohne Bild)</text>
+<text x="30" y="888" font-size="18" fill="#1f2937">Infraspinatus, Teres minor, hinterer Recessus auf Erguss;</text>
+<text x="30" y="910" font-size="18" fill="#1f2937">die Spina scapulae trennt Ober- und Untergrätengrube.</text>
+<text x="30" y="948" font-size="20" font-weight="700" fill="#0f766e">5 Schultereckgelenk (AC-Gelenk)</text>
+<text x="30" y="974" font-size="18" fill="#1f2937">Schallkopf in der Frontalebene über dem Gelenk.</text>
+</svg>
